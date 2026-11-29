@@ -1,0 +1,96 @@
+{
+  "results": [
+    {
+      "cid": "C06",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+          "source_type": "공식",
+          "published": "2026-11-24",
+          "what": "MCP 서버·CLI·사용량 등급 발표(2026-11-24), Rapid·Scheduled Release 도메인에 약 2주에 걸쳐 순차 적용. 기술적 강제는 2027-02-01부터(에이전트는 REST API 직접 호출 대신 MCP·CLI 사용). Scaled 등급은 2027-04-01부터 일일 무료 한도를 넘는 사용량에만 과금(Gmail·Calendar·Drive API, CLI, MCP 대상). '활성 개발자 99% 이상이 현재 Standard 등급 안에서 쓰고 있다'고 밝힘. AI Tools Addendum은 Workspace API에서 파생된 '일부(certain)' 데이터의 장기 저장과 AI 에이전트를 이용한 Workspace API 스크래핑을 금지"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "발표일은 11-24지만 실제 적용은 약 2주에 걸쳐 순차 진행. 공지에 에디션·지역별 구분은 없음('모든 Workspace 고객·개발자'). 99%는 현재 사용 기준 수치이지 앞으로도 무료라는 보장이 아님. 개발자·관리자 대상 변경이라 일반 사용자가 Gemini 앱에서 쓰는 기능이 바뀌는 것은 아님. 약관 부록 원문은 공지에 실려 있지 않음",
+      "corrected_claim": "2026-11-24 발표, 약 2주에 걸쳐 순차 적용. AI Tools Addendum은 API 파생 데이터 '전부'가 아니라 '일부' 데이터의 장기 저장을 금지한다. 99%는 '현재 Standard 범위 안에서 쓰는 활성 개발자 비율'",
+      "note": "주장 2·3은 공식 공지로 확인. 주장 1은 순차 적용, 주장 4는 범위가 실제보다 넓게 적혀 있음"
+    },
+    {
+      "cid": "C07",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://support.claude.com/en/articles/12138966-release-notes",
+          "source_type": "공식",
+          "published": "2026-11-24",
+          "what": "2026-11-24 릴리스 노트: 월간 회고가 Free·Pro·Max·Ultra에서 베타 종료. Claude Code 세션과 클라우드 Cowork 작업 반영, 저장된 회고 삭제 가능"
+        },
+        {
+          "url": "https://support.claude.com/en/articles/15672559-see-your-monthly-recap",
+          "source_type": "공식",
+          "published": "unknown",
+          "what": "Free·Pro·Max·Ultra(웹·데스크톱·iOS·Android) 제공, Team·Enterprise 미제공, 메모리를 끄면 회고가 숨겨짐(삭제는 아님). 시크릿 채팅과 내 컴퓨터에서만 도는 Claude Code·Cowork 세션 제외. 'Delete stored reflections'로 삭제 가능하고 되돌릴 수 없음"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "도움말에는 '순차 제공 중(rolling out gradually)'이라고 되어 있어 아직 안 보이는 계정이 있을 수 있음. 회사 계정(Team·Enterprise)에는 없음. 메모리를 켜야 함. 건강 연동 대화, 연결된 개인 금융 계정, 로컬 도구를 쓴 클라우드 세션도 제외되고 길거나 오래된 세션이 빠질 수 있음. 회고를 지워도 채팅·평가·메모·목표는 남음",
+      "corrected_claim": null,
+      "note": "'정식'은 릴리스 노트의 '베타 종료'를 근거로 함"
+    },
+    {
+      "cid": "C08",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://support.claude.com/en/articles/12138966-release-notes",
+          "source_type": "공식",
+          "published": "2026-11-24",
+          "what": "2026-11-24 릴리스 노트: Claude가 만든 아티팩트를 Mac·Windows에서 앱으로 설치 가능, 베타 기능. 전용 창과 아이콘이 생김"
+        },
+        {
+          "url": "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app",
+          "source_type": "공식",
+          "published": "unknown",
+          "what": "베타로 순차 제공. Claude for Mac·Windows 6.28899.0 이상 필요, Linux·웹·모바일 미지원. 알림·단축키·다른 창 위 표시·메뉴 막대/트레이·컴퓨터 전체 접근 권한을 요청할 수 있고 사용자가 허용 여부를 고름. Docs·Slides·Sheets 등 템플릿으로 만든 아티팩트는 설치 불가"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "베타·순차 제공. Team은 설치가 기본으로 켜져 있고 '컴퓨터 전체 접근' 권한만 관리자가 켜야 함. Enterprise는 소유자가 조직 설정 > Artifacts에서 켜야 기능 전체를 쓸 수 있음(후보 요약의 'Team·Enterprise는 관리자 설정 필요'는 Team에 대해서는 부정확). 컴퓨터 전체 접근 권한 허용은 신중히",
+      "corrected_claim": "Team은 기본 사용 가능하고 전체 접근 권한만 관리자 설정이 필요, Enterprise는 소유자가 기능을 켜야 함",
+      "note": "claims 3개는 모두 공식 출처로 확인. 바로잡은 내용은 요약 문장에 대한 것"
+    },
+    {
+      "cid": "C09",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50658093",
+          "source_type": "커뮤니티",
+          "published": "2026-11-26",
+          "what": "HN 스레드는 Reddit 글을 옮긴 것. 댓글에 'Do not use a bare URL or create a link preview' 문구 인용만 있고, 오류·크레딧 소진 응답의 실제 원문은 인용되지 않음. 성공 호출에도 안내가 끼어든다는 것은 댓글 주장이고 재현 없음. Notion 측 답변 없음. 정당한 안내라는 반론과 의도치 않은 실수일 수 있다는 추측도 있음"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "커뮤니티 출발. Notion 공식 문서·공지에서 관련 내용을 찾지 못했고 신뢰할 매체 보도도 찾지 못함. Reddit 원글은 수집 제한으로 열지 않음",
+      "corrected_claim": null,
+      "note": "검색('Notion MCP upsell instructions agent response')에서 공식·언론 근거 없음"
+    },
+    {
+      "cid": "C10",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://www.verbraucherzentrale-brandenburg.de/pressemitteilungen/verbraucherzentrale-brandenburg-verklagt-chatgptanbieter-openai-127517",
+          "source_type": "공식",
+          "published": "2026-11-25",
+          "what": "브란덴부르크 소비자센터가 OpenAI Ireland Ltd.를 제소. 2026년 7월에 경고(Abmahnung)했고, 기한을 연장해 줬는데도 OpenAI가 구속력 있는 중지 선언을 하지 않아 소송 제기. 해지 방식이 법정 해지 버튼 요건을 충족하지 않고 해지가 '불필요하게 복잡'하다는 점, 가격을 '필요 시' 바꿀 수 있다는 조항이 조건을 정하지 않아 무효라는 점이 쟁점"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "독일 소비자 대상 소송이며 한국 이용자 적용과는 무관. 판결이 나온 것이 아니라 소송을 제기한 단계. 발표문 날짜는 11-25(후보의 11-27은 2차 글 날짜)",
+      "corrected_claim": "발표문은 관할 법원을 밝히지 않음(브란덴부르크 고등법원은 확인 안 됨). '해지 과정 광고'는 발표문에 없음. 쟁점은 법정 해지 버튼 요건 미충족·복잡한 해지 절차와 모호한 가격 변경 조항",
+      "note": "주장 2는 확인, 주장 1은 법원 부분, 주장 3은 광고 부분이 공식 발표문에서 확인되지 않음. 독일어 검색에서도 OLG 관할 근거를 찾지 못함"
+    }
+  ]
+}
