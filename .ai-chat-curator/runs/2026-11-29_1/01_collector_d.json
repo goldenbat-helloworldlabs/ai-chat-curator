@@ -1,0 +1,48 @@
+{
+  "perspective": "d",
+  "period": {"from": "2026-10-31", "to": "2026-11-29"},
+  "queries": [
+    "브런치 ChatGPT 업무 활용 보고서 메일 후기 2026년 11월",
+    "Claude 회의록 엑셀 업무 자동화 경험담 velog 티스토리 2026.11",
+    "Gemini 직장인 PPT 기획서 활용법 블로그 후기 11월",
+    "how I use Claude ChatGPT at work meeting notes spreadsheet workflow November 2026 substack",
+    "brunch.co.kr 클로드 업무 활용 후기 2026-11",
+    "챗GPT 직장인 업무 프롬프트 실전 후기 11월 2026 tistory",
+    "velog Claude Code 업무 자동화 비개발자 후기 2026년 11월",
+    "스티비 뉴스레터 AI 활용 업무 팁 2026년 11월 제미나이 클로드 챗GPT",
+    "ChatGPT 업무 활용 실무자 후기 엑셀 보고서 자동화 2026.11",
+    "Gemini 3 업무 활용 후기 직장인 구글 시트 슬라이드 NotebookLM 11월",
+    "brunch 직장인 AI 업무 일지 챗GPT 제미나이 클로드 비교 후기 매주"
+  ],
+  "items": [
+    {
+      "id": "d-01",
+      "title": "비개발자의 Claude Code 2주 사용기: 지침 파일(CLAUDE.md)을 먼저 만들자",
+      "summary": "비개발자가 Claude Code를 2주간 써 보고 남긴 후기다. 스크립트 수정과 버그 해결에서는 기대에 못 미쳤고 계획 단계가 과해 취소한 적도 있었지만, 응답 언어와 작업 원칙을 적은 지침 파일(CLAUDE.md)을 만든 뒤에는 쓰기 편해졌다고 한다. 지침 파일 없이는 비밀값이 든 파일을 읽으려 해 보안이 걱정됐다는 언급도 있다.",
+      "type_guess": "업무 팁",
+      "tools": ["Claude"],
+      "url": "https://brunch.co.kr/@5ducks/175",
+      "source_name": "브런치",
+      "source_type": "실무자",
+      "published": "2026-11-17",
+      "original_source_url": null,
+      "claims": [
+        "Claude Code에서 프로젝트 지침 파일(CLAUDE.md)로 응답 언어와 작업 규칙을 지정할 수 있다",
+        "필자가 쓴 Claude Max 요금제와 모델(Opus 4.6, Sonnet) 구성은 글 작성 시점 기준이며 현재 요금제·모델명과 다를 수 있다"
+      ],
+      "work_use": "업무 폴더·스크립트를 AI에게 맡길 때 지침 파일로 규칙과 접근 범위를 먼저 정하는 장면. 본문은 개인 코드 작업 중심이라 직장인 업무 연결은 약함"
+    }
+  ],
+  "skipped": [
+    {"url": "https://brunch.co.kr/@5f3bb0c00204441/14", "reason": "작성일 2026-11-03으로 기간 안이나, 내용이 업무가 아닌 동화·그림책 제작이라 업무 연결 없음"},
+    {"url": "https://brunch.co.kr/@seorann/7", "reason": "작성일 2026-06-24, 기간 밖"},
+    {"url": "https://brunch.co.kr/@baby/184", "reason": "작성일 2026-08-10, 기간 밖이며 글 끝에 강의·강좌 링크 있음"},
+    {"url": "https://brunch.co.kr/@skychang44/685", "reason": "작성일 2026-06-04, 기간 밖"},
+    {"url": "https://brunch.co.kr/@skychang44/693", "reason": "작성일 2026-06-14, 기간 밖"},
+    {"url": "https://brunch.co.kr/@anchor-work/76", "reason": "작성일 2026-10-22, 기간 밖"},
+    {"url": "https://maily.so/halinote/posts/10z30qplzlw", "reason": "작성일 2026-02-28, 기간 밖"},
+    {"url": "https://wikidocs.net/blog/@knarchive/18178/", "reason": "출처 없는 수치가 반복되는 SEO성 글로 보여 실무 경험담으로 보기 어려움(열어 보지 않음)"},
+    {"url": "https://www.gpters.org/nocode/post/what-used-23-hours-YYUUVMuTErJy7QQ", "reason": "작성일 미확인(열어 보지 않음)"}
+  ],
+  "notes": "관점 d 11월 기간 내 업무 활용 경험담은 거의 찾지 못함(검색 결과 대부분 6~10월 글 또는 가이드·SEO성 글). 기간 밖이지만 유효한 팁: 회의 녹취를 Claude 스킬로 회의록화해 검수만 남긴 사례(brunch @seorann/7, 2026-06-24, 회의당 20분 이상에서 5분 내 검수로 줄었다고 함)와, 영수증 사진 폴더를 Claude/Gemini에 주고 출장 경비 표·보고서를 만든 사례(brunch @skychang44, 6월). 그 글이 기댄 기능·요금은 이후 바뀌었을 수 있음. 웹 검색은 정상 동작했고 한도 문제는 없었음."
+}
