@@ -1,0 +1,41 @@
+{
+  "pick": null,
+  "drafts": [
+    {
+      "no": 1,
+      "title": "ChatGPT, 12월부터 대화·에이전트·Codex가 사용량 한도 공유",
+      "type": "주의할 점",
+      "eligible": false,
+      "reason": "주의할 점인데 교차 확인이 '확인됨'이 아님(부분 확인)"
+    },
+    {
+      "no": 2,
+      "title": "구글 검색 AI 모드, Wallet 연결부터 개인 맞춤 답변 확대",
+      "type": "소식",
+      "eligible": false,
+      "reason": "소식인데 교차 확인이 '확인됨'이 아님(부분 확인)"
+    },
+    {
+      "no": 3,
+      "title": "\"Claude가 일을 일부러 방해한다\"는 이야기, 실제는?",
+      "type": "팩트체크",
+      "eligible": false,
+      "reason": "팩트체크인데 교차 확인이 '확인됨'이 아님(부분 확인)"
+    },
+    {
+      "no": 4,
+      "title": "AI에 어디까지 맡기고, 어디부터 직접 하세요?",
+      "type": "질문거리",
+      "eligible": false,
+      "reason": "자동 발송 대상 유형 아님(질문거리)"
+    },
+    {
+      "no": 5,
+      "title": "Claude Code 쓴다면 지침 파일(CLAUDE.md)부터",
+      "type": "업무 팁",
+      "eligible": false,
+      "reason": "검증 중 사실 확인으로 반려된 이력 있음"
+    }
+  ],
+  "rounds": 2
+}

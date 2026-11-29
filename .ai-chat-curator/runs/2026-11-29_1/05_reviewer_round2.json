@@ -1,0 +1,8 @@
+{"round":2,"drafts":[
+{"no":1,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":2,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":3,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":4,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":5,"verdict":"통과","failed":[],"reasons":"","fix_hint":""}],
+"run_level":{"fairness":"통과","candidates_doc":"통과","candidates_note":"5행 출처가 공식 문서로 바뀜. 후보 10개, 개인정보·제휴 링크 없음"},
+"notes":"check-drafts 5건 all_ok. 문안 5 사실 확인·광고 배제 해결. 문안 3에 'Claude 모델' 구절 추가, 공식 발표와 일치."}
