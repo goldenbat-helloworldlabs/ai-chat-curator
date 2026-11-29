@@ -1,0 +1,8 @@
+{"round":1,"drafts":[
+{"no":1,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":2,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":3,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":4,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":5,"verdict":"반려","failed":["사실 확인","광고 배제"],"reasons":"(1) 사실 확인: 둘째 줄 '매번 하던 당부를 이 파일에 적어 두니 한결 편해졌대요'는 원문에 근거가 없음(원문은 CLAUDE.md를 만들었다는 내용뿐, 결과물에 '너무 당황스러웠다'고 적음). (2) 광고 배제: 원문 페이지가 브런치 유료 멤버십 연재로 표시되고 본문 뒤에 구독 안내가 붙음. 유료 전용 여부 확정 불가.","fix_hint":"유료 멤버십 연재가 아닌 출처로 바꿀 것. 같은 팁을 공식 문서(https://code.claude.com/docs/en/memory, 03 C05에서 확인됨)를 근거로 다시 쓰거나 다음 순위 후보로 교체. 예시 지시문은 직접 쓴 예시로. 후보 문서 5행 출처·추천 이유도 함께 고칠 것."}],
+"run_level":{"fairness":"통과","candidates_doc":"반려","candidates_note":"5행의 브런치 링크가 유료 멤버십 연재로 표시되어 광고 링크 기준이 애매함. 문안 5 교체 시 5행 출처·추천 이유도 함께 수정."},
+"notes":"check-drafts 5건 all_ok. 문안 3은 'Fable 5.2'가 Claude 모델이라는 설명을 넣으면 더 알기 쉬움(반려 사유 아님). 문안 5를 빼도 4건으로 min 3 충족."}
