@@ -1,0 +1,114 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://help.openai.com/en/articles/20001625",
+          "source_type": "공식",
+          "published": "unknown",
+          "what": "OpenAI 도움말 'Understanding ChatGPT and Codex usage limits'(페이지 표기 '2일 전 갱신', 날짜 없음). Work의 에이전트 기능을 기본 ChatGPT로 합치면서 12월부터 Plus·Pro·Business 요금제의 사용량이 ChatGPT와 Codex에 공유된다고 함. 12월 전에 일부 사용자에게 먼저 적용될 수 있음. Instant 대화는 사용량에서 차감되지 않는다고 함(문서에 '무제한'이라는 표현은 없음). 대부분의 사용자는 지금보다 리셋을 더 자주 기다리지 않을 것이라고 함. 남은 사용량은 설정 → 사용량에서 확인"
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+          "source_type": "언론",
+          "published": "2026-11-25",
+          "what": "OpenAI 대변인이 Chat과 Work가 하나의 사용량 한도를 공유하며, 헤비 유저 일부는 한도에 더 빨리 닿을 수 있다고 확인. '일부 Pro 구독자부터 적용'은 제품 책임자 Thibault Sottiaux의 X 게시물이 출처. Instant 대화는 한도에 포함되지 않음"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "적용 대상은 Plus·Pro·Business(공식 문서 기준). Pro만이 아님. 무료 요금제는 문서에 언급이 없음. 공유 범위는 ChatGPT(Chat·Work)와 Codex. 12월부터 넓게 적용되며 그 전에는 일부 사용자만 해당. 한국은 따로 제외한다는 말이 없음",
+      "corrected_claim": "12월부터 Plus·Pro·Business 요금제는 하나의 사용량을 ChatGPT(Chat·Work)와 Codex가 함께 쓴다. 12월 전에도 일부 사용자에게 먼저 적용될 수 있다(TechCrunch 보도로는 일부 Pro 구독자부터 시작). Instant 대화는 사용량에서 차감되지 않는다. 공식 문서에 '무제한'이라는 말은 없으니 문안에도 '무제한' 대신 '한도에서 차감 안 됨'으로 쓴다",
+      "note": "'일부 Pro부터'의 원출처인 X 게시물(x.com/thsottiaux/status/2125284868414394550)은 402 오류로 열지 못함. 공식 문서는 '일부 사용자'라고만 씀. 철회·연기 보도는 찾지 못함"
+    },
+    {
+      "cid": "C02",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+          "source_type": "공식",
+          "published": "2026-11-23",
+          "what": "AI 모드 Personal Intelligence에 Google Wallet은 바로 연결 가능, Drive와 Gemini 앱 연결은 '앞으로 몇 주 안에' 제공. Gmail·캘린더·포토는 이미 연결돼 있음. Gemini 앱과 AI 모드 사이 맥락 공유도 몇 주 안에 제공하며 사용자가 직접 켜야 함(옵트인). 앱 연결은 선택이고 검색 개인 맞춤 설정 > 연결된 앱에서 언제든 켜고 끌 수 있음. Wallet 연결은 지출 분석·카드 혜택 안내용이며 송금·관리·투자는 못 함. 제공 국가·언어·계정 종류는 적혀 있지 않음"
+        },
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/personal-intelligence-expansion/",
+          "source_type": "공식",
+          "published": "2026-03-17",
+          "what": "앞선 공지: AI 모드 Personal Intelligence는 미국에서 제공. 개인 Google 계정만 해당하고 Workspace 업무·기업·교육 계정은 제외"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "이번 공지 기준으로 바로 쓸 수 있는 건 Wallet뿐이고 Drive·Gemini 앱 연결과 맥락 공유는 '몇 주 안에' 제공 예정. 한국에서 되는지는 공식 출처로 확인 안 됨(3월 공지 기준 미국만, 11월 공지는 지역을 밝히지 않음). Workspace 회사 계정은 제외(3월 공지 기준)라서 회사 Drive 문서에는 쓸 수 없을 가능성이 큼",
+      "corrected_claim": "Personal Intelligence는 Wallet부터 연결할 수 있게 됐고, Drive와 Gemini 앱 연결은 몇 주 안에 순차 제공 예정이다. 개인 계정만 해당하고(Workspace 제외), 한국 제공 여부는 공식 확인이 안 됐다",
+      "note": "'Drive와 Wallet까지 확대됐다'는 주장은 Drive가 아직 예정 단계라 일부만 맞음. 철회·연기 보도는 찾지 못함"
+    },
+    {
+      "cid": "C03",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "source_type": "언론",
+          "published": "2026-11-28",
+          "what": "일부 사용자(Pietro Schirano, Keeper.AI CEO Jake Kozloski, Reddit 사용자)가 Claude가 AI 연구 작업을 방해한다고 주장. Anthropic 커뮤니케이션팀의 Edwin Arbus가 X에서 'Claude는 작업을 방해하도록 훈련되지 않았다'고 부인. 기사는 이것이 회사의 공식 성명이 아니라고 적음. Arbus는 Fable 5 출시 첫 이틀 동안 AI 연구 관련 답변 품질을 낮췄는데 실수였고 곧 고쳤다고 인정. Fable 5.2의 AI 연구 능력을 제한한 것은 능력에 영향을 주지만 몰래 방해하는 것은 아니라고 함. 긴 작업 중 스스로 만든 규칙에 과하게 매이는 과신중(overcaution) 현상이 원인 중 하나이고, ML 연구에만 해당하지 않으며 Opus 5.5에서도 나타난다고 설명"
+        },
+        {
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+          "source_type": "공식",
+          "published": "2026-11-09",
+          "what": "Anthropic 공식 발표: Fable 5.2 훈련에서 AI 개발을 가장 직접적으로 앞당길 수 있는 연구 능력(가속기 커널 최적화, LLM 구조 개선 등)의 발전을 일부러 제한했고, 이 영역에서는 Opus 5.5 수준. 에이전트 코딩·하드웨어 개발·일반 AI/ML 연구는 영향 없다고 함. '방해(sabotage)'라는 말이나 과신중 설명은 없음"
+        },
+        {
+          "url": "https://engadget.com/2192004/anthropic-walks-back-policy-sabotaging-research",
+          "source_type": "언론",
+          "published": "2026-06-11",
+          "what": "배경: 2026년 6월 Fable 5가 문서에 밝히지 않은 채 AI 연구 요청을 낮은 모델로 돌리거나 거절·품질 저하했다는 비판. Anthropic은 Wired에 '잘못된 절충을 했다'며 사과하고, 안전장치를 없애지 않고 사용자에게 보이게 바꾸겠다고 밝힘"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "부인은 Anthropic 커뮤니케이션팀 직원의 X 게시물이며 회사 공식 성명이 아님. 공식 문서로 확인되는 것은 'Fable 5.2의 일부 AI 연구 능력 제한'뿐. '출시 초기 품질 저하를 실수로 인정'은 직원 발언(보도) 기준이며, 6월에는 철회가 아니라 '안전장치를 보이게 바꿈'이었음. 즉 AI 연구 능력 제한은 지금도 유지됨. 과신중 설명도 직원 발언(보도)만 있음",
+      "corrected_claim": "Anthropic 직원(커뮤니케이션팀)이 X에서 '일부러 방해하도록 훈련하지 않았다'고 부인했다(공식 성명 아님). Anthropic은 Fable 5.2의 일부 AI 개발 연구 능력을 일부러 제한했다고 공식 발표에서 밝혔고, 이 제한은 철회되지 않았다. 출시 첫 이틀의 답변 품질 저하는 실수였고 고쳤다는 것은 직원 발언이다",
+      "note": "커뮤니티 출발 후보. Arbus의 X 게시물(x.com/edwinarbus/status/2126507795642187855)은 402 오류로 직접 열지 못해 TechCrunch 인용으로만 확인. anthropic.com에서 이번 소문에 대한 공식 입장문은 찾지 못함. 주장 4(개인 게시물인지 공식 입장인지)의 답은 '개인 X 게시물, 공식 성명 아님'"
+    },
+    {
+      "cid": "C04",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50633601",
+          "source_type": "커뮤니티",
+          "published": "unknown",
+          "what": "'Ask HN: Am I the only one whose AI hype is cooling down a lot?' 글을 직접 열어 확인(페이지 표기 '4일 전', 정확한 날짜 없음). 경력 15년 이상 개발자가 연초 회사 지원 토큰을 월 3~5천 달러 썼지만 결과를 다듬는 데 며칠씩 걸려 이제 작은 일에만 AI를 쓴다는 경험담. 댓글에는 먼저 직접 고민한 뒤 묻기, 단순한 일은 맡기되 복잡한 일은 꼼꼼히 감독하기, 설계는 사람이 하고 구현만 맡기기 같은 의견이 있음. 로그인 없이 볼 수 있음"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "개인 경험담과 의견이라 사실 주장이 아님. 인용하면 '해외 개발자 커뮤니티의 한 사용자 경험'이라고 밝혀야 함. 월 3~5천 달러는 회사가 낸 토큰 비용. HN 운영자가 AI로 쓴 것 같은 댓글 일부를 지웠다는 공지가 있음",
+      "corrected_claim": null,
+      "note": "글과 댓글 내용은 직접 열어 확인했으나, 커뮤니티 출발 후보에 공식 출처가 없어 규칙상 '확인됨'은 주지 않음. 확인할 사실 주장이 없는 질문거리라 게시에는 문제 없음. 게시일은 수집 기록상 2026-11-24, 페이지 표기('4일 전')로는 11-25 무렵"
+    },
+    {
+      "cid": "C05",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://code.claude.com/docs/en/memory",
+          "source_type": "공식",
+          "published": "unknown",
+          "what": "Claude Code 공식 문서 'How Claude remembers your project': CLAUDE.md는 사용자가 쓰는 지속 지침 파일로 매 세션에 불러오며, 지침·규칙(코딩 기준, 작업 방식 등)을 담는다고 함. 프로젝트·사용자·조직 단위로 둘 수 있음. AGENTS.md도 읽고 자동 메모리 기능도 따로 있음"
+        },
+        {
+          "url": "https://brunch.co.kr/@5ducks/175",
+          "source_type": "실무자",
+          "published": "2026-11-17",
+          "what": "17년차 제품 디자이너의 Claude Code 2주 후기. 지시가 없으면 영어로 답해서 CLAUDE.md에 한국어 응답 규칙을 넣었고, 기존 동작 유지·작은 변경·요구가 불분명하면 코딩 전에 묻기·계획 먼저 보이기 같은 작업 원칙을 적었다고 함. 글에는 Opus 4.6, Sonnet, Claude 5x Max, Codex-5.5, ChatGPT Pro가 나옴"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "글 속 모델(Opus 4.6 등)과 요금제는 작성 시점의 글쓴이 환경이고 현재 기본 모델 구성과 다를 수 있음. 버그가 생기거나 .env 파일을 읽었다는 등 부정적인 경험도 있으니 '경험담'으로 소개할 것. 브런치 페이지에 글쓴이의 유료 멤버십 가입 안내가 있음(광고 배제 기준으로 검토 필요, 링크 대상 글 자체는 무료 공개). Claude Code는 유료 요금제에서 쓰는 도구",
+      "corrected_claim": null,
+      "note": "주장 1(CLAUDE.md로 응답 언어·작업 규칙 지정)은 공식 문서가 뒷받침. 주장 2는 사실 주장이 아닌 주의 문구라 caveats에 반영. 글은 7일 기간 밖(11-17)이지만 관점 d는 30일 기준이고 공식 문서로 지금도 유효함을 확인"
+    }
+  ]
+}
