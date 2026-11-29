@@ -41,7 +41,7 @@ https://blog.google/products-and-platforms/products/search/google-search-persona
 "Claude가 일을 일부러 방해한다"는 이야기, 실제는 이래요
 해외 일부 사용자가 AI 연구 작업에서 Claude가 고의로 방해한다고 주장했어요.
 Anthropic 커뮤니케이션팀 직원이 X에서 그렇게 훈련하지 않았다고 부인했는데, 회사 공식 성명은 아니에요.
-공식 발표로 확인되는 건 Fable 5.2의 일부 AI 개발 연구 능력을 일부러 제한했다는 점이고, 코딩 같은 다른 작업은 영향이 없다고 밝혔어요.
+공식 발표로 확인되는 건 Claude 모델 Fable 5.2의 일부 AI 개발 연구 능력을 일부러 제한했다는 점이고, 코딩 같은 다른 작업은 영향이 없다고 밝혔어요.
 어느 도구든 긴 작업은 중간중간 결과를 확인하는 게 안전해요.
 https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/
 ```
@@ -65,14 +65,14 @@ https://news.ycombinator.com/item?id=50633601
 - 후보: C05
 - 유형: 업무 팁
 - 도구: Claude
-- 원문: https://brunch.co.kr/@5ducks/175
+- 원문: https://code.claude.com/docs/en/memory
 - 검증: 확인됨
 
 ```kakao
 Claude Code를 쓴다면 지침 파일(CLAUDE.md)부터 만들어 두세요
-한 비개발자 실무자의 2주 사용 후기인데, 매번 하던 당부를 이 파일에 적어 두니 한결 편해졌대요.
-CLAUDE.md는 작업을 시작할 때마다 Claude가 먼저 읽는 규칙 메모예요.
+CLAUDE.md는 내가 직접 적어 두는 규칙 메모로, Claude Code가 작업을 시작할 때마다 먼저 불러와요.
+답하는 언어나 작업 방식 같은 규칙을 담고, 프로젝트별로도 모든 프로젝트 공통으로도 둘 수 있어요.
 예: "답은 한국어로. 고치기 전에 계획부터 보여 주고, 요구가 애매하면 먼저 물어봐 줘."
 유료 요금제에서 쓰는 도구이고, 작업 폴더에서 민감한 파일은 빼 두고 시작하세요.
-https://brunch.co.kr/@5ducks/175
+https://code.claude.com/docs/en/memory
 ```
