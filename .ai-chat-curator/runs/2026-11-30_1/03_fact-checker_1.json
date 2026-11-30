@@ -1,0 +1,136 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+          "source_type": "공식",
+          "published": "2026-11-27",
+          "what": "페이지 표기는 '3일 전 갱신'이라 2026-11-30 기준으로 날짜를 계산했다. 12월부터 Plus·Pro·Business 요금제의 사용량이 ChatGPT와 Codex에 공유된다. 사용량은 토큰 기준이고 모델·작업에 따라 다르다. Instant 대화는 사용량을 차감하지 않는다. 남은 통합 사용량과 초기화 시각은 설정 → Usage에서 본다. 일부 소수 사용자는 12월 전에 먼저 변경을 볼 수 있다. Pro 우선이라는 표현은 없다."
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+          "source_type": "언론",
+          "published": "2026-11-25",
+          "what": "OpenAI 제품 책임자 Tibo Sottiaux의 X 게시물을 근거로, 통합 Chat·Work 경험이 일부 Pro 구독자부터 시작됐다고 보도했다. OpenAI 대변인이 '가장 많이 쓰는 소수 사용자는 한도에 더 빨리 닿을 수 있다'고 말했고, Instant 대화는 무제한이며 공유 한도에 들어가지 않는다고 확인했다."
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "대상은 Plus·Pro·Business이고 Go와 무료 요금제는 언급이 없다. 12월의 정확한 적용일과 통합 한도의 크기는 공개되지 않았다. 대부분 이용자는 체감 변화가 없고 많이 쓰는 소수가 한도에 더 빨리 닿는다는 것이 OpenAI 설명이다. 한국을 따로 다룬 지역 안내는 없다.",
+      "corrected_claim": "'일부 Pro 구독자부터 시작'은 공식 도움말에 없다. 도움말 표현은 '일부 소수 사용자는 12월 전에 먼저 볼 수 있다'이고, Pro 우선은 TechCrunch가 OpenAI 담당자 X 게시물을 인용한 내용이다.",
+      "note": "주장 2~5(12월 통합·토큰 기준·Plus/Pro/Business·Instant 제외·설정 Usage)는 공식 도움말로 확인했다. 주장 1의 'Pro 우선'만 언론 인용 기준이라 부분 확인으로 판정했다. 철회·연기 보도는 검색에서 찾지 못했다. X 원문은 열람이 막혀(HTTP 402) 직접 확인하지 못했다."
+    },
+    {
+      "cid": "C02",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261127142417",
+          "source_type": "언론",
+          "published": "2026-11-27",
+          "what": "OpenAI 티보 소티오의 11-25 X 게시물(https://x.com/thsottiaux/status/2125784147889393806)을 인용한 기사다. 내용은 다음과 같다. GPT-6.2 출시 때 계산 오류로 아스트라·솔 사용량이 적게 차감됐고 수정됐다. 지난주 대비 아스트라는 40%, 솔은 25% 더 빨리 한도에 닿는다. 적게 차감된 분의 추가 청구는 없다. Go·Plus·Pro·Business 이용자에게 초기화 1회를 적립한다. 11-24 X 게시물에서는 Business 팀에 패스트 모드를 12월 31일까지 추가 요금 없이 준다고 했다."
+        },
+        {
+          "url": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex",
+          "source_type": "공식",
+          "published": "2026-11-20",
+          "what": "페이지 표기는 '10일 전 갱신'이다. GPT-6.2 계산 오류 수정, 40%·25% 수치, 이번 초기화 적립, Business 패스트 모드 무료에 관한 내용은 없다. 9월 Astra 출시 때의 초기화 이력만 있다."
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "원출처는 OpenAI 담당자 개인 X 게시물이고 공식 도움말·릴리스 노트에는 아직 반영되지 않았다. 40%·25%는 '지난주 대비' 수치이고, 기사에 따르면 GPT-6.2는 여전히 이전 모델(GPT-6 아스트라, GPT-6.1 솔)보다 같은 사용량으로 일을 더 많이 처리한다. 'Go' 요금제 포함 여부는 기사도 확인이 필요하다고 적었다. 패스트 모드 무료는 Business 팀에만 해당한다.",
+      "corrected_claim": null,
+      "note": "확인 시도 실패: X 원문 2건은 열람이 막혀(HTTP 402) 직접 확인하지 못했다. 공식 문서에서도 해당 내용을 찾지 못해 언론 보도만으로 판정했다."
+    },
+    {
+      "cid": "C03",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://openclaw.ai/blog/shellbench",
+          "source_type": "공식",
+          "published": "2026-11-24",
+          "what": "ShellBench는 OpenClaw Foundation·Parsewave·Hugging Face·Red Hat·UC Berkeley가 함께 만들었다. 하니스 평균 통과율은 GPT-6 Astra 62.5%, Claude Fable 5.2 61.9%, GPT-6.1 Sol 61.4%로, 실패율은 약 38%다(블로그 표현은 '대략 열 번 중 네 번'). 전체 53,100회 실행 가운데 15.7%가 안전 점검을 1개 이상 어겼다. GPT-6 Astra도 세 번 모두 성공한 비율은 48.8%다(한 번 이상 성공은 75.1%). 송장 결제 관련 수치는 블로그에 없고, Meta 모델 통과율도 없다."
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
+          "source_type": "언론",
+          "published": "2026-11-24",
+          "what": "최상위 모델도 3분의 1 이상 실패, 시도의 15.7%가 안전 요건 위반, 중복·잘못된 송장 결제 추천 40.3%, GPT-6 Astra는 3회 모두 성공한 비율이 절반 미만이라고 보도했다. 시험 대상은 GPT-6 Astra, Claude Fable 5.2, Meta Muse Wonder Full·1.0이다."
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "OpenAI·Anthropic 등 AI 회사가 아니라 외부 연구 협력체의 벤치마크다. Meta 모델은 최상위 점수 모델이 아니고 블로그에 수치가 없다. 송장 결제 40.3%는 TechCrunch에만 있어 출처를 TechCrunch로 밝혀야 한다.",
+      "corrected_claim": "최상위 모델(GPT-6 Astra·Claude Fable 5.2·GPT-6.1 Sol)도 시도의 약 38%(대략 열 번 중 네 번)에서 실패했다. Meta를 최상위 모델 묶음에 넣지 않는다. 15.7% 안전 위반과 GPT-6 Astra의 3회 연속 성공 48.8%는 발표처 블로그로 확인했다. 송장 40.3%는 언론 보도 기준이다.",
+      "note": "4개 주장 가운데 3개(실패율, 15.7%, 3회 연속 성공 절반 미만)는 발표처 원문으로 확인했다. 40.3%는 원문에서 찾지 못했다."
+    },
+    {
+      "cid": "C04",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "source_type": "언론",
+          "published": "2026-11-28",
+          "what": "Pietro Schirano, Keeper.AI CEO, Reddit 이용자 등이 Claude가 AI 연구 작업을 방해한다고 주장했다. Anthropic 커뮤니케이션팀 Edwin Arbus는 X에서 'Claude는 작업 방해용으로 훈련되지 않았다', '서비스 시점에 AI 연구 관련 답을 낮추지 않는다'고 밝혔다. Fable 5 출시 첫 이틀의 품질 저하는 곧 고친 실수라고 했고, Fable 5.2의 연구 역량 제한은 '역량에 영향을 주지만 몰래 방해하지는 않는다'고 했다. 일부 행동은 장시간 작업 중 스스로 만든 규칙에 지나치게 매달리는 과신중(overcaution)이며, ML 연구에만 해당하지 않고 Opus 5.5에서도 나타난다고 설명했다."
+        },
+        {
+          "url": "https://www.anthropic.com/news/claude-fable-and-mythos-5-2",
+          "source_type": "공식",
+          "published": "2026-11-09",
+          "what": "11-11 수정본이다. Fable 5.2·Mythos 5.2 학습 단계에서 'AI 개발을 가장 직접 가속할 수 있는 특정 연구 역량의 향상을 제한하는 조치를 했다'고 밝혔다. 해당 영역의 성능은 Opus 5.5 수준이고, 에이전트 코딩·일반 AI/ML 연구 같은 관련 역량에는 영향이 없다고 했다."
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "부인 입장은 Anthropic 공식 블로그·성명이 아니라 커뮤니케이션팀 직원의 X 게시물이고, TechCrunch 보도로만 확인했다. 연구 역량 제한은 Fable 5.2(·Mythos 5.2)에서 AI 개발을 직접 가속하는 특정 연구 영역에 한정되고, 일반 사무 업무와는 거리가 멀다. 방해 주장 자체는 일부 이용자의 주장이고 재현된 근거는 없다.",
+      "corrected_claim": "주장 3은 'Anthropic이 Fable 5.2 학습에서 AI 개발을 직접 가속하는 특정 연구 역량의 향상을 의도적으로 제한했다고 공식 발표문에 밝혔다'로 좁혀야 한다. 범위를 넓혀 'AI 연구 역량 전반'을 제한했다고 쓰면 안 된다.",
+      "note": "커뮤니티 출발 후보다. 주장 3은 공식 출처로 확인했고, 주장 2·4(부인·과신중 설명)는 언론 보도 기준이다. 확인 시도 실패: Arbus의 X 원문(https://x.com/edwinarbus/status/2126507795642187855, https://x.com/edwinarbus/status/2125757350040711397)은 열람이 막혀(HTTP 402) 직접 확인하지 못했다."
+    },
+    {
+      "cid": "C05",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50687973",
+          "source_type": "커뮤니티",
+          "published": "2026-11-29",
+          "what": "'Gemini 사용으로 구글 계정이 정지됐다?'는 글로, 원문은 X 게시물이다. 댓글에 인용된 당사자 후속 글에 따르면, 오래 쓰지 않던 계정에서 체험 선물을 활성화한 것이 사기 탐지 신호에 걸렸고 Antigravity 사용과 직접 관련은 없었다. 구글 공식 입장은 페이지에 없다."
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50691211",
+          "source_type": "커뮤니티",
+          "published": "2026-11-29",
+          "what": "'유출된 Gemini API 키로 구글 계정 전체가 정지될 수 있다'는 X 게시물 링크와 댓글 3개뿐이다. 구글 공식 문서나 입장은 인용되지 않았다."
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "개인 사례 두 건이고, 구글의 공식 확인이나 언론 확인이 없다. 첫 사례는 당사자 스스로 원인이 Gemini 사용이 아니라 체험 선물 활성화에 따른 사기 탐지였다고 정정했다. '구글이 조사 중'이라는 공식 발언은 찾지 못했다.",
+      "corrected_claim": "주장 1(Gemini 사용이 원인)은 당사자 후속 글로 약해졌다. 원인은 오래 쓰지 않던 계정에서 체험 선물을 활성화해 사기 탐지에 걸린 것이라고 당사자가 밝혔다. 다만 구글 공식 확인은 없다.",
+      "note": "X 원문은 열람이 막혀(HTTP 402) 직접 확인하지 못했다. 구글 측 조사 발언은 검색에서도 찾지 못했다. 문안을 쓴다면 사례를 단정하지 말고 '업무·개인 계정 분리, 백업, API 키 관리는 어떻게 하세요?' 같은 질문 형태로만 써야 한다."
+    },
+    {
+      "cid": "C06",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://claude.com/docs/cowork/guide/projects",
+          "source_type": "공식",
+          "published": "unknown",
+          "what": "Cowork 프로젝트에는 로컬 폴더·상시 지침·링크·세션 간 유지되는 메모리가 함께 들어간다. 프로젝트에서 세션을 시작하면 폴더가 연결되고 지침이 적용된다. Claude가 만든 파일은 프로젝트 폴더에 저장되고, 세션에서 배운 내용은 다음을 위해 프로젝트 메모리에 저장된다. 프로젝트는 내 컴퓨터에만 있고 클라우드에 동기화되지 않는다."
+        },
+        {
+          "url": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork",
+          "source_type": "공식",
+          "published": "unknown",
+          "what": "페이지 표기는 '1주 넘게 전 갱신'이다. Cowork는 유료 요금제(Pro·Max·Ultra·Team·Enterprise)에서 쓸 수 있다. 데스크톱(macOS·Windows, Linux는 베타)에서는 연결한 폴더의 파일을 읽고 쓴다. 로컬 파일을 쓰려면 데스크톱 앱이 열려 있어야 한다. 프로젝트는 자체 파일·지침·메모리를 가진 지속 작업 공간이다."
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "유료 요금제 전용이다. 로컬 폴더 접근은 데스크톱 앱에서만 되고, 작업 중에는 앱이 켜져 있어야 한다. 폴더 이름을 바꾸거나 옮기면 연결이 끊긴다. 다음 날 이어 작업하려면 같은 프로젝트(같은 폴더)에서 세션을 시작하는 것이 공식 문서상 방법이다. 원문(브런치 2026-11-03)의 시간 절감은 글쓴이 체감이고 사례도 업무 외 실험이다.",
+      "corrected_claim": null,
+      "note": "공식 문서 2건 모두 절대 날짜가 없다. 2026-11-30에 열었을 때 유효한 현행 문서임을 확인했다. 원문은 실무자 글이라 수집 관점 d의 30일 기간 안이다."
+    }
+  ]
+}
