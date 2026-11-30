@@ -1,0 +1,78 @@
+{
+  "perspective": "a",
+  "period": {"from": "2026-11-24", "to": "2026-11-30"},
+  "queries": [
+    "anthropic.com/news 목록 열람",
+    "openai.com/news 목록 열람",
+    "workspaceupdates.googleblog.com 목록 열람",
+    "blog.google/products/gemini 목록 열람",
+    "ChatGPT release notes 열람",
+    "Claude release notes 열람",
+    "gemini.google/release-notes 열람",
+    "ChatGPT new feature announcement November 2026 workplace",
+    "Claude Anthropic announces new feature Excel Office agents November 2026",
+    "Gemini app update Workspace Docs Sheets Gmail new feature November 2026"
+  ],
+  "items": [
+    {
+      "id": "a-01",
+      "title": "구글 워크스페이스, AI 에이전트 접근 방식 MCP 서버·CLI로 정리",
+      "summary": "구글이 워크스페이스용 MCP 서버와 공식 CLI를 정식 출시하고, API 사용량을 Standard(무료)와 Scaled 두 단계로 나눴다. AI 에이전트 관련 약관 부속서와 관리자용 에이전트 접근 통제·감사 로그도 함께 나왔다. 에이전트를 자체 개발해 Gmail·캘린더·드라이브에 붙이는 팀이 주 대상이다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "http://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+      "source_name": "Google Workspace Updates 블로그",
+      "source_type": "공식",
+      "published": "2026-11-24",
+      "original_source_url": null,
+      "claims": [
+        "2027-02-01부터 AI 에이전트는 MCP 서버나 CLI를 통해서만 워크스페이스 데이터에 접근하도록 기술적으로 강제된다",
+        "2027-04-01부터 Gmail·캘린더·드라이브 API, CLI, MCP 서버의 Scaled 등급은 무료 허용량을 넘는 사용분에 과금된다",
+        "활성 개발자의 99% 이상은 무료 Standard 등급에 머문다"
+      ],
+      "work_use": "사내 자동화·에이전트를 워크스페이스에 연결해 쓰는 팀과 워크스페이스 관리자의 정책 점검"
+    },
+    {
+      "id": "a-02",
+      "title": "Gemini Notebook 플래시카드에 이미지·스톱워치·복습 알림 추가",
+      "summary": "Gemini Notebook의 플래시카드가 업로드한 자료 속 이미지를 카드에 넣고, 시간 제한 복습용 스톱워치를 켤 수 있게 됐다. 모바일 앱에서는 복습 알림도 예약할 수 있다. 워크스페이스 고객과 개인 구글 계정 모두 쓸 수 있고 관리자 전용 설정은 없다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "http://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html",
+      "source_name": "Google Workspace Updates 블로그",
+      "source_type": "공식",
+      "published": "2026-11-24",
+      "original_source_url": null,
+      "claims": [
+        "이번 플래시카드 개선(이미지, 스톱워치, 모바일 알림)은 Rapid Release·Scheduled Release 도메인에 즉시 적용된다"
+      ],
+      "work_use": "자격증·사내 교육 자료·제품 지식을 자료 기반으로 암기·복습할 때"
+    },
+    {
+      "id": "a-03",
+      "title": "구글 미트 웹에서 1080p 영상 전송을 모든 사용자에게 개방",
+      "summary": "구글 워크스페이스 주간 요약에 따르면 미트 웹 버전의 1080p 영상 전송이 일부 유료 에디션 한정에서 모든 사용자로 넓어졌다. 1080p 카메라와 충분한 성능·대역폭이 있는 컴퓨터에서 기본 켜짐이다. 이 항목은 AI 기능은 아니고 화상회의 환경 변화다.",
+      "type_guess": "소식",
+      "tools": ["공통"],
+      "url": "http://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html",
+      "source_name": "Google Workspace Updates 블로그",
+      "source_type": "공식",
+      "published": "2026-11-27",
+      "original_source_url": null,
+      "claims": [
+        "Meet 웹의 1080p 영상 전송이 모든 사용자에게 열렸고 조건이 맞는 PC에서 기본 켜짐이다"
+      ],
+      "work_use": "화상회의·원격 발표 화질. AI 직접 관련성은 낮아 후순위"
+    }
+  ],
+  "skipped": [
+    {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "reason": "이미 제안·게시한 링크(links.txt). 페이지 앞부분 기준 가장 최근 항목은 11-23(GPT-6.2)이라 기간 안 항목 없음. 뒤 181k자는 읽지 않음"},
+    {"url": "https://support.claude.com/en/articles/12138966-release-notes", "reason": "이미 제안·게시한 링크(links.txt). 다만 이 페이지에 11-24 항목이 있음(notes 참고)"},
+    {"url": "https://gemini.google/release-notes/", "reason": "이미 제안·게시한 링크. 앞부분 기준 가장 최근 항목은 11-19로 기간 밖"},
+    {"url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/", "reason": "11-24 글이나 단백질 설계 연구로 직장인 업무와 무관"},
+    {"url": "https://openai.com/index/searching-for-distant-planets-with-astra/", "reason": "11-24 글이나 천문 연구 사례라 업무 연결 약함. 본문은 열지 않음"},
+    {"url": "http://workspaceupdates.googleblog.com/2026/11/rooms-more-actions-panel-reordering.html", "reason": "11-25 글이나 미트 하드웨어 메뉴 순서 변경, AI·직장인 일반 업무와 거리 멂. 목록 요약만 확인"},
+    {"url": "https://www.anthropic.com/news", "reason": "11-24~30 기간 안 항목 없음(최근은 11-20 IPO 관련)"}
+  ],
+  "notes": "기간 안 공식 글이 적다. 이미 제안·게시한 링크 목록에 있는 Claude 릴리스 노트(support.claude.com/en/articles/12138966-release-notes) 페이지에 2026-11-24 항목 3건이 있다: 월간 리캡(Reflect) 정식 출시(Free·Pro·Max·Ultra, Claude Code 세션·Cowork 작업 포함), 아티팩트를 Mac·Windows 앱으로 설치(베타), 연결 앱과 파일 주고받기(베타). 같은 URL이라 항목화하지 않았으니, 정리자가 새 항목으로 다룰지 판단하길 바람. 웹검색에서 11월 기간 안 ChatGPT·Claude·Gemini 신규 공식 발표는 추가로 확인하지 못함(ChatGPT Business 11-12 관리자 이메일 변경은 기간 밖). WebFetch 결과는 모델 요약 기반이라 날짜·가용성 세부는 교차 확인이 필요하다. 주간 리캡(a-03) 개별 게시일은 미표기."
+}
