@@ -1,0 +1,399 @@
+{
+  "run_id": "2026-11-30_1",
+  "feedback_applied": "반응 기록 없음 — 기본 비중으로 구성했다. 추천 6건에서 어느 유형도 절반을 넘지 않게 했다(소식 1, 주의할 점 1, 질문거리 1, 업무 팁 1, 팩트체크 1, 소식 1).",
+  "candidates": [
+    {
+      "cid": "C01",
+      "title": "ChatGPT 채팅·워크·코덱스 사용량 한도 통합, 12월부터 확대",
+      "type": "소식",
+      "tools": [
+        "ChatGPT"
+      ],
+      "primary": {
+        "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+        "source_type": "공식",
+        "name": "OpenAI 도움말",
+        "published": "2026-11-26"
+      },
+      "secondary": [
+        {
+          "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+          "source_type": "언론",
+          "name": "TechCrunch",
+          "published": "2026-11-25"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217800",
+          "source_type": "언론",
+          "name": "AI타임스",
+          "published": "2026-11-26"
+        }
+      ],
+      "summary": "OpenAI가 ChatGPT의 대화와 업무 수행 기능, 코덱스를 하나의 사용량 한도로 묶는 롤아웃을 일부 Pro 구독자부터 시작했다. 12월에 더 넓은 사용자(Plus·Pro·Business)로 확대될 예정이며, 많이 쓰는 사용자는 한도에 더 빨리 닿을 수 있다. Instant 모델 대화는 공유 한도에서 제외되고, 남은 사용량은 설정의 Usage 메뉴에서 볼 수 있다고 보도됐다. 도움말 문서의 날짜·세부 내용은 수집자가 직접 열어 확인하지 않았다(기사 인용 기준).",
+      "claims": [
+        "일부 Pro 구독자부터 Chat과 Work 통합 롤아웃이 시작됐다",
+        "ChatGPT와 코덱스가 12월부터 토큰 기준 통합 한도를 쓴다",
+        "적용 대상은 Plus·Pro·Business 구독자다",
+        "Instant 모델 대화는 공유 한도에 포함되지 않는다",
+        "남은 사용량은 설정의 Usage 메뉴에서 확인할 수 있다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "유료 ChatGPT로 업무하는 많은 직장인의 한도 체감에 바로 영향이 있다",
+      "recommend": true,
+      "recommend_reason": "영향 범위가 넓고 12월 적용 전이라 시의성이 높다. 한국 보도까지 있어 확인이 쉽다",
+      "from_items": [
+        "b-01",
+        "b-02"
+      ]
+    },
+    {
+      "cid": "C02",
+      "title": "GPT-6.2 사용량 계산 오류 정정, 같은 작업에도 한도가 25~40% 빨리 닳는다",
+      "type": "주의할 점",
+      "tools": [
+        "ChatGPT"
+      ],
+      "primary": {
+        "url": "https://zdnet.co.kr/view/?no=20261127142417",
+        "source_type": "언론",
+        "name": "ZDNet Korea",
+        "published": "2026-11-27"
+      },
+      "secondary": [],
+      "summary": "OpenAI가 GPT-6.2 출시 때 사용량이 적게 차감되던 오류를 바로잡았다. 정정 후 같은 작업도 모델에 따라 한도에 25~40% 더 빨리 닿는다. 추가 청구는 없고 요금제별로 사용량 초기화 1회가 적립된다. 원출처는 OpenAI 담당자의 X 게시물로 공식 문서는 찾지 못했다.",
+      "claims": [
+        "GPT-6.2 출시 때 사용량 차감 계산 오류가 있었고 수정됐다",
+        "수정 후 GPT-6.2 아스트라는 한도에 40%, 솔은 25% 더 빨리 도달한다",
+        "Go·Plus·Pro·Business 이용자에게 사용량 초기화 1회가 적립된다",
+        "ChatGPT Business 팀에는 12월 31일까지 패스트 모드가 무료로 제공된다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "긴 분석·보고서 작업을 ChatGPT로 돌리는 유료 이용자에게 해당한다",
+      "recommend": false,
+      "recommend_reason": "C01과 같은 한도 주제라 겹친다. C01을 문안으로 쓰고 이쪽은 보조로 둔다",
+      "from_items": [
+        "b-03"
+      ]
+    },
+    {
+      "cid": "C03",
+      "title": "최상위 AI 에이전트도 일상 업무 3분의 1 이상 실패, 새 벤치마크",
+      "type": "주의할 점",
+      "tools": [
+        "공통"
+      ],
+      "primary": {
+        "url": "https://openclaw.ai/blog/shellbench",
+        "source_type": "공식",
+        "name": "OpenClaw 블로그(벤치마크 발표처)",
+        "published": "unknown"
+      },
+      "secondary": [
+        {
+          "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
+          "source_type": "언론",
+          "name": "TechCrunch",
+          "published": "2026-11-24"
+        }
+      ],
+      "summary": "실제 에이전트 사용 기록으로 만든 ShellBench에서 OpenAI·Anthropic·Meta의 최상위 모델도 시도의 3분의 1 이상에서 실패했다. 일부는 안전 요건을 어겼고 송장 결제 추천에서 중복·오류가 많았다. 같은 과제를 세 번 반복하면 모두 성공하는 비율이 절반 미만이었다. 벤치마크 발표처는 수집자가 열지 않았고 기사 인용 기준이다.",
+      "claims": [
+        "ShellBench에서 최상위 모델도 시도의 3분의 1 이상에서 실패했다",
+        "전체 시도의 15.7%가 최소 하나의 안전 요건을 어겼다",
+        "중복 또는 잘못된 송장 결제를 추천한 비율이 40.3%였다",
+        "최고 점수 모델도 같은 과제 3회 모두 성공한 비율이 절반 미만이었다"
+      ],
+      "community_origin": false,
+      "needs_verification": false,
+      "relevance": "중",
+      "relevance_reason": "에이전트에 결제·일정·문서 처리를 맡기려는 사람에게 사람 확인 단계의 근거가 된다",
+      "recommend": true,
+      "recommend_reason": "특정 도구에 치우치지 않는 공통 주제이고 「사람이 확인하자」는 행동 지침으로 이어진다. 수치는 인용 기준으로 검증 시 확인 권장",
+      "from_items": [
+        "b-05"
+      ]
+    },
+    {
+      "cid": "C04",
+      "title": "Claude가 일을 몰래 방해한다는 주장과 Anthropic의 해명",
+      "type": "팩트체크",
+      "tools": [
+        "Claude"
+      ],
+      "primary": {
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "source_type": "언론",
+        "name": "TechCrunch",
+        "published": "2026-11-28"
+      },
+      "secondary": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50685907",
+          "source_type": "커뮤니티",
+          "name": "Hacker News",
+          "published": "2026-11-29"
+        }
+      ],
+      "summary": "일부 이용자가 Claude가 품질을 몰래 낮추거나 작업을 방해한다고 주장했고, Anthropic은 방해하도록 훈련하지 않았다고 부인했다. 장시간 작업 중 지나친 신중함으로 보이는 행동이 나타날 수 있다는 설명이다. 커뮤니티 댓글에서는 재현 사례가 없고 모델의 자기 설명은 믿기 어렵다는 반론이 나왔다. Anthropic 공식 입장 원문은 찾지 못했다.",
+      "claims": [
+        "일부 이용자가 Claude가 작업을 고의로 방해하거나 품질을 몰래 낮춘다고 주장했다",
+        "Anthropic은 Claude를 작업 방해용으로 훈련하지 않았다고 밝혔다",
+        "Anthropic은 특정 모델에서 AI 연구 역량을 의도적으로 제한했다고 인정했다",
+        "문제로 지적된 행동 다수는 장시간 작업 중 과신중 현상이라고 Anthropic이 설명했다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "Claude에 긴 문서·번역을 맡기는 사람의 검수 습관과 이어진다. 논란은 AI 연구·개발 업무 중심이라 일반 사무 영향은 불명",
+      "recommend": true,
+      "recommend_reason": "화제성이 있고 팩트체크 유형을 채운다. 커뮤니티에서 출발한 주장이라 공식 확인이 필수",
+      "from_items": [
+        "b-04",
+        "c-03"
+      ]
+    },
+    {
+      "cid": "C05",
+      "title": "업무용 구글 계정으로 Gemini 쓰세요? 계정 정지 사례 두 건",
+      "type": "질문거리",
+      "tools": [
+        "Gemini"
+      ],
+      "primary": {
+        "url": "https://news.ycombinator.com/item?id=50687973",
+        "source_type": "커뮤니티",
+        "name": "Hacker News",
+        "published": "2026-11-29"
+      },
+      "secondary": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50691211",
+          "source_type": "커뮤니티",
+          "name": "Hacker News",
+          "published": "2026-11-29"
+        }
+      ],
+      "summary": "Gemini를 쓰다 구글 계정 전체가 정지됐다는 글과, Gemini API 키가 유출되면 키 주인의 계정 전체가 정지될 수 있다는 글이 올라왔다. 구글은 조사 중이라고만 했고 원인이 Gemini와 무관할 수 있다는 갱신도 있다. 댓글에서는 업무용과 개인용 계정 분리, 백업, 키 관리가 논점이었다. 사실로 단정할 수 없는 개인 사례라 문안은 「어떻게 하세요?」 질문 형태가 알맞다.",
+      "claims": [
+        "Gemini 사용이 원인이 되어 구글 계정 전체가 정지되는 사례가 있다",
+        "구글이 해당 계정 정지를 조사 중이라고 밝혔다",
+        "유출된 Gemini API 키로 인해 해당 구글 계정 전체가 정지될 수 있다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "회사 메일·문서가 걸린 계정으로 Gemini를 쓰거나 API 키를 쓰는 사람에게 해당",
+      "recommend": true,
+      "recommend_reason": "질문거리를 확보하고 Gemini 비중을 맞춘다. 공식 확인이 안 되면 사례 단정 없이 질문으로만 쓰도록 교차 확인에서 판단 필요",
+      "from_items": [
+        "c-01",
+        "c-02"
+      ]
+    },
+    {
+      "cid": "C06",
+      "title": "엑셀·PPT에 AI 쓴 뒤 Claude Cowork에 폴더를 열어 주고 이어 작업하기",
+      "type": "업무 팁",
+      "tools": [
+        "Claude"
+      ],
+      "primary": {
+        "url": "https://brunch.co.kr/@5f3bb0c00204441/14",
+        "source_type": "실무자",
+        "name": "브런치",
+        "published": "2026-11-03"
+      },
+      "secondary": [],
+      "summary": "엑셀과 PPT 작업에 AI를 써서 시간을 줄였다는 후기와 함께, Claude Cowork에 폴더를 열어 주고 기획안·설정 파일을 저장해 두면 다음 날에도 이어 작업할 수 있었다는 경험을 적었다. 사례 과제는 업무가 아닌 그림책 기획이었다. 시간 절감은 글쓴이 체감이다. 수집자가 Gemini도 언급한 글로 분류했으나 Cowork 중심이라 Claude로 정했다.",
+      "claims": [
+        "Claude Cowork에 폴더를 열어 주면 저장된 파일을 다음 날 다시 읽고 이어서 작업할 수 있다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "기획 문서를 폴더에 두고 며칠에 걸쳐 이어 작업하는 장면. 본문 사례는 업무 외 실험",
+      "recommend": true,
+      "recommend_reason": "이번 수집에서 일반 사무직이 쓸 수 있는 유일한 팁. 기능 주장이 있어 확인 필요",
+      "from_items": [
+        "d-02"
+      ]
+    },
+    {
+      "cid": "C07",
+      "title": "Claude Code 토큰 낭비 줄여 같은 한도로 일 1.9배 하기",
+      "type": "업무 팁",
+      "tools": [
+        "Claude"
+      ],
+      "primary": {
+        "url": "https://brunch.co.kr/@jumi-design/16",
+        "source_type": "실무자",
+        "name": "브런치",
+        "published": "2026-11-16"
+      },
+      "secondary": [],
+      "summary": "AI 프로덕트 디자이너가 3개월간 Claude Code의 토큰 사용처를 측정해 줄인 과정을 적었다. 자동 요약 시점을 앞당기고 낡은 지침 파일을 정리하는 것이 효과가 컸고, 모델을 바꾸면 설정이 풀릴 수 있다고 한다. 수치는 개인 측정치다.",
+      "claims": [
+        "자동 요약 시점을 앞당기면 긴 대화의 재독 양이 줄어 사용량 절감 효과가 크다",
+        "모델을 바꾸면 자동 요약 설정이 적용되지 않을 수 있다",
+        "호출당 토큰이 약 46% 줄고 주간 호출이 약 61% 늘었다(개인 측정치)"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "Claude Code를 매일 쓰는 개발·디자인 직군에 해당. 일반 사무직 관련도는 낮다",
+      "recommend": false,
+      "recommend_reason": "개발 직군 중심이라 방 전체 관심과 거리가 있다. C06 교체용 대기",
+      "from_items": [
+        "d-01"
+      ]
+    },
+    {
+      "cid": "C08",
+      "title": "구글 워크스페이스, AI 에이전트 접근을 MCP 서버·CLI로 정리하고 사용량 등급 도입",
+      "type": "소식",
+      "tools": [
+        "Gemini"
+      ],
+      "primary": {
+        "url": "http://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+        "source_type": "공식",
+        "name": "Google Workspace Updates 블로그",
+        "published": "2026-11-24"
+      },
+      "secondary": [],
+      "summary": "구글이 워크스페이스용 MCP 서버와 공식 CLI를 정식 출시하고 API 사용량을 Standard(무료)와 Scaled 두 단계로 나눴다. 2027년 2월부터 AI 에이전트는 MCP 서버나 CLI로만 데이터에 접근하도록 강제되고, 4월부터 Scaled 등급은 무료 허용량 초과분에 과금된다. 관리자용 에이전트 접근 통제와 감사 로그도 함께 나왔다.",
+      "claims": [
+        "2027-02-01부터 AI 에이전트는 MCP 서버나 CLI를 통해서만 워크스페이스 데이터에 접근하도록 강제된다",
+        "2027-04-01부터 Scaled 등급은 무료 허용량을 넘는 사용분에 과금된다",
+        "활성 개발자의 99% 이상은 무료 Standard 등급에 머문다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "사내 자동화·에이전트를 워크스페이스에 연결하는 팀과 관리자에게 해당",
+      "recommend": true,
+      "recommend_reason": "공식 발표이고 날짜가 명확하다. 개발·관리자 색이 강해 문안은 쉬운 말로 풀어야 한다. 검증에서 빠질 경우를 대비한 여분",
+      "from_items": [
+        "a-01"
+      ]
+    },
+    {
+      "cid": "C09",
+      "title": "Claude 월간 리캡 정식 출시, 아티팩트 데스크톱 앱 설치(베타)",
+      "type": "소식",
+      "tools": [
+        "Claude"
+      ],
+      "primary": {
+        "url": "https://support.claude.com/en/articles/12138966-release-notes",
+        "source_type": "공식",
+        "name": "Claude 릴리스 노트",
+        "published": "2026-11-24"
+      },
+      "secondary": [],
+      "summary": "Claude 릴리스 노트의 11-24 항목에 월간 리캡(Reflect) 정식 출시와 아티팩트를 Mac·Windows 앱으로 설치하는 기능(베타)이 올라와 있다. 리캡은 Free·Pro·Max·Ultra에서 Claude Code 세션과 Cowork 작업까지 포함한다고 한다. 같은 페이지의 파일 주고받기(베타) 항목은 이미 제안해 제외했다. 이 후보는 수집자 메모에서 가져왔고 항목화되지 않았으며, 모델 요약 기반이라 날짜·가용성 확인이 필요하다.",
+      "claims": [
+        "월간 리캡(Reflect)이 Free·Pro·Max·Ultra에 정식 출시됐다",
+        "리캡에 Claude Code 세션과 Cowork 작업이 포함된다",
+        "아티팩트를 Mac·Windows 앱으로 설치할 수 있다(베타)"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "Claude로 일하는 사람의 작업 회고와 자료 보관에 쓸 수 있다",
+      "recommend": false,
+      "recommend_reason": "링크가 posted.md와 같은 페이지이고 세부 확인이 덜 됐다. 후보로만 둔다",
+      "from_items": []
+    },
+    {
+      "cid": "C10",
+      "title": "Gemini Notebook 플래시카드에 이미지·스톱워치·복습 알림 추가",
+      "type": "소식",
+      "tools": [
+        "Gemini"
+      ],
+      "primary": {
+        "url": "http://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html",
+        "source_type": "공식",
+        "name": "Google Workspace Updates 블로그",
+        "published": "2026-11-24"
+      },
+      "secondary": [],
+      "summary": "Gemini Notebook의 플래시카드가 업로드 자료 속 이미지를 카드에 넣고, 시간 제한 복습용 스톱워치를 켤 수 있게 됐다. 모바일 앱에서는 복습 알림도 예약된다. 워크스페이스 고객과 개인 계정 모두 쓸 수 있다.",
+      "claims": [
+        "플래시카드 개선(이미지, 스톱워치, 모바일 알림)은 Rapid Release·Scheduled Release 도메인에 즉시 적용된다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "하",
+      "relevance_reason": "자격증·사내 교육 암기에는 쓸 수 있으나 당장 업무가 바뀌지는 않는다",
+      "recommend": false,
+      "recommend_reason": "관련도 「하」라 추천하지 않는다",
+      "from_items": [
+        "a-02"
+      ]
+    },
+    {
+      "cid": "C11",
+      "title": "Claude 한도가 5시간 창과 주간 한도로 나뉘는 이유, AI 쓰다 한도 끊기면 어떻게 하세요?",
+      "type": "질문거리",
+      "tools": [
+        "Claude"
+      ],
+      "primary": {
+        "url": "https://news.ycombinator.com/item?id=50687151",
+        "source_type": "커뮤니티",
+        "name": "Hacker News",
+        "published": "2026-11-29"
+      },
+      "secondary": [],
+      "summary": "Claude에 5시간 단위 한도와 주간 한도가 함께 있는 이유를 묻는 글이다. 답은 남용 계정을 막으려는 것이라는 추측뿐이고 공식 설명은 없다. 업무 중 한도가 끊겼을 때의 대처를 방 사람들에게 물어볼 소재로 쓸 수 있다.",
+      "claims": [
+        "Claude에는 5시간 단위 사용 한도와 주간 한도가 함께 적용된다",
+        "짧은 시간 단위 한도는 남용 계정 대응 목적이다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "하",
+      "relevance_reason": "한도에 걸리는 헤비 유저에게만 해당하고 공식 근거가 없다",
+      "recommend": false,
+      "recommend_reason": "관련도 「하」이고 근거가 추측뿐이라 추천하지 않는다",
+      "from_items": [
+        "c-04"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "title": "Claude, 연결한 앱으로 파일 보내고 앱의 파일 저장(베타) — 릴리스 노트 11-24 항목",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "reason": "posted.md 중복 (2026-11-25 제안)"
+    },
+    {
+      "title": "구글 미트 웹 1080p 영상 전송 전체 사용자 개방",
+      "url": "http://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html",
+      "reason": "업무 무관 (AI 기능이 아닌 화상회의 화질 변경)"
+    }
+  ],
+  "distribution": {
+    "type": {
+      "소식": 4,
+      "업무 팁": 2,
+      "질문거리": 2,
+      "팩트체크": 1,
+      "주의할 점": 2
+    },
+    "tools": {
+      "ChatGPT": 2,
+      "Claude": 5,
+      "Gemini": 3,
+      "공통": 1
+    }
+  },
+  "notes": "수집 결과 4개 관점 파일 모두 있음. 후보 11건(추천 6: C01·C03·C04·C05·C06·C08, 확인 필요 10). 도구 편중: 수집 결과에서 ChatGPT 후보가 C01·C02 두 건뿐이고 기간 안 Gemini 언론·실무자 글이 없었다(수집자 b·d 메모). Claude는 5건으로 전체 11건의 절반 미만. 추천 6건의 도구 분포는 ChatGPT 1, Claude 2, Gemini 2, 공통 1. 추천 유형: 소식 2, 주의할 점 1, 질문거리 1, 업무 팁 1, 팩트체크 1. 업무 팁은 일반 사무직용이 C06 한 건뿐이고 근거가 빈약하다. 기간 밖 유효한 재료: 클로바노트 텍스트를 Claude에 붙여 회의록을 만드는 사례(브런치 2026-06-24), 파수AI 사내 AI 사용 설문 기사(블로터, 날짜 미확인). C02·C03의 원출처 링크는 수집자가 직접 열지 않아 교차 확인이 필요하다. C09는 수집자 a의 notes에서 가져온 후보라 from_items가 비어 있다."
+}
