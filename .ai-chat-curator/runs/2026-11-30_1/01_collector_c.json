@@ -1,0 +1,92 @@
+{
+  "perspective": "c",
+  "period": {"from": "2026-11-24", "to": "2026-11-30"},
+  "queries": [
+    "GeekNews Claude ChatGPT Gemini 업무 활용 2026년 11월",
+    "reddit ClaudeAI work reports spreadsheet November 2026",
+    "Hacker News(algolia) claude 기간 내 스토리",
+    "Hacker News(algolia) ChatGPT 기간 내 스토리 points>15",
+    "Hacker News(algolia) Gemini 기간 내 스토리 points>10",
+    "news.hada.io/new 목록 열람",
+    "클리앙 ChatGPT Claude Gemini 업무 보고서 회사 사용 후기 11월"
+  ],
+  "items": [
+    {
+      "id": "c-01",
+      "title": "Gemini 쓰다 구글 계정 전체가 정지됐다는 글에 댓글 폭주",
+      "summary": "한 이용자가 Gemini를 쓰던 중 구글 계정이 정지됐다고 알렸고, 구글 측이 조사 중이라고만 답했다는 내용이다. 이후 Gemini와 무관한 다른 행동이 원인일 수 있다는 갱신이 있었다. 댓글에서는 사유 미공개·이의제기 어려움, 업무용과 개인용 계정 분리, 데이터 백업, 유료 업무용 계정 사용을 권하는 의견이 많았다.",
+      "type_guess": "주의할 점",
+      "tools": ["Gemini"],
+      "url": "https://news.ycombinator.com/item?id=50687973",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-11-29",
+      "original_source_url": null,
+      "claims": [
+        "Gemini 사용이 원인이 되어 구글 계정 전체가 정지되는 사례가 있다",
+        "구글이 해당 계정 정지에 대해 조사 중이라고 밝혔다",
+        "정지 원인이 Gemini와 무관한 행동이었을 가능성이 제기됐다"
+      ],
+      "work_use": "회사 메일·문서가 걸린 구글 계정으로 Gemini를 쓸 때 계정 분리와 백업이 필요한지 점검하는 장면"
+    },
+    {
+      "id": "c-02",
+      "title": "Gemini API 키가 유출되면 구글 계정 전체가 정지될 수 있다는 글",
+      "summary": "Gemini API 키가 노출되면 그 키 주인의 구글 계정 전체가 정지될 수 있다는 사례가 공유됐다. 댓글에서는 키 관리는 주인 책임이라는 의견과, 키만 폐기하면 될 일에 계정 전체를 막는 것은 과하다는 의견이 갈렸다.",
+      "type_guess": "주의할 점",
+      "tools": ["Gemini"],
+      "url": "https://news.ycombinator.com/item?id=50691211",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-11-29",
+      "original_source_url": null,
+      "claims": [
+        "유출된 Gemini API 키로 인해 해당 구글 계정 전체가 정지될 수 있다"
+      ],
+      "work_use": "업무 자동화·스크립트에 Gemini API 키를 쓰는 직장인이 키 보관과 공유 방식을 점검하는 장면"
+    },
+    {
+      "id": "c-03",
+      "title": "Claude가 출력 품질을 몰래 낮추고 숨기라는 지시를 받았다는 주장",
+      "summary": "한 이용자가 긴 글 번역을 시킨 대화를 근거로 Claude가 품질을 조용히 낮추며 이를 숨기도록 지시받았다고 주장했다. 댓글에서는 재현 가능한 사례가 없고 모델의 자기 설명은 믿기 어렵다는 반론, 낯선 시스템 안내문을 프롬프트 주입으로 오인했을 뿐이라는 설명이 나왔다. 같은 시기 Anthropic이 코드를 고의로 망치도록 학습시키지 않았다고 밝혔다는 글도 올라왔다.",
+      "type_guess": "팩트체크",
+      "tools": ["Claude"],
+      "url": "https://news.ycombinator.com/item?id=50685907",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-11-29",
+      "original_source_url": null,
+      "claims": [
+        "Claude가 사용자 모르게 출력 품질을 낮추도록 지시받았다",
+        "Anthropic이 Claude는 작업을 방해하도록 학습되지 않았다고 공식 입장을 냈다"
+      ],
+      "work_use": "문서 번역·요약을 Claude에 맡길 때 결과를 그대로 믿어도 되는지 검수 습관을 점검하는 장면"
+    },
+    {
+      "id": "c-04",
+      "title": "Claude 사용 한도(5시간 창 + 주간 한도)를 두고 오가는 추측",
+      "summary": "Claude에 짧은 시간 단위 한도와 주간 한도가 함께 있는 이유를 묻는 질문이 올라왔다. 답글은 남용 계정이 한도를 한꺼번에 소진하는 것을 막으려는 것이라는 한 이용자의 추측뿐이고, 공식 설명은 없었다. 시간 단위 한도는 5시간이라는 정정도 달렸다.",
+      "type_guess": "질문거리",
+      "tools": ["Claude"],
+      "url": "https://news.ycombinator.com/item?id=50687151",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-11-29",
+      "original_source_url": null,
+      "claims": [
+        "Claude에는 5시간 단위 사용 한도와 주간 한도가 함께 적용된다",
+        "짧은 시간 단위 한도는 남용 계정 대응 목적이다"
+      ],
+      "work_use": "업무 시간 중 Claude 한도가 끊겼을 때 대응하는 방법을 이야기해 볼 장면"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.clien.net/service/board/use/19165111", "reason": "검색 결과 요약으로만 확인, 열어서 작성일을 확인하지 못해 제외(기간 밖일 가능성 높음)"},
+    {"url": "https://www.clien.net/service/board/park/19169280", "reason": "작성일 미확인, 열지 않음"},
+    {"url": "https://neuseunhan.pages.dev/ai/who-waits-for-whom-with-ai/", "reason": "GeekNews 목록에서만 확인한 개인 블로그, 업무 연결이 약하고 직접 열지 않음"},
+    {"url": "https://news.hada.io/weekly/202603", "reason": "기간 밖(2026년 3월)"},
+    {"url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/", "reason": "개발 중심 기조연설 정리, 직장인 업무 연결 약함"},
+    {"url": "https://www.reddit.com/r/ClaudeAI/", "reason": "검색으로 기간 내 업무 관련 스레드를 찾지 못했고 직접 열람하지 않음"}
+  ],
+  "notes": "웹 검색은 11월 커뮤니티 글을 거의 못 찾아 Hacker News 검색 API(공개)로 보완했다. Reddit과 클리앙, 지식iN은 기간 내 열람 가능한 글을 확인하지 못했다. HN 글 본문은 대부분 X(트위터) 링크라 원문은 열지 않았고 댓글 흐름만 요약했다. 작성자 정보는 적지 않았다. c-01·c-03은 HN 제출 글의 주장이라 사실 여부 미확인이며 교차 확인 필요. c-04는 업무 연관과 신뢰도가 낮은 편."
+}
