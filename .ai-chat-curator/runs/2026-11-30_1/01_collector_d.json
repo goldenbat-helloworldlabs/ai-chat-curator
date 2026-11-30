@@ -1,0 +1,64 @@
+{
+  "perspective": "d",
+  "period": {"from": "2026-11-01", "to": "2026-11-30"},
+  "queries": [
+    "브런치 ChatGPT 업무 활용 보고서 메일 후기 2026년 11월",
+    "Claude 회의록 엑셀 업무 자동화 사용 후기 velog 티스토리",
+    "Gemini 직장인 PPT 기획서 활용 팁 블로그 2026.11",
+    "how I use Claude ChatGPT at work substack November 2026 workflow",
+    "brunch.co.kr 클로드 업무 활용 후기 11월",
+    "ChatGPT 보고서 메일 작성 실무 경험담 2026-11 티스토리",
+    "velog 직장인 Claude Gemini ChatGPT 업무 활용 회고 2026년 11월",
+    "ChatGPT 업무 활용기 엑셀 회의 기획 후기 brunch 2026년 11월",
+    "제미나이 업무 활용 구글 시트 메일 정리 후기 11월"
+  ],
+  "items": [
+    {
+      "id": "d-01",
+      "title": "Claude Code 토큰 낭비 줄여 같은 한도로 일 1.9배 하기",
+      "summary": "AI 프로덕트 디자이너가 3개월 동안 Claude Code의 토큰이 어디로 새는지 측정하고 줄인 과정을 적었다. 긴 대화의 자동 요약 시점을 앞당기고, 낡은 지침 파일을 정리하는 것이 효과가 컸고, 일부 도구는 효과가 미미했다고 한다. 모델을 바꾸면 설정이 풀려 사용량이 다시 늘 수 있다는 점도 기록했다.",
+      "type_guess": "업무 팁",
+      "tools": ["Claude"],
+      "url": "https://brunch.co.kr/@jumi-design/16",
+      "source_name": "브런치",
+      "source_type": "실무자",
+      "published": "2026-11-16",
+      "original_source_url": null,
+      "claims": [
+        "Claude Code에서 자동 요약(autocompact) 시점을 앞당기면 긴 대화의 재독서 양이 줄어 사용량 절감 효과가 크다",
+        "모델을 바꾸면 자동 요약 설정이 적용되지 않을 수 있다",
+        "글쓴이 측정 기준으로 호출당 토큰이 약 46% 줄고 주간 호출이 약 61% 늘었다(개인 측정치)"
+      ],
+      "work_use": "Claude Code를 업무에 매일 쓰는 사람이 사용 한도를 아껴 쓰는 법. 개발·디자인 직군 중심이라 일반 사무직 관련도는 중간 이하",
+      "note": "원래 미디엄에 올린 글을 브런치로 옮긴 것이라고 글에 적혀 있음. 기능 전제(Claude Code 명령·한도)는 시점에 따라 바뀔 수 있음"
+    },
+    {
+      "id": "d-02",
+      "title": "엑셀·PPT에 AI를 쓴 뒤 Claude Cowork에 폴더를 열어 준 후기",
+      "summary": "엑셀과 PPT 작업에 AI를 쓰면서 업무 시간이 줄었다고 하고, 이어 Claude Cowork에 폴더를 열어 주는 실험을 했다. 첫 과제는 업무가 아닌 그림책 기획이었지만 한 폴더에서 기획안을 저장해 두면 다음 날도 이어 작업할 수 있었다. 기획안·설정 파일을 먼저 만들어 두면 AI가 기억처럼 쓴다는 팁과, 영상 결과물 품질이 낮았다는 한계도 적었다.",
+      "type_guess": "업무 팁",
+      "tools": ["Claude", "Gemini"],
+      "url": "https://brunch.co.kr/@5f3bb0c00204441/14",
+      "source_name": "브런치",
+      "source_type": "실무자",
+      "published": "2026-11-03",
+      "original_source_url": null,
+      "claims": [
+        "Claude Cowork에 폴더를 열어 주면 저장된 파일을 다음 날 다시 읽고 이어서 작업할 수 있다",
+        "엑셀·PPT에서 Claude를 쓰면 업무 시간이 줄어든다(글쓴이 체감, 수치 근거 없음)"
+      ],
+      "work_use": "기획 문서를 폴더에 두고 며칠에 걸쳐 이어 작업하는 장면. 본문 사례는 업무 외 실험이라 업무 직결도는 낮음",
+      "note": "연재 중 한 편. 업무 연결이 약해 정리 단계에서 비추천 가능"
+    }
+  ],
+  "skipped": [
+    {"url": "https://brunch.co.kr/@seorann/7", "reason": "작성일 2026-06-24, 기간 밖"},
+    {"url": "https://brunch.co.kr/@baby/184", "reason": "작성일 2026-08, 기간 밖이고 글 끝에 강의 안내 링크 있음"},
+    {"url": "https://brunch.co.kr/@skychang44/685", "reason": "작성일 2026-06-04, 기간 밖"},
+    {"url": "https://brunch.co.kr/@skychang44/693", "reason": "작성일 2026-06-14, 기간 밖"},
+    {"url": "https://brunch.co.kr/@expnote/140", "reason": "작성일 2024-09-26, 기간 밖"},
+    {"url": "https://www.gpters.org/nocode/post/clobanote-which-only-accumulated-UHMKOafs00VtQ8X", "reason": "작성일을 확인하지 못함(unknown), 페이지에 기업교육 문의 링크 있음"},
+    {"url": "https://brunch.co.kr/@rhdwhtjdwkd4mbd/88", "reason": "11-06 작성이나 특강 사례 소개 끝에 맞춤 AI 교육·컨설팅 제안과 문의 유도가 있어 광고성으로 제외"}
+  ],
+  "notes": "기간 안 d 글이 적어 억지로 채우지 않음. 검색 도구가 날짜 필터를 지원하지 않아 검색 결과에 기간 밖 글이 많이 섞였고, 열어 본 작성일로만 판단했다. ChatGPT 중심의 기간 내 실무자 글과 Gemini 중심의 기간 내 글은 이번에 찾지 못함(도구 편중 있음). velog·티스토리·스티비 쪽은 검색에서 기간 내 글이 잡히지 않았다. 기간 밖이지만 유효한 팁: 클로바노트 텍스트를 Claude에 붙여 회의 유형별 템플릿으로 회의록을 만들고 참석자가 검수하게 한 사례(브런치, 2026-06-24, 기간 밖)."
+}
