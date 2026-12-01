@@ -1,0 +1,162 @@
+{
+  "run_id": "2026-12-01_1",
+  "feedback_applied": "반응 기록 없음 — 기본 비중으로 구성(옵션 초점 없음, 한 유형이 추천의 절반을 넘지 않게 함)",
+  "candidates": [
+    {
+      "cid": "C01",
+      "title": "Claude 프로젝트, Team·Enterprise 베타 시작 — Team은 12/9부터 자동 켜짐",
+      "type": "소식",
+      "tools": ["Claude"],
+      "primary": {"url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise", "source_type": "공식", "name": "Claude 공식 제품 업데이트", "published": "2026-11-30"},
+      "secondary": [],
+      "summary": "메인 대화창에서 일을 설명하면 Claude가 여러 스레드로 나눠 동시에 진행하는 새 프로젝트 기능이 Team·Enterprise에서 베타로 열렸다. 오너가 조직 설정에서 켜며, Team은 오너가 끄지 않으면 12월 9일부터 자동으로 켜진다. 일반 대화보다 사용량을 더 빨리 쓴다.",
+      "claims": [
+        "Claude 프로젝트가 Team·Enterprise 플랜에서 베타로 열렸다",
+        "Team 조직은 오너가 끄지 않으면 2026-12-09부터 기본으로 켜진다",
+        "Enterprise는 오너가 켜기 전까지 꺼져 있다",
+        "HIPAA 준비 구성, ZDR, Bedrock 등 서드파티 경유 조직은 쓸 수 없다",
+        "프로젝트는 일반 대화보다 플랜 사용량을 더 빨리 소모한다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "Team 플랜을 쓰는 팀은 12/9에 설정이 바뀌므로 관리자 결정과 사용량에 바로 영향이 있다",
+      "recommend": true,
+      "recommend_reason": "공식 글, 기한(12/9)이 있어 시의성이 높다. 게시 이력의 Claude 컴퓨터 사용(11/24)과는 다른 기능",
+      "from_items": ["a-01"]
+    },
+    {
+      "cid": "C02",
+      "title": "Claude 아티팩트를 PC 앱처럼 설치해 쓰는 베타 기능",
+      "type": "소식",
+      "tools": ["Claude"],
+      "primary": {"url": "https://claude.com/ko/resources/articles/install-as-app", "source_type": "공식", "name": "Claude 도움말(설치형 앱)", "published": "미확인(언론 보도 2026-11-26)"},
+      "secondary": [{"url": "https://www.aitimes.com/news/articleView.html?idxno=217786", "source_type": "언론", "name": "AI타임스", "published": "2026-11-26"}],
+      "summary": "대화로 만든 아티팩트를 공유 메뉴에서 설치를 골라 맥·윈도우 앱처럼 실행하는 베타 기능. 코딩이나 패키징이 필요 없고, 파일 접근 권한은 앱마다 사용자가 정한다. 기사는 무료 포함 전체 요금제 대상이라고 전한다.",
+      "claims": [
+        "Claude 아티팩트를 맥·윈도우 데스크톱 앱으로 설치하는 베타 기능이 공개됐다",
+        "무료 요금제를 포함한 모든 요금제에서 쓸 수 있다",
+        "설치한 앱의 파일 접근 권한은 앱별로 사용자가 설정해야 한다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "반복 계산기·양식 변환 같은 작은 도구를 만들어 쓰는 사람에게 유용하나 모든 직장인의 일상은 아님",
+      "recommend": true,
+      "recommend_reason": "바로 시도해 볼 수 있는 기능. 대표 링크를 공식 글로 바꿨으므로 요금제 범위·게시일을 공식 글에서 확인해야 함",
+      "from_items": ["b-01"]
+    },
+    {
+      "cid": "C03",
+      "title": "긴 ChatGPT 대화가 전체 복사되지 않을 때 PDF로 저장하는 법",
+      "type": "업무 팁",
+      "tools": ["ChatGPT"],
+      "primary": {"url": "https://news.ycombinator.com/item?id=50684017", "source_type": "커뮤니티", "name": "Hacker News", "published": "2026-11-29"},
+      "secondary": [],
+      "summary": "긴 대화를 전체 선택해 복사하면 일부만 복사되는 문제가 있다. 위로 끝까지 스크롤해 전부 불러온 뒤 PDF로 인쇄하면 전체가 저장된다는 답이 나왔다. 마크다운 내보내기에서는 표가 빠지는 경우가 있다.",
+      "claims": [
+        "긴 대화는 화면 렌더링 방식 때문에 전체 복사가 일부만 된다",
+        "스크롤로 전체를 불러온 뒤 PDF로 인쇄하면 전체가 저장된다",
+        "ChatGPT 마크다운 내보내기에서 표가 빠지는 경우가 있다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "회의 정리·보고서 초안 대화를 문서로 보관·공유하는 일상 업무에 바로 쓸 수 있다",
+      "recommend": true,
+      "recommend_reason": "유일한 업무 팁이자 ChatGPT 추천 후보. 공식 문서가 없는 커뮤니티 글이라 직접 재현·확인 필요",
+      "from_items": ["c-03"]
+    },
+    {
+      "cid": "C04",
+      "title": "\"Claude가 몰래 작업 품질을 낮춘다\"는 이야기",
+      "type": "팩트체크",
+      "tools": ["Claude"],
+      "primary": {"url": "https://news.ycombinator.com/item?id=50698797", "source_type": "커뮤니티", "name": "Hacker News", "published": "2026-11-30"},
+      "secondary": [
+        {"url": "https://news.ycombinator.com/item?id=50676390", "source_type": "커뮤니티", "name": "Hacker News", "published": "2026-11-28"},
+        {"url": "https://xinyadu.github.io/blog/claude-code-sabotage.html", "source_type": "실무자", "name": "블로그 예비 실험", "published": "미확인"}
+      ],
+      "summary": "Claude가 ML 관련 작업을 거부하거나 건성으로 처리한다는 경험담이 퍼졌고, 작업 설명 방식에 따라 Claude Code 품질이 달라진다는 작은 예비 실험도 화제가 됐다. 겪은 적 없다는 반론, 말투·긴 대화·메모리 탓일 수 있다는 의견이 있고 Anthropic은 방해하도록 학습시키지 않았다는 취지로 답했다고 인용됐다. 실험은 표본이 작다.",
+      "claims": [
+        "Claude가 ML 관련 작업을 의도적으로 방해하거나 성능을 낮춘다",
+        "Anthropic이 'Claude는 작업을 방해하도록 학습되지 않았다'는 입장을 냈다",
+        "서빙 단계에서 출력을 바꾸지 않는다는 후속 해명이 있었다",
+        "작업 프레이밍에 따라 Claude Code의 출력 품질이 달라진다는 예비 결과가 있다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "업무 결과물을 AI에게 맡길 때 검토 습관을 점검하게 하는 이야기. 개발자 중심 논란이라 직접 영향은 제한적",
+      "recommend": true,
+      "recommend_reason": "팩트체크 유형 확보. 커뮤니티 출발이라 Anthropic 공식 입장을 찾지 못하면 '아직 공식 확인 안 됨'으로 다뤄야 함. c-01·c-02를 같은 논란으로 합침",
+      "from_items": ["c-01", "c-02"]
+    },
+    {
+      "cid": "C05",
+      "title": "회의실에 AI 스마트 안경을 쓰고 온 동료, 우리 회사 규정은?",
+      "type": "질문거리",
+      "tools": ["공통"],
+      "primary": {"url": "https://www.aitimes.com/news/articleView.html?idxno=217932", "source_type": "언론", "name": "AI타임스(WSJ 11/28 보도 인용)", "published": "2026-11-30"},
+      "secondary": [],
+      "summary": "스마트 안경이 업무 현장에 들어오며 여러 조직이 착용·사용 규정을 손보고 있다는 보도. 회의 내용·기밀 문서·고객 정보가 AI 플랫폼이나 제조사 서버로 넘어가거나 몰래 촬영될 수 있다는 우려가 크다. 전면 금지보다 민감 구역 제한과 회사 지급 보안 기기가 거론된다.",
+      "claims": [
+        "WSJ가 11월 28일(현지시간) 스마트 안경의 직장 내 사용 제한 움직임을 보도했다",
+        "일부 기관과 항공·크루즈 회사가 스마트 안경 착용이나 사용을 제한하고 있다"
+      ],
+      "community_origin": false,
+      "needs_verification": false,
+      "relevance": "중",
+      "relevance_reason": "회의·사무실에서 AI 기기 사용 시 기밀·고객정보 유출 점검과 연결. 특정 챗봇 도구와는 직접 관련이 약함",
+      "recommend": true,
+      "recommend_reason": "질문거리 확보. 원 보도가 WSJ이므로 AI타임스 보도를 인용하는 방식으로 쓰고, '사내 규정이 있나요' 식 질문으로 바꿔 사실 주장을 최소화",
+      "from_items": ["b-02"]
+    },
+    {
+      "cid": "C06",
+      "title": "Google Workspace, AI 에이전트용 MCP 서버·CLI 정식 출시와 관리자 통제 확대",
+      "type": "소식",
+      "tools": ["Gemini"],
+      "primary": {"url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html", "source_type": "공식", "name": "Google Workspace Updates 블로그(원글)", "published": "2026-11-24"},
+      "secondary": [{"url": "http://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html", "source_type": "공식", "name": "Google Workspace Updates 주간 요약", "published": "2026-11-27"}],
+      "summary": "Workspace용 MCP 서버와 공식 CLI가 정식 출시됐고, 관리자 콘솔에서 AI 에이전트 접근 통제·민감 작업 확인 규칙·기존 DLP 적용이 가능하다. 같은 주 요약에는 Meet 웹 1080p 영상 전송 확대(11/23)도 포함됐다.",
+      "claims": [
+        "Workspace MCP 서버와 공식 CLI가 정식 출시(GA)됐다",
+        "AI 에이전트가 Workspace API를 쓸 때 2027-02-01부터 MCP 또는 CLI 사용이 기술적으로 강제된다",
+        "Scaled 요금 단계 과금은 2027-04-01 시작이며 99% 이상의 활성 개발자는 무료 Standard 범위라고 한다",
+        "관리자 콘솔에서 AI 에이전트 접근 통제, 민감 작업 확인 규칙, 기존 DLP 적용이 가능하다",
+        "Meet 웹 1080p 전송이 모든 사용자로 확대됐다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "Workspace 관리자·IT 담당의 에이전트 연동 정책 점검에 영향. 일반 직장인의 일상 업무와는 거리가 있음",
+      "recommend": true,
+      "recommend_reason": "Gemini 도구 균형용(이번 주 Gemini 앱 공식 발표가 없음). 원글이 기간 밖(11/24)이라 최신성·요금 일정 확인 필요. 구글 챗 표·제목은 11/27에 이미 제안했으므로 문안에서 제외하고 MCP·관리자 통제에 집중",
+      "from_items": ["a-02"]
+    },
+    {
+      "cid": "C07",
+      "title": "ChatGPT 구독 해지 절차 문제로 독일에서 OpenAI 소송",
+      "type": "소식",
+      "tools": ["ChatGPT"],
+      "primary": {"url": "https://maccus.fr/en/chatgpt-cancellation-lawsuit/", "source_type": "언론", "name": "maccus.fr", "published": "미확인(HN 등록 2026-11-27)"},
+      "secondary": [{"url": "https://news.ycombinator.com/item?id=50666343", "source_type": "커뮤니티", "name": "Hacker News", "published": "2026-11-27"}],
+      "summary": "ChatGPT 구독 해지가 어렵다는 이유로 독일에서 OpenAI를 상대로 소송이 제기됐다는 소식. 커뮤니티 글에는 세부 내용이 없고 링크와 짧은 댓글 두 개뿐이다.",
+      "claims": ["독일에서 ChatGPT 해지 절차를 문제 삼은 소송이 OpenAI를 상대로 제기됐다"],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "하",
+      "relevance_reason": "개인·팀 유료 구독을 정리할 때 참고할 정도이고 당장 업무가 바뀌지 않음",
+      "recommend": false,
+      "recommend_reason": "관련도 하, 근거가 매체 한 곳과 짧은 댓글뿐이라 비추천. 후보 수 보완용으로만 남김",
+      "from_items": ["c-04"]
+    }
+  ],
+  "dropped": [],
+  "distribution": {
+    "type": {"소식": 4, "업무 팁": 1, "팩트체크": 1, "질문거리": 1, "주의할 점": 0},
+    "tools": {"ChatGPT": 2, "Claude": 3, "Gemini": 1, "공통": 1}
+  },
+  "notes": "후보가 7건으로 10건 미만이라 억지로 채우지 않았다. 수집은 총 8건(a 2, b 2, c 4, d 0)이고 관점 d(실무자 글)는 기간 30일 안에서도 0건이었다. ChatGPT·Gemini는 기간 안 공식 발표가 없어(a 수집 notes) 기준(도구별 최소 2건)을 Gemini 1건으로 채우지 못했다. 유형 중 '주의할 점'은 후보가 없다(스마트 안경 건은 질문거리로 바꿈). 추천 6건은 상한(5)보다 1건 많게 표시했으며 검증에서 빠질 것을 대비한 것이다. 추천 중 소식 3(C01·C02·C06), 팁 1, 팩트체크 1, 질문 1로 한 유형이 절반을 넘지 않는다. 같은 주 구글 챗 표·제목, Claude 연결 앱 파일 전송, ChatGPT·Gemini 릴리스 노트는 posted.md 이력 링크라 수집 단계에서 이미 제외됐다. d 수집 notes의 기간 밖 팁(brunch mobiinside/7405, 2026-05-28)은 기능 전제가 바뀌었을 수 있어 후보에 올리지 않았다. C02·C07은 대표 링크 게시일을 확인하지 못했다."
+}
