@@ -1,0 +1,28 @@
+{
+  "perspective": "d",
+  "period": {"from": "2026-11-02", "to": "2026-12-01"},
+  "queries": [
+    "ChatGPT 업무 활용 후기 보고서 회의록 브런치 2026년 11월",
+    "Claude 업무 활용 경험 엑셀 메일 정리 velog 티스토리",
+    "Gemini 직장인 업무 자동화 PPT 기획 후기 블로그 2026",
+    "how I use Claude ChatGPT at work workflow newsletter November 2026",
+    "brunch 클로드 ChatGPT 업무 써보니 후기 11월",
+    "velog 회사 업무 AI 도입 후기 2026.11",
+    "\"2026.11\" OR \"2026년 11월\" 챗GPT 클로드 제미나이 업무 활용 팁 직접 써본 후기 maily brunch"
+  ],
+  "items": [],
+  "skipped": [
+    {"url": "https://brunch.co.kr/@sobioh/147", "reason": "기간 밖 (작성일 2026-06-30)"},
+    {"url": "https://brunch.co.kr/@skychang44/685", "reason": "기간 밖 (작성일 2026-06-04)"},
+    {"url": "https://brunch.co.kr/@mobiinside/7405", "reason": "기간 밖 (작성일 2026-05-28)"},
+    {"url": "https://maily.so/halinote/posts/10z30qplzlw", "reason": "기간 밖 (작성일 2026-02-28)"},
+    {"url": "https://brunch.co.kr/@expnote/246", "reason": "기간 밖 (작성일 2026-04-23)"},
+    {"url": "https://brunch.co.kr/@draco67p/46", "reason": "기간 밖 (작성일 2026-07-11)"},
+    {"url": "https://maily.so/gongnyangai/posts/l1zq1pmer5x", "reason": "기간 밖 (작성일 2026-10-23)"},
+    {"url": "https://maily.so/goodjob/posts/l1zqyv3jr5x", "reason": "기간 밖 (작성일 2026-04-30) 및 강의 할인·모집 링크 다수로 광고 성격"},
+    {"url": "https://wikidocs.net/blog/@insightbridge/38947/", "reason": "열리지 않음 (HTTP 403), 작성일 확인 불가"},
+    {"url": "https://aimatters.co.kr/ai-tool/54899/", "reason": "본문을 가져오지 못해 작성일·내용 확인 불가"},
+    {"url": "https://www.fmkorea.com/10544807452", "reason": "관점 c(커뮤니티) 영역이며 열어 보지 않음"}
+  ],
+  "notes": "기간 안(2026-11-02~12-01)에 작성일이 확인된 실무자 글을 찾지 못했다. 검색에 걸린 글은 대부분 2026-02~10월 작성이었다. 기간 밖이지만 유효할 수 있는 팁: Claude Cowork로 반복 분석을 예약 실행하고 PPT는 슬라이드별 목적·메시지·근거를 먼저 설계한 뒤 만들기(brunch.co.kr/@mobiinside/7405, 2026-05-28). 기능 전제가 바뀌었을 수 있어 확인 필요. 웹 검색은 한도 오류 없이 수행했으나 검색 결과가 이전 글 위주였다."
+}

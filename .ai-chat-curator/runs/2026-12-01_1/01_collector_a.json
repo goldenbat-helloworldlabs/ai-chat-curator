@@ -1,0 +1,66 @@
+{
+  "perspective": "a",
+  "period": {"from": "2026-11-25", "to": "2026-12-01"},
+  "queries": [
+    "ChatGPT release notes November 2026",
+    "Anthropic Claude announcement new feature November 2026",
+    "Gemini app update Workspace new feature December 2026",
+    "Claude Projects Team Enterprise beta December 9 organization settings",
+    "Google Gemini announcement blog.google November 2026 Gemini 보고서 업무"
+  ],
+  "items": [
+    {
+      "id": "a-01",
+      "title": "Claude 프로젝트 기능, Team·Enterprise 베타 시작 (12/9 Team 자동 켜짐)",
+      "summary": "Claude의 새 프로젝트는 메인 대화창(조율자)에서 일을 설명하면 Claude가 여러 스레드로 나눠 동시에 진행하는 방식이다. 프로젝트 지침과 메모리가 스레드에 이어진다. Team·Enterprise 대상 베타이며, 관리자(오너)가 조직 설정에서 켠다. Team은 오너가 끄지 않으면 12월 9일부터 자동으로 켜진다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "source_name": "Claude 공식 제품 업데이트",
+      "source_type": "공식",
+      "published": "2026-11-30",
+      "original_source_url": null,
+      "claims": [
+        "Claude 프로젝트가 Team·Enterprise 플랜에서 베타로 열렸다",
+        "Team 조직은 오너가 끄지 않으면 2026-12-09부터 프로젝트가 기본으로 켜진다",
+        "Enterprise는 오너가 켜기 전까지 꺼져 있다",
+        "HIPAA 준비 구성, 데이터 무보관(ZDR), Bedrock 등 서드파티 경유 조직은 쓸 수 없다",
+        "프로젝트는 일반 대화보다 플랜 사용량을 더 빨리 소모한다"
+      ],
+      "work_use": "팀 단위로 Claude를 쓰는 조직에서 긴 업무를 병렬 스레드로 나눠 맡기는 장면, 관리자의 켜기·끄기 결정"
+    },
+    {
+      "id": "a-02",
+      "title": "Google Workspace 주간 요약 (11/27): Chat 표·제목, Meet 1080p, Gemini Notebook 플래시카드, MCP·CLI 정식 출시",
+      "summary": "Workspace 업데이트 블로그의 주간 정리 글이다. Chat에서 앱·에이전트가 표와 제목이 들어간 메시지를 보낼 수 있게 됐고, Meet 웹의 1080p 영상 전송이 전 사용자로 확대됐으며, Gemini Notebook 플래시카드에 기능이 더해졌다. Workspace용 MCP 서버와 CLI가 정식 출시되고 AI 에이전트용 관리자 통제도 확대됐다. 개별 글의 게시일은 대부분 11/23~24라 기간 밖이고, 정리 글 자체는 11/27자다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "http://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html",
+      "source_name": "Google Workspace Updates 블로그",
+      "source_type": "공식",
+      "published": "2026-11-27",
+      "original_source_url": null,
+      "claims": [
+        "Workspace MCP 서버와 공식 CLI가 정식 출시(GA)됐다 (원글 2026-11-24)",
+        "AI 에이전트가 Workspace API를 쓸 때 2027-02-01부터 MCP 또는 CLI 사용이 기술적으로 강제된다 (원글 기준)",
+        "Scaled 요금 단계 과금은 2027-04-01 시작이며, 99% 이상의 활성 개발자는 무료 Standard 범위 안이라고 한다 (원글 기준)",
+        "관리자 콘솔에서 AI 에이전트 접근 통제, 민감 작업 확인 규칙, 기존 DLP 적용이 가능하다 (원글 기준)",
+        "Meet 웹 1080p 전송이 모든 사용자로 확대됐다 (원글 2026-11-23)"
+      ],
+      "work_use": "Workspace를 쓰는 회사의 관리자·IT 담당이 AI 에이전트 연동 정책을 점검하는 장면, 화상회의 화질 설정"
+    }
+  ],
+  "skipped": [
+    {"url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html", "reason": "작성일 2026-11-24로 기간 밖 (a-02 정리 글 claims에 내용 반영)"},
+    {"url": "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html", "reason": "작성일 2026-11-24로 기간 밖, 학습용 기능이라 업무 관련도 낮음"},
+    {"url": "https://workspaceupdates.googleblog.com/2026/11/google-meet-on-web-now-supports-sending-1080p-video-for-all-users-enabled-by-default.html", "reason": "작성일 2026-11-23로 기간 밖"},
+    {"url": "http://workspaceupdates.googleblog.com/2026/11/rooms-more-actions-panel-reordering.html", "reason": "기간 안(11-25)이나 Meet 하드웨어 터치 컨트롤러 메뉴 순서 변경이라 AI·직장인 업무 활용과 거리가 멂"},
+    {"url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud", "reason": "기간 안(11-30)이나 미국 공공기관 보안팀 대상이라 일반 직장인 업무와 무관"},
+    {"url": "https://openai.com/index/people-must-remain-in-control-of-the-future/", "reason": "기간 안(11-30)이나 AI 거버넌스 입장문으로 업무 활용과 직접 연결되지 않음"},
+    {"url": "https://support.claude.com/en/articles/12138966-release-notes", "reason": "이미 제안·게시한 링크 (11-30 Projects 항목은 별도 공식 글 a-01로 수집)"},
+    {"url": "https://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html", "reason": "이미 제안·게시한 링크 (정리 글 a-02에는 언급됨)"},
+    {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "reason": "이미 제안·게시한 링크. 열어 보니 최신 항목이 11-23이라 기간 안 항목도 없음"},
+    {"url": "https://gemini.google/release-notes/", "reason": "이미 제안·게시한 링크. 열어 보니 최신 항목이 11-19라 기간 안 항목도 없음"}
+  ],
+  "notes": "ChatGPT(릴리스 노트 최신 11-23, openai.com/news에 기간 안 제품 글 없음)와 Gemini 앱(릴리스 노트 최신 11-19, blog.google Gemini 목록은 날짜 확인 불가)은 기간 안 공식 항목을 찾지 못했다. 도구 분포가 Claude 1·Gemini 1·ChatGPT 0으로 치우친 것은 실제 발표가 없었기 때문이다. a-02의 GA·강제 시행·요금 일정은 원글(11-24) 기준 내용이므로 교차 확인 때 원글과 developers.google.com 가이드를 대조해야 한다. anthropic.com/news는 기간 안 글이 없었고 12-01자 항목은 제목이 없어 확인하지 못했다. 웹 검색 도구는 실패 없이 동작했다."
+}
