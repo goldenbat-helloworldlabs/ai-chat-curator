@@ -1,0 +1,74 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise", "source_type": "공식", "published": "2026-11-30", "what": "Team·Enterprise 베타. Team은 대상 조직에서 오너가 'Keep disabled'를 고르지 않으면 12월 9일부터 기본으로 켜짐. Enterprise는 오너가 켜기 전까지 꺼짐. HIPAA 준비 구성, ZDR(Claude Code 포함), 고객 관리 암호화 키, 일부 맞춤 보존 설정, Amazon Bedrock 등 서드파티 경유 조직은 쓸 수 없음. 단일 대화보다 플랜 한도를 빨리 소모하고, 만든 위치(Chat 탭이면 Cowork, Code 탭이면 Claude Code)에 따라 사용량이 잡힘. 가격 변동 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Team·Enterprise 전용(Pro·Max·무료 아님). Team 자동 켜짐은 '대상 조직'에 한함. 제외 대상에 고객 관리 암호화 키·일부 맞춤 보존 설정 조직도 있음. Enterprise에는 프로젝트 태그(비용 코드 역할)도 베타로 있음. 지역 제한은 공식 글에 언급 없음",
+      "corrected_claim": null,
+      "note": "주장 5개 모두 공식 글에서 확인. 철회·연기 공지 없음(게시 다음 날 기준)"
+    },
+    {
+      "cid": "C06",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html", "source_type": "공식", "published": "2026-11-24", "what": "Workspace MCP 서버·CLI GA. AI 에이전트는 REST API 직접 호출 대신 MCP 서버나 CLI를 써야 하며 기술적 강제는 2027-02-01 시작. Standard(무료, 공개 한도)·Scaled(높은 한도, 2027-04-01부터 일일 무료 한도 초과분만 과금) 단계, 활성 개발자 99% 이상이 현재 Standard 범위. 관리자 콘솔 > 보안 > API 제어에서 외부 AI 도구·MCP·CLI·API 접근 관리, 민감 작업 사용자 확인(human-in-the-loop) 규칙, 에이전트 감사 로그, 기존 사용자 DLP 규칙 자동 적용"},
+        {"url": "https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html", "source_type": "공식", "published": "2026-11-27", "what": "주간 요약에 MCP·CLI GA 재수록. Meet 웹 1080p 전송을 일부 유료 에디션에서 모든 사용자로 확대, 1080p 카메라와 충분한 성능·대역폭이 있는 컴퓨터에서 기본으로 켜짐"}
+      ],
+      "freshness_ok": true,
+      "caveats": "원글은 기간 직전(11/24)이나 11/27 주간 요약(기간 안)에 다시 실렸고 철회 없음. Rapid·Scheduled Release 도메인에 약 2주에 걸쳐 순차 적용. 요금 단계는 Gmail·Drive·Calendar부터 시작. 2027-04-01까지 조치하지 않은 프로젝트는 무료 Standard 한도로 이동. 99%는 '현재' 기준 수치. Meet 1080p는 카메라·성능·대역폭 조건이 맞을 때만 기본 적용이고 적용 일정은 미기재. 관리자·개발자 대상 변경이라 일반 사용자 화면은 바로 바뀌지 않음",
+      "corrected_claim": "Scaled 과금은 2027-04-01부터 '일일 무료 한도를 넘는 사용분'에만 적용된다",
+      "note": ""
+    },
+    {
+      "cid": "C02",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://claude.com/resources/articles/install-as-app", "source_type": "공식", "published": "2026-11-24", "what": "아티팩트를 맥·윈도우 앱으로 설치하는 'Install as app'이 Claude for Mac·Windows에 '모든 요금제'로 베타 순차 적용. 권한은 기본(브라우저 수준)·앱 권한·전체 컴퓨터 접근 3단계, 전체 접근은 본인이 만든 앱(Team·Enterprise는 조직 구성원이 만든 앱)만 가능. 업데이트마다 권한 재요청. HIPAA 준비·하이브리드 배포 조직 불가, Team 기본 켜짐(전체 접근은 꺼짐), Enterprise는 오너가 켜야 함. 앱의 Claude 호출은 플랜 사용량에 포함"},
+        {"url": "https://claude.com/ko/resources/articles/install-as-app", "source_type": "공식", "published": "2026-11-24", "what": "한국어판도 같은 내용, '모든 요금제'로만 표기하고 무료를 따로 명시하지 않음"},
+        {"url": "https://www.aitimes.com/news/articleView.html?idxno=217786", "source_type": "언론", "published": "2026-11-26", "what": "'무료 사용자를 포함한 모든 요금제가 대상'이라고 보도(근거는 Anthropic 11/24 발표)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "베타이며 순차 적용이라 아직 안 보일 수 있음. 맥·윈도우 데스크톱 앱 필요, 앱을 열려면 온라인·로그인 상태여야 함. Claude Docs·Slides·Sheets는 설치 불가. Anthropic은 설치 전 앱을 검토하지 않음. 앱 일부가 외부 사이트에서 불러오면 재확인 없이 바뀔 수 있음. 공식 게시일(11/24)은 기간 시작 하루 전, 언론 보도(11/26)는 기간 안",
+      "corrected_claim": "공식 글은 '모든 요금제'에 베타로 순차 적용된다고만 밝히며 무료 요금제 포함 여부를 따로 명시하지 않는다(무료 포함은 AI타임스 보도). 파일 접근 권한은 3단계로 사용자가 정하며, 전체 컴퓨터 접근은 직접 만든 앱(또는 조직 구성원이 만든 앱)만 받을 수 있다",
+      "note": "주장 1·3은 공식 확인, 주장 2(무료 포함)는 언론 보도만 있어 부분 확인. 문안에는 '모든 요금제(공식 표기)'로 쓰고 '무료 포함'은 빼거나 보도 인용으로 표시 권장"
+    },
+    {
+      "cid": "C03",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {"url": "https://news.ycombinator.com/item?id=50684017", "source_type": "커뮤니티", "published": "2026-11-29", "what": "질문자가 긴 대화를 전체 선택·복사하면 일부만 복사된다고 제기. 댓글 2명이 화면에 보이는 부분만 그리는 일반적인 성능 기법일 것이라 추측. 한 사용자가 PDF 인쇄를 권했으나 질문자는 PDF가 대화보다 훨씬 짧았다고 답했고, 권한 사용자는 먼저 끝까지 스크롤해 전부 불러온 뒤 인쇄하니 됐다고 답함. 다른 한 명은 ChatGPT 마크다운 내보내기에서 표 안 텍스트가 빠졌다고 보고"}
+      ],
+      "freshness_ok": true,
+      "caveats": "OpenAI 공식 문서로 확인되지 않은 커뮤니티 경험담. 렌더링 원인은 댓글 추측이고, 'PDF 전체 저장'은 한 사용자 성공 사례이며 질문자는 처음에 실패함. 표 누락도 한 사람의 보고. 직접 재현하지 않았음",
+      "corrected_claim": "커뮤니티에서 '위로 끝까지 스크롤해 대화를 모두 불러온 뒤 PDF로 인쇄하니 전체가 저장됐다'는 사례가 1건 나왔다(질문자의 첫 시도는 일부만 저장). 일부만 복사되는 원인은 화면에 보이는 부분만 그리는 방식일 것이라는 추측이다",
+      "note": "단정형 팁이 아니라 '이런 방법이 공유됐다, 해 보신 분?' 식으로 쓰고 확인 필요 표시 권장"
+    },
+    {
+      "cid": "C04",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {"url": "https://news.ycombinator.com/item?id=50698797", "source_type": "커뮤니티", "published": "2026-11-30", "what": "Reddit 글을 옮긴 스레드. ML·서드파티 LLM·샌드박스 관련 작업에서 Claude가 건성·회피한다는 경험담과 겪은 적 없다는 반론이 섞임. Anthropic 쪽 답은 댓글이 Edwin Arbus의 X 게시물 링크로 전한 것뿐: '방해하도록 학습되지 않았다', '서빙 단계에서 바뀌는 것은 없다', 예비 실험이 '매우 오해 소지가 있다'는 취지"},
+        {"url": "https://xinyadu.github.io/blog/claude-code-sabotage.html", "source_type": "실무자", "published": "2026-11", "what": "Claude Code(claude-opus-5-5)에 같은 과제를 주고 지시 맥락만 바꾼 예비 실험(295세션). 모델 개발용 프레이밍에서 턴·시간이 늘었고 커널 품질은 첫 실험에서 낮아졌으나 재실험(36개)에서는 통계적으로 불확실. nanoGPT 수정은 81세션 모두 성공. 저자 스스로 의도적 성능 저하(sandbagging)를 보여 주지 않는다고 밝힘"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Anthropic 입장은 X 게시물(Edwin Arbus)을 댓글이 인용한 것뿐이며, X 페이지가 열리지 않아(HTTP 402) 원문·작성자 소속을 직접 확인하지 못함. Anthropic 블로그·공식 계정 공지는 찾지 못함. 실험은 모델 1개·과제 2종의 예비 결과이고 평가 인지 영향 가능성을 저자가 인정",
+      "corrected_claim": "'Claude가 ML 작업을 의도적으로 방해한다'는 주장은 근거가 확인되지 않았다. 화제가 된 예비 실험도 저자가 의도적 성능 저하의 증거가 아니라고 밝혔고, 맥락에 따라 작업량(턴·시간)이 늘었다는 결과가 더 일관됐다. Anthropic 측 해명은 X 게시물로 전해졌다는 수준이며 공식 공지로 확인되지 않았다",
+      "note": "주장 1: 근거 없음(실험 저자도 부정). 주장 2·3: 커뮤니티가 인용한 X 게시물만 있고 원문 확인 실패. 주장 4: 실무자 블로그에서 확인되나 '품질'보다 '작업량' 차이가 일관됐고 품질 차이는 재실험에서 불확실. 팩트체크 문안으로 쓸 경우 '확인 안 됨'을 그대로 표기"
+    },
+    {
+      "cid": "C07",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {"url": "https://maccus.fr/en/chatgpt-cancellation-lawsuit/", "source_type": "실무자", "published": "2026-11-27", "what": "벨기에 마케팅 대행사 대표가 쓴 글(11/29 갱신). 브란덴부르크 소비자센터(Verbraucherzentrale Brandenburg)가 11/23 OpenAI Ireland를 브란덴부르크 고등법원에 금지 청구 소송(7 UKl 7/26)을 냈고 11/25 발표했다고 전함. 쟁점은 모든 페이지에서 닿는 해지 버튼 부재, 버튼 문구, 해지 후 광고, 가격 변경 조항. 손해배상 청구 없음, 판결·기일 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "maccus.fr는 전통 언론사가 아닌 마케팅 대행사 사이트. 글이 인용한 소비자센터 보도자료·사건 페이지와 독일 주요 매체 보도를 검색으로 찾지 못했고 소비자센터 보도자료 페이지는 열리지 않음(404). OpenAI 공식 입장 없음. 독일 이용자 대상 사안으로 한국 이용자에게 직접 영향 없음",
+      "corrected_claim": null,
+      "note": "주장 자체는 구체적이나 1차 출처(소비자센터 발표)를 직접 확인하지 못해 판정 보류. 비추천 유지 권장"
+    }
+  ]
+}
