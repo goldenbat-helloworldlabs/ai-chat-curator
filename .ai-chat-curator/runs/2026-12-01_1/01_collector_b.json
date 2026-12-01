@@ -1,0 +1,56 @@
+{
+  "perspective": "b",
+  "period": {"from": "2026-11-25", "to": "2026-12-01"},
+  "queries": [
+    "ChatGPT 업무 활용 기업 도입 2026년 12월",
+    "Claude Anthropic 기업 직장인 보고서 엑셀 AI타임스 2026년 11월",
+    "Gemini Workspace new feature November 2026 TechCrunch The Verge",
+    "생성형 AI 사내 사용 규정 개인정보 규제 2026년 11월 전자신문",
+    "AI타임스 챗GPT 클로드 제미나이 직장인 11월 28일",
+    "OpenAI ChatGPT announces new feature this week December 2026"
+  ],
+  "items": [
+    {
+      "id": "b-01",
+      "title": "클로드 아티팩트, PC 앱처럼 설치해 쓴다",
+      "summary": "Anthropic이 Claude에서 대화로 만든 아티팩트를 맥·윈도우 데스크톱 앱처럼 설치해 실행할 수 있는 베타 기능을 내놓았다. 코딩이나 별도 패키징 없이 공유 메뉴에서 설치를 고르면 되고, 파일 접근 권한은 앱마다 사용자가 직접 정해야 한다고 한다. 기사는 무료 요금제를 포함한 전체 요금제가 대상이라고 전한다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217786",
+      "source_name": "AI타임스",
+      "source_type": "언론",
+      "published": "2026-11-26",
+      "original_source_url": "https://claude.com/ko/resources/articles/install-as-app",
+      "claims": [
+        "Claude 아티팩트를 맥·윈도우 데스크톱 앱으로 설치하는 베타 기능이 공개됐다",
+        "무료 요금제를 포함한 모든 요금제에서 쓸 수 있다",
+        "설치한 앱의 파일 접근 권한은 앱별로 사용자가 설정해야 한다"
+      ],
+      "work_use": "반복하는 계산기·양식 변환 같은 작은 업무 도구를 코딩 없이 만들어 PC에 두고 쓰는 장면"
+    },
+    {
+      "id": "b-02",
+      "title": "스마트 안경, 직장에서 사용 제한 확산",
+      "summary": "스마트 안경이 업무 현장에 들어오며 여러 조직이 착용·사용 규정을 손보고 있다는 보도다. 회의 내용이나 기밀 문서, 고객 정보가 AI 플랫폼이나 제조사 서버로 넘어가고 몰래 촬영될 수 있다는 우려가 크다. 전면 금지보다 민감 구역 제한과 회사 지급 보안 기기 도입이 거론된다.",
+      "type_guess": "주의할 점",
+      "tools": ["공통"],
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217932",
+      "source_name": "AI타임스",
+      "source_type": "언론",
+      "published": "2026-11-30",
+      "original_source_url": null,
+      "claims": [
+        "미국 월스트리트저널이 11월 28일(현지시간) 스마트 안경의 직장 내 사용 제한 움직임을 보도했다",
+        "일부 기관과 항공·크루즈 회사가 스마트 안경 착용이나 사용을 제한하고 있다"
+      ],
+      "work_use": "회의·사무실에서 AI 기기 사용 시 기밀·고객정보 유출을 점검하는 사내 규정 장면 (특정 챗봇 도구와는 직접 관련 약함)"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.hankyung.com/article/202611044353g", "reason": "작성일 11-04로 기간 밖(검색 결과 URL 기준, 열어 보지 않음)"},
+    {"url": "https://www.aitimes.com/news/articleView.html?idxno=217954", "reason": "코딩 AI용 리서치 스킬 소식으로 직장인 일반 업무와 거리가 멀다"},
+    {"url": "https://www.aitimes.com/news/articleView.html?idxno=217963", "reason": "암호 연구 소식으로 업무 활용과 연결 약함"},
+    {"url": "https://www.aitimes.com/news/articleView.html?idxno=217958", "reason": "AI 개발사 모델 학습 일정 기사로 업무 활용과 연결 약함"}
+  ],
+  "notes": "웹 검색 결과는 대부분 기간 밖(11월 중순 이전)이거나 기간 안 날짜를 확인할 수 없어 열어 본 기사만 수록했다. 전자신문·ZDNet Korea·해외 매체(The Verge, TechCrunch)는 기간 안 기사를 찾지 못했다. AI타임스 목록에서 11-25~11-29 기사 중 11-26 외에는 확인하지 못했고, robots.txt는 /admin/만 막아 수집은 허용된다. 검색 요약만 본 11월 10일 Claude Sheets·Meetings 발표 등은 기간 밖이라 제외했다."
+}
