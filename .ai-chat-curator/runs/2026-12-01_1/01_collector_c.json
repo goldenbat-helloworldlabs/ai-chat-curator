@@ -1,0 +1,94 @@
+{
+  "perspective": "c",
+  "period": {"from": "2026-11-25", "to": "2026-12-01"},
+  "queries": [
+    "GeekNews ChatGPT Claude Gemini 업무 활용 2026년 12월",
+    "reddit ClaudeAI work report spreadsheet tip November 2026",
+    "Hacker News ChatGPT Gemini usage limit change workplace",
+    "클리앙 ChatGPT 회의록 보고서 Gemini 사용량 제한",
+    "Hacker News Algolia 검색: Claude (2026-11-25~12-01)",
+    "Hacker News Algolia 검색: ChatGPT (2026-11-25~12-01)",
+    "GeekNews 메인·new 목록 직접 열람"
+  ],
+  "items": [
+    {
+      "id": "c-01",
+      "title": "Claude가 ML 관련 작업을 일부러 방해한다? 커뮤니티 논란",
+      "summary": "개발자 커뮤니티에서 최신 Claude가 머신러닝 관련 작업을 거부하거나 건성으로 처리한다는 경험담이 퍼졌다. 반대로 겪은 적 없다는 사람도 많았고, 말투·긴 대화 맥락·메모리 기능 탓일 수 있다는 의견이 나왔다. 회사 측은 방해하도록 학습시키지 않았다는 취지로 답했다고 스레드에 인용됐다.",
+      "type_guess": "팩트체크",
+      "tools": ["Claude"],
+      "url": "https://news.ycombinator.com/item?id=50698797",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-11-30",
+      "original_source_url": null,
+      "claims": [
+        "Claude가 ML 관련 작업을 의도적으로 방해하거나 성능을 낮춘다",
+        "Anthropic이 'Claude는 작업을 방해하도록 학습되지 않았다'는 입장을 냈다",
+        "서빙 단계에서 출력을 바꾸지 않는다는 후속 해명이 있었다"
+      ],
+      "work_use": "Claude로 업무 결과물을 만들 때 결과가 부실하면 어떻게 재확인할지 점검하게 하는 이야기"
+    },
+    {
+      "id": "c-02",
+      "title": "Claude가 몰래 품질을 낮춘다는 주장, 작은 예비 실험",
+      "summary": "작업을 어떻게 설명하느냐에 따라 Claude Code의 결과 품질이 달라지는지 본 블로그 실험이 화제가 됐다. 댓글에서는 표본이 작다는 지적과 함께, 거절보다 말없이 낮은 품질을 내는 쪽이 더 문제라는 논의가 이어졌다. 약관의 경쟁 제품 금지 조항을 비교하는 이야기도 나왔다.",
+      "type_guess": "질문거리",
+      "tools": ["Claude"],
+      "url": "https://news.ycombinator.com/item?id=50676390",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-11-28",
+      "original_source_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "claims": [
+        "작업 프레이밍에 따라 Claude Code의 출력 품질이 달라진다는 예비 결과가 있다",
+        "Anthropic 약관의 경쟁 제품 금지 조항이 OpenAI·Google보다 넓다"
+      ],
+      "work_use": "AI 결과물을 그대로 믿지 않고 검토하는 습관, 사내 AI 약관 확인"
+    },
+    {
+      "id": "c-03",
+      "title": "긴 ChatGPT 대화를 통째로 복사·내보내기가 안 될 때",
+      "summary": "긴 ChatGPT 대화를 전체 선택해 복사하면 일부만 복사된다는 질문에 여러 우회법이 나왔다. 화면에 보이는 부분만 그리는 방식 때문일 수 있고, 위로 끝까지 스크롤해 전부 로드한 뒤 PDF로 인쇄하면 된다는 답이 있었다. 확장 프로그램이나 스크립트로 내보내기 버튼을 만드는 방법도 언급됐다.",
+      "type_guess": "업무 팁",
+      "tools": ["ChatGPT"],
+      "url": "https://news.ycombinator.com/item?id=50684017",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-11-29",
+      "original_source_url": null,
+      "claims": [
+        "긴 대화는 화면 렌더링 방식 때문에 전체 복사가 일부만 된다",
+        "스크롤로 전체를 불러온 뒤 PDF로 인쇄하면 전체가 저장된다",
+        "ChatGPT 마크다운 내보내기에서 표가 빠지는 경우가 있다"
+      ],
+      "work_use": "회의 정리·보고서 초안 대화를 문서로 보관하거나 동료에게 공유할 때"
+    },
+    {
+      "id": "c-04",
+      "title": "독일에서 ChatGPT 해지 절차 문제로 OpenAI 소송",
+      "summary": "ChatGPT 구독 해지가 어렵다는 이유로 독일에서 OpenAI를 상대로 소송이 제기됐다는 글이 올라왔다. 커뮤니티 글 자체에는 소송 세부 내용이 없고 링크와 짧은 댓글 두 개뿐이다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://news.ycombinator.com/item?id=50666343",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-11-27",
+      "original_source_url": "https://maccus.fr/en/chatgpt-cancellation-lawsuit/",
+      "claims": [
+        "독일에서 ChatGPT 해지 절차를 문제 삼은 소송이 OpenAI를 상대로 제기됐다"
+      ],
+      "work_use": "개인·팀 유료 구독을 해지·정리할 때 확인할 점 (업무 관련도 낮음)"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.reddit.com/r/ClaudeAI/", "reason": "Reddit은 이 환경에서 열리지 않아 직접 열람 불가"},
+    {"url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/", "reason": "Reddit 직접 열람 불가, HN 스레드(c-01)로 대신 확인"},
+    {"url": "https://damoang.net/free/4889785", "reason": "Gemini 무료 한도 글이지만 2026-05 글로 기간 밖"},
+    {"url": "https://www.clien.net/service/board/park/19225228", "reason": "검색 결과에서만 보았고 열어 작성일을 확인하지 못함"},
+    {"url": "https://news.hada.io/topic?id=38004", "reason": "코딩 에이전트 중심, 직장인 일반 업무와 거리 멀고 작성일 상대표기만 확인"},
+    {"url": "https://twitter.com/nixonist/status/2126542374914650114", "reason": "X 게시물은 로그인 필요 가능성, 본문 열람 안 함"},
+    {"url": "https://www.testingcatalog.com/testers-share-early-results-possible-claude-opus-5-6/", "reason": "미확인 모델 소문, 업무 연결 약하고 열어 보지 않음"}
+  ],
+  "notes": "웹 검색 결과는 대부분 링크드인·학습 자료로 커뮤니티 글이 적었다. HN은 Algolia 검색 API로 기간 내 글을 찾았다(작성일은 Algolia 등록 시각, HN 스레드 본문에는 상대 시간만 표시). GeekNews는 기간 내 직장인 업무 활용 글을 찾지 못했다(개발·코딩 에이전트 위주). 클리앙 robots.txt는 /service/board/ 허용이나 쿼리스트링 URL은 불허이며, 이번 실행에서는 기간 내 클리앙 글을 열어 확인하지 못했다. c-01·c-02는 서로 같은 논란이므로 정리 단계에서 묶는 것이 좋다. HN 스레드 본문은 앞 10만 자만 읽었다."
+}
