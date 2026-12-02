@@ -1,0 +1,1 @@
+{"round":2,"drafts":[{"no":1,"verdict":"통과"},{"no":2,"verdict":"통과"},{"no":3,"verdict":"통과"},{"no":4,"verdict":"통과"}],"run_level":{"fairness":"반려","fairness_note":"후보 문서에 Gemini 후보(a2-01) 누락. 메인이 후보 문서에 C09로 추가하고 요약 줄을 고침(문안 변경 없음).","candidates_doc":"반려"}}
