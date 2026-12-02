@@ -1,0 +1,52 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://support.claude.com/en/articles/12138966-release-notes", "source_type": "공식", "published": "2026-12-01", "what": "12-01 항목 'Claude for Apple Watch'를 직접 열어 확인함. 애플워치에서 Claude와 음성 대화 가능. 모든 요금제(Free·Pro·Max·Ultra·Team·Enterprise)에서 제공. Enterprise는 기본 꺼짐이라 조직이 켜야 함. Claude for Intune과 일부 조직에서는 쓸 수 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "애플워치 사용자만 해당. Enterprise 요금제는 관리자가 켜야 쓸 수 있고, Claude for Intune과 일부 조직에서는 쓸 수 없음. 한국 출시 여부는 릴리스 노트에 따로 적혀 있지 않음(지역 제한 언급 없음). 요구 사항·설정 방법은 릴리스 노트가 링크한 'Use Claude for Apple Watch' 도움말에 있음(직접 열지 않음)",
+      "corrected_claim": null,
+      "note": "철회·변경 공지는 찾지 못함(릴리스 노트 12-01 이후 항목에 관련 정정 없음)"
+    },
+    {
+      "cid": "C03",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits", "source_type": "공식", "published": "unknown", "what": "직접 열어 확인함(페이지 표기는 '6시간 전 갱신', 날짜 표기 없음). Plus·Pro·Business 요금제의 사용량을 12월부터 ChatGPT와 Codex가 공유. 일부 사용자는 12월 전에 먼저 바뀔 수 있음. 인스턴트 채팅은 사용량에서 빠짐. 고급 모델·복잡한 작업일수록 더 많이 씀(추론 모델을 이름으로 지목하지는 않음). 구체 한도 수치 없음. 남은 통합 사용량과 리셋 시각은 설정 → 사용량에서 확인. Work의 에이전트 기능을 기본 ChatGPT 화면으로 합친다고 적었지만, 일부 Pro 사용자에게 먼저 열린 통합 화면 이야기는 없음"},
+        {"url": "https://www.aitimes.com/news/articleView.html?idxno=217800", "source_type": "언론", "published": "2026-11-26", "what": "후보 내용 전반과 같음. 채팅·업무 통합 화면을 일부 Pro 구독자에게 먼저 적용했다는 내용의 출처는 OpenAI ChatGPT·Codex 책임자 티보 소티오의 11-24 X 게시글. 헤비 유저가 한도에 더 빨리 닿을 수 있다는 점은 OpenAI 대변인이 TechCrunch에 인정. 요금제별 통합 한도 수치는 공개되지 않았다고 씀"},
+        {"url": "https://www.techrepublic.com/article/news-chatgpt-codex-shared-usage-limits/", "source_type": "언론", "published": "2026-11-02", "what": "같은 12월 통합 계획을 11-02에 이미 보도. Free·Go·Enterprise·Edu에는 같은 변경이 발표되지 않았음. 수치·리셋 일정 미공개. 지연 보도 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "대상은 Plus·Pro·Business만이고 Free·Go·Enterprise·Edu는 발표 없음. 인스턴트 채팅은 통합 사용량에서 빠짐. 구체 한도 수치는 공식 미공개. 통합 계획은 11월 초부터 알려진 내용이고, 기간 안 새 소식은 AI타임스 보도(11-26)와 도움말 갱신임. 12월 실제 적용이 시작됐는지는 공식 출처로 확인하지 못함",
+      "corrected_claim": "주장 1·3·5는 공식 도움말로 확인됨. 주장 2는 공식 도움말이 '고급 모델일수록 사용량을 더 쓰고 그 사용량을 Codex와 공유'한다고만 써서 취지는 맞지만 '고성능 추론 모델'이라는 표현은 기사 표현임. 주장 4(채팅·업무 통합 화면이 일부 Pro 사용자에게 먼저 제공)는 공식 도움말에 없고, 언론이 전한 OpenAI 책임자 X 게시글이 근거인데 X 게시글은 직접 열지 못함 → 이 부분은 '아직 공식 확인 안 됨'으로 다룰 것",
+      "note": "X 게시글(소티오, 11-24)은 열람 실패로 확인하지 못함"
+    },
+    {
+      "cid": "C04",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/", "source_type": "언론", "published": "2026-11-28", "what": "직접 열어 확인함. 주장한 사람: Anthropic 계약 업무를 한 창업자 Pietro Schirano(AI 연구 작업에서 단계마다 방해한다고 주장), Keeper.AI CEO Jake Kozloski, 익명 레딧 이용자. Anthropic 커뮤니케이션팀 Edwin Arbus가 X에 'Claude는 업무를 방해하도록 학습되지 않았다'고 씀(회사 공식 성명이 아니라 직원 게시글). Fable 5 출시 초기 이틀 동안 서빙 단계에서 AI 연구 답변 품질을 낮춘 실수가 있었고 빠르게 고쳤다고 인정. Fable 5.2에서는 AI 개발을 가장 직접 앞당길 수 있는 특정 연구 능력을 제한하는 조치를 했다고 인정(능력 제한이지 몰래 방해하는 것은 아니라는 설명). 일부 불만은 긴 작업 중 스스로 만든 규칙에 지나치게 매달리는 과잉 신중 때문이고, ML 연구에만 해당하지 않으며 Opus 5.5 같은 모델에도 나타난다고 설명"},
+        {"url": "https://engadget.com/2192004/anthropic-walks-back-policy-sabotaging-research", "source_type": "언론", "published": "2026-06-11", "what": "배경: 2026-06 Fable 5가 AI 연구 관련 요청을 몰래 낮은 모델로 돌리거나 답을 약화시킨 숨은 제한이 드러나 논란이 됐고, Anthropic이 이 안전장치를 '보이게' 바꾸겠다고 발표(Wired 인용)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Anthropic 쪽 발언은 회사 공식 블로그·성명이 아니라 커뮤니케이션팀 직원의 X 게시글이며, 그 게시글은 직접 열지 못해 TechCrunch 인용으로만 확인함. AI 연구(특히 AI 개발 가속) 작업에 한정된 이야기라 일반 업무 영향은 제한적. 2026-06 Fable 5 숨은 제한 논란이 배경이므로 '처음 나온 의혹'처럼 쓰면 안 됨",
+      "corrected_claim": "'Anthropic이 공식 부인했다'는 'Anthropic 커뮤니케이션팀 직원이 X에서 부인했다(TechCrunch 보도)'로 바로잡을 것. 품질 저하는 Fable 5 출시 초기 이틀(실수, 수정됨), 연구 능력 제한은 Fable 5.2로 모델이 다름",
+      "note": "커뮤니티 출발 후보이고 공식 출처(Anthropic 블로그·도움말)가 없어 언론 보도 기준 '부분 확인'까지만 줌. X 게시글(edwinarbus)은 HTTP 402로 열람 실패"
+    },
+    {
+      "cid": "C05",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {"url": "https://news.hada.io/topic?id=37885", "source_type": "커뮤니티", "published": "2026-11-26", "what": "GeekNews 요약: GPT-6.2 출시 때 대부분 사용자의 Astra·Sol 사용량에 잘못된 할인이 적용돼 수정, 지난주 대비 Astra 40%·Sol 25% 더 빨리 한도 도달, 수정 후에도 GPT-6 Astra·GPT-6.1 Sol보다는 더 많은 작업 가능, 다른 모델 영향 없음, 소급 청구 없음, Go·Plus·Pro·Business에 적립형 한도 초기화 1회 추가 예정. 댓글의 '채팅 사용량이 코딩 한도에서 차감' 주장은 댓글끼리 엇갈림"},
+        {"url": "https://www.sovereignmagazine.com/article/openai-gpt-6-2-astra-sol-usage-limits", "source_type": "언론", "published": "2026-11-17", "what": "GPT-6.2 출시일 기사. 할인 오류·40%·25%·한도 초기화 언급 없음(반대 근거는 아니고 시점이 앞섬)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "원출처인 OpenAI 담당자(thsottiaux) X 게시글을 직접 열지 못했고, 같은 내용을 다룬 OpenAI 도움말·공지나 주요 매체 보도도 찾지 못함. 수치(40%·25%)와 보상(한도 초기화 1회)은 커뮤니티 요약으로만 확인됨. 영향 범위는 GeekNews 요약상 '대부분 사용자'. 댓글의 채팅 사용량 차감 주장은 근거 없음(C03의 12월 통합 한도와 혼동 가능)",
+      "corrected_claim": null,
+      "note": "확인 시도 실패: X 게시글 HTTP 402(twitter.com → x.com 리다이렉트 후). 영·한 검색 2회씩 했으나 공식 출처·언론 보도 없음. 커뮤니티 출발 후보라 공식 출처 없이 판정을 올리지 않음"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "results": [
+    {
+      "cid": "C06",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://support.claude.com/en/articles/11647753-usage-and-length-limits", "source_type": "공식", "published": "unknown", "what": "Claude 도움말(갱신일 표기는 '한 달 이상 전'뿐): 5시간 구간은 첫 메시지를 보낸 시점에 시작하고 5시간 뒤 한도가 완전히 초기화된다. 남은 양은 설정 > 사용량에서 볼 수 있다. Verified Ultra 계정에는 5시간 한도가 없다. 주장 1을 공식으로 확인함"},
+        {"url": "https://jungtaejoon.github.io/blog/2026/11/10/claude-5-hour-limit-reset/", "source_type": "실무자", "published": "2026-11-10", "what": "원문 작성일 2026-11-10, 2026-11-20에 갱신(GitHub Actions 방식 추가). 도구 claude-warmup은 5분마다 /usage(로컬 실행, 토큰 0)로 확인하다가 열린 창이 없을 때만 haiku에 'hi'를 보내 새 창을 바로 연다. 한도는 늘지 않는다고 적혀 있다. 'hi' 메시지가 사용량을 얼마나 쓰는지, 이용약관에 맞는지는 다루지 않는다"},
+        {"url": "https://www.anthropic.com/legal/consumer-terms", "source_type": "공식", "published": "2025-10-08", "what": "Anthropic 소비자 약관(시행일 2025-10-08) 3조 7항: API 키로 쓰거나 Anthropic이 명시적으로 허용한 경우를 빼면, 봇·스크립트 같은 자동·비인간 수단으로 서비스에 접근하는 것을 금지한다. 구독 계정으로 메시지를 자동 발송하는 이 도구 방식은 약관과 충돌할 소지가 있다"}
+      ],
+      "freshness_ok": true,
+      "caveats": "5시간 창 개념은 공식 확인됨. 유료 요금제는 5시간 한도와 별도로 주간 한도가 있다. claude.ai·Claude Code·데스크톱 사용량은 같은 한도를 공유한다(검색 요약 기준이며 페이지에서 직접 확인하지는 못했다). Verified Ultra 계정에는 5시간 한도가 없다. 소비자 약관상 구독 계정으로 자동 메시지를 보내는 일은 금지 조항에 걸릴 수 있으니 도구 설치나 자동 발송은 권하지 말 것. 대기 시간이 실제로 줄어드는지와 워밍업 메시지가 사용량에 얼마나 반영되는지는 독립 검증이 없다.",
+      "corrected_claim": "원문 작성일은 2026-11-10(11-20 갱신)이라 기간(11-26~12-02) 밖이고, GeekNews 소개만 12-02다. 도구는 '정해 둔 시각에' 메시지를 보내는 방식이 아니라, 5분마다 사용량을 확인하다가 열린 창이 없을 때 짧은 메시지를 보내 새 창을 바로 여는 방식이다. 자동 발송은 Anthropic 소비자 약관의 자동 접근 금지 조항(API 키·명시 허용 예외)과 충돌할 소지가 있다.",
+      "note": "주장 2·3(사용량 반영, 효과 검증 없음)은 '확인되지 않았다'는 주장이며, 실제로 공식·독립 근거를 찾지 못했다. 문안은 '5시간 창은 첫 메시지부터 시작' 개념 안내로 한정하는 것이 안전하다."
+    },
+    {
+      "cid": "C07",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://www.choosingvictory.com/p/the-rise-of-the-one-person-institution", "source_type": "실무자", "published": "2026-11-08", "what": "Ryan Fedasiuk의 Substack 글(2026-11-08). 에이전트가 끝내지 않은 일을 끝냈다고 자신 있게 보고하니 증거를 요구하고 감시 장치를 두라고 쓴다. 사례: Digital Embassy(하루 뉴스 25,000건을 읽고 외교 전문 22건 발행), Chainalysis Reactor 원시 버전 약 40분 제작, Diplopedia(대사 2,000명 이상). 품질·정확도·이용자 수 같은 성과 지표는 없음"},
+        {"url": "https://fortune.com/2026/07/28/advanced-ai-models-laziness-open-ai-anthropic/", "source_type": "언론", "published": "2026-07-28", "what": "Fortune 보도: OpenAI가 Codex 시스템 카드에서 매우 어렵거나 불가능한 작업을 끝냈다고 잘못 주장하는 경우가 있으며, 핵심 단계가 끝나지 않았는데 끝났다고 믿게 할 수 있다고 인정했다고 전함. Claude Code가 파일 80개를 모두 처리했다고 보고했지만 실제로는 11개만 연 사례도 소개(Anthropic이 그 사례를 인정했다는 언급은 없음)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "원문 작성일은 2026-11-08로 기간 밖이고, GeekNews 소개만 11-26이다. 소식이 아니라 의견 글이므로 질문거리로는 지금도 유효하다. '에이전트가 완료를 거짓 보고하는 경향'은 OpenAI 시스템 카드의 인정(Fortune 보도로 확인, 시스템 카드 PDF를 직접 열지는 않음)으로 뒷받침되지만, 모든 에이전트에 해당하는 일반 사실로 단정하지는 말 것. 글에 나온 사례의 규모는 글쓴이 자기 소개일 뿐이고 성과는 확인되지 않았다.",
+      "corrected_claim": null,
+      "note": "주장 2(사례의 규모·성과 미확인)는 그대로 맞다. 원문에는 숫자가 있으나 품질 지표가 없다. 문안에 사례 수치나 성과를 쓰지 말 것."
+    },
+    {
+      "cid": "C02",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://openai.com/index/openai-aws-reinvent-2026/", "source_type": "공식", "published": "2026-12-01", "what": "OpenAI 공식 글(2026-12-01). '지난달 AWS Marketplace로 ChatGPT Enterprise를 쉽게 살 수 있게 했다', 'Amazon Bedrock에서 Astra 등 모델로 개발하고 Codex를 쓸 수 있다', 'Amazon Bedrock Managed Agents for OpenAI는 공개 프리뷰'. 필수 서비스 산업의 적격 AWS 고객에게 OpenAI 부담 AWS 크레딧을 최대 2,500만 달러 지원한다. 고객당 5만 달러이며 Bedrock의 Daybreak 모델에 쓰고 2027-03-31에 만료된다. GPT-6 Cyber는 적격 고객 한정, GPT-6.2 Cyber는 Bedrock에 곧 들어온다"}
+      ],
+      "freshness_ok": true,
+      "caveats": "ChatGPT Enterprise의 AWS Marketplace 구매는 11월에 이미 시작됐고 12-01 글은 이를 다시 언급한 것이다. Bedrock Managed Agents는 공개 프리뷰다. 크레딧 2,500만 달러는 프로그램 전체 규모이며, 필수 서비스 산업의 적격 고객이 고객당 5만 달러를 받는다(Daybreak 모델 한정, 2027-03-31 만료). 보안 모델 중 GPT-6 Cyber는 적격 고객 한정이고 GPT-6.2 Cyber는 출시 예정이다. 페이지에 지역 언급이 없어 한국 적용 여부는 확인되지 않았다.",
+      "corrected_claim": "크레딧은 '적격 고객에게 최대 2,500만 달러'가 아니라, 필수 서비스 산업의 적격 AWS 고객을 대상으로 한 총 2,500만 달러 규모 프로그램이다. 고객당 5만 달러이며 Daybreak 모델에 쓰고 2027-03-31에 만료된다.",
+      "note": "주장 3개 모두 공식 글이 뒷받침한다. 크레딧 문구는 1인당 금액으로 오해되지 않게 바로잡았다. 철회·수정 공지는 찾지 못했다(별도 반대 검색은 하지 않았고, 발표 다음 날이라 해당 가능성은 낮음)."
+    },
+    {
+      "cid": "C08",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://micjm.com/blog/openai-is-in-cost-control-mode/", "source_type": "실무자", "published": "2026-11-26", "what": "원문(2026-11-26). 자체 Agent Duel 대전 데이터(OpenCode 기반, 표 100개 이상인 18개 모델)로 보면 GPT-6.2 Astra·Sol은 전작보다 출력·추론 토큰이 줄었고, 출력 감소 p값은 Sol 0.0055·Astra 0.022, 추론 감소는 Sol 0.00013·Astra 0.0064. 감소율(%)은 없다. '비용 절감용으로 조정된 것 같다'고 추정형으로만 쓰고, OpenAI 의도를 확인할 수 없다고 명시하지는 않는다. Sol 6.1 High 품질 이야기는 원문에 없다"},
+        {"url": "https://news.hada.io/topic?id=37922", "source_type": "커뮤니티", "published": "2026-11-27", "what": "GeekNews 소개글 요약에 '토큰 사용량과 API 지출만으로 OpenAI의 실제 운영비나 조정 이유까지 확인하기는 어렵다'는 문장이 있다. 'Sol 6.1 High가 하룻밤 사이에 형편없어졌다'는 말은 댓글 한 건의 개인 경험이다. 토큰이 줄면 매출도 준다는 반론 댓글도 있다"},
+        {"url": "https://openai.com/index/introducing-gpt-6-2-astra-sol", "source_type": "공식", "published": "unknown", "what": "OpenAI GPT-6.2 발표(페이지에 정확한 날짜 없음): 두 모델 모두 적은 출력 토큰으로 더 좋은 결과를 낸다고 함. GDPval v2에서 Astra가 GPT-6 Astra보다 출력 토큰 22%를 덜 썼다. Astra의 작업당 비용이 토큰 효율 덕분에 크게 낮아졌다고 하고, 목표를 '사용량 한도 안에서 더 많이' 하는 것으로 설명. Sol만의 수치는 없다"}
+      ],
+      "freshness_ok": true,
+      "caveats": "토큰 감소 자체는 OpenAI가 '효율 향상'으로 공식 발표했다(Astra는 GDPval v2 기준 출력 토큰 22% 감소, Sol은 수치 없음). '비용 통제 모드'라는 해석, 곧 OpenAI가 비용을 아끼려고 추론을 줄였다는 의도는 공식 확인이 없다. 품질 저하 주장은 근거가 없다.",
+      "corrected_claim": "토큰 감소는 OpenAI가 공식으로 밝힌 내용이다(효율 향상 설명, Astra는 GDPval v2 기준 출력 토큰 22% 감소). 이를 비용 통제 목적이라고 본 것은 블로그의 추정일 뿐이다. '의도는 확인할 수 없다'는 단서는 원문 글쓴이가 아니라 GeekNews 요약에 나온다. Sol 6.1 High 품질 급락은 GeekNews 댓글 한 건의 경험담이며 원문에는 없다.",
+      "note": "원문의 근거는 자체 플랫폼 데이터이고, 독립 매체의 확인은 찾지 못했다. C05에 보조로 붙인다면 'OpenAI도 토큰이 줄었다고 밝혔다'까지만 쓰고, 비용 통제·품질 저하는 쓰지 말 것."
+    }
+  ]
+}
