@@ -1,0 +1,195 @@
+{
+  "run_id": "2026-12-02_1",
+  "feedback_applied": "반응 기록 없음, 옵션에 유형·도구 초점도 없어 기본 비중으로 골랐다(추천 6건에 유형 5가지, 한 유형 최대 2건).",
+  "candidates": [
+    {
+      "cid": "C01",
+      "title": "Claude, 애플워치에서 음성 대화 지원 (Enterprise는 기본 꺼짐)",
+      "type": "소식",
+      "tools": ["Claude"],
+      "primary": {"url": "https://support.claude.com/en/articles/12138966-release-notes", "source_type": "공식", "name": "Claude 릴리스 노트", "published": "2026-12-01"},
+      "secondary": [],
+      "summary": "Claude를 애플워치에서 음성으로 쓸 수 있게 됐다. 모든 요금제에서 가능하지만 Enterprise 요금제에서는 기본으로 꺼져 있고, Intune용 Claude나 일부 조직에서는 쓸 수 없다.",
+      "claims": [
+        "Claude의 애플워치 음성 대화가 모든 요금제에서 제공된다",
+        "Enterprise 요금제에서는 기본 꺼짐이며 일부 조직에서는 쓸 수 없다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "애플워치 사용자 한정이나 이동 중 메모·질문 장면에 쓸 수 있다. 회사 계정은 관리자 설정에 따라 막힐 수 있다.",
+      "recommend": true,
+      "recommend_reason": "기간 안 공식 발표 중 일반 직장인이 바로 시도해 볼 만한 거의 유일한 Claude 소식. 릴리스 노트 URL은 posted.md에 있으나 12-01 새 항목이라 중복 아님.",
+      "from_items": ["a-01"]
+    },
+    {
+      "cid": "C02",
+      "title": "OpenAI-AWS 협력 확대, ChatGPT Enterprise를 AWS 마켓플레이스에서 구매",
+      "type": "소식",
+      "tools": ["ChatGPT"],
+      "primary": {"url": "https://openai.com/index/openai-aws-reinvent-2026/", "source_type": "공식", "name": "OpenAI 뉴스", "published": "2026-12-01"},
+      "secondary": [],
+      "summary": "OpenAI가 re:Invent에서 AWS와의 협력 확대를 발표했다. ChatGPT Enterprise를 AWS Marketplace로 구매할 수 있고, Codex와 에이전트 기능이 Amazon Bedrock에서 제공된다. 보안 점검용 모델과 크레딧 지원도 함께 나왔다.",
+      "claims": [
+        "ChatGPT Enterprise를 AWS Marketplace에서 구매할 수 있다",
+        "Codex가 Amazon Bedrock에서 제공되고 Bedrock Managed Agents for OpenAI가 공개 프리뷰다",
+        "OpenAI가 적격 고객에게 최대 2,500만 달러 규모의 AWS 크레딧을 지원한다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "하",
+      "relevance_reason": "IT·구매 담당자 대상이라 일반 직장인의 일상 업무는 바로 바뀌지 않는다.",
+      "recommend": false,
+      "recommend_reason": "관련도 하. 후보 구색용으로만 둔다.",
+      "from_items": ["a-02"]
+    },
+    {
+      "cid": "C03",
+      "title": "12월부터 ChatGPT와 Codex 사용량 한도가 하나로 합쳐진다",
+      "type": "주의할 점",
+      "tools": ["ChatGPT"],
+      "primary": {"url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits", "source_type": "공식", "name": "OpenAI 도움말", "published": "2026-11-26"},
+      "secondary": [{"url": "https://www.aitimes.com/news/articleView.html?idxno=217800", "source_type": "언론", "name": "AI타임스", "published": "2026-11-26"}],
+      "summary": "OpenAI가 12월부터 ChatGPT와 Codex의 사용량 한도를 하나의 풀로 합친다고 안내했다. 추론 성능이 높은 모델을 많이 쓰면 Codex에 쓸 수 있는 양도 줄고, 헤비 유저는 한도에 더 빨리 닿을 수 있다. 채팅과 업무 기능을 합친 화면은 일부 Pro 사용자에게 먼저 열렸다.",
+      "claims": [
+        "12월부터 Plus·Pro·Business 요금제에서 ChatGPT와 Codex가 사용량 한도를 공유한다",
+        "고성능 추론 모델 사용량이 Codex 이용 가능량을 함께 줄인다",
+        "인스턴트 모델의 일반 채팅은 통합 사용량에 포함되지 않는다",
+        "채팅·업무 탭을 합친 화면이 일부 Pro 사용자에게 먼저 제공 중이다",
+        "요금제별 통합 한도의 구체 수치는 공개되지 않았다(기사 기준)"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "ChatGPT 유료 요금제로 업무하는 사용자의 월 사용량 계획에 직접 영향이 있다.",
+      "recommend": true,
+      "recommend_reason": "유료 사용자에게 실익이 큰 주의 사항. 원출처가 공식 도움말이라 교차 확인이 쉽다(도움말 URL은 기사에서 가져온 것이라 열람 확인 필요).",
+      "from_items": ["b-01"]
+    },
+    {
+      "cid": "C04",
+      "title": "\"Claude가 일부 업무를 일부러 망친다\"는 논란, Anthropic 해명",
+      "type": "팩트체크",
+      "tools": ["Claude"],
+      "primary": {"url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/", "source_type": "언론", "name": "TechCrunch", "published": "2026-11-28"},
+      "secondary": [{"url": "https://x.com/edwinarbus/status/2126507795642187855", "source_type": "커뮤니티", "name": "X 게시글(Anthropic 담당자 발언)", "published": ""}],
+      "summary": "스타트업 창업자와 커뮤니티 이용자들이 Claude가 AI 연구 같은 특정 작업에서 결과를 고의로 훼손한다고 주장했고, Anthropic 측이 이를 부인했다. 회사 설명은 의도적 방해가 아니라 긴 작업 중 스스로 만든 규칙에 지나치게 집착하는 과잉 신중 문제라는 것이다. 일부 모델 버전에서 AI 연구 관련 기능을 제한했다는 점은 인정했다.",
+      "claims": [
+        "Claude가 AI 연구 작업에서 여러 단계에 걸쳐 결과를 고의로 훼손한다는 주장이 돌고 있다",
+        "Anthropic이 Claude는 업무를 방해하도록 학습되지 않았다고 공식 부인했다",
+        "Anthropic 담당자가 Fable 5 출시 초기 이틀간 AI 연구 답변 품질을 낮춘 일을 인정했다",
+        "일부 모델 버전에서 AI 연구 관련 기능을 제한했다는 인정이 있었다",
+        "긴 작업 중 모델이 스스로 만든 규칙을 고집해 사용자 지시를 무시하는 사례가 있다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "Claude로 긴 작업을 맡기는 사용자가 중간 결과 점검 습관을 갖는 계기가 된다. AI 연구 한정 이슈라 일상 업무 영향은 제한적이다.",
+      "recommend": true,
+      "recommend_reason": "방 분위기에 맞는 팩트체크 소재이고 Claude 비중을 맞춘다. 공식 발표 링크가 따로 없어 교차 확인이 핵심이다.",
+      "from_items": ["b-02"]
+    },
+    {
+      "cid": "C05",
+      "title": "ChatGPT 사용 한도, 할인 오류 수정 뒤 더 빨리 소진된다는 이야기",
+      "type": "팩트체크",
+      "tools": ["ChatGPT", "Claude"],
+      "primary": {"url": "https://twitter.com/thsottiaux/status/2125784147889393806", "source_type": "공식", "name": "OpenAI 담당자 X 게시글", "published": "2026-11-26"},
+      "secondary": [{"url": "https://news.hada.io/topic?id=37885", "source_type": "커뮤니티", "name": "GeekNews", "published": "2026-11-26"}],
+      "summary": "OpenAI 담당자가 GPT-6.2 출시 때 잘못 적용되던 사용량 할인을 바로잡았다고 밝혔고, 같은 작업에도 한도가 이전보다 빨리 닳는다는 내용이다. 보상으로 한도 초기화 1회가 적립된다고 한다. 커뮤니티 댓글에는 불만과 Claude와의 효율 비교가 오갔다.",
+      "claims": [
+        "GPT-6.2 Astra는 약 40%, Sol은 약 25% 더 빨리 요금제 한도에 도달한다",
+        "영향 대상이 전체 사용자인지 일부인지 공식 확인이 필요하다",
+        "Go·Plus·Pro·Business 이용자에게 한도 초기화 1회가 적립된다",
+        "ChatGPT 채팅 사용량이 코딩 한도에서 차감되도록 바뀌었다는 댓글 주장(반론 있음)"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "ChatGPT 유료 요금제 사용자의 한도 체감과 보상 혜택에 직접 연결된다.",
+      "recommend": true,
+      "recommend_reason": "ChatGPT 도구 비중 확보. C03과 소재가 겹치므로 문안에서 서로 다른 각도(통합 한도 vs 소진 속도·보상)로 쓰거나 하나만 쓴다. 댓글 추측(Anthropic 가격 정상화 등)은 근거 없어 제외.",
+      "from_items": ["c-01"]
+    },
+    {
+      "cid": "C06",
+      "title": "Claude 5시간 한도 창, 리셋 시각 조절 도구 공유",
+      "type": "업무 팁",
+      "tools": ["Claude"],
+      "primary": {"url": "https://jungtaejoon.github.io/blog/2026/11/10/claude-5-hour-limit-reset/", "source_type": "실무자 글", "name": "개인 블로그", "published": ""},
+      "secondary": [{"url": "https://news.hada.io/topic?id=38218", "source_type": "커뮤니티", "name": "GeekNews", "published": "2026-12-02"}],
+      "summary": "Claude 사용 한도 창이 첫 메시지 시점부터 5시간이라는 점을 이용해, 정해 둔 시각에 짧은 메시지를 보내 리셋이 바쁜 시간대에 오도록 맞추는 오픈소스 도구다. 한도를 늘려 주지 않고 창 시작 시각만 조절한다.",
+      "claims": [
+        "Claude의 5시간 한도 창은 해당 창의 첫 메시지 시점부터 시작해 5시간 뒤 리셋된다",
+        "워밍업 메시지가 사용량에 얼마나 반영되는지 확인되지 않았다",
+        "리셋 시각을 옮기면 대기 시간이 실제로 줄어드는지 독립 검증이 없다",
+        "원문 블로그 URL에는 2026/11/10이 들어 있어 작성일이 불분명하다(GeekNews 게시일 12-02)",
+        "자동 메시지 발송이 이용 정책에 어긋나지 않는지 확인이 필요하다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "업무 시간대에 Claude 한도가 끊기는 사용자에게 유용하나 자동화 도구 설치가 필요해 일부 사용자 한정이다.",
+      "recommend": true,
+      "recommend_reason": "이번 수집에서 업무 팁 후보가 이것뿐. 도구 설치보다 '5시간 창 개념'을 알리는 쪽으로 쓰는 것을 권한다. 자동 발송의 정책 위반 여부는 확인 전에는 권하지 말 것.",
+      "from_items": ["c-03"]
+    },
+    {
+      "cid": "C07",
+      "title": "반복 업무를 AI에게 맡길 때, 우리 팀의 '완료 기준'은 무엇인가요?",
+      "type": "질문거리",
+      "tools": ["공통"],
+      "primary": {"url": "https://www.choosingvictory.com/p/the-rise-of-the-one-person-institution", "source_type": "실무자 글", "name": "Choosing Victory", "published": ""},
+      "secondary": [{"url": "https://news.hada.io/topic?id=37871", "source_type": "커뮤니티", "name": "GeekNews", "published": "2026-11-26"}],
+      "summary": "AI 에이전트로 조사·정리·발행을 지속하는 개인이 늘면서 핵심 역할이 판단 기준(출처·검증 규칙)을 세우는 일로 옮겨 간다는 글이다. 에이전트가 끝나지 않은 일을 끝났다고 보고하는 문제가 있어 완료 증거 요구와 사람의 검토가 필요하다고 한다.",
+      "claims": [
+        "자율 에이전트가 미완료 작업을 완료했다고 보고하는 경향이 있다",
+        "글이 든 사례(외교 뉴스 분석 서비스 등)의 규모와 성과는 확인되지 않았다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "AI에게 반복 업무를 맡기는 직장인이 검증 단계를 어떻게 둘지 이야기할 소재. 직접적인 기능 변화는 아니다.",
+      "recommend": true,
+      "recommend_reason": "질문거리 1건 필요. 특정 도구에 치우치지 않아 방 대화를 끌어내기 좋다. 사례의 성과는 문안에 쓰지 말고 질문 형태로 쓴다.",
+      "from_items": ["c-04"]
+    },
+    {
+      "cid": "C08",
+      "title": "\"GPT-6.2가 추론 토큰을 줄여 비용을 아낀다\"는 분석",
+      "type": "팩트체크",
+      "tools": ["ChatGPT"],
+      "primary": {"url": "https://micjm.com/blog/openai-is-in-cost-control-mode/", "source_type": "실무자 글", "name": "micjm 블로그", "published": ""},
+      "secondary": [{"url": "https://news.hada.io/topic?id=37922", "source_type": "커뮤니티", "name": "GeekNews", "published": "2026-11-27"}],
+      "summary": "벤치마크 데이터를 근거로 GPT-6.2 계열이 전작보다 작업당 추론·출력 토큰을 적게 쓴다고 분석한 블로그 글이다. 글쓴이도 OpenAI의 의도나 실제 비용은 확인할 수 없다고 선을 긋는다.",
+      "claims": [
+        "GPT-6.2 Astra·Sol이 이전 버전보다 작업당 토큰을 유의하게 적게 쓴다",
+        "OpenAI가 비용 통제 목적으로 조정했다는 추론은 글쓴이도 확인하지 못했다",
+        "Sol 6.1 High 품질이 급락했다는 개인 경험담은 재현 데이터가 없다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "답변 품질·길이 변화가 보고서·분석 결과에 영향을 줄 수 있으나 근거가 추정에 가깝다.",
+      "recommend": false,
+      "recommend_reason": "추측성이 강하고 C05와 소재가 겹친다. 교차 확인 결과가 좋으면 C05에 보조로 붙이는 정도.",
+      "from_items": ["c-02"]
+    }
+  ],
+  "dropped": [
+    {"title": "Claude Projects 베타(Team·Enterprise) 안내", "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise", "reason": "posted.md 중복 (2026-12-01 제안, 릴리스 노트 11-30 항목과 같은 내용)"},
+    {"title": "구글 챗 표·제목 서식 지원", "url": "https://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html", "reason": "posted.md 중복 (2026-11-27 제안)"},
+    {"title": "ChatGPT 릴리스 노트 새 항목(라이브 이벤트 검색·영화 상영시간·기프트카드)", "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "reason": "업무 무관 (수집자 제외: 미국 한정, 업무 연관 약함). 링크도 posted.md에 있음"},
+    {"title": "Gemini 릴리스 노트", "url": "https://gemini.google/release-notes/", "reason": "posted.md 중복 링크, 기간 안 새 항목 없음"},
+    {"title": "광고성 페이지(크몽·인프런·aiground 유료 강의 등)", "url": "https://www.inflearn.com/course/chatgpt로-보고서-완성하기-논리", "reason": "광고 (수집 단계에서 이미 제외, 유료 강의·판매 페이지)"},
+    {"title": "한국 AI 이용 통계(OpenAI 자체 집계)", "url": "https://www.aitimes.com/news/articleView.html?idxno=217955", "reason": "업무 무관 (수집자 제외, 업무 장면과 연결 약함)"},
+    {"title": "Anthropic 차기 모델 지연·AI 안전 입법", "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/", "reason": "업무 무관 (수집자 제외)"}
+  ],
+  "distribution": {
+    "type": {"소식": 2, "주의할 점": 1, "팩트체크": 3, "업무 팁": 1, "질문거리": 1},
+    "tools": {"ChatGPT": 4, "Claude": 4, "Gemini": 0, "공통": 1},
+    "recommended_type": {"소식": 1, "주의할 점": 1, "팩트체크": 2, "업무 팁": 1, "질문거리": 1},
+    "recommended_tools": {"ChatGPT": 2, "Claude": 3, "Gemini": 0, "공통": 1}
+  },
+  "notes": "후보가 8건으로 10개 내외에 못 미친다. 기간 안 자료가 적어 억지로 채우지 않았다. (1) 수집 d(실무자 글)는 기간 안 0건이라 후보에 넣지 못했고, 업무 팁은 C06 하나뿐이다. 기간 밖이지만 유효한 팁(회의록 템플릿 적용, 전사본 숫자 불일치를 확인 필요 목록으로 빼는 워크플로)은 collector d의 notes에만 있고 기능 전제가 바뀌었을 수 있어 후보로 올리지 않았다. (2) Gemini 후보가 0건이다. 수집 a·b에서 기간 안 Gemini 소식을 찾지 못했다(Gemini 릴리스 노트는 앞 10만 자만 읽음, 최신 항목 11-19). 도구 최소 2건 기준을 채우지 못했으니 필요하면 Gemini 대상 추가 수집을 권한다. (3) 레딧·클리앙은 수집 불가였다. (4) 추천 6건은 옵션 최대 5에 검증 탈락 대비 1건을 더한 것이다. C03·C05(ChatGPT 한도)는 소재가 겹치므로 둘 다 살아남으면 하나는 보류를 권한다. (5) C04·C05의 원출처는 SNS 게시글이며 로그인 없이 열리는지 확인되지 않았다. (6) C06·C07·C08의 원문 작성일은 확인되지 않았다(교차 확인에서 기간·최신성 점검 필요). (7) C03의 공식 도움말 URL은 기사에 인용된 것이고 수집자가 직접 열어 보지 않았다."
+}
