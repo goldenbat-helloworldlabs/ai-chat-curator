@@ -1,0 +1,25 @@
+{
+  "perspective": "b",
+  "period": {"from": "2026-11-26", "to": "2026-12-02"},
+  "queries": [
+    "ChatGPT 직장인 업무 활용 기업 도입 2026년 12월",
+    "Claude Anthropic 기업 보고서 회의록 뉴스",
+    "Gemini Workspace new feature December 2026",
+    "AI 사내 사용 규정 개인정보 생성형 AI 규제 11월",
+    "전자신문 챗GPT 제미나이 클로드 업무 신기능 출시",
+    "TechCrunch OpenAI ChatGPT workplace launch this week",
+    "AI타임스 챗GPT 클로드 제미나이 12월 1일",
+    "The Verge Gemini Claude ChatGPT announcement November 2026",
+    "생성형 AI 직장인 설문 보안 유출 사내 금지 2026년 11월 말",
+    "챗GPT 기존 음성 모드 12월 11일 종료 GPT-Live",
+    "구글 제미나이 일반 공개 API 가격 12월 1일부터 인상"
+  ],
+  "items": [],
+  "skipped": [
+    {"url": "https://www.itworld.co.kr/article/4247615/anthropic-claude-meetings를-통해-업무-현장-협업-강화에-주력.html", "reason": "열어 보니 작성일 2026-11-12, 기간 밖 (Claude Meetings·화이트보드·시트 베타 소식)"},
+    {"url": "https://interestingengineering.com/ai-robotics/chatgpt-drops-two-voice-modes-december-2026", "reason": "열어 보니 작성일 2026-11-10, 기간 밖 (ChatGPT 기존 음성 모드 12-11 종료)"},
+    {"url": "https://byline.network/2026/10/28-676/", "reason": "URL상 게재일 2026-10-28, 기간 밖이라 열지 않음 (사내 금지에도 개인 계정 AI 사용 설문)"},
+    {"url": "https://wikidocs.net/blog/@wondergrid/37244/", "reason": "개인 블로그(언론 아님), 모델명이 공식 문서에서 확인 안 됨, 열지 않음"}
+  ],
+  "notes": "기간(11-26~12-02) 안에 열어 확인한 언론 기사 0건. 검색 결과는 대부분 11월 중순 이전이거나 작성일을 확인할 수 없었다. 기간 밖이지만 참고할 만한 것: (1) Claude Meetings는 Google Meet 한정 베타, 팀 요금제 기본 켜짐, 외부 게스트 회의는 관리자 승인 필요(ITWorld 11-12). (2) ChatGPT 기존 음성 모드가 2026-12-11 종료되고 GPT-Live로 자동 전환(Interesting Engineering 11-10, OpenAI 공식 확인 안 됨, 공식 도움말 help.openai.com/ko-kr/articles/20001274 로 a 관점 확인 권장). (3) Gemini API 일부 유료 모델 가격이 12-01부터 인상된다는 이야기가 있으나 모델명 불일치, 공식 가격표 확인 필요(a 관점 영역). 검색은 모두 성공, 한도 오류 없음."
+}

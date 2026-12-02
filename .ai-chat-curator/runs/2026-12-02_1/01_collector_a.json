@@ -1,0 +1,63 @@
+{
+  "perspective": "a",
+  "period": {"from": "2026-11-26", "to": "2026-12-02"},
+  "queries": [
+    "ChatGPT Release Notes (help.openai.com) 직접 열람",
+    "Claude release notes (support.claude.com) 직접 열람",
+    "Google Workspace Updates blog 직접 열람",
+    "Anthropic news 직접 열람",
+    "OpenAI news 직접 열람",
+    "Gemini release notes 직접 열람",
+    "Gemini app new feature December 2026 Workspace Gemini update",
+    "Claude 업데이트 12월 2026 새 기능 요금제"
+  ],
+  "items": [
+    {
+      "id": "a-01",
+      "title": "Claude, 애플워치에서 음성 대화 지원",
+      "summary": "Claude를 애플워치에서 음성으로 쓸 수 있게 됐다. 모든 요금제에서 가능하지만 Enterprise 요금제에서는 기본으로 꺼져 있고, Intune용 Claude나 일부 조직에서는 쓸 수 없다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "source_name": "Claude 릴리스 노트",
+      "source_type": "공식",
+      "published": "2026-12-01",
+      "original_source_url": null,
+      "claims": [
+        "Claude의 애플워치 음성 대화가 모든 요금제에서 제공된다",
+        "Enterprise 요금제에서는 기본 꺼짐이며 일부 조직에서는 쓸 수 없다"
+      ],
+      "work_use": "이동 중이나 손이 바쁠 때 아이디어 메모·질문을 음성으로 처리하는 장면"
+    },
+    {
+      "id": "a-02",
+      "title": "OpenAI-AWS 협력 확대, ChatGPT Enterprise를 AWS 마켓플레이스에서 구매",
+      "summary": "OpenAI가 re:Invent에서 AWS와의 협력 확대를 발표했다. ChatGPT Enterprise를 AWS Marketplace로 구매할 수 있고, Codex와 에이전트 기능이 Amazon Bedrock에서 제공된다. 보안 점검용 모델과 크레딧 지원도 함께 나왔다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "source_name": "OpenAI 뉴스",
+      "source_type": "공식",
+      "published": "2026-12-01",
+      "original_source_url": null,
+      "claims": [
+        "ChatGPT Enterprise를 AWS Marketplace에서 구매할 수 있다",
+        "Codex가 Amazon Bedrock에서 제공되고 Bedrock Managed Agents for OpenAI가 공개 프리뷰다",
+        "OpenAI가 적격 고객에게 최대 2,500만 달러 규모의 AWS 크레딧을 지원한다"
+      ],
+      "work_use": "회사가 AWS 계약을 쓰고 있을 때 ChatGPT Enterprise 도입·구매 절차 검토 (개인 직장인에겐 관련도 낮음)"
+    }
+  ],
+  "skipped": [
+    {"url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise", "reason": "이미 제안·게시한 링크 (릴리스 노트 11-30 Projects 항목과 같은 내용)"},
+    {"url": "https://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html", "reason": "이미 제안·게시한 링크"},
+    {"url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html", "reason": "작성일 2026-11-24, 기간 밖"},
+    {"url": "https://workspaceupdates.googleblog.com/2026/11/google-meet-on-web-now-supports-sending-1080p-video-for-all-users-enabled-by-default.html", "reason": "작성일 2026-11-23, 기간 밖"},
+    {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "reason": "이미 게시한 링크지만 새 항목(11-30 라이브 이벤트 검색, 12-01 영화·상영시간, 12-01 기프트카드)은 미국 한정이고 업무 연관이 약해 제외"},
+    {"url": "https://openai.com/index/people-must-remain-in-control-of-the-future/", "reason": "열람하지 않음. 제목상 정책·비전 글로 업무 활용과 거리가 멀다고 보고 제외"},
+    {"url": "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html", "reason": "원문 작성일 미확인, 학습용 기능이라 업무 연관 약함"},
+    {"url": "https://www.anthropic.com/news", "reason": "기간 안 게시물 없음 (가장 최근 11-20 IPO 관련)"},
+    {"url": "https://gemini.google/release-notes/", "reason": "이미 게시한 링크, 기간 안 항목 없음 (가장 최근 2026.11.19)"}
+  ],
+  "notes": "기간 안 공식 발표가 적다. Claude 릴리스 노트의 12-01 월간 리캡 시간 추정 기능은 업무 연관이 약해 넣지 않았다. Gemini 릴리스 노트는 앞 10만 자만 읽었고 뒤 부분은 읽지 않았다. 웹 검색은 12월 자료를 찾지 못했다. 영문 Workspace 주간 리캡(11-27)은 기간 안 새 소식 없이 11-23~25 글을 모은 것이었다."
+}
