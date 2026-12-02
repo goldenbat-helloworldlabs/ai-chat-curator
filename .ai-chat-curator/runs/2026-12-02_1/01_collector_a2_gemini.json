@@ -1,0 +1,35 @@
+{
+  "perspective": "a",
+  "period": {"from": "2026-11-26", "to": "2026-12-02"},
+  "queries": [
+    "Gemini Google Workspace new feature December 2026",
+    "Gemini app update announcement blog.google Gemini Enterprise November 2026"
+  ],
+  "items": [
+    {
+      "id": "a2-01",
+      "title": "Workspace 주간 요약(11/27): Gemini 노트북 플래시카드와 에이전트 연동 GA",
+      "summary": "구글 Workspace 업데이트 블로그가 한 주간 올라온 다섯 가지 변경을 묶어 낸 주간 요약이다. Gemini 노트북의 플래시카드 학습 기능 개선, Workspace MCP 서버·CLI의 정식 출시와 관리자용 AI 에이전트 통제 확대, 챗 앱 메시지의 표·제목 지원 등이 들어 있다. 요약 글이라 개별 기능의 요금제·적용 범위는 각 원문 글에서 따로 확인해야 한다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "http://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html",
+      "source_name": "Google Workspace Updates 블로그",
+      "source_type": "공식",
+      "published": "2026-11-27",
+      "original_source_url": null,
+      "claims": [
+        "Workspace MCP 서버와 Workspace CLI가 정식 출시(GA)되었다",
+        "Gemini 노트북 플래시카드에 학습 유지·회상 속도 측정·복습 루틴 관련 개선 세 가지가 추가되었다"
+      ],
+      "work_use": "사내 AI 에이전트·Workspace 관리자 정책을 다루는 담당자와 Gemini 노트북으로 자료를 학습하는 직장인에게 해당"
+    }
+  ],
+  "skipped": [
+    {"url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html", "reason": "작성일 2026-11-24, 기간 밖 (열어 보고 확인)"},
+    {"url": "http://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html", "reason": "작성일 2026-11-24, 기간 밖 (목록 페이지에서 날짜 확인)"},
+    {"url": "https://workspaceupdates.googleblog.com/2026/11/rooms-more-actions-panel-reordering.html", "reason": "작성일 2026-11-25, 기간 밖이며 Gemini와 무관한 Meet 하드웨어 변경"},
+    {"url": "https://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html", "reason": "이미 제안·게시한 링크"},
+    {"url": "https://workspaceupdates.googleblog.com/2026/11/google-meet-on-web-now-supports-sending-1080p-video-for-all-users-enabled-by-default.html", "reason": "작성일 2026-11-23, 기간 밖이며 Gemini와 무관"}
+  ],
+  "notes": "열어 본 출처: workspaceupdates.googleblog.com 홈·2026/11 월별 목록·Gemini 라벨 목록·주간 요약·MCP 글, workspace.google.com/blog/product-announcements 목록, blog.google Gemini 섹션(게시글 목록이 안 보여 확인 불가). 2026/12 월별 페이지는 글 없음. Workspace 블로그 최신 글은 11-27 주간 요약이며 기간 안 Gemini 개별 발표는 이것뿐이다. 검색에서도 12월 발표는 나오지 않았다(Workspace Drops 11월호·12월호 기간 안 글 미확인). Gemini Enterprise 릴리스 노트는 검색 요약만 보고 직접 열지 않아 항목으로 쓰지 않았다. gemini.google/release-notes는 제외 대상. 기간 밖이지만 유효한 참고: 11-24 MCP·CLI 정식 출시 글에 2027-02-01부터 AI 에이전트가 REST API 대신 MCP·CLI를 써야 하는 기술적 강제가 시작되고, 관리자 콘솔의 에이전트 통제(사람 확인 요구, DLP 자동 적용, 감사 로그)가 확대된다는 내용이 있다. 주의할 점 재료로 쓸 수 있으나 개발자·관리자 대상이다."
+}
