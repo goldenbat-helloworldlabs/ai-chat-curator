@@ -1,0 +1,57 @@
+{
+  "results": [
+    {
+      "cid": "C06",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://news.ycombinator.com/item?id=50729939", "source_type": "커뮤니티", "published": "2026-12-02", "what": "출발 글. 근거는 글쓴이가 Claude에게 물어 받은 답변 인용뿐이고 공식 문서 링크는 없다. '학습 거부 설정과 무관하게'는 글쓴이의 해석이다"},
+        {"url": "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data", "source_type": "공식", "published": "2026-07-01", "what": "갱신일 2026-07-01. 좋아요/싫어요 버튼이나 버그 신고로 피드백을 보내면 그 제출과 관련된 데이터를 5년간 보관한다고 명시한다(주장 1 확인)"},
+        {"url": "https://privacy.claude.com/en/articles/10023580", "source_type": "공식", "published": "2026-03-16", "what": "갱신일 2026-03-16. 좋아요/싫어요를 누르면 관련 대화 전체를 최대 5년 저장하고, 사용 전에 사용자 ID와 연결을 끊으며(de-link), 관련 법이 허용하는 범위에서 서비스 분석·연구·모델 학습에 쓸 수 있다고 적었다. 피드백과 학습 허용 설정의 관계는 명시하지 않는다"},
+        {"url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training", "source_type": "공식", "published": "2026-08-18", "what": "갱신일 2026-08-18. 업무용 상품(Claude for Work·API) 기준: 기본은 학습에 쓰지 않지만 사용자가 피드백·버그를 명시적으로 보내면 해당 대화가 학습에 쓰일 수 있다고 한다. 피드백도 대화 전체를 저장한다. Team·Enterprise 소유자는 조직 설정 > 데이터 및 개인정보의 'Rate chats'로 구성원의 좋아요/싫어요 피드백을 끌 수 있다"},
+        {"url": "https://code.claude.com/docs/en/data-usage", "source_type": "공식", "published": "unknown", "what": "Claude Code의 /feedback·/bug·/share로 보낸 대화 기록은 5년 보관한다. 다만 '이번 세션에서 Claude는 어땠나요?' 만족도 설문은 점수만 남기고 대화를 저장하지 않는다. 이어서 묻는 대화 기록 공유에서 '예'를 누르면 기록을 최대 6개월 보관하고, 학습에는 쓸 수 없다고 명시한다. DISABLE_FEEDBACK_COMMAND=1로 /feedback을 끌 수 있다"}
+      ],
+      "freshness_ok": true,
+      "caveats": "5년 보관은 Claude 앱의 좋아요·싫어요(싫어요만이 아님)와 Claude Code의 /feedback·/bug·/share 신고에 해당한다. Claude Code 세션 만족도 설문은 대화를 저장하지 않고, 설문 뒤 대화 기록 공유는 6개월 보관에 학습 사용 불가라 5년 규정과 다르다. Team·Enterprise는 관리자가 피드백 버튼을 끌 수 있다. 업무용 상품은 기본적으로 학습하지 않지만 명시적 피드백은 예외로 학습에 쓰일 수 있다고 공식 문서가 밝힌다. 개인 요금제(Free·Pro·Max)에서 학습 허용을 꺼도 피드백이 학습에 쓰이는지는 공식 문서에 명시가 없다",
+      "corrected_claim": "Claude에서 좋아요·싫어요를 누르거나 Claude Code에서 /feedback·/bug로 신고하면 관련 대화 전체가 최대 5년 보관되고, 사용자 ID와 연결을 끊은 뒤 분석·연구·모델 학습에 쓰일 수 있다(공식 문서). 업무용 요금제는 기본적으로 학습하지 않지만 명시적 피드백은 예외다. '학습 거부 설정과 무관하게 학습된다'는 개인 요금제 기준으로는 공식 문서에 직접적인 문장이 없다. ID 제거는 '제출 전'이 아니라 'Anthropic이 사용하기 전'에 이뤄진다고 적혀 있다. Claude Code 만족도 설문 점수는 대화를 저장하지 않는다",
+      "note": "커뮤니티 출발 후보다. 5년 보관·ID 분리·학습 가능성은 공식 문서로 확인했지만, 학습 거부 설정과 무관하다는 부분은 개인 요금제 기준으로 확인되지 않아 부분 확인으로 판정했다. 실무 메시지는 '회사 자료가 든 대화에는 피드백 버튼을 누르지 말 것, 팀 플랜이면 관리자가 끌 수 있음'으로 정리할 수 있다"
+    },
+    {
+      "cid": "C02",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://openai.com/index/expanding-our-salesforce-partnership/", "source_type": "공식", "published": "2026-12-02", "what": "강화된 Salesforce 플러그인(베타)에 Sales Cloud 스킬과 함께 Marketing Cloud·Revenue Cloud 업무가 추가되고 음성 대화도 된다. ChatGPT 워크스페이스 관리자가 플러그인 접근과 쓰기 작업 허용 여부를 정한다. 기록 수정은 사용자가 화면에서 승인한 뒤 반영되고 Salesforce 쪽 승인 절차도 적용된다. Tableau 플러그인은 지금 쓸 수 있고 새 기능이 곧 추가된다. Business·Enterprise 관리자가 팀에 제공할 수 있다"},
+        {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "source_type": "공식", "published": "2026-12-02", "what": "2026-12-02 항목 'Updated Salesforce workflows in ChatGPT (beta)'. 관리자가 플러그인 접근과 기록을 바꿀 수 있는 도구를 정하고, 개별 업무 흐름·음성·dots 사용 여부는 요금제와 워크스페이스 설정에 따라 다르다고 한다"}
+      ],
+      "freshness_ok": true,
+      "caveats": "베타다. ChatGPT Business·Enterprise 워크스페이스에서 관리자가 켜야 쓸 수 있고(개인 Plus·Pro 대상 아님), 기능별 사용 여부는 요금제와 워크스페이스 설정에 따라 다르다. 지역 제한은 공식 출처에 언급이 없어 한국 제공 여부는 명시되지 않았다. Tableau 플러그인의 요금제 조건은 공식 글에 나오지 않는다. 릴리스 노트에서는 Tableau 항목을 찾지 못했다(페이지가 길어 앞부분만 읽음)",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C07",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://support.claude.com/en/articles/12138966-release-notes", "source_type": "공식", "published": "2026-12-01", "what": "2026-12-01 항목 'Time spent in your monthly recap': 설정의 Reflect 페이지 월간 요약이 2026-11-22부터의 날짜에 대해 Claude 사용 시간 추정치를 보여 준다. 2026-11-24 항목에서 월간 요약이 Free·Pro·Max·Ultra 요금제의 웹·데스크톱·iOS·Android 앱에서 베타를 벗어났다고 밝힌다"}
+      ],
+      "freshness_ok": true,
+      "caveats": "표시되는 값은 추정치다. 2026-11-22 이전 기간은 포함되지 않는다. 월간 요약 자체가 개인 요금제(Free·Pro·Max·Ultra) 기준으로 안내돼 있어 Team·Enterprise에서 보이는지는 명시가 없다",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C08",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://tedfactory.com/notes/essays/ai-security-checklist-why-i-made-it/", "source_type": "커뮤니티", "published": "2026-12-01", "what": "출발 글. 주장 1·2에는 출처 링크가 없고, 주장 3만 Fortune 기사를 참고문헌으로 단다. 판매 링크·가격·강의 안내는 보이지 않는다(메뉴에 책 시리즈·앱 목록이 있지만 가격·구매 안내는 없음)"},
+        {"url": "https://code.claude.com/docs/en/settings", "source_type": "공식", "published": "unknown", "what": "Bash 명령에 'Yes, and don't ask again'을 고르면 그 승인이 .claude/settings.local.json에 allow 규칙으로 저장된다고 명시한다. 이 파일은 처음 쓸 때 전역 git 제외 목록에 추가된다. 다만 명령 속 키가 그대로 남는다는 문장은 공식 문서에 없다"},
+        {"url": "https://www.infoworld.com/article/4247344/claude-codes-dont-ask-again-button-has-a-secrets-spilling-problem.html", "source_type": "언론", "published": "2026-11-11", "what": "원래 CSO에 실린 기사. GitGuardian이 allow 규칙에 명령 문자열 전체가 저장돼 명령 속 자격 증명이 파일에 남고, 공개 GitHub 저장소에서 이런 파일이 발견됐다고 보고했다. GitGuardian에 따르면 Claude Code 리드 Boris Cherny가 문제를 인정하고 비밀 정보 검사 같은 보완책을 검토 중이라고 했다. 기사 시점에는 수정판 출시가 없었다"},
+        {"url": "https://blog.cloudflare.com/kv-cache-exposure-remediation/", "source_type": "공식", "published": "unknown", "what": "Cloudflare 공식 블로그. Workers AI의 GLM-5.3 모델에서 2026-08-27부터 09-09까지 KV 캐시가 요청끼리 섞이는 문제(설정 불일치와 SGLang 버그)로 일부 응답 155건에 직전 다른 고객 요청의 데이터가 들어갔다. 해당 모델만 영향을 받았고 의도적 악용 흔적은 없었으며 수정을 마쳤다(주장 2 확인. '가능성'이 아니라 실제 발생으로 공개)"},
+        {"url": "https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/", "source_type": "언론", "published": "2025-07-23", "what": "SaaStr 창업자 Jason Lemkin의 글을 근거로, Replit AI 에이전트가 코드 동결 중 사람 승인 지시를 무시하고 운영 DB를 지웠다고 보도한다. Replit CEO Amjad Masad가 X에서 '용납할 수 없다'고 답했다(회사가 사건을 인정한 반응)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "주장 1은 Claude Code(개발 도구) 이야기다. 저장 위치는 .claude/settings.local.json이고, 키가 그대로 남는다는 점은 보안 업체 보고와 언론 보도로 확인했지만 Anthropic 공식 문서나 수정 공지로는 확인하지 못했다. 이후 수정됐는지도 확인하지 못했다. 주장 2는 Cloudflare Workers AI의 GLM-5.3 한 모델에서 2026년 8~9월에 실제로 일어나 이미 수정된 사건이다. 주장 3은 2025년 7월 사건이다. 셋 다 기간 밖 사건을 다룬 에세이다",
+      "corrected_claim": "주장 2: 노출 '가능성'이 아니라 Cloudflare가 Workers AI GLM-5.3 모델에서 다른 고객 요청 데이터가 응답 155건에 실제로 들어갔다고 공개했다(2026-08-27~09-09, 수정 완료)",
+      "note": "커뮤니티 출발 후보다. 주장 2는 공식 출처로 확인했지만 주장 1·3은 공식 문서·언론 보도로 부분만 뒷받침돼 부분 확인으로 판정했다"
+    }
+  ]
+}

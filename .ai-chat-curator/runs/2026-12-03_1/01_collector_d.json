@@ -1,0 +1,29 @@
+{
+  "perspective": "d",
+  "period": {"from": "2026-11-04", "to": "2026-12-03"},
+  "queries": [
+    "브런치 ChatGPT 업무 활용 보고서 회의록 후기 2026년 11월",
+    "Claude 업무 활용 경험담 티스토리 엑셀 메일 정리",
+    "Gemini 직장인 활용 후기 velog 기획 PPT 회의록",
+    "brunch.co.kr 챗GPT 업무 활용 후기 2026.11",
+    "제미나이 클로드 업무 자동화 사용기 11월 직장인 블로그 티스토리 2026",
+    "maily.so ChatGPT Claude 업무 활용 팁 12월 2026",
+    "velog Claude Gemini ChatGPT 직장인 보고서 메일 활용 회고 2026년 11월",
+    "\"2026.11\" 클로드 코워크 OR 제미나이 OR 챗GPT 업무 사용기 브런치 뉴스레터 실무",
+    "연말 보고서 AI 활용 팁 직장인 후기 Claude Projects 메모리 사용해보니",
+    "practitioner blog how I use ChatGPT Claude Gemini at work spreadsheets meeting notes November 2026"
+  ],
+  "items": [],
+  "skipped": [
+    {"url": "https://brunch.co.kr/@whatisreal/697", "reason": "작성일 2026-11-23으로 기간 안이나 가족의 일상 활용기 중심이고 업무 장면이 약하며(미국 보험 영업 사례) 직장인 업무 팁으로 쓰기 어려워 제외"},
+    {"url": "https://brunch.co.kr/@baby/184", "reason": "기간 밖(2026-08-10), 글 말미에 강의 판매 링크 있음"},
+    {"url": "https://brunch.co.kr/@sobioh/147", "reason": "기간 밖(2026-06-30)"},
+    {"url": "https://brunch.co.kr/@mobiinside/7405", "reason": "기간 밖(2026-05-28)"},
+    {"url": "https://maily.so/halinote/posts/10z30qplzlw", "reason": "기간 밖(2026-02-28)"},
+    {"url": "https://www.gpters.org/nocode/post/what-used-23-hours-YYUUVMuTErJy7QQ", "reason": "기간 밖(2026-08-03), 기업교육 문의 배너 등 판매 유도 있음"},
+    {"url": "https://maily.so/nogadahunter/posts/w6ovp84yok5", "reason": "기간 밖(2026-04-10), 강의·VOD 판매 유도 있음"},
+    {"url": "https://maily.so/goodjob/posts/5xrxv43yz2v", "reason": "기간 밖(2026-03-24), 강의 할인 홍보 있음"},
+    {"url": "https://maily.so/aiwriter/posts/3jrk3k7ez51", "reason": "기간 밖(2025-12-02)"}
+  ],
+  "notes": "관점 d 기간 안(11-04~12-03) 업무 활용 경험담은 이번 검색에서 찾지 못했다. 검색 도구가 날짜 필터를 지원하지 않아 결과 대부분이 기간 밖이었다. 기간 밖이지만 판매 유도 없이 유효할 수 있는 팁: 브런치의 'AI로 Excel을 자유자재로 활용하기'(2026-06-30, Excel용 Claude로 데이터 정리·수식 생성, 요금제 전제 미기재), 마이리 뉴스레터 'ChatGPT+Claude 역할 분담 글쓰기'(2025-12-02). 둘 다 기간 밖이라 items에 넣지 않았다. 검색 실패나 한도 문제는 없었다."
+}

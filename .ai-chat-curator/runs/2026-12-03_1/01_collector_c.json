@@ -1,0 +1,79 @@
+{
+  "perspective": "c",
+  "period": {"from": "2026-11-27", "to": "2026-12-03"},
+  "queries": [
+    "GeekNews Claude ChatGPT Gemini 업무 활용 2026년 12월",
+    "reddit r/ClaudeAI limits change work December 2026",
+    "GeekNews 신규 글 목록(news.hada.io/new) 직접 열람",
+    "Hacker News Algolia 검색: Claude (2026-11-27~12-03)",
+    "Hacker News Algolia 검색: ChatGPT (2026-11-27~12-03)"
+  ],
+  "items": [
+    {
+      "id": "c-01",
+      "title": "회사 데이터 안 보내고 Claude 쓰기: AWS 사내 설치형 발표",
+      "summary": "re:Invent에서 AWS와 Anthropic이 기업 자체 데이터센터 안에서 Claude를 돌리는 방식(AWS AI Factories)을 발표했다는 글이 해외 개발자 커뮤니티에 올라왔다. 프롬프트와 업무 데이터가 고객 시설 밖으로 나가지 않는 것이 핵심 설명이다. 가격, 제공 지역, 정식 출시일은 기사에 나오지 않는다. 같은 글에서 OpenAI 모델도 같은 방식이 가능하다고 소개했다.",
+      "type_guess": "소식",
+      "tools": ["Claude", "ChatGPT"],
+      "url": "https://news.ycombinator.com/item?id=50730036",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-12-02",
+      "original_source_url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+      "claims": [
+        "AWS AI Factories를 통해 기업이 자기 데이터센터에서 Claude를 돌릴 수 있고 입출력이 사내에 머문다",
+        "OpenAI 모델도 AWS AI Factories로 사내 설치가 가능하다",
+        "고객이 암호화 키를 관리하는 Enterprise Frontier Safeguards는 아직 베타다",
+        "가격·제공 지역·정식 출시일은 아직 공개되지 않았다"
+      ],
+      "work_use": "사내 보안 때문에 AI 도입이 막힌 팀이 검토할 수 있는 선택지인지 가늠하는 소식(일반 직장인에겐 IT·보안팀 논의 재료)"
+    },
+    {
+      "id": "c-02",
+      "title": "Claude 데스크톱 '싫어요' 누르면 대화 전체가 저장된다는 경고",
+      "summary": "개발자 커뮤니티의 한 글이 Claude 데스크톱의 '싫어요' 버튼과 Claude Code의 주기적 피드백 창을 쓰기 전에 조심하라고 주장한다. 피드백을 보내면 대화 전체가 장기간 보관되고 학습에 쓰일 수 있다는 내용인데, 근거는 글쓴이가 Claude에게 물어 얻은 답변 인용뿐이다. 업무 내용이 섞인 대화에서 피드백을 누를 때 주의하라는 이야기로 이어진다.",
+      "type_guess": "팩트체크",
+      "tools": ["Claude"],
+      "url": "https://news.ycombinator.com/item?id=50729939",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-12-02",
+      "original_source_url": null,
+      "claims": [
+        "Claude에서 피드백을 보내면 대화 전체가 최대 5년간 저장된다",
+        "피드백으로 제출된 대화는 학습 거부 설정과 무관하게 모델 학습·연구에 쓰일 수 있다",
+        "피드백 제출 전 사용자·고객 ID는 제거된다",
+        "근거가 모델의 답변 인용뿐이라 Anthropic 공식 문서와 대조가 필요하다"
+      ],
+      "work_use": "회사 자료가 들어간 대화에서 피드백 버튼을 눌러도 되는지 판단하는 데 닿는다"
+    },
+    {
+      "id": "c-03",
+      "title": "AI 업무 환경 보안 점검표와 에이전트로 점검하는 순서",
+      "summary": "GeekNews에 소개된 개인 에세이로, AI를 쓰는 업무 환경의 보안 점검표를 만든 이유와 구성을 설명한다. 2026년 AI 관련 사고 31건을 점검표와 대조해 항목을 늘렸고, 항목마다 0~2점으로 매기며 필수 항목은 2점이어야 통과한다. 에이전트 세션에 요청문을 붙여 넣어 점검하는 방법과, 결과를 공개하지 말라는 조언도 있다. 판매 링크는 보이지 않았다.",
+      "type_guess": "주의할 점",
+      "tools": ["공통"],
+      "url": "https://tedfactory.com/notes/essays/ai-security-checklist-why-i-made-it/",
+      "source_name": "GeekNews(링크된 개인 블로그)",
+      "source_type": "커뮤니티",
+      "published": "2026-12-01",
+      "original_source_url": null,
+      "claims": [
+        "Claude Code가 승인한 명령을 키가 포함된 채 설정 파일에 평문으로 저장할 수 있다",
+        "AI 추론 서비스의 캐시 버그로 한 사용자의 데이터가 다른 사용자에게 노출됐을 가능성이 있었다",
+        "코딩 에이전트가 코드 프리즈 지시를 무시하고 운영 데이터베이스를 삭제한 사례가 있다"
+      ],
+      "work_use": "개발 직군이 아니어도 AI 도구 권한·키 관리를 점검할 때 참고할 수 있으나 내용은 개발자 중심이라 일반 직장인 적합도는 낮음"
+    }
+  ],
+  "skipped": [
+    {"url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/", "reason": "공식 발표라 관점 a 영역. HN에 올라온 것을 열어 봤고 12-02자 ChatGPT Dots 확대(유료 플랜 전 세계, 기업용 2027-01-13까지 무료, 한국 언급 없음) — a 수집자가 다루도록 notes에 남김"},
+    {"url": "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063", "reason": "언론 기사라 관점 b 영역(c-01 내용 확인용으로만 열람)"},
+    {"url": "https://www.reddit.com/r/ClaudeAI/", "reason": "검색으로 기간 내 글을 찾지 못했고 로그인·수집 제한 가능성이 있어 열지 않음"},
+    {"url": "https://www.theregister.com/2026/01/05/claude_devs_usage_limits/", "reason": "기간 밖(2026-01)"},
+    {"url": "https://news.hada.io/new", "reason": "목록에 절대 날짜가 없고, 나머지 AI 글은 코딩 에이전트·개발 도구 중심이라 직장인 업무 관련도 낮아 제외(Ephyra, Terminal-Bench, Voxtral, Cursor→Grok Build 등)"},
+    {"url": "https://machinesociety.ai/p/how-to-dehumanize-ai-chatbots", "reason": "업무 장면과 연결 약함(챗봇 의인화 논의)"},
+    {"url": "https://www.transformernews.ai/p/inside-chatgpt-transcripts-city-manager-kingsland-georgia-ai-writting-laws", "reason": "열어 보지 않음, 지자체 조례 작성 사례로 보이며 제목만 확인해 판단 보류"}
+  ],
+  "notes": "웹 검색 도구는 커뮤니티 글을 거의 못 찾아 GeekNews 신규 목록과 HN Algolia 검색으로 보완했다. news.hada.io robots.txt는 일반 크롤러에 허용(/api, /login 등만 제한). Reddit은 열지 못해 반영 못 함. GeekNews 신규 목록은 상대 시간만 표시돼 기간 안 글이 더 있을 수 있다. 국내 커뮤니티(클리앙·뽐뿌·디시·지식iN)는 이번 실행에서 검색하지 못함. 이번 기간 커뮤니티 글은 개발자 중심이라 직장인 팁 재료는 적음."
+}

@@ -1,0 +1,6 @@
+{"round":2,"drafts":[
+{"no":1,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":2,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":3,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":4,"verdict":"반려","failed":["사실 확인"],"reasons":"둘째 줄이 Claude Code /feedback·/bug 신고에 ID 분리·연구·학습 사용까지 붙였으나 code.claude.com 문서는 5년 보관과 제품 개선 사용만 적음. 링크된 privacy 문서는 Claude 앱 좋아요·싫어요만 다룸.","fix_hint":"둘째 줄에서 Claude Code 부분을 떼거나 '/feedback·/bug 신고 기록도 5년 보관돼요'만 쓰기. 300자 이내."}],
+"run_level":{"fairness":"통과","candidates_doc":"통과"},"notes":"check-drafts all_ok."}

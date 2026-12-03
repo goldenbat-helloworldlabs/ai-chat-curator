@@ -1,0 +1,6 @@
+{"round":3,"drafts":[
+{"no":1,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":2,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":3,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":4,"verdict":"반려","failed":["사실 확인"],"reasons":"셋째 줄 '대화 학습 허용' 설정이 따옴표 때문에 실제 설정 이름처럼 읽히나 공식 문서 이름은 개인정보 설정의 '모델 개선(Model Improvement)'.","fix_hint":"설정 이름을 공식 명칭으로 바꾸거나 풀어 쓰기. 300자 이내."}],
+"run_level":{"fairness":"통과","candidates_doc":"통과"},"notes":"check-drafts all_ok."}

@@ -1,0 +1,7 @@
+{"round":1,"drafts":[
+{"no":1,"verdict":"반려","failed":["사실 확인"],"reasons":"둘째 줄 '가격·페이지 변화 확인'은 공식 근거 없음(언론 보도 유래). 공식 글의 dots 업무: 조용해진 대화·다가오는 약속 챙기기, 회의 준비, 산 물건 가격 하락 찾기.","fix_hint":"둘째 줄에서 '페이지 변화'를 빼고 공식 글에 있는 일로 바꾸기. 300자 이내."},
+{"no":2,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":3,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":4,"verdict":"반려","failed":["표현"],"reasons":"셋째 줄 '학습 거부와 상관없다는 부분'의 출처가 첫 줄에 없고 '학습 거부' 설정이 풀어 쓰여 있지 않아 이해하기 어려움. 사실 관계는 교차 확인·공식 문서와 일치.","fix_hint":"첫 줄에 주장 두 부분을 넣거나 셋째 줄에서 설정 이름을 풀어 쓰기. 300자 이내."}],
+"run_level":{"fairness":"통과","candidates_doc":"통과"},
+"notes":"check-drafts all_ok. 원출처 4곳 대조, 원문 복사 없음, posted.md 중복 없음."}

@@ -1,0 +1,53 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/", "source_type": "공식", "published": "2026-12-02", "what": "dots를 Plus 전 세계(worldwide)로 확대, Plus·Pro·Business Standard·Business Premium에서 전 세계 제공, Business 모든 좌석 유형, Enterprise 기본 켜짐·2027-01-13까지 무료 체험 후 1월 14일 과금 시작, EEA·영국·스위스로 확대, 중요한 행동·구매·메일 발송 전 사용자 확인을 받음. 한국은 따로 언급 없음, 지역 목록 도움말 링크 없음"},
+        {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "source_type": "공식", "published": "2026-12-02", "what": "릴리스 노트: 'Plus 사용자(만 18세 이상)는 지원 지역에서 dots 사용 가능', 'Pro 사용자(만 18세 이상)는 이제 EEA·영국·스위스에서도 사용 가능'. 철회·수정 공지 없음"},
+        {"url": "https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries", "source_type": "공식", "published": "unknown", "what": "ChatGPT 지원 국가 목록에 대한민국 포함(갱신일은 '어제'로만 표시). 단 dots 기능별 지원 지역 목록은 아님"}
+      ],
+      "freshness_ok": true,
+      "caveats": "만 18세 이상만 사용 가능. 릴리스 노트는 Plus를 '지원 지역'에서 쓸 수 있다고만 적고, dots 지원 지역 목록은 공개하지 않았다. 블로그는 'Plus 전 세계'라고 했고 한국은 ChatGPT 지원 국가이지만, 한국 계정에서 dots가 실제로 켜지는지는 공식 문서에 명시가 없다. Business는 Standard·Premium 명시. Enterprise 과금은 2027-01-14부터. Pro의 전화·문자(iMessage·RCS) 연락은 대상 Pro 사용자만.",
+      "corrected_claim": "Plus는 '순차 공개'가 아니라 공식 블로그 기준 '전 세계(worldwide) 확대'로 발표됐다(릴리스 노트 표현은 '지원 지역의 만 18세 이상 Plus 사용자'). 한국 사용 가능 여부는 공식적으로 명시되지 않았다.",
+      "note": "주장 2·3은 공식 출처로 확인. 주장 1의 'Plus 순차 공개'는 공식 문구와 다르고, 주장 4(한국 제공)는 공식 확인 불가라 부분 확인으로 판정."
+    },
+    {
+      "cid": "C03",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "source_type": "공식", "published": "2026-12-02", "what": "'1Password in ChatGPT Work and dots' 항목: Plus·Pro·Business에서 ChatGPT Work와 함께 1Password 사용 가능, dot이 로그인을 요청할 때도 사용 가능, 비밀번호는 AI 모델에 보이지 않음, 언제든 연결 해제 가능, 1password.com의 개인 계정을 로그인 중이나 설정 > Passwords에서 연결. 철회·수정 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Plus·Pro·Business 대상(Enterprise·무료는 언급 없음). 1password.com에 호스팅된 개인 1Password 계정 연결 기준. 1Password 구독이 따로 필요하다. dots 연동은 dot이 있는 사용자만. 같은 릴리스 노트 링크가 posted.md에 있으므로 문안에서 항목이 다름을 밝힐 것.",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C04",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "http://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html", "source_type": "공식", "published": "2026-12-02", "what": "웹 구글 미트에서 녹화·스크립트·Take notes for me 표시가 하나의 'Capturing' 배지로 합쳐짐, 배지에 마우스를 올리면 Meeting activity tray에서 켜진 기능과 해당 제3자 Media API 연동이 보임. Rapid Release 도메인 2026-12-02부터(15일 이상 걸릴 수 있음), Scheduled Release 도메인 2026-12-10부터(1~3일). 모든 Workspace 고객·Workspace Individual·개인 Google 계정 대상"}
+      ],
+      "freshness_ok": true,
+      "caveats": "웹 미트 기준 발표이며 모바일 앱은 본문에 언급이 없다(제외한다고 명시하지도 않음). 배지는 누구나 보지만, 녹화·스크립트·Take notes for me를 켤 수 있는지는 Workspace 버전별 기존 제공 범위를 따른다. 빠른 출시(Rapid Release) 도메인은 12-02부터 이미 적용 중일 수 있다. 배지는 참석자에게 표시되는 기능일 뿐, 회의록 사용 동의를 대신하지 않는다.",
+      "corrected_claim": "주장 3 '모바일에는 적용되지 않는다'는 공식 글에 직접 없다. 공식 글은 '웹 구글 미트'에 도입한다고만 밝혔고 모바일은 언급하지 않았다. 문안에서는 '웹 기준'으로 쓰는 것이 안전하다.",
+      "note": "주장 1·2는 공식 출처로 확인."
+    },
+    {
+      "cid": "C05",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories", "source_type": "공식", "published": "2026-12-02", "what": "Claude via AWS AI Factories가 '현재 제공 중'이며 기업 자체 데이터센터에서 Claude 실행, AWS가 전용 인프라를 구축·운영하고 Amazon Bedrock으로 제공, 추론은 고객 데이터센터 인프라에서만 돌고 프롬프트·출력이 고객 환경에 머묾. 제공 지역은 '승인된 지역(approved geographies)'으로만 표기, 가격 미기재, Enterprise Frontier Safeguards는 공개 베타이며 이 배포에서 제공 예정. 일부 모델(Fable) 접근은 지역별로 다름"},
+        {"url": "https://openai.com/index/openai-aws-reinvent-2026/", "source_type": "공식", "published": "2026-12-01", "what": "OpenAI도 AWS AI Factories를 통해 Amazon Bedrock으로 고객 자체 데이터센터에 OpenAI 모델을 가져온다고 밝힘('bringing'). 추론·프롬프트·응답이 고객 보안 경계 안에서 처리. 대상 모델·출시 상태(프리뷰/정식)·지역·가격은 미기재"},
+        {"url": "https://www.anthropic.com/news/enterprise-frontier-safeguards", "source_type": "공식", "published": "2026-09-01", "what": "Enterprise Frontier Safeguards의 선택 기능으로 고객 관리 암호화 키(Customer-Managed Encryption Keys) 명시. 베타 상태는 위 Claude 글(2026-12-02)의 '공개 베타' 표기로 확인"},
+        {"url": "https://news.ycombinator.com/item?id=50730036", "source_type": "커뮤니티", "published": "2026-12-02", "what": "출발 글. 위 Claude·OpenAI 공식 글 두 개를 링크"}
+      ],
+      "freshness_ok": true,
+      "caveats": "기업용 인프라 상품(AWS가 고객 데이터센터에 전용 인프라를 구축)으로 개인·팀 요금제와 무관하다. '승인된 지역'에서만 제공되며 한국 포함 여부는 공식 글에 없다. 가격 비공개. OpenAI 쪽은 '가져온다'는 발표로 출시 상태가 명시되지 않았다. 고객 관리 키는 Enterprise Frontier Safeguards의 선택 기능이며 EFS는 공개 베타.",
+      "corrected_claim": "Claude via AWS AI Factories는 공식 글 기준 '지금 제공 중'(승인된 지역 한정)이므로 '정식 출시일 미공개'는 정확하지 않다. 가격과 구체적 제공 지역은 공개되지 않았다. OpenAI 모델은 같은 방식으로 '제공할 예정/가져온다'고 발표됐으며 출시 상태·대상 모델은 미공개다.",
+      "note": "커뮤니티 출발이지만 Claude·OpenAI 공식 글을 직접 열어 핵심 주장(사내 데이터센터 실행, 입출력 사내 유지, OpenAI 모델 동일 방식, EFS 베타)을 확인. 주장 4의 '정식 출시일 미공개'가 공식 문구와 달라 부분 확인."
+    }
+  ]
+}

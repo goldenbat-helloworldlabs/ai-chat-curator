@@ -1,0 +1,52 @@
+{
+  "perspective": "b",
+  "period": {"from": "2026-11-27", "to": "2026-12-03"},
+  "queries": [
+    "ChatGPT 기업 도입 업무 활용 2026년 12월",
+    "Claude 기업 직장인 업무 AI 보도 12월 2026",
+    "Gemini Workspace enterprise employees AI news December 2026",
+    "AI타임스 챗GPT 클로드 제미나이 직장인 업무",
+    "OpenAI ChatGPT new feature this week workers",
+    "생성형 AI 사내 규정 개인정보 규제 기업 직원 보안 사고",
+    "AI타임스 12월 2일 챗GPT 오픈AI 발표",
+    "앤트로픽 클로드 신기능 11월 30일 OR 12월 1일 OR 12월 2일 기사",
+    "구글 제미나이 신기능 출시 지디넷코리아 12월",
+    "OpenAI dots ChatGPT Plus always-on agent",
+    "AWS 앤트로픽 클로드 온프레미스 고객사 데이터센터"
+  ],
+  "items": [
+    {
+      "id": "b-01",
+      "title": "ChatGPT dots(상시 작동 AI 비서), 월 20달러 Plus까지 열렸다",
+      "summary": "오픈AI가 대화창을 닫아도 자체 클라우드 환경에서 작업을 이어 가며 웹페이지 변화나 가격 하락을 지켜보고 보고하는 상시 작동형 에이전트 dots를, 처음의 고가 요금제에서 Plus와 Business 요금제로 넓혔다는 보도. Plus는 순차 공개라 계정마다 보이는 시점이 다를 수 있고, 엔터프라이즈는 내년 1월 중순부터 과금된다고 전한다. 기사는 한국 제공 여부를 직접 밝히지 않았다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://www.wikitree.co.kr/articles/1179877",
+      "source_name": "위키트리",
+      "source_type": "언론",
+      "published": "2026-12-03",
+      "original_source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "claims": [
+        "dots가 2026-12-02부터 ChatGPT Plus·Pro·Business Standard·Business Premium에서 쓸 수 있다",
+        "Plus 접근은 순차 공개라 모든 계정에 바로 보이지 않을 수 있다",
+        "엔터프라이즈는 2027-01-13까지 추가 비용 없이 쓰고 2027-01-14부터 과금된다",
+        "Plus·Pro·Business에는 사용량 한도를 일시적으로 늘려 주는 프로모션이 있고 종료 시점은 공개되지 않았다",
+        "한국 계정에서 실제로 쓸 수 있는지는 기사에 명시되지 않았다(원출처는 EEA·영국·스위스 포함 전 세계로 표기)"
+      ],
+      "work_use": "자료·가격·페이지 변경 모니터링처럼 반복 확인 업무를 맡기는 장면, 팀 요금제 도입 검토"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.aitimes.com/news/articleView.html?idxno=217800", "reason": "작성일 2026-11-26, 기간 밖(ChatGPT·Codex 사용량 통합, 12월 확대 예정은 유효해 notes 참고)"},
+    {"url": "https://www.aitimes.com/news/articleView.html?idxno=217786", "reason": "작성일 2026-11-26, 기간 밖(Claude 아티팩트 데스크톱 앱 설치 베타)"},
+    {"url": "https://www.aitimes.com/news/articleView.html?idxno=217297", "reason": "작성일 2026-11-11, 기간 밖"},
+    {"url": "https://www.aitimes.com/news/articleView.html?idxno=216135", "reason": "작성일 2026-10-11, 기간 밖"},
+    {"url": "https://www.aitimes.com/news/articleView.html?idxno=216096", "reason": "작성일 2026-10-09, 기간 밖"},
+    {"url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719974", "reason": "열어 보지 않음, 애플워치용 Claude는 이미 제안한 링크(support.claude.com 18637277)와 같은 소식"},
+    {"url": "https://biz.sbs.co.kr/article/20000350459", "reason": "본문·작성일 확인 못 함(WebFetch로 내용 안 읽힘)"},
+    {"url": "https://www.tokenpost.kr/news/ai/448111", "reason": "접근 403, 열 수 없음"},
+    {"url": "https://www.tokenpost.kr/news/ai/447125", "reason": "접근 403, 열 수 없음"},
+    {"url": "https://www.wikitree.co.kr/articles/1179892", "reason": "Gemini 4 라이브 번역 기사, 검색 결과 요약만 보고 열어 보지 않아 제외(작성일·내용 미확인)"}
+  ],
+  "notes": "기간 안에 확인한 언론 기사는 1건뿐. 검색이 12월 초 기사를 잘 못 잡았다. 기간 안일 수 있으나 열어 보지 못한 것: Gemini 4 라이브·라이브 번역 보도(위키트리 1179892, 12-02 전후 추정), SBS Biz의 AWS-앤트로픽 클로드 온프레미스 기사(12-03 추정). 해외 매체(Verge·Reuters·Ars Technica)는 검색 도구가 접근 불가로 도메인 필터를 쓰지 못함. 기간 밖이지만 유효한 소식: ChatGPT·Codex 사용량 통합(11-26 AI타임스, 12월 중 Plus·Pro·Business로 확대 예정)."
+}

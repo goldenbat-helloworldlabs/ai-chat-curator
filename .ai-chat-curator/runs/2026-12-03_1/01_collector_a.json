@@ -1,0 +1,132 @@
+{
+  "perspective": "a",
+  "period": {"from": "2026-11-27", "to": "2026-12-03"},
+  "queries": [
+    "ChatGPT release notes (help.openai.com 직접 열람)",
+    "Claude release notes (support.claude.com 직접 열람)",
+    "Gemini release notes (gemini.google/release-notes 직접 열람)",
+    "workspaceupdates.googleblog.com 최신 글 열람",
+    "anthropic.com/news 열람",
+    "openai.com/news 열람",
+    "Gemini Workspace new feature December 2026 blog.google"
+  ],
+  "items": [
+    {
+      "id": "a-01",
+      "title": "ChatGPT 'dots', Plus·Business·Enterprise로 확대 — 유럽·영국도 포함",
+      "summary": "dots는 ChatGPT가 우선순위를 학습해 후속 조치 추적, 회의 자료 준비, 예산 불일치 알림 같은 반복 업무를 먼저 챙겨 주는 기능이다. 중요한 행동 전에는 사용자 승인을 받는다. Plus는 전 세계로, Pro는 EEA·영국·스위스로 넓어졌고 Business는 모든 좌석 유형, Enterprise는 기본 켜짐이다. Enterprise는 2027-01-13까지 무료 체험 후 1월 14일부터 과금된다고 안내한다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "source_name": "OpenAI 공식 블로그",
+      "source_type": "공식",
+      "published": "2026-12-02",
+      "original_source_url": null,
+      "claims": [
+        "dots가 Plus·Pro·Business·Enterprise에서 쓸 수 있다.",
+        "Enterprise 워크스페이스는 dots가 기본으로 켜져 있고 2027-01-14부터 과금된다.",
+        "Pro 사용자는 EEA·영국·스위스에서도 쓸 수 있게 되었다.",
+        "한국에서 dots를 쓸 수 있는지는 확인이 필요하다(글에 한국 언급 없음)."
+      ],
+      "work_use": "후속 조치 추적·회의 준비·마감 관리 같은 반복 업무를 ChatGPT가 먼저 챙기게 하는 장면"
+    },
+    {
+      "id": "a-02",
+      "title": "ChatGPT 세일즈포스 연동 확대(베타) — 마케팅·매출 업무 포함",
+      "summary": "OpenAI와 Salesforce 협력이 넓어져 ChatGPT의 Salesforce 플러그인이 Sales·Marketing·Revenue Cloud 업무를 다루고 음성 대화도 지원한다. Business·Enterprise 관리자가 콘솔에서 플러그인을 켜고 쓰기 권한 허용 여부를 정한다. 기록 수정은 화면에서 사용자가 승인해야 반영된다. Tableau 플러그인은 별도로 바로 쓸 수 있다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+      "source_name": "OpenAI 공식 블로그",
+      "source_type": "공식",
+      "published": "2026-12-02",
+      "original_source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "claims": [
+        "Salesforce 플러그인이 베타로 Marketing Cloud·Revenue Cloud까지 지원한다.",
+        "플러그인 사용 권한과 쓰기 허용은 관리자가 조절한다.",
+        "Tableau 플러그인은 현재 쓸 수 있다."
+      ],
+      "work_use": "영업·마케팅 담당자가 CRM 고객 정보를 ChatGPT로 조회·정리하는 장면"
+    },
+    {
+      "id": "a-03",
+      "title": "ChatGPT 모바일 앱 개편 — 탭바에 자주 쓰는 기능 고정",
+      "summary": "새 모바일 앱이 Plus·Pro·Business 사용자에게 순차 적용된다. 자주 쓰는 기능을 하단 탭바에 고정하고 나머지는 More 탭에서 찾는 구조다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source_name": "OpenAI ChatGPT 릴리스 노트",
+      "source_type": "공식",
+      "published": "2026-12-02",
+      "original_source_url": null,
+      "claims": [
+        "개편된 모바일 앱이 Plus·Pro·Business에 순차 제공 중이다."
+      ],
+      "work_use": "이동 중 모바일로 ChatGPT를 쓰는 직장인의 화면 구성 변화"
+    },
+    {
+      "id": "a-04",
+      "title": "ChatGPT에서 1Password 로그인 지원 (Work·dots)",
+      "summary": "Plus·Pro·Business 사용자는 ChatGPT Work와 dots가 로그인을 요구할 때 1Password를 쓸 수 있다. 릴리스 노트는 AI 모델이 비밀번호를 보지 못한다고 설명한다.",
+      "type_guess": "주의할 점",
+      "tools": ["ChatGPT"],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source_name": "OpenAI ChatGPT 릴리스 노트",
+      "source_type": "공식",
+      "published": "2026-12-02",
+      "original_source_url": null,
+      "claims": [
+        "1Password로 로그인할 때 AI 모델은 비밀번호를 보지 못한다.",
+        "Plus·Pro·Business에서 쓸 수 있다."
+      ],
+      "work_use": "AI 에이전트에게 사내·외부 계정 로그인을 맡길 때 비밀번호 노출 우려"
+    },
+    {
+      "id": "a-05",
+      "title": "구글 미트, 녹화·자막·AI 회의록 표시를 한 개 'Capturing' 배지로 통합",
+      "summary": "웹 구글 미트에서 녹화, 스크립트, 'Take notes for me' 표시가 하나의 배지로 합쳐진다. 배지에 올리면 지금 켜진 기능과 연동된 제3자 도구 목록이 보인다. 모든 Workspace 고객과 개인 계정에 적용되고 관리자 설정은 없다. 예약 출시 도메인은 12월 10일부터 적용된다.",
+      "type_guess": "주의할 점",
+      "tools": ["Gemini"],
+      "url": "http://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html",
+      "source_name": "Google Workspace Updates 블로그",
+      "source_type": "공식",
+      "published": "2026-12-02",
+      "original_source_url": null,
+      "claims": [
+        "웹 미트의 녹화·스크립트·AI 회의록 표시가 하나의 배지로 합쳐진다.",
+        "예약 출시 도메인은 2026-12-10부터 적용된다.",
+        "모바일 미트에는 적용되지 않는다(웹 한정)."
+      ],
+      "work_use": "회의 중 AI 회의록·녹화가 켜져 있는지 참석자가 확인하는 장면"
+    },
+    {
+      "id": "a-06",
+      "title": "Claude 월간 요약에 'Claude 사용 시간' 표시",
+      "summary": "설정의 Reflect 페이지 월간 요약에서 11월 22일부터 Claude를 쓴 시간을 추정해 보여 준다. 요금제 제한은 따로 언급되지 않는다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "source_name": "Anthropic Claude 릴리스 노트",
+      "source_type": "공식",
+      "published": "2026-12-01",
+      "original_source_url": null,
+      "claims": [
+        "월간 요약이 11월 22일부터 Claude 사용 시간을 추정해 보여 준다."
+      ],
+      "work_use": "AI 사용 시간을 스스로 점검하려는 직장인"
+    }
+  ],
+  "skipped": [
+    {"url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch", "reason": "이미 제안한 링크(posted_links)"},
+    {"url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise", "reason": "이미 제안한 링크(Team 플랜 프로젝트 기본 켜짐)"},
+    {"url": "https://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html", "reason": "이미 제안한 링크"},
+    {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "reason": "라이브 이벤트 검색(11-30)·영화 상영시간 검색·기프트카드 구매(12-01)는 미국 한정이고 업무와 거리가 멀어 제외"},
+    {"url": "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html", "reason": "학습용 기능이라 직장인 업무 관련도 낮음(요약만 확인, 본문 미열람)"},
+    {"url": "https://openai.com/index/openai-aws-reinvent-2026/", "reason": "기업 제휴 소식, 본문 미열람, 직장인 실무 관련도 낮음"},
+    {"url": "https://openai.com/index/the-demand-for-frontier-intelligence/", "reason": "연구·논평성 글, 본문 미열람, 업무 연결 약함"},
+    {"url": "https://openai.com/index/people-must-remain-in-control-of-the-future/", "reason": "입장문 성격, 본문 미열람, 업무 연결 약함"},
+    {"url": "https://www.anthropic.com/news", "reason": "기간(11-27~12-03) 내 게시물 없음(최신이 11-20 IPO 관련)"},
+    {"url": "https://gemini.google/release-notes/", "reason": "기간 내 항목 없음(최신 2026.11.19)"}
+  ],
+  "notes": "Gemini 앱 릴리스 노트는 기간 내 항목이 없고, Gemini 쪽은 Workspace 업데이트 블로그의 Meet 항목 1건뿐이라 도구 균형이 ChatGPT에 치우침. ChatGPT 릴리스 노트는 앞 100,000자만 읽음(최신순이라 기간 항목은 포함). a-03·a-04·a-06은 릴리스 노트 본문 요약을 근거로 함. a-05 URL은 원문 표기대로 http. a-01의 한국 제공 여부는 교차 확인 필요. 'Claude Team 프로젝트'(11-30 노트)와 애플워치는 이미 제안됨."
+}
