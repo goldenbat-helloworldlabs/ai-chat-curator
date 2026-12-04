@@ -1,0 +1,47 @@
+{
+  "perspective": "c",
+  "period": {"from": "2026-11-28", "to": "2026-12-04"},
+  "queries": [
+    "GeekNews ChatGPT Claude Gemini 업무 활용 2026년 12월",
+    "Reddit r/ClaudeAI workflow tips work December 2026",
+    "Hacker News ChatGPT Gemini usage limits change December 2026",
+    "클리앙 ChatGPT Gemini Claude 보고서 엑셀 사용 후기",
+    "news.hada.io ChatGPT Codex shared usage limits OR Claude OR Gemini",
+    "Show HN OR Ask HN Claude ChatGPT Gemini December 2026 week",
+    "Hacker News Claude Gemini ChatGPT discussion this week",
+    "GeekNews Claude 업데이트 Gemini 새 기능 12월",
+    "직장인 AI 팁 커뮤니티 ChatGPT 한도 통합 후기 클로드 이용정지 12월"
+  ],
+  "items": [
+    {
+      "id": "c-01",
+      "title": "AI API 공급자가 갑자기 이용 정지하면? 대체 경로 사례",
+      "summary": "온라인 상점용 고객지원 AI를 운영하는 한 팀이 블랙프라이데이 직후 주력으로 쓰던 Claude 모델 접근이 정지됐다고 밝혔다. 증류 의심 트래픽 해명 요구를 받은 뒤 답을 못 받은 채 정지됐다고 주장한다. 다른 공급자 모델로 자동 전환하는 경로를 미리 둔 덕에 서비스는 이어졌고, 커뮤니티에서는 모델 호출을 공통 인터페이스 뒤에 두고 대체 모델을 평가해 두라는 의견이 나왔다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude", "ChatGPT"],
+      "url": "https://news.hada.io/topic?id=38201",
+      "source_name": "GeekNews",
+      "source_type": "커뮤니티",
+      "published": "2026-12-02",
+      "original_source_url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "claims": [
+        "한 AI 고객지원 서비스 팀이 블랙프라이데이 직후 Claude 모델 이용이 정지됐다고 주장한다",
+        "정지 전 증류(distillation) 의심 트래픽에 대한 해명을 요구받았으나 이후 응답이 없었다고 한다",
+        "Anthropic 직원이 경위를 조사 중이라고 밝혔으나 정지 사유와 복구 여부는 미확인이다",
+        "이 글은 API 이용 사례이며 일반 Claude 구독(채팅) 계정과는 무관할 수 있다"
+      ],
+      "work_use": "사내 업무에 AI API·챗봇을 붙여 쓰는 팀이 한 공급자에 의존할 때의 위험과 대비책"
+    }
+  ],
+  "skipped": [
+    {"url": "https://news.hada.io/topic?id=36379", "reason": "작성일 2026-11-01로 기간 밖 (ChatGPT·Codex 한도 통합, 12월 1일 적용 시작; 공식 도움말은 이미 게시 링크 목록에 가까운 주제일 수 있음)"},
+    {"url": "https://news.ycombinator.com/item?id=50321622", "reason": "작성일 약 11월 초로 기간 밖"},
+    {"url": "https://news.ycombinator.com/item?id=50352757", "reason": "작성일이 약 30일 전으로 기간 밖 (Codex 학습 설정 재활성화 의혹)"},
+    {"url": "https://news.hada.io/topic?id=35306", "reason": "작성일 2026-10-14로 기간 밖"},
+    {"url": "https://www.clien.net/service/board/use/19165111", "reason": "작성일 2026-03-20으로 기간 밖"},
+    {"url": "https://www.clien.net/service/board/park/19269865", "reason": "작성일 2026-09-26으로 기간 밖, 개인 사이드 프로젝트 홍보 성격"},
+    {"url": "https://news.ycombinator.com/item?id=50663595", "reason": "정확한 작성일 확인 불가(약 7일 전), 업무 관련성 낮은 유머성 글"},
+    {"url": "Reddit 전체", "reason": "검색 도구가 reddit.com 접근을 허용하지 않아 수집 불가"}
+  ],
+  "notes": "기간 내 커뮤니티 글을 정확한 날짜로 확인할 수 있는 건 1건뿐이었다. 후속 단서: 네이트뉴스 2026-12-02 기사(m.news.nate.com/view/20261202n23019)가 ChatGPT Plus 이용자의 한도 소진 불만(Reddit 사례 인용)을 다룸 - 언론(b) 관점에서 다룰 수 있고, 사실 확인 시 12월 1일 시작된 ChatGPT·Codex 통합 한도(원출처: OpenAI 도움말)와 묶일 수 있음. 기간 밖이지만 유효한 팁: 클리앙 3개월 사용기(2026-03-20)의 'Claude로 초안, ChatGPT로 논리 검증 교차 검토' 워크플로우."
+}
