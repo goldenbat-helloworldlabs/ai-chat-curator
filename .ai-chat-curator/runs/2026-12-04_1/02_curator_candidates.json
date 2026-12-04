@@ -1,0 +1,401 @@
+{
+  "run_id": "2026-12-04_1",
+  "feedback_applied": "반응 기록 없음 — 기본 비중으로 유형·도구를 섞어 추천(소식 3·주의할 점 1·질문거리 1·업무 팁 1)",
+  "candidates": [
+    {
+      "cid": "C01",
+      "title": "ChatGPT '닷츠', Plus로 확대 — 대화가 끝나도 일을 이어 가는 비서",
+      "type": "소식",
+      "tools": [
+        "ChatGPT"
+      ],
+      "primary": {
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+        "source_type": "공식",
+        "name": "OpenAI",
+        "published": "2026-12-02"
+      },
+      "secondary": [
+        {
+          "url": "https://help.openai.com/articles/20001530",
+          "source_type": "공식",
+          "name": "OpenAI 도움말",
+          "published": "unknown"
+        }
+      ],
+      "summary": "닷츠는 대화가 끝나도 클라우드에서 목표를 이어 가는 ChatGPT의 선제형 비서다. 12월 2일 지원 지역 Plus와 유럽 일부 Pro로 확대됐고 활동 내역 보기와 승인 기반 사이트 로그인이 추가됐다. Plus의 일일 작업 한도는 한시적으로 높다.",
+      "claims": [
+        "닷츠가 지원 지역 Plus 사용자와 EEA·영국·스위스 Pro 사용자에게 확대됐다",
+        "Plus의 일일 작업 한도는 한시적으로 높고 이후 줄 수 있다",
+        "Enterprise는 2027-01-13까지 무료, 01-14부터 과금이다",
+        "닷츠는 실수할 수 있어 결과 검토가 필요하다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "자료 수집·발표자료 갱신·일정 점검 같은 반복 업무를 맡기는 장면. 지원 지역·요금제 제한 있음",
+      "recommend": true,
+      "recommend_reason": "ChatGPT 소식 대표. 한국 제공 여부는 교차 확인 필요",
+      "from_items": [
+        "a-03"
+      ]
+    },
+    {
+      "cid": "C02",
+      "title": "Meet 놓친 회의, AI 영상 요약으로 따라잡기",
+      "type": "소식",
+      "tools": [
+        "Gemini"
+      ],
+      "primary": {
+        "url": "http://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html",
+        "source_type": "공식",
+        "name": "Google Workspace Updates 블로그",
+        "published": "2026-12-03"
+      },
+      "secondary": [],
+      "summary": "녹화와 '나를 위한 메모'가 함께 켜진 회의에서 Meet가 AI 내레이션 영상 요약을 만들어 후속 메일·캘린더·채팅에 링크로 붙인다. 출시 시점에는 영어 회의만 지원하고 기본값은 켜짐이다.",
+      "claims": [
+        "Meet에서 녹화와 '나를 위한 메모'가 모두 켜져 있으면 Google Vids 기반 AI 영상 요약이 생성된다",
+        "출시 시점에는 영어 회의만 지원한다",
+        "주최자에게 Google Vids가 켜져 있어야 하며, 관리자 끄기 설정은 2027년 초 예정이다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "회의에 못 들어간 직장인이 바로 쓰는 장면. 영어 회의 한정이라 한국어 회의에는 제한",
+      "recommend": true,
+      "recommend_reason": "업무 관련도 상, Gemini 대표 소식. 영어 한정 주의점을 문안에 넣을 것",
+      "from_items": [
+        "a-01"
+      ]
+    },
+    {
+      "cid": "C03",
+      "title": "Meet 실시간 음성 번역, Gemini 4 Live Translate로 지연 2초 미만",
+      "type": "소식",
+      "tools": [
+        "Gemini"
+      ],
+      "primary": {
+        "url": "http://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html",
+        "source_type": "공식",
+        "name": "Google Workspace Updates 블로그",
+        "published": "2026-12-03"
+      },
+      "secondary": [],
+      "summary": "Meet 실시간 음성 번역이 새 모델로 바뀌어 번역 음성 시작 지연이 2초 안쪽으로 줄고 언어 감지·정확도가 개선됐다. 대상 에디션에는 자동 적용된다.",
+      "claims": [
+        "Meet 실시간 음성 번역이 Gemini 4 Live Translate 모델로 전환됐다",
+        "번역 음성 시작 지연이 2초 미만이다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "해외 거래처·지사 화상회의가 있는 직무에 해당",
+      "recommend": true,
+      "recommend_reason": "Gemini 건수 보강. C02와 같은 Meet 소식이라 둘 중 하나만 최종 선택해도 됨",
+      "from_items": [
+        "a-02"
+      ]
+    },
+    {
+      "cid": "C04",
+      "title": "ChatGPT 플러그인, 대화 없이 바로 편집",
+      "type": "업무 팁",
+      "tools": [
+        "ChatGPT"
+      ],
+      "primary": {
+        "url": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt",
+        "source_type": "공식",
+        "name": "OpenAI 도움말(ChatGPT 릴리스 노트)",
+        "published": "2026-12-03"
+      },
+      "secondary": [],
+      "summary": "편집 권한이 있으면 대화를 시작하지 않고도 시각 편집기에서 플러그인의 지침·참조 파일·이름·설명·스킬을 고칠 수 있다. 플러그인 메뉴 더보기(•••)에서 들어간다.",
+      "claims": [
+        "편집 권한이 있는 사용자는 대화 없이 플러그인의 지침·참조 파일·스킬을 시각 편집기로 수정할 수 있다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "팀 업무용 플러그인을 쓰는 사람이 지침을 바로 다듬는 장면. 플러그인 사용자에 한정",
+      "recommend": true,
+      "recommend_reason": "업무 팁 유형 확보. 기능 주장이라 확인 필요",
+      "from_items": [
+        "a-04"
+      ]
+    },
+    {
+      "cid": "C05",
+      "title": "Claude Design이 Claude 안으로 이동, 기존 사이트는 12/14 종료",
+      "type": "주의할 점",
+      "tools": [
+        "Claude"
+      ],
+      "primary": {
+        "url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+        "source_type": "공식",
+        "name": "Claude 변경 내역",
+        "published": "2026-12-01"
+      },
+      "secondary": [],
+      "summary": "Claude Design이 Claude 안의 아티팩트 유형으로 들어와 모든 요금제에서 쓸 수 있다. 별도 사이트 claude.ai/design은 12월 14일에 닫히며 프로젝트는 전에 옮기거나 ZIP으로 내려받아야 한다. 대화·댓글은 옮겨지지 않고 이동은 되돌릴 수 없다.",
+      "claims": [
+        "claude.ai/design 독립 사이트는 2026-12-14에 종료된다",
+        "프로젝트는 'Move to Claude'로 옮기거나 ZIP으로 내려받을 수 있다",
+        "대화와 댓글은 옮겨지지 않으며 이동은 되돌릴 수 없다",
+        "HIPAA 조직에서 옮긴 프로젝트는 BAA 적용 대상이 아니다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "Claude Design으로 만든 기획안·디자인 결과물을 기한 안에 보존해야 하는 사용자",
+      "recommend": true,
+      "recommend_reason": "마감(12/14)이 가까워 시의성 높음. 주의할 점 유형 대표",
+      "from_items": [
+        "a-05"
+      ]
+    },
+    {
+      "cid": "C06",
+      "title": "Claude API의 Sonnet 4.5 종료 — 사내 자동화 모델 ID 점검",
+      "type": "주의할 점",
+      "tools": [
+        "Claude"
+      ],
+      "primary": {
+        "url": "https://claude.com/changelog/claude-sonnet-4-5-retired",
+        "source_type": "공식",
+        "name": "Claude 변경 내역",
+        "published": "2026-11-30"
+      },
+      "secondary": [],
+      "summary": "11월 30일부터 Claude API에서 Sonnet 4.5를 호출하면 오류가 난다. 사내 자동화·앱이 이 모델 ID를 쓰면 claude-sonnet-5-5로 바꿔야 한다. claude.ai의 Sonnet 4.6은 12월 8일 모델 선택기에서 빠진다는 별도 공지가 있다.",
+      "claims": [
+        "Claude API의 Sonnet 4.5 요청이 2026-11-30부터 오류를 반환한다",
+        "대체 모델은 claude-sonnet-5-5다",
+        "Bedrock·Google Cloud의 종료 일정은 별도다",
+        "Sonnet 4.6은 12월 8일 claude.ai 모델 선택기에서 빠진다(11-24 별도 공지)"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "API·자동화를 쓰는 팀 한정. 일반 채팅 사용자는 영향이 작음",
+      "recommend": false,
+      "recommend_reason": "개발자 색채가 강해 방 분위기에는 C05가 더 맞음. 예비 후보",
+      "from_items": [
+        "a-06"
+      ]
+    },
+    {
+      "cid": "C07",
+      "title": "Claude, Purview 민감도 라벨 붙은 파일·메일 읽지 않게 차단(정식 출시)",
+      "type": "주의할 점",
+      "tools": [
+        "Claude"
+      ],
+      "primary": {
+        "url": "https://claude.com/changelog/sensitivity-label-blocking-generally-available",
+        "source_type": "공식",
+        "name": "Claude 변경 내역",
+        "published": "2026-12-02"
+      },
+      "secondary": [],
+      "summary": "Enterprise 관리자가 Purview 민감도 라벨을 골라 두면 Claude가 M365 커넥터와 Office용 Claude에서 해당 라벨의 파일·메일을 읽지 않는다. 기본은 꺼짐이고 소유자가 켜야 하며, 베스트 에포트라 기존 접근 통제를 대체하지 않는다.",
+      "claims": [
+        "Enterprise 플랜에서 Purview 민감도 라벨 차단 기능이 정식 출시됐다",
+        "기본은 꺼짐이며 소유자가 조직 설정에서 켠다",
+        "베스트 에포트 필터로 모든 파일·화면을 다 확인하지는 않는다",
+        "HIPAA 설정 조직 등 일부는 쓸 수 없다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "사내 기밀의 AI 노출을 걱정하는 보안·IT 담당. Enterprise 한정",
+      "recommend": false,
+      "recommend_reason": "대상이 Enterprise 관리자로 좁아 예비 후보",
+      "from_items": [
+        "a-07"
+      ]
+    },
+    {
+      "cid": "C08",
+      "title": "ChatGPT 안에서 Salesforce 업무 처리 — 플러그인 개편(베타)",
+      "type": "소식",
+      "tools": [
+        "ChatGPT"
+      ],
+      "primary": {
+        "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+        "source_type": "공식",
+        "name": "OpenAI",
+        "published": "2026-12-02"
+      },
+      "secondary": [
+        {
+          "url": "https://cio.com/article/4256081/%EC%84%B8%EC%9D%BC%EC%A6%88%ED%8F%AC%EC%8A%A4-%EC%98%A4%ED%94%88ai-%EC%B1%97gpt%ED%8F%AC%EC%8A%A4-%EA%B3%B5%EA%B0%9C-%EC%98%81%EC%97%85-%EB%A7%88%EC%BC%80%ED%8C%85-%EC%97%85%EB%AC%B4-%EC%B2%98.html",
+          "source_type": "언론",
+          "name": "CIO Korea",
+          "published": "2026-12-03"
+        },
+        {
+          "url": "https://help.openai.com/en/articles/20001727",
+          "source_type": "공식",
+          "name": "OpenAI 도움말",
+          "published": "unknown"
+        }
+      ],
+      "summary": "개편된 Salesforce 플러그인이 Sales·Marketing·Revenue Cloud의 영업·마케팅·매출 운영 워크플로우를 ChatGPT에서 처리하게 한다. 관리자가 도구 접근을 통제하고 Salesforce 권한·승인이 그대로 적용된다. 언론은 12월 3일 발표로 보도했고 슬랙 음성 기능은 2027년 초 예정이다.",
+      "claims": [
+        "ChatGPT Salesforce 플러그인이 베타로 개편돼 영업·마케팅·매출 운영 워크플로우를 지원한다",
+        "관리자가 도구 접근을 통제하고 Salesforce 권한이 그대로 적용된다",
+        "발표일이 공식(12-02)과 언론(12-03)에서 다르게 표기됨 — 확인 필요",
+        "슬랙봇 음성 기능은 2027년 초 배포 예정이다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "Salesforce와 ChatGPT를 함께 쓰는 영업·마케팅 담당. 일부 직무 한정",
+      "recommend": false,
+      "recommend_reason": "직무 한정이라 예비 후보. ChatGPT 소식은 C01을 우선",
+      "from_items": [
+        "a-09",
+        "b-01"
+      ]
+    },
+    {
+      "cid": "C09",
+      "title": "여러분은 어떤 AI 도구를 주로 쓰세요? — 11월 국내 AI 앱 순위",
+      "type": "질문거리",
+      "tools": [
+        "ChatGPT",
+        "Claude"
+      ],
+      "primary": {
+        "url": "https://www.newsis.com/view/NISX20261203_0003894015",
+        "source_type": "언론",
+        "name": "뉴시스",
+        "published": "2026-12-03"
+      },
+      "secondary": [],
+      "summary": "모바일인덱스 집계로 11월 국내 AI 앱 MAU는 챗GPT 약 1937만, 클로드 약 253만이었고 신규 설치는 챗GPT, 클로드, 피클 순이다. 방 멤버가 업무에 쓰는 도구와 이유를 묻는 질문거리로 바꾼다.",
+      "claims": [
+        "11월 챗GPT MAU는 약 1937만 명, 클로드는 약 253만 명이다 (아이지에이웍스 모바일인덱스)",
+        "11월 AI 앱 신규 설치 순위는 챗GPT, 클로드, 피클 순이다"
+      ],
+      "community_origin": false,
+      "needs_verification": false,
+      "relevance": "중",
+      "relevance_reason": "일상 업무 도구 선택에 대한 공감형 질문. 수치는 모바일 앱 기준임을 밝혀야 함",
+      "recommend": true,
+      "recommend_reason": "질문거리 1건 확보. 수치를 인용한다면 집계 출처 명시 필요(문안에서 수치 없이 질문만 써도 됨)",
+      "from_items": [
+        "b-04"
+      ]
+    },
+    {
+      "cid": "C10",
+      "title": "AI 서비스 하나에 업무를 다 맡겼다가 갑자기 막히면? — 대체 경로 사례",
+      "type": "주의할 점",
+      "tools": [
+        "Claude",
+        "ChatGPT"
+      ],
+      "primary": {
+        "url": "https://news.hada.io/topic?id=38201",
+        "source_type": "커뮤니티",
+        "name": "GeekNews",
+        "published": "2026-12-02"
+      },
+      "secondary": [
+        {
+          "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+          "source_type": "실무자",
+          "name": "weli.dev 블로그",
+          "published": "2026-12-02"
+        }
+      ],
+      "summary": "한 고객지원 AI 서비스 팀이 블랙프라이데이 직후 주력 Claude 모델 이용이 정지됐다고 주장했다. 다른 공급자로 자동 전환하는 경로를 미리 둔 덕에 서비스가 이어졌다는 사례다. 정지 사유·복구는 미확인이고 API 사례라 일반 구독 계정과는 무관할 수 있다.",
+      "claims": [
+        "한 AI 고객지원 서비스 팀이 블랙프라이데이 직후 Claude 모델 이용이 정지됐다고 주장한다",
+        "정지 전 증류 의심 트래픽에 대한 해명을 요구받았으나 이후 응답이 없었다고 한다",
+        "Anthropic 직원이 경위를 조사 중이라고 밝혔으나 정지 사유와 복구 여부는 미확인이다",
+        "이 글은 API 이용 사례이며 일반 Claude 구독(채팅) 계정과는 무관할 수 있다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "AI를 업무 흐름에 붙여 쓰는 팀의 단일 공급자 의존 위험. 일방 주장이라 공정성 주의",
+      "recommend": false,
+      "recommend_reason": "일방 주장이고 특정 회사 비난으로 읽힐 수 있어 확인 결과에 따라 판단. 예비 후보",
+      "from_items": [
+        "c-01"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "title": "Claude 모바일 앱 접근을 조직 단위로 제한",
+      "url": "https://claude.com/changelog/control-claude-mobile-access",
+      "reason": "업무 관련도 하 — 설정 방식 등 세부가 공개되지 않아 문안으로 쓰기 어려움"
+    },
+    {
+      "title": "양자내성암호 전환 공동 성명과 Anthropic 암호 연구",
+      "url": "https://cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "reason": "업무 무관 — 직장인 일상 업무와 연결 약함(수집자도 낮음으로 평가)"
+    },
+    {
+      "title": "AWS 고객 데이터센터에서 Claude 제공(온프레미스)",
+      "url": "https://ppc.land/aws-puts-claude-inside-customers-own-data-centres/",
+      "reason": "업무 관련도 하 — 가격·출시일 미정, 대기업 IT 대상이며 프리뷰 단계. 후보 도구 균형(Claude 쏠림 방지)도 고려"
+    },
+    {
+      "title": "Claude Apple Watch 음성 사용",
+      "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
+      "reason": "posted.md 중복 (2026-12-02 제안)"
+    },
+    {
+      "title": "Claude Projects 베타 Team·Enterprise",
+      "url": "https://claude.com/changelog/claude-projects-beta-team-enterprise",
+      "reason": "posted.md 중복 (2026-12-01 제안, 같은 주제)"
+    },
+    {
+      "title": "Gemini 앱 릴리스 노트",
+      "url": "https://gemini.google/release-notes/",
+      "reason": "posted.md 중복 (2026-11-23 제안), 기간 내 새 항목 없음"
+    }
+  ],
+  "distribution": {
+    "type": {
+      "소식": 4,
+      "업무 팁": 1,
+      "질문거리": 1,
+      "팩트체크": 0,
+      "주의할 점": 4
+    },
+    "tools": {
+      "ChatGPT": 5,
+      "Claude": 5,
+      "Gemini": 2,
+      "공통": 0
+    },
+    "tools_note": "복수 도구 후보(C09, C10)는 도구별로 중복 계산. 단일 도구 기준 ChatGPT 3·Claude 3·Gemini 2·복수 2",
+    "recommended": {
+      "count": 6,
+      "type": {
+        "소식": 3,
+        "업무 팁": 1,
+        "질문거리": 1,
+        "주의할 점": 1
+      },
+      "tools": {
+        "ChatGPT": 3,
+        "Claude": 2,
+        "Gemini": 2
+      }
+    }
+  },
+  "notes": "수집 d는 기간(30일) 안 실무자 글 0건(items 빈 배열) — 기간 밖이지만 유효한 팁 2건(브런치 seorann/7 회의록 워크플로우, mobiinside/7405 Cowork 리포트)은 후보에서 제외하고 수집자 notes에만 남김. 수집 c는 1건뿐. Gemini 후보는 공식 Workspace 블로그 2건뿐이라 Gemini 업무 팁이 부족함. C02·C03은 같은 Meet 소식이라 최종 문안에서는 하나만 써도 됨. 추천 6건(최대 5보다 1건 여유)은 검증 탈락 대비. 자동 실행 엄격 기준 후보는 C02(상)·C05(마감 임박)·C01. C08은 공식(12-02)과 언론(12-03) 발표일 표기가 달라 교차 확인 필요."
+}
