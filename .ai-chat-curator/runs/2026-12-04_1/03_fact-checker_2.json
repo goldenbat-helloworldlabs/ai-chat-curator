@@ -1,0 +1,51 @@
+{
+  "results": [
+    {
+      "cid": "C06",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/claude-sonnet-4-5-retired", "source_type": "공식", "published": "2026-11-30", "what": "Claude API에서 Sonnet 4.5(claude-sonnet-4-5, claude-sonnet-4-5-20250929) 요청이 오류를 반환, 대체는 claude-sonnet-5-5, Bedrock·Google Cloud는 각자 종료 일정을 따로 정한다고 명시. 같은 페이지에서 Sonnet 4.6이 12월 8일 모델 선택기에서 빠진다고 안내"},
+        {"url": "https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector", "source_type": "공식", "published": "unknown", "what": "검색 결과 요약으로만 확인(페이지 직접 열람 안 함): Free·Pro·Max·Ultra에서 2026-12-08 모델 선택기 제거, 대체 Sonnet 5.5"}
+      ],
+      "freshness_ok": true,
+      "caveats": "API 사용 팀 한정, 일반 채팅 사용자는 영향 작음. Sonnet 4.6 제거는 Free·Pro·Max·Ultra의 claude.ai 모델 선택기 기준이며 기존 대화가 모두 자동 전환되지는 않아 직접 모델을 바꿔야 할 수 있음(도움말 요약). Team·Enterprise·Claude Code·API에서 4.6이 유지된다는 내용은 제3자 블로그 출처뿐이라 미확인. Bedrock·Google Cloud 종료일은 별도.",
+      "corrected_claim": null,
+      "note": "claim 4의 '11-24 별도 공지' 작성일은 직접 확인하지 못함. 12-08 제거 사실 자체는 확인."
+    },
+    {
+      "cid": "C07",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/sensitivity-label-blocking-generally-available", "source_type": "공식", "published": "2026-12-02", "what": "Enterprise 한정 정식 출시, 기본 꺼짐이며 Owner가 조직 설정(Data and privacy > Blocked sensitivity labels)에서 켬, Microsoft가 알려 주는 라벨에 의존하는 베스트 에포트라 기존 접근 통제를 대체하면 안 됨, HIPAA 설정 조직은 사용 불가"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Enterprise 플랜 한정. 기본 꺼짐, Owner가 켜야 함. 모든 파일·화면을 막지는 않는 베스트 에포트. HIPAA 조직 불가. 같은 Microsoft 테넌트 계정을 쓰는 조직 밖 사용자에게도 적용됨. 한국 제공 여부는 페이지에 언급 없음.",
+      "corrected_claim": null,
+      "note": "공식 페이지 하나로 4개 주장 모두 뒷받침. 철회·수정 공지는 찾지 못함(반대 근거 검색은 변경 내역 페이지 범위)."
+    },
+    {
+      "cid": "C08",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://openai.com/index/expanding-our-salesforce-partnership/", "source_type": "공식", "published": "2026-12-02", "what": "개편된 Salesforce 플러그인이 ChatGPT에서 베타이며 Sales Cloud 신규 스킬과 Marketing·Revenue Cloud 워크플로우 추가. Business·Enterprise 관리자가 Admin Console에서 제공 여부·허용 작업·쓰기 작업을 통제, Salesforce 계정 권한·업무 규칙·승인이 적용되고 사용자는 화면에서 레코드 변경을 검토·승인. 슬랙 음성 기능의 배포 시기는 이 페이지에 없음"},
+        {"url": "https://cio.com/article/4256081/%EC%84%B8%EC%9D%BC%EC%A6%88%ED%8F%AC%EC%8A%A4-%EC%98%A4%ED%94%88ai-%EC%B1%97gpt%ED%8F%AC%EC%8A%A4-%EA%B3%B5%EA%B0%9C-%EC%98%81%EC%97%85-%EB%A7%88%EC%BC%80%ED%8C%85-%EC%97%85%EB%AC%B4-%EC%B2%98.html", "source_type": "언론", "published": "2026-12-03", "what": "'3일 발표'로 보도. 슬랙봇 음성 기능은 2027년 초 지원 워크스페이스에 배포 예정이라고 명시. 기사에는 '베타' 표현 없이 '즉시 사용 가능'으로 표기"}
+      ],
+      "freshness_ok": true,
+      "caveats": "플러그인 접근은 Business·Enterprise 관리자가 열어 줘야 함. 쓰기 작업은 워크스페이스 관리자 설정에 따름. 한국 제공 여부는 확인 못함. 슬랙 음성 2027년 초는 언론에서만 확인, 공식 페이지에서는 못 찾음.",
+      "corrected_claim": "발표일은 공식 페이지 기준 2026-12-02(언론 12-03은 보도 시차로 보임). 플러그인 상태는 공식 기준 베타(언론은 '즉시 사용 가능'으로 표기). 슬랙 음성 2027년 초 배포는 언론 보도만 있어 문안에서는 빼거나 '보도에 따르면'으로 한정할 것.",
+      "note": "claim 1·2는 공식 확인, claim 3은 날짜 차이 해소(공식 12-02 채택), claim 4는 언론 단독 근거."
+    },
+    {
+      "cid": "C10",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {"url": "https://news.hada.io/topic?id=38201", "source_type": "커뮤니티", "published": "2026-12-02", "what": "Konvo AI(온라인 쇼핑몰용 고객지원 AI)가 블랙프라이데이 직후 Claude Opus 5.5 접근이 정지됐다고 주장. 사전에 증류 의심 경고와 24시간 내 해명 요구를 받았고 회신했으나 응답이 없었다고 함. Anthropic 직원이 해커뉴스에서 조사 중이라고 했다는 내용, 정지 사유·복구 여부는 글에 확인 없음. 모든 호출에 대체 경로가 있어 OpenAI GPT가 이어받아 서비스가 유지됨"},
+        {"url": "https://explainx.ai/blog/anthropic-weli-konvo-opus-suspended-distillation-eval-december-2026", "source_type": "매체", "published": "unknown", "what": "검색 결과에만 나온 2차 보도. 직접 열람하지 않음, 원 글을 되풀이한 것으로 보임"}
+      ],
+      "freshness_ok": true,
+      "caveats": "한쪽 당사자(Konvo) 일방 주장. Anthropic의 공식 입장·정지 사유·복구 여부 확인 못함. 정지된 것은 API 이용이고 일반 Claude 구독(채팅) 계정과는 무관할 수 있음. 문안에서 Anthropic이 부당하게 막았다는 식의 단정은 금지, 쓴다면 '한 팀의 주장'과 '공급자 대체 경로를 미리 두라'는 일반 교훈에 한정할 것.",
+      "corrected_claim": null,
+      "note": "claim 3의 Anthropic 직원 조사 발언은 해커뉴스 댓글이라는 글의 전언이며 직접 확인하지 못함. 커뮤니티 출발이라 공식 출처 없이는 확인됨 불가. 추가 검색에서도 Anthropic 공식 성명은 없었음."
+    }
+  ]
+}

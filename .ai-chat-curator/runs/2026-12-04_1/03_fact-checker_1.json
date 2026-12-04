@@ -1,0 +1,61 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/", "source_type": "공식", "published": "2026-12-02", "what": "Plus·Pro·Business에 임시 확대 사용량으로 제공, Enterprise는 2027-01-13까지 추가 비용 없음·01-14부터 과금 확인. 일일 작업 한도 수치는 이 페이지에 없음"},
+        {"url": "https://help.openai.com/articles/20001530", "source_type": "공식", "published": "unknown", "what": "Plus 일일 작업 한도를 한시적으로 올렸고 나중에 줄 수 있음, 'dot can make mistakes' 검토 안내, Plus·Pro 모두 지원 지역(EEA·영국·스위스 포함) 18세 이상, Plus는 순차 적용 확인"}
+      ],
+      "freshness_ok": true,
+      "caveats": "한국 제공 여부는 두 공식 페이지 모두 언급 없음(문안에 '한국에서 쓸 수 있다'고 쓰지 말 것). Plus는 순차 적용, 지원 지역·18세 이상 한정. 도움말은 작성일 없이 '2시간 전 갱신'만 표시. 텍스트 문자 기능은 일부 Pro의 미국·캐나다·멕시코 베타",
+      "corrected_claim": "닷츠는 지원 지역의 Plus·Pro(EEA·영국·스위스 포함)로 확대되며 Plus는 순차 적용이다. Pro가 EEA·영국·스위스에만 확대된 것이 아니다. Plus 일일 작업 한도는 한시적으로 상향돼 이후 줄 수 있다(도움말 근거).",
+      "note": "주장 중 'EEA·영국·스위스 Pro만'이라는 범위가 공식 문서와 달라 부분 확인. 한도 주장은 도움말에서만 확인. 나머지 3개 주장은 확인됨"
+    },
+    {
+      "cid": "C02",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "http://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html", "source_type": "공식", "published": "2026-12-03", "what": "녹화·'나를 위한 메모' 모두 켜야 영상 요약 생성, 영어 회의만 지원, 주최자에게 Vids 필요, 관리자 끄기 토글은 2027년 초 예정, 기본 켜짐 확인"}
+      ],
+      "freshness_ok": true,
+      "caveats": "영어 회의 한정(한국어 회의 미지원). 출시 12-02 시작, 표시까지 최대 15일. 대상: Business/Enterprise Standard·Plus, Google AI Pro·Ultra 등. 'Google Vids 기반'이라는 표현은 페이지가 Vids 활성화를 요건으로 둔 것까지만 확인. 출시 시점엔 관리자 전용 끄기 설정 없음(개별 회의에서 사용자가 끌 수 있음)",
+      "corrected_claim": null,
+      "note": "반대 근거(철회·연기) 검색 시 확인되지 않음"
+    },
+    {
+      "cid": "C03",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "http://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html", "source_type": "공식", "published": "2026-12-03", "what": "Gemini 4 Live Translate로 업그레이드, 번역 시작 대기 3초 이상에서 2초 미만으로 단축 확인. 63개 언어·자동 감지"}
+      ],
+      "freshness_ok": true,
+      "caveats": "'2초 미만'은 일반적(typical) 대기 시간 기준. 12-02부터 순차 적용(최대 15일). 대상 에디션 한정, Gemini for Meet 관리자 설정이 켜져 있어야 하며 회의 시작 시 기본 꺼짐(사용자가 통화 중 켬). 한국어 지원 여부는 페이지에서 확인 안 함",
+      "corrected_claim": null,
+      "note": "C02와 같은 Meet 소식"
+    },
+    {
+      "cid": "C04",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt", "source_type": "공식", "published": "unknown", "what": "플러그인 ••• → Edit로 대화 없이 시각 편집기에서 이름·설명·스킬 지침·파일 수정, Save and publish 확인"}
+      ],
+      "freshness_ok": false,
+      "caveats": "편집 가능자는 플러그인 작성자 또는 권한 있는 워크스페이스 소유자·관리자뿐이고, 공유받은 접근만으로는 편집 불가. 데스크톱 앱·확장 26.1117.10607 이상 필요. 요금제 조건은 페이지에 명시 없음(공유·게시는 Business·Enterprise). '참조 파일 수정'은 스킬 파일로 확인",
+      "corrected_claim": "플러그인 작성자 또는 권한 있는 워크스페이스 소유자·관리자는 ••• → Edit에서 대화 없이 플러그인 이름·설명과 스킬 지침·파일을 시각 편집기로 고칠 수 있다.",
+      "note": "도움말에 작성일이 없고 '2시간 전 갱신'만 있어 12-03 출시 여부와 기간 내 신규성을 확인하지 못함(버전 번호 26.1117은 11월 중순 빌드를 시사). 릴리스 노트 항목 날짜 재확인 필요. 주장의 '편집 권한이 있는 사용자'는 사실상 작성자·관리자 한정으로 좁게 써야 함"
+    },
+    {
+      "cid": "C05",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/claude-design-has-moved-into-claude", "source_type": "공식", "published": "2026-12-01", "what": "claude.ai/design 독립 사이트 2026-12-14 종료, Move to Claude 또는 ZIP 내려받기, 채팅·댓글 미포함, 이동 되돌릴 수 없음(원본은 읽기 전용), 이동한 프로젝트는 BAA 적용 대상 아님 확인"},
+        {"url": "https://support.claude.com/en/articles/17440474-migrate-from-standalone-claude-design-to-claude", "source_type": "공식", "published": "unknown", "what": "검색 결과 요약에서 종료일 12-14 유지, 연기·연장 공지는 찾지 못함(페이지를 직접 열지는 않음)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Move to Claude는 유료 요금제에 단계적 제공 중. 이동은 프로젝트 소유자만 가능. 채팅·댓글은 이동·ZIP 모두에 없으므로 필요하면 12-14 전에 따로 보관. HIPAA 조직은 소유자가 아티팩트·Design을 먼저 켜야 하고 이동분은 BAA 대상 아님. 문안의 '모든 요금제에서 사용'은 Claude Design 자체에 해당하고 이동 기능은 유료 요금제 단계 제공",
+      "corrected_claim": null,
+      "note": "연장·연기 근거 없음. 단 support 문서는 직접 열지 않고 검색 요약만 확인"
+    }
+  ]
+}
