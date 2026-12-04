@@ -1,0 +1,34 @@
+{
+  "pick": 1,
+  "drafts": [
+    {
+      "no": 1,
+      "title": "Meet 놓친 회의, AI 영상 요약으로 따라잡기",
+      "type": "소식",
+      "eligible": true,
+      "reason": "공식 출처로 확인됨 + 검증 통과"
+    },
+    {
+      "no": 2,
+      "title": "ChatGPT 닷츠, Plus·Pro로 확대",
+      "type": "소식",
+      "eligible": false,
+      "reason": "소식인데 교차 확인이 '확인됨'이 아님(부분 확인)"
+    },
+    {
+      "no": 3,
+      "title": "Claude Design 별도 사이트, 12/14 종료",
+      "type": "주의할 점",
+      "eligible": true,
+      "reason": "공식 출처로 확인됨 + 검증 통과"
+    },
+    {
+      "no": 4,
+      "title": "업무에 가장 자주 쓰는 AI 도구는?",
+      "type": "질문거리",
+      "eligible": false,
+      "reason": "자동 발송 대상 유형 아님(질문거리)"
+    }
+  ],
+  "rounds": 1
+}

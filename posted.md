@@ -18,3 +18,4 @@
 | 2026-11-27 | 구글 챗, 앱·에이전트가 보내는 메시지에 표·제목 서식 지원 | 소식 | Gemini | https://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html | 제안 |
 | 2026-12-01 | Claude Team 플랜, 12월 9일부터 '프로젝트' 기본으로 켜져요 | 소식 | Claude | https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise | 제안 |
 | 2026-12-02 | Claude, 애플워치에서 음성으로 쓸 수 있어요 | 소식 | Claude | https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch | 제안 |
+| 2026-12-04 | Meet 놓친 회의, AI 영상 요약으로 따라잡기 | 소식 | Gemini | http://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html | 제안 |
