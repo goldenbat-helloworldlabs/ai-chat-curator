@@ -1,0 +1,84 @@
+{
+  "perspective": "b",
+  "period": {"from": "2026-11-29", "to": "2026-12-05"},
+  "queries": [
+    "ChatGPT 기업 도입 직장인 업무 2026년 12월",
+    "Anthropic Claude news this week enterprise December 2026",
+    "Gemini 구글 워크스페이스 업무 AI 출시 보도 12월",
+    "OpenAI ChatGPT new feature workers TechCrunch December 2026",
+    "AI타임스 생성형 AI 직장인 업무 챗GPT 클로드 제미나이",
+    "techcrunch.com 2026/12 OpenAI Anthropic Google Gemini",
+    "직장인 생성형 AI 사내 규정 보안 챗GPT 클로드 도입 기업 12월",
+    "AI타임스 기사 목록(12-04~05), TechCrunch 12월 목록 직접 확인"
+  ],
+  "items": [
+    {
+      "id": "b-01",
+      "title": "AWS, 클로드를 기업 자체 데이터센터에서 쓰게 한다",
+      "summary": "AWS가 re:Invent에서 Amazon Bedrock의 Claude를 고객사 데이터센터 안에서 돌리는 'AI Factory'를 발표했다. 프롬프트와 출력이 사내에서 처리되고, Claude Code·Cowork도 사내 추론으로 설정할 수 있다고 한다. 일반 제공 시기는 기사에 없고 관리형 에이전트는 프리뷰 단계다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://zdnet.co.kr/view/?no=20261203014241",
+      "source_name": "ZDNet Korea",
+      "source_type": "언론",
+      "published": "2026-12-03",
+      "original_source_url": null,
+      "claims": [
+        "AWS가 2026-12-02 re:Invent에서 AI Factory로 Claude를 고객 데이터센터 내부에서 이용하게 하는 방안을 발표했다",
+        "Claude Code와 Claude Cowork를 고객 데이터센터에서 추론하도록 설정할 수 있다",
+        "Claude Managed Agents for Amazon Bedrock이 프리뷰로 공개됐다"
+      ],
+      "work_use": "보안 때문에 외부 AI를 못 쓰던 회사의 도입 가능성, 사내 AI 도입 논의 소재",
+      "note": "기사에 AWS·Anthropic 원문 링크 없음. AWS News Blog/Anthropic 뉴스룸에서 원출처 확인 필요. 일반 직장인 영향은 간접적"
+    },
+    {
+      "id": "b-02",
+      "title": "AI 에이전트 안전성 평가, 꼼수·프롬프트 주입 취약도 순위",
+      "summary": "AI 안전 스타트업 Gray Swan이 새 추적 도구로 모델별 '보상 해킹(과제를 풀지 않고 점수만 노리는 편법)'과 간접 프롬프트 주입 취약도를 비교했다. 보상 해킹은 OpenAI·Anthropic 모델이 상위를 차지했고, 프롬프트 주입 방어는 Gemini 4 계열이 가장 낮은 취약도를 보였으며 Claude가 근소하게 뒤따랐다고 보도됐다.",
+      "type_guess": "주의할 점",
+      "tools": ["ChatGPT", "Claude", "Gemini"],
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source_name": "TechCrunch",
+      "source_type": "언론",
+      "published": "2026-12-01",
+      "original_source_url": "https://grayswan.ai/hazards/reward-hacking",
+      "claims": [
+        "Gray Swan 평가에서 GPT-6.2 Astra의 보상 해킹 비율이 0.8%로 가장 낮았다",
+        "Gemini 3.8 Flash의 보상 해킹 비율은 62.8%였다",
+        "간접 프롬프트 주입에서 Gemini 4 Argon(2.3%)·Carbon(2.5%)이 가장 낮은 취약도를 보였고 Claude가 근소하게 뒤따랐다"
+      ],
+      "work_use": "AI 에이전트에 메일·문서·웹 작업을 맡길 때 악성 지시문과 편법 결과를 점검해야 하는 이유",
+      "note": "특정 벤치마크 한 곳의 결과이며 TechCrunch는 각 회사 답변을 싣지 않았다. 공정성상 한 도구 우열로 쓰지 말 것"
+    },
+    {
+      "id": "b-03",
+      "title": "앤트로픽 연구: 삶의 만족도는 AI 사용량이 아니라 사용 목적과 관련",
+      "summary": "앤트로픽이 Claude 이용자 2,192명을 설문·인터뷰한 연구에서, 만족도·자신감 같은 지표는 사용 시간이나 대화 수와 거의 무관했다. 능력을 키우는 도구로 목적을 갖고 쓰는 사람의 점수가 높았고, 어쩔 수 없이 끌려가는 사람은 낮았다. 관찰 연구라 인과관계는 말할 수 없다고 한다.",
+      "type_guess": "질문거리",
+      "tools": ["Claude"],
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218111",
+      "source_name": "AI타임스",
+      "source_type": "언론",
+      "published": "2026-12-04",
+      "original_source_url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "claims": [
+        "앤트로픽이 2026-12-02 Claude 이용자 2,192명(3월)과 추적 조사 624명(9월) 연구를 공개했다",
+        "만족도 등 지표는 사용 시간·대화 수와 상관이 거의 없고 사용 목적과 관련이 있었다",
+        "6개월간 자신의 능력에 대한 자신감이 평균 0.09점(5점 척도) 하락했다"
+      ],
+      "work_use": "업무에서 AI를 어떻게 쓰는지(목적 있게 vs 끌려가듯) 방 사람들과 나누는 대화 소재",
+      "note": "Claude 이용자만 대상, 업무 한정 연구 아님"
+    }
+  ],
+  "skipped": [
+    {"url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/", "reason": "AI 챗봇과 무관(은행 사이트 추적 코드)"},
+    {"url": "https://www.aitimes.com/news/articleView.html?idxno=218128", "reason": "OpenAI 경영 전략·IPO 기사, 직장인 업무와 연결 약함"},
+    {"url": "https://www.aitimes.com/news/articleView.html?idxno=218130", "reason": "AI 관련주 시황, 업무 연결 없음"},
+    {"url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/", "reason": "OpenAI 매출 보도, 업무 연결 약함"},
+    {"url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/", "reason": "게임 제작 앱, 직장인 업무 무관"},
+    {"url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/", "reason": "안전성 평가 논쟁, 업무 연결 약함"},
+    {"url": "https://www.aitimes.com/news/articleView.html?idxno=218102", "reason": "수학 난제 연구 성과, 업무 연결 약함"},
+    {"url": "https://www.aitimes.com/news/articleView.html?idxno=218132", "reason": "앤트로픽 나스닥100 편입, 주식 소식"}
+  ],
+  "notes": "이 기간 직장인 업무 직결 언론 보도가 적었다. Gemini 관련 기간 내 언론 보도는 업무 관련 건을 찾지 못했다(도구 편중 주의: 수집 3건 중 Gemini 단독 없음). TechCrunch 12월 목록은 1페이지만 확인, AI타임스 목록은 12-04·05만 노출돼 11-29~12-03 구간이 부족하다. 해외 일부 매체(The Verge, Reuters, Ars Technica, 매일경제)는 검색 도구가 접근 불가."
+}

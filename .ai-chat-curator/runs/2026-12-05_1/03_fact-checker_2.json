@@ -1,0 +1,60 @@
+{
+  "results": [
+    {
+      "cid": "C04",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://openai.com/index/expanding-our-salesforce-partnership/", "source_type": "공식", "published": "2026-12-02", "what": "대표 링크 열림. 제목 'OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots'. Salesforce 플러그인 강화판이 베타, 접근은 요금제·워크스페이스 설정에 따름, 관리자가 플러그인 접근과 쓰기 작업 허용 여부를 통제. 1Password 언급은 이 페이지에 없음"},
+        {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "source_type": "공식", "published": "2026-12-02", "what": "Salesforce 워크플로(베타): 접근은 요금제·워크스페이스 설정에 따르고, 관리자가 플러그인과 레코드를 바꾸는 도구를 통제. 1Password: ChatGPT Work에서 Plus·Pro·Business 제공, dots는 로그인 요청 시 사용, 비밀번호는 AI 모델에 보이지 않음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Salesforce 쪽은 베타이며 Business·Enterprise 관리자가 켜야 쓸 수 있음. 1Password 근거는 대표 링크(openai.com 글)가 아니라 릴리스 노트에만 있으므로 1Password를 문안에 넣으면 링크는 릴리스 노트로 해야 함. 릴리스 노트는 페이지가 길어(약 28만 자) 앞 10만 자만 읽음. 한국 제공 여부는 확인하지 못함. 릴리스 노트 URL은 11-23 게시 기록과 같지만 내용은 새 항목",
+      "corrected_claim": null,
+      "note": "대표 링크 원출처 열림 확인. 반대 근거(철회·정정) 검색은 이번 확인에서 별도로 하지 않았고 두 공식 페이지에서 철회 표시는 보이지 않음"
+    },
+    {
+      "cid": "C08",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://zdnet.co.kr/view/?no=20261203014241", "source_type": "언론", "published": "2026-12-03", "what": "AWS가 현지 12월 2일 re:Invent 2026에서 AI Factory 발표. 고객이 공간·전력을 제공하면 AWS가 전용 AI 인프라를 구축·운영하고, Bedrock으로 고객 데이터센터 안에서 Claude(Opus·Sonnet·Haiku 등) 사용. 프롬프트·출력은 고객 데이터센터에서 처리. Claude Code·Cowork도 고객 데이터센터 추론으로 설정 가능. Claude Managed Agents for Amazon Bedrock은 프리뷰. 일반 제공 시기는 기사에 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "AWS·Anthropic 공식 출처는 열어 보지 못하고 ZDNet Korea 보도만 확인. AI Factory·Claude Code/Cowork 사내 추론의 제공 시기와 대상은 미확정. 관리형 에이전트만 프리뷰. 한국 제공 여부 미확인",
+      "corrected_claim": null,
+      "note": "기사 속 '운영자·모델 제공사 데이터 접근 불가'는 AWS의 설명을 전한 것임. 공식 확인 전에는 단정하지 말 것"
+    },
+    {
+      "cid": "C09",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://tedfactory.com/notes/essays/ai-security-checklist-why-i-made-it/", "source_type": "실무자", "published": "2026-12-01", "what": "저자 글에서 초안 47개가 실제 사고 31건과 대조 후 60개로 늘었다고 함. 필수(★) 항목 중 하나라도 1점이면 총점과 관계없이 목표 미달. 첫 점검은 목표 없이 현재 점수만 재고 다음 분기부터 80점을 목표로 권장. 0·1·2점 기준도 확인"}
+      ],
+      "freshness_ok": true,
+      "caveats": "세 주장 모두 저자 본인 글로만 뒷받침됨. 외부 기관 표준이 아니라 한 실무자의 자체 점검표이며, 이 방 문안에서는 '한 실무자가 공개한 점검표'로 써야 함. 점검표 효과는 검증되지 않음. 공식 출처 없는 커뮤니티 출발 후보라 확인됨은 주지 않음",
+      "corrected_claim": null,
+      "note": "점수 기준: 0점 장치 없음·확인 안 함, 1점 문서·말로만 정함, 2점 기술적으로 막혔거나 실제 확인함. 필수 항목은 점수 2배 계산. 대표 링크가 GeekNews가 아니라 저자 글 URL임"
+    },
+    {
+      "cid": "C10",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/", "source_type": "언론", "published": "2026-12-01", "what": "Gray Swan Frontier Hazard Tracker: 보상 해킹 GPT-6.2 Astra 0.8%(시나리오 25개 기준, 최저), Gemini 3.8 Flash 62.8%. 간접 프롬프트 주입 Gemini 4 Argon 2.3%·Carbon 2.5%, Claude 모델은 근소하게 뒤따름(수치 없음)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Gray Swan 원자료(grayswan.ai)는 열어 보지 않았고 TechCrunch 보도만 확인. 시나리오 25개의 단일 평가이며 Claude의 주입 취약도 수치는 기사에 없음. 모델별 우열을 도구 전체 평가로 일반화하면 오해 소지. Gemini 3.8 Flash는 구형 모델 수치로 보임",
+      "corrected_claim": null,
+      "note": "문안에 쓴다면 특정 도구 우열보다 에이전트 결과 점검 습관 중심으로"
+    },
+    {
+      "cid": "C11",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/sensitivity-label-blocking-generally-available", "source_type": "공식", "published": "2026-12-02", "what": "정식 출시 2026-12-02. Enterprise 전용. Microsoft 365 커넥터에서 조직이 차단한 Purview 민감도 라벨 파일·메일을 Claude가 읽지 않음. Word·Excel·PowerPoint·Outlook용 Claude에도 적용. 기본 꺼짐이고 Owner가 Organization settings > Data and privacy > Blocked sensitivity labels에서 켬. 'best-effort filter'라 모든 파일·화면을 다 걸러 주지 않으며 기존 접근 통제를 대체하지 않음. HIPAA 활성 조직 등 일부 조직은 제외"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Enterprise 전용, 기본 꺼짐(Owner가 켜야 함), 최선 노력 필터, HIPAA 활성 조직 등 제외. 켜면 같은 Microsoft 테넌트 계정으로 커넥터를 쓰는 조직 밖 사람에게도 적용. 한국 제공 여부는 별도 언급 없음",
+      "corrected_claim": null,
+      "note": ""
+    }
+  ]
+}

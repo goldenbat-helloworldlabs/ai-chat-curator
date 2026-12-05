@@ -1,0 +1,51 @@
+{
+  "perspective": "d",
+  "period": {"from": "2026-11-06", "to": "2026-12-05"},
+  "queries": [
+    "ChatGPT 업무 활용 후기 보고서 회의록 브런치 2026년 11월",
+    "Claude 엑셀 PPT 업무 자동화 사용기 티스토리 velog",
+    "Gemini 직장인 메일 회의록 활용 팁 블로그 2026",
+    "how I use Claude at work workflow tips newsletter November 2026",
+    "brunch.co.kr ChatGPT 업무 활용 실무 팁 12월",
+    "클로드 코워크 실무 사용 후기 직장인 2026.11",
+    "NotebookLM Gemini 3 보고서 작성 실무 후기 직장인 2026년 11월",
+    "\"2026.11\" OR \"2026년 11월\" 챗GPT 제미나이 클로드 업무 활용 팁 후기 블로그",
+    "stibee OR maily 뉴스레터 AI 업무 활용 12월 2026 Claude ChatGPT Gemini 실무"
+  ],
+  "items": [
+    {
+      "id": "d-01",
+      "title": "Claude 프로젝트·아티팩트로 반복 업무 공간 만들기",
+      "summary": "프로젝트 지침에는 말투·출력 형식·금지 규칙만 짧게 적고, 대화에서 확정된 기획안이나 기준표는 요약해 지식 베이스에 올려 두면 새 대화에서도 이어 쓸 수 있다는 설정 요령을 정리한 글이다. 주간 보고서 같은 반복 산출물은 아티팩트로 표준화하고, 계정 메모리 옵션으로 프로젝트 간 기억을 분리하는 방법도 다룬다.",
+      "type_guess": "업무 팁",
+      "tools": ["Claude"],
+      "url": "https://prob.co.kr/claude-projects-artifacts-cowork-workspace-guide/",
+      "source_name": "ProB AI 연구소",
+      "source_type": "실무자",
+      "published": "2026-12-04",
+      "original_source_url": null,
+      "claims": [
+        "Claude 프로젝트 지침과 지식 베이스는 역할이 나뉘며, 대화 간 정보는 자동으로 공유되지 않아 지식 베이스에 추가해야 한다",
+        "아티팩트를 쓰려면 설정(Capabilities)에서 파일 생성 기능을 켜야 한다",
+        "'계정 메모리 사용' 옵션을 끄면 프로젝트 메모리가 분리된다",
+        "2026년 12월 8일 모델 선택기에서 Sonnet 4.6이 제거되며 자동 전환되지 않는다(글 주장, 모델명 포함 교차 확인 필요)",
+        "요금제별로 아티팩트 기능 차이가 있고 데스크톱 앱 설치는 베타다"
+      ],
+      "work_use": "주간 보고서·기획안처럼 반복되는 문서 작업을 Claude 프로젝트에 맞춰 두는 장면"
+    }
+  ],
+  "skipped": [
+    {"url": "https://maily.so/halinote/posts/10z30qplzlw", "reason": "작성일 2026-02-28, 기간 밖"},
+    {"url": "https://brunch.co.kr/@f1f75b7743d443a/85", "reason": "작성일 2026-05-26, 기간 밖"},
+    {"url": "https://www.gpters.org/nocode/post/how-use-claude-cowork-0CdQIT9LWrd3Zbl", "reason": "작성일 2026-04-29, 기간 밖이며 기업교육 배너 포함"},
+    {"url": "https://www.juct.com/entry/클로드-코워크란-실제-써보니-업무-효율이-이렇게-달라졌습니다", "reason": "작성일 2026-04-14, 기간 밖"},
+    {"url": "https://www.gpters.org/llm-service/post/gemini-notebook-lm-combinations-KC1DuuH9Kxkyw1N", "reason": "작성일 2025-07-24, 기간 밖이며 기업교육 배너 포함"},
+    {"url": "https://tilnote.io/pages/69d9d6d66b890bb9dc84dcb9", "reason": "작성일 2026-04-11, 기간 밖이며 구독 할인 광고 링크 포함"},
+    {"url": "https://maily.so/nogadahunter/posts/w6ovp84yok5", "reason": "작성일 2026-04-10, 기간 밖이며 강의·VOD 판매 링크 포함"},
+    {"url": "https://wikidocs.net/340813", "reason": "수집 차단(403)으로 열람 불가"},
+    {"url": "https://wikidocs.net/335952", "reason": "수집 차단(403)으로 열람 불가"},
+    {"url": "https://aimatters.co.kr/ai-tool/54899/", "reason": "본문을 열 수 없어 작성일·내용 확인 불가"},
+    {"url": "https://wikidocs.net/blog/@openwiki/31055/", "reason": "제목상 2026년 9월 글, 기간 밖"}
+  ],
+  "notes": "관점 d 검색에서 기간(11-06~12-05) 안에 작성일이 확인된 실무자 글은 1건뿐이었다. 검색 도구가 날짜 필터를 못 줘 대부분 2026년 4~5월 이전 글이 나왔다. 기간 밖이지만 지금도 유효한 팁: Claude Cowork 후기(brunch 5월)의 'PPT는 슬라이드별 목적·핵심 메시지를 먼저 설계한 뒤 마지막에 제작 요청하면 토큰 절약', 메일리 4월 글의 'ChatGPT 커스텀 지침에 직무·보고 대상·문서 형식 적기, 고객명·금액 익명화 입력'. d-01은 자사 콘텐츠 링크가 있으나 판매 유도는 확인되지 않았고, 글에 적힌 모델명(Sonnet 4.6 제거, Sonnet 5.5)은 공식 확인이 필요하다."
+}

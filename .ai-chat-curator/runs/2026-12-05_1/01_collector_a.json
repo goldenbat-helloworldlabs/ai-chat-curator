@@ -1,0 +1,163 @@
+{
+ "perspective": "a",
+ "period": {
+  "from": "2026-11-29",
+  "to": "2026-12-05"
+ },
+ "queries": [
+  "공식 페이지 직접 확인: ChatGPT Release Notes, Claude changelog, Gemini release notes, Workspace Updates 블로그, openai.com/news, anthropic.com/news"
+ ],
+ "items": [
+  {
+   "id": "a-01",
+   "title": "Claude Design, 12월 14일 독립 사이트 종료하고 Claude로 이전",
+   "summary": "Claude Design이 Claude 안의 아티팩트 유형으로 옮겨졌다. claude.ai/design 독립 사이트는 12월 14일에 닫히므로 그 전에 프로젝트를 Claude로 옮기거나 ZIP으로 내려받아야 한다. 이동은 되돌릴 수 없고 채팅·댓글은 따로 저장해야 한다.",
+   "type_guess": "주의할 점",
+   "tools": [
+    "Claude"
+   ],
+   "url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+   "source_name": "Claude 변경 내역",
+   "source_type": "공식",
+   "published": "2026-12-01",
+   "original_source_url": null,
+   "claims": [
+    "Claude Design 독립 사이트(claude.ai/design)가 2026-12-14에 종료된다",
+    "프로젝트는 'Move to Claude' 또는 ZIP 다운로드로 옮길 수 있고, 이동은 되돌릴 수 없다",
+    "채팅과 댓글은 이동·ZIP에 포함되지 않는다"
+   ],
+   "work_use": "Claude Design으로 만든 발표자료·시안을 쓰는 사람이 기한 전에 백업해야 함"
+  },
+  {
+   "id": "a-02",
+   "title": "Google Meet 실시간 음성 번역, Gemini 4 Live Translate로 교체",
+   "summary": "Meet의 실시간 음성 번역 모델이 Gemini 4 Live Translate로 바뀌어 번역 음성이 나오기까지 대기가 3초 이상에서 2초 미만으로 줄었다. 말하는 언어 감지도 좋아져 통화 중 언어를 바꿔도 따라간다. 12월 2일부터 순차 적용된다.",
+   "type_guess": "소식",
+   "tools": [
+    "Gemini"
+   ],
+   "url": "https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html",
+   "source_name": "Google Workspace Updates",
+   "source_type": "공식",
+   "published": "2026-12-03",
+   "original_source_url": null,
+   "claims": [
+    "Meet 음성 번역이 Gemini 4 Live Translate로 바뀌어 대기 시간이 3초 이상에서 2초 미만으로 줄었다",
+    "적용 대상은 Business/Enterprise Standard·Plus, Google AI Pro·Ultra 등이며 12월 2일부터 순차 적용된다",
+    "참가자가 회의 중 직접 켜야 하며 기본은 꺼짐이다"
+   ],
+   "work_use": "해외 거래처·지사와 화상회의할 때 통역 없이 쓰는 장면"
+  },
+  {
+   "id": "a-03",
+   "title": "Claude Enterprise, Purview 민감도 라벨 차단 정식 출시",
+   "summary": "Microsoft Purview 민감도 라벨이 붙은 파일·메일을 Claude가 읽지 못하게 막는 기능이 정식 출시됐다. Microsoft 365 커넥터와 Word·Excel·PowerPoint·Outlook용 Claude에 적용된다. Enterprise 전용이며 기본은 꺼짐, 최선 노력 방식이라 기존 접근 통제를 대체하지 않는다.",
+   "type_guess": "주의할 점",
+   "tools": [
+    "Claude"
+   ],
+   "url": "https://claude.com/changelog/sensitivity-label-blocking-generally-available",
+   "source_name": "Claude 변경 내역",
+   "source_type": "공식",
+   "published": "2026-12-02",
+   "original_source_url": null,
+   "claims": [
+    "민감도 라벨 차단이 2026-12-02 정식 출시됐다",
+    "Enterprise 요금제 전용이고 HIPAA 활성 조직 등은 제외된다",
+    "최선 노력 필터이며 모든 파일·화면을 다 걸러 주지는 않는다"
+   ],
+   "work_use": "사내 문서 보안 담당자·IT 관리자가 Claude Office 연동을 도입할 때 확인할 점"
+  },
+  {
+   "id": "a-04",
+   "title": "Claude 자동 연결(auto-connect) 정식 출시",
+   "summary": "관리자가 켜 두면 이메일이 일치하는 구성원은 지원 앱을 처음 쓸 때 로그인 화면 없이 바로 연결된다. Team·Enterprise에서 쓸 수 있다. Claude는 조직 소속만 확인하고 SSO·MFA는 따로 확인하지 않는다.",
+   "type_guess": "소식",
+   "tools": [
+    "Claude"
+   ],
+   "url": "https://claude.com/changelog/claude-auto-connect-is-generally-available",
+   "source_name": "Claude 변경 내역",
+   "source_type": "공식",
+   "published": "2026-12-01",
+   "original_source_url": null,
+   "claims": [
+    "auto-connect가 2026-12-01 정식 출시됐다",
+    "Team·Enterprise에서 쓸 수 있다",
+    "Claude는 조직 소속만 확인하고 SSO·MFA는 확인하지 않는다"
+   ],
+   "work_use": "팀에 Claude 커넥터(메일·드라이브 등)를 깔아 줄 때 구성원 설정 부담을 줄이는 장면"
+  },
+  {
+   "id": "a-05",
+   "title": "Claude Team·Enterprise 모바일 앱 접근 제어",
+   "summary": "조직 소유자가 조직의 Claude 모바일 앱 접근을 제한하거나 막을 수 있게 됐다. Team·Enterprise 소유자용 정식 기능이다.",
+   "type_guess": "주의할 점",
+   "tools": [
+    "Claude"
+   ],
+   "url": "https://claude.com/changelog/control-claude-mobile-access",
+   "source_name": "Claude 변경 내역",
+   "source_type": "공식",
+   "published": "2026-12-02",
+   "original_source_url": null,
+   "claims": [
+    "Team·Enterprise 소유자가 모바일 앱 접근을 제한·차단할 수 있다"
+   ],
+   "work_use": "회사 정책상 모바일 AI 사용 통제가 필요한 관리자"
+  },
+  {
+   "id": "a-06",
+   "title": "ChatGPT 세금 점검(Tax Checkup) 미국 출시",
+   "summary": "납부하거나 환급받을 세금을 추정하고 적용 가능한 공제를 살펴 보는 기능이 미국 Free·Go·Plus·Pro 사용자에게 순차 제공된다. 신고나 납부는 대신 하지 않는다. 한국 사용자와는 직접 관련이 적다.",
+   "type_guess": "소식",
+   "tools": [
+    "ChatGPT"
+   ],
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "source_name": "OpenAI 릴리스 노트",
+   "source_type": "공식",
+   "published": "2026-12-03",
+   "original_source_url": null,
+   "claims": [
+    "Tax Checkup이 미국의 적격 Free·Go·Plus·Pro 사용자에게 순차 제공된다",
+    "세금 신고나 납부는 하지 않는다"
+   ],
+   "work_use": "업무 직접 연관은 약함(해외 근무자·미국 법인 한정). 후보 말미용"
+  },
+  {
+   "id": "a-07",
+   "title": "ChatGPT Salesforce 워크플로 업데이트(베타)와 1Password 로그인",
+   "summary": "ChatGPT의 Salesforce 플러그인에서 개별 워크플로를 쓸 수 있게 하는 베타 업데이트가 12월 2일 공지됐다. 접근 범위는 요금제와 워크스페이스 설정에 따르고, 레코드를 바꿀 수 있는 도구는 관리자가 통제한다. 같은 날 Plus·Pro·Business에 1Password 로그인도 추가됐고 AI 모델은 비밀번호를 보지 못한다.",
+   "type_guess": "소식",
+   "tools": [
+    "ChatGPT"
+   ],
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "source_name": "OpenAI 릴리스 노트",
+   "source_type": "공식",
+   "published": "2026-12-02",
+   "original_source_url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+   "claims": [
+    "Salesforce 워크플로(베타) 접근은 요금제·워크스페이스 설정에 달려 있고 관리자가 레코드 수정 도구를 통제한다",
+    "1Password 로그인이 ChatGPT Work와 dots에서 Plus·Pro·Business에 제공되며 AI 모델은 비밀번호를 보지 못한다"
+   ],
+   "work_use": "영업·CS 담당자가 CRM 업무를 ChatGPT에서 처리하는 장면"
+  }
+ ],
+ "skipped": [
+  {
+   "url": "https://claude.com/changelog/claude-comes-to-apple-watch",
+   "reason": "이미 제안한 Apple Watch 도움말 링크와 같은 주제(links.txt에 support 글 존재)"
+  },
+  {
+   "url": "https://claude.com/changelog/plugins-page-reaches-team-enterprise",
+   "reason": "이미 제안한 Projects·Team 글과 성격 겹침, 업무 관련도 낮음"
+  },
+  {
+   "url": "https://claude.com/changelog/claude-sonnet-4-5-retired",
+   "reason": "API 개발자 대상이라 직장인 일반 업무와 거리"
+  }
+ ],
+ "notes": "Gemini 릴리스 노트에는 기간 내 항목 없음(최신 2026.11.19). Anthropic news는 기간 내 PQC 공동성명만 있음(업무 팁과 무관). Meet 영상 요약 글은 links.txt에 이미 있어 제외. a-06·a-07 ChatGPT 릴리스 노트는 이미 제안한 링크와 URL이 같아 중복 가능성이 있으니 정리 단계에서 확인. 추가 후보: Meet 회의 배지 통합(2026-12-04, 업무 관련도 낮음), Claude 추론 훅 업로드 파일 검사(2026-12-04, 베타·보안 관리자용). ChatGPT 릴리스 노트 뒤쪽 186k자는 읽지 않음."
+}

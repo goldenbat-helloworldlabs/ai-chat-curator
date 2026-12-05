@@ -1,0 +1,69 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "확인됨",
+      "evidence": [{"url": "https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html", "source_type": "공식", "published": "2026-12-03", "what": "대기 3초 이상에서 2초 미만, 12-02부터 순차 적용(최대 15일), 지원 요금제, 회의 시작 시 기본 꺼짐 확인"}],
+      "freshness_ok": true,
+      "caveats": "지원: Business/Enterprise Standard·Plus, Frontline Plus, Google AI Pro·Ultra, AI Pro for Education, AI Expanded/Ultra Access 등. 순차 적용이라 최대 15일 걸릴 수 있음. 참가자는 회의 중 직접 켜야 함(관리자는 Meet용 Gemini 설정이 켜져 있으면 기본 켜짐으로 둘 수 있고 OU·그룹별 변경 가능). 한국 적용 여부는 글에 별도 언급 없음.",
+      "corrected_claim": null,
+      "note": "claim 3의 '기본은 꺼짐'은 최종 사용자 기준. 관리자 기본값은 켜짐."
+    },
+    {
+      "cid": "C02",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://antigravity.google/terms/", "source_type": "공식", "published": "unknown", "what": "6조: 위반 시 Antigravity 접근이 정지될 수 있고 이의 제기 경로가 있으며 '더 넓은 구글 계정에는 영향이 없다'. 페이지에 날짜 표기 없음"},
+        {"url": "https://antigravity.google/docs/faq/", "source_type": "공식", "published": "unknown", "what": "FAQ에도 같은 내용(Antigravity 접근 정지, 구글 계정 전체엔 영향 없음). 날짜 표기 없음"},
+        {"url": "https://flaviocopes.com/google-ai-account-bans/", "source_type": "커뮤니티", "published": "2026-12-04", "what": "11-28 개발자 계정 잠김, 11-29 복구, 11-30 피차이 '자동 계정 보안 신호 때문, Antigravity 사용 때문 아님', 12-01 약관 개정을 정리한 2차 글. 구글 News·피차이·Varun Mohan X 게시물을 링크하나 X는 직접 열지 못함"},
+        {"url": "https://x.com/sundarpichai/status/2127253022636130380", "source_type": "공식", "published": "unknown", "what": "열리지 않음(HTTP 402). 직접 확인 못 함"}
+      ],
+      "freshness_ok": true,
+      "caveats": "약관의 범위는 Antigravity 접근 정지이며 'Gemini' 일반 이용 전체에 대한 약속으로 읽으면 안 됨(claim 1의 'Gemini'는 약관에 명시되지 않음). 12-01 개정일과 피차이 발언·'오탐' 해명은 2차 글을 통한 것으로 직접 확인 못 함. 이 사안은 Antigravity 개발 도구 이용자 이야기이며 업무용 Gemini 앱 이용과 직접 연결된 증거는 없음. '오탐'은 구글 측이 특정 사례에 대해 한 설명이고 일반 원인 규명이 아님. 피차이는 '계정 정지를 검토하겠다'가 아니라 보안 신호 오탐 확인과 SMS 인증 확대·프로세스 개선 우선을 언급한 것으로 전해짐.",
+      "corrected_claim": "구글 Antigravity 약관·FAQ는 위반 시 Antigravity 접근만 정지될 수 있고 구글 계정 전체에는 영향이 없다고 밝힌다. 한 개발자의 Gmail 잠금은 자동 계정 보안 신호 때문이었고 복구됐다고 전해진다(2차 글 기준). '구글 CEO가 Gemini 관련 계정 정지를 검토하겠다'는 표현은 근거와 다르다.",
+      "note": "claim 1 부분 확인(범위는 Antigravity), claim 2 약관 개정일은 2차 글만, claim 3 표현 부정확, claim 4 2차 글에서 Varun Mohan 설명으로 전해짐. 커뮤니티 출발 후보라 확인됨 부여 안 함. 문안은 Antigravity 약관 링크를 대표 링크로 하고 Antigravity 한정으로 써야 함."
+    },
+    {
+      "cid": "C03",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {"url": "https://maccus.fr/en/icecat-openai-lawsuit/", "source_type": "커뮤니티", "published": "2026-12-03", "what": "12-02 Icecat이 암스테르담 지방법원에 제소 발표, 1억 5,500만 유로는 NOS 보도·Icecat 자체 추산, OpenAI는 NOS에 '관련 법에 따라 개발' 반박, 소장 비공개, 크롤링 주장은 Icecat 서버 로그 근거. 개인 블로그 2차 글이며 NOS 원문 링크를 직접 열지 못함"},
+        {"url": "https://iceclog.com", "source_type": "실무자", "published": "unknown", "what": "메인 페이지에서 소송 관련 글을 찾지 못함(12-01~12-04 글은 소송 무관)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "NOS 원문, Icecat 보도자료, 법원 자료, OpenAI 공식 입장을 직접 확인하지 못했고 웹 검색에서도 이 소송 보도가 잡히지 않음. 모든 주장이 Icecat 일방 주장이거나 2차 글 전언. 청구액은 Icecat 자체 추산. 문안에 쓰려면 NOS 등 원 보도를 먼저 확인해야 하며, 쓴다면 '~라고 보도됐다·주장한다'로 한정하고 침해 여부를 단정하지 않아야 함.",
+      "corrected_claim": null,
+      "note": "claim 1~4 모두 maccus.fr 글에서 확인된 전언일 뿐 독립 확인 없음. 대표 링크를 NOS·Icecat 원출처로 교체할 수 있을 때만 사용 권장."
+    },
+    {
+      "cid": "C05",
+      "status": "확인됨",
+      "evidence": [{"url": "https://claude.com/changelog/claude-design-has-moved-into-claude", "source_type": "공식", "published": "2026-12-01", "what": "claude.ai/design 12-14 종료, 프로젝트 소유자가 'Move to Claude' 또는 ZIP 다운로드, 이동은 되돌릴 수 없고 원본은 읽기 전용, 채팅·댓글은 이동·다운로드에 포함 안 됨"}],
+      "freshness_ok": true,
+      "caveats": "이동·다운로드는 프로젝트 소유자가 해야 함. 이동하면 원본은 읽기 전용이 됨. 이동 불가 항목은 ZIP으로 따로 내려받아야 함.",
+      "corrected_claim": null,
+      "note": "철회·연기 관련 정정은 별도 검색하지 않았으며 공식 변경 내역 외 반대 근거는 확인하지 못함."
+    },
+    {
+      "cid": "C06",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://prob.co.kr/claude-projects-artifacts-cowork-workspace-guide/", "source_type": "실무자", "published": "2026-12-04", "what": "지침·지식 베이스 역할, 아티팩트용 파일 생성 설정, 계정 메모리 옵션, 요금제별 차이, 데스크톱 앱 베타를 정리한 글(2026-11 기준 정보라고 밝힘)"},
+        {"url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects", "source_type": "공식", "published": "unknown", "what": "지침은 프로젝트 모든 채팅에 적용, 지식 베이스에 추가하지 않은 정보는 채팅 간 공유 안 됨, 프로젝트 메모리 분리를 위해 'Use account memory' 끄기. 페이지에 'Updated this week' 표기만 있음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "claim 1과 3은 공식 도움말로 확인(claim 3은 프로젝트 메모리 페이지 설명 기준). claim 2(설정 > Capabilities의 파일 생성)와 claim 4(요금제별 차이, 데스크톱 앱 베타)는 공식 페이지를 직접 열지 못해 실무자 글 전언 수준. 요금제별 기능이 다르니 문안은 요금제를 단정하지 말 것. 메뉴 이름은 UI 개편으로 바뀔 수 있음.",
+      "corrected_claim": null,
+      "note": "글의 Sonnet 4.6 제거 주장은 이번 확인 대상에서 제외(큐레이터 지시). 지침·지식 베이스 분리 요령만으로 문안을 쓰면 공식 근거로 충분."
+    },
+    {
+      "cid": "C07",
+      "status": "부분 확인",
+      "evidence": [{"url": "https://news.ycombinator.com/item?id=50763257", "source_type": "커뮤니티", "published": "unknown", "what": "작성자(muddi900)가 Claude 데스크톱에 Chrome 접근으로 WhatsApp 데이터 옮기기를 맡겼더니 평소의 약 3배 걸렸다고 주장. 유일한 댓글은 반복 작업은 에이전트와 워크플로 사이에 놓이며 채팅형은 탐색·질의·새 문제에 맞는다는 의견. 페이지에 정확한 날짜 없이 '8시간 전'으로만 표시"}],
+      "freshness_ok": true,
+      "caveats": "한 사용자의 일화이며 공식·언론 근거 없음. '메신저'는 WhatsApp이고 '3배'는 '평소 작업 시간의 약 3배'(작성자 표현)로 직접 하는 것의 3배라고 단정할 수 없음. 댓글은 1건뿐이라 '의견이 있다' 이상으로 쓰면 과장. 질문 형태로만 쓸 것.",
+      "corrected_claim": "한 HN 사용자가 Claude 데스크톱에 브라우저로 WhatsApp 접근을 줘 데이터 옮기기를 시켰더니 평소보다 약 3배 걸렸다고 올렸고, 댓글 1건이 반복 업무는 고정 워크플로가 맞을 수 있다는 의견을 냈다.",
+      "note": "커뮤니티 출발이라 확인됨 부여 안 함. 사실 주장이라기보다 사용 경험 공유이므로 질문거리로는 사용 가능."
+    }
+  ]
+}
