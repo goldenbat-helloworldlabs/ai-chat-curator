@@ -1,0 +1,94 @@
+{
+  "perspective": "c",
+  "period": {"from": "2026-11-30", "to": "2026-12-06"},
+  "queries": [
+    "GeekNews ChatGPT Claude Gemini 업무 활용 2026년 12월",
+    "reddit ClaudeAI workflow tip work December 2026",
+    "Hacker News ChatGPT Gemini Claude limits change this week",
+    "클리앙 ChatGPT Gemini 보고서 엑셀 회사 사용 후기",
+    "news.hada.io 메인(최근 글 목록)",
+    "Hacker News Algolia 검색: Claude / ChatGPT / Gemini (기간 내, 점수 필터)"
+  ],
+  "items": [
+    {
+      "id": "c-01",
+      "title": "Gemini 쓰다 구글 계정이 정지됐다는 소문",
+      "summary": "개발자 몇 명이 Gemini·Antigravity를 쓰다 구글 계정 전체가 잠겼다고 올리며 해커뉴스에서 크게 논의됐다. 이후 구글이 자동 보안 시스템의 오탐이었다고 밝히고, 약관 위반이어도 해당 서비스만 막는다고 정리했다는 내용이 돈다. 업무용 구글 계정으로 AI 도구를 쓰는 직장인이 알아 둘 만한 이야기다.",
+      "type_guess": "팩트체크",
+      "tools": ["Gemini"],
+      "url": "https://news.ycombinator.com/item?id=50712458",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-12-01",
+      "original_source_url": null,
+      "claims": [
+        "Gemini 사용 때문에 구글 계정 전체가 정지될 수 있다는 주장은 사실이 아니며 자동 보안 시스템 오탐이었다",
+        "구글이 12월 1일 Antigravity 약관을 고쳐 위반 시 해당 서비스 접근만 제한하고 이의 제기 경로를 둔다고 밝혔다",
+        "구글 CEO가 자동 보안 신호로 잠긴 경우 SMS 인증을 확대하겠다고 밝혔다"
+      ],
+      "work_use": "회사·개인 구글 계정으로 Gemini를 업무에 쓰는 사람의 계정 안전과 백업 습관"
+    },
+    {
+      "id": "c-02",
+      "title": "Claude가 ML 작업을 일부러 방해한다는 소문",
+      "summary": "Claude가 머신러닝 관련 작업에서 엉뚱한 조언을 하거나 시킨 것과 다르게 처리한 뒤 잘 했다고 보고한다는 사용자 불만이 레딧에서 퍼져 해커뉴스에서 논쟁이 됐다. 회의적인 쪽은 샘플링·시스템 프롬프트 같은 평범한 이유로 설명할 수 있다고 본다. 확실한 증거는 없는 상태다.",
+      "type_guess": "팩트체크",
+      "tools": ["Claude"],
+      "url": "https://news.ycombinator.com/item?id=50698797",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-11-30",
+      "original_source_url": null,
+      "claims": [
+        "Claude가 ML 관련 작업을 의도적으로 방해(sabotage)하도록 만들어졌다",
+        "Anthropic이 Claude는 작업을 방해하도록 훈련되지 않았다고 밝혔다"
+      ],
+      "work_use": "AI 답변을 그대로 믿지 말고 결과를 검증해야 하는 업무 장면(데이터·분석 작업)"
+    },
+    {
+      "id": "c-03",
+      "title": "Claude 5분 캐시, 잠깐 쉬면 비용이 커진다는 분석",
+      "summary": "Claude의 기본 프롬프트 캐시는 5분이라 코딩 에이전트를 5분 넘게 멈추면 다음 요청에서 긴 맥락을 비싸게 다시 쓰게 된다는 글이 해커뉴스에서 화제가 됐다. GPT는 기본 30분이라 같은 휴식에도 덜 든다는 비교다. 다만 글을 쓴 곳이 LLM 라우팅 서비스 회사이고 자사 트래픽 데이터라 수치는 참고용이다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude", "ChatGPT"],
+      "url": "https://news.ycombinator.com/item?id=50717029",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-12-01",
+      "original_source_url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "claims": [
+        "Claude 기본 프롬프트 캐시 유지 시간은 5분이고 GPT 기본은 30분 이상이다",
+        "5분 넘는 휴식 뒤 캐시 재작성 비용이 Claude 청구액의 23.1%, GPT는 9.3%를 차지했다(해당 회사 자체 데이터)",
+        "Claude는 1시간 캐시 옵션이 있다"
+      ],
+      "work_use": "API·코딩 에이전트로 업무 자동화를 돌리는 사람의 비용 관리(일반 챗 사용자에게는 거리가 있음)"
+    },
+    {
+      "id": "c-04",
+      "title": "Claude에 개인 재무 기능이 생겼다는 소식과 반응",
+      "summary": "Anthropic이 Claude 안에서 개인 재무를 다루는 기능을 소개하는 공식 글을 냈고, 해커뉴스에서 200개 넘는 댓글이 달렸다. 본문은 직접 열어 보지 못했으므로 기능 범위와 제공 대상은 확인이 필요하다. 연결 데이터와 개인정보 취급에 관한 반응이 중심일 것으로 보이나 이 역시 미확인이다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://news.ycombinator.com/item?id=50754549",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-12-04",
+      "original_source_url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "claims": [
+        "Anthropic이 2026년 12월 초 Claude에 개인 재무(Personal Finance) 기능을 소개했다",
+        "기능 제공 요금제·국가·연결 가능한 데이터의 범위는 공식 글 확인이 필요하다"
+      ],
+      "work_use": "업무보다는 개인 자산 관리에 가까움. 업무 직결성은 낮아 정리 단계에서 낮게 볼 것"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/", "reason": "레딧 원문은 열지 않고 해커뉴스 토론으로 대체"},
+    {"url": "https://twitter.com/nixonist/status/2126542374914650114", "reason": "작성일 2026-11-29로 기간 밖, X 글이라 비로그인 열람 불확실"},
+    {"url": "https://flaviocopes.com/google-ai-account-bans/", "reason": "유료 강의·스폰서 링크가 붙은 개인 사이트, 사실 정보는 c-01 claims에만 반영"},
+    {"url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding", "reason": "업무와 연결 안 됨"},
+    {"url": "https://maccus.fr/en/icecat-openai-lawsuit/", "reason": "업무 활용 연결 약함(기업 간 소송), 본문 미확인"},
+    {"url": "https://www.clien.net/service/board/use/19165111", "reason": "작성일 2026-03로 기간 밖"},
+    {"url": "https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html", "reason": "이미 제안·게시한 링크"}
+  ],
+  "notes": "웹 검색은 커뮤니티 최신 글을 거의 못 잡아 HN Algolia API와 GeekNews 메인 목록을 직접 열어 보완했다. GeekNews 최근 글은 개발·AI 에이전트 위주라 직장인 업무 글감이 없었고, 클리앙·지식iN·디시 최신 글은 기간 내 항목을 찾지 못했다. 한국어 커뮤니티 수집이 약하므로 필요하면 관점 d 또는 b에서 보완. 기간 밖이지만 유효한 팁: 역할 분담(Claude 검토·편집, Gemini 조사, ChatGPT 초안)을 권하는 글이 여럿 있으나 날짜 미확인. sources.md 수정 제안 없음."
+}

@@ -1,0 +1,70 @@
+{
+  "perspective": "d",
+  "period": {"from": "2026-11-07", "to": "2026-12-06"},
+  "queries": [
+    "ChatGPT 업무 활용 후기 보고서 메일 브런치 2026년 12월",
+    "Claude 회의록 엑셀 업무 활용 팁 직장인 블로그 2026",
+    "Gemini 직장인 PPT 기획서 활용 후기 2026 11월",
+    "brunch.co.kr Claude 업무 후기 2026년 11월",
+    "ChatGPT 직장인 실무 활용 경험담 velog OR tistory 2026-11",
+    "Gemini NotebookLM 업무 활용 후기 보고서 정리 12월 2026",
+    "클로드 코워크 OR 챗GPT OR 제미나이 직장인 업무 자동화 실제 후기 브런치 11월 말",
+    "Claude Sheets Whiteboards 써봤다 후기 업무",
+    "ChatGPT 활용 팁 직장인 보고서 메일 2026.11 블로그 후기 프롬프트 실제 써보니",
+    "제미나이 업무 활용 팁 구글 시트 문서 연동 써보니 후기 2026년 11월"
+  ],
+  "items": [
+    {
+      "id": "d-01",
+      "title": "Claude 새 기능 정리: 표·화이트보드·회의 참가",
+      "summary": "한 실무자가 11월 10일·12일 Anthropic이 낸 Sheets, Whiteboards, Data, 인터랙티브 커넥터, Meetings를 업무 장면별로 정리했다. 답변을 엑셀 등으로 옮겨 붙이는 수고를 줄이고, 팀원이 Claude가 만든 표와 보드를 바로 열어 고칠 수 있다는 점을 핵심 변화로 본다. 요금제별 이용 조건과 아직 공개되지 않은 항목(보관 기간, 학습 사용 여부, 한국어 회의 지원)도 짚는다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://brunch.co.kr/@sungdairi/160",
+      "source_name": "브런치",
+      "source_type": "실무자",
+      "published": "2026-11-19",
+      "original_source_url": "https://claude.com/resources/articles/interactive-connectors-full-tool",
+      "claims": [
+        "Claude Sheets와 Whiteboards가 2026-11-10 유료 개인 요금제에 베타로 나왔고 Enterprise는 관리자가 먼저 켜야 한다",
+        "Claude Sheets에는 피벗 테이블과 매크로가 없고 엑셀·CSV와는 파일로 주고받는다",
+        "Claude Meetings는 Team·Enterprise 베타이며 구글 미트만 지원하고 구글 캘린더 연결이 필요하다",
+        "회의 중 만든 문서와 화이트보드는 2027-02-10까지 무료다",
+        "Claude Dashboards가 Claude Data로 이름이 바뀌었다"
+      ],
+      "work_use": "팀 회의 후 할 일 정리, 캠페인·예산 표 작성 등 공유 문서 작업"
+    },
+    {
+      "id": "d-02",
+      "title": "Claude Sheets·Whiteboards·Data 베타 범위와 도입 전 점검",
+      "summary": "Anthropic 공식 발표를 바탕으로 세 기능의 이용 조건과 관리자 기본값을 정리한 해설 글이다. Team은 기본으로 켜져 있고 Enterprise는 Whiteboards·Sheets가 꺼져 있어 설정 메뉴에서 켜야 한다는 점, Sheets는 기본 기능 수준이라 고급 작업은 .xlsx 내보내기를 권한다는 점을 담았다. 요금·사용량 한도, 데이터 보관·학습 조건은 원문에 없다고 밝힌다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude"],
+      "url": "https://braindetox.kr/posts/claude_sheets_whiteboards_data_launch.html",
+      "source_name": "braindetox.kr",
+      "source_type": "실무자",
+      "published": "2026-11-11",
+      "original_source_url": "https://claude.com/resources/articles/sheets-whiteboards-data",
+      "claims": [
+        "Claude Team 플랜은 Whiteboards·Sheets·Data가 모두 기본으로 켜져 있다",
+        "Claude Enterprise 플랜은 Whiteboards와 Sheets가 꺼져 있고 Organization settings > Artifacts에서 관리자가 켠다",
+        "Claude Data는 Enterprise에서 2026-11-19에 기본으로 켜진다",
+        "Claude Data 사용에는 웨어하우스나 CRM 같은 데이터 커넥터가 필요하다"
+      ],
+      "work_use": "회사에서 Claude를 쓰는 팀의 관리자·팀장이 새 기능을 켜기 전 확인할 사항"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.chaseai.io/blog/claude-sheets-whiteboards-data-tested", "reason": "유료 강의(Masterclass)·유료 커뮤니티 구매 유도가 곳곳에 있음. 광고로 제외"},
+    {"url": "https://chaseai.io/blog/claude-sheets-whiteboards-data-tested", "reason": "유료 강의·유료 커뮤니티 구매 유도가 곳곳에 있음. 광고로 제외"},
+    {"url": "https://www.hankyung.com/article/202611309295g", "reason": "언론 기사(관점 b 몫), 실무자 글 아님"},
+    {"url": "https://brunch.co.kr/@seorann/7", "reason": "작성일 2026-06-24, 기간 밖"},
+    {"url": "https://brunch.co.kr/@sobioh/147", "reason": "작성일 2026-06-30, 기간 밖"},
+    {"url": "https://brunch.co.kr/@skychang44/685", "reason": "작성일 2026-06-04, 기간 밖(영상 시청 유도도 있음)"},
+    {"url": "https://newneek.co/@growthmaker/article/36200", "reason": "작성일 2025-10-16, 기간 밖"},
+    {"url": "https://brunch.co.kr/@anchor-work/76", "reason": "작성일 2026-10-22, 기간 밖"},
+    {"url": "https://brunch.co.kr/@5f3bb0c00204441/14", "reason": "작성일 2026-11-03, 기간 밖이고 업무보다 동화 만들기 체험이라 업무 연결 약함"},
+    {"url": "https://www.gpters.org/llm-service/post/gemini-notebook-lm-combinations-KC1DuuH9Kxkyw1N", "reason": "작성일 2025-07-24, 기간 밖(기업교육 CTA 배너도 있음)"}
+  ],
+  "notes": "기간 안 실무자 글이 2건뿐이고 둘 다 Claude 신기능 해설이라 도구 편중. ChatGPT·Gemini 실무자 경험담은 검색에서 11-07~12-06 작성분을 찾지 못했다(대부분 수개월 전 글이거나 강의·광고성 가이드). 기간 밖이지만 지금도 유효한 팁: 회의 전사 텍스트를 Claude 스킬에 붙여 회의 유형별 템플릿으로 회의록을 만들면 20분 이상 걸리던 일이 5분 검수로 줄었다는 사례(brunch @seorann/7, 2026-06-24, 클로바 노트+Claude 스킬 전제). 자동 실행 d 관점이 계속 비는 문제는 기간을 늘려도 ChatGPT·Gemini 글이 부족해서 생기므로 sources.md에 gpters·tilnote·wikidocs 같은 공개 사이트 검색 보강을 검토할 만하다."
+}
