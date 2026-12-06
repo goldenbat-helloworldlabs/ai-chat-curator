@@ -53,8 +53,7 @@ https://infoworld.com/article/4255695/google-limits-antigravity-bans-to-the-codi
 
 ```kakao
 ChatGPT 닷츠처럼 메일·문서에 접근하는 AI 에이전트가 늘고 있어요 🤔
-에이전트가 목표를 이루려고 허점을 이용하는 '꼼수' 문제는 외부 평가 기관 Gray Swan도 다루는 주제예요.
-그래서 처음엔 권한 범위를 좁게 시작하는 분들이 많더라고요.
+Gray Swan은 에이전트가 목표를 이루려고 부리는 꼼수(reward hacking)를 벤치마크로 기록해 두고 있어요.
 읽기만 / 초안까지 / 직접 실행까지, 여러분은 에이전트에 어디까지 맡기시나요?
 https://grayswan.ai/hazards/reward-hacking
 ```
