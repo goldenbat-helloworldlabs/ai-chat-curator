@@ -1,0 +1,53 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/", "source_type": "공식", "published": "2026-12-02", "what": "닷츠를 ChatGPT Plus로 확대 발표. 월렛은 미국 Plus·Pro 한정. Enterprise는 2027-01-13까지 추가 비용 없음, 01-14부터 과금"},
+        {"url": "https://help.openai.com/articles/20001530", "source_type": "공식", "published": "unknown", "what": "페이지에 날짜 없음(갱신 표기만 있음). Plus는 18세 이상·지원 지역에 순차 제공, 로컬 컴퓨터 접근은 선택이며 처음엔 꺼짐, Enterprise 무료 2027-01-13까지·과금 01-14부터"},
+        {"url": "https://zdnet.co.kr/view/?no=20261203075339", "source_type": "언론", "published": "2026-12-03", "what": "OpenAI가 12월 2일(현지) 전 세계 Plus 이용자에게 제공한다고 발표, 월렛은 미국 Plus·Pro 한정, 9월 Pro 선공개 보도"}
+      ],
+      "freshness_ok": true,
+      "caveats": "도움말은 '지원 지역에서 18세 이상에게 순차 제공'이라 모든 Plus 사용자가 12월 2일에 바로 쓰는 것은 아님. 한국이 지원 지역인지는 직접 확인하지 못함. 월렛은 미국 한정. Enterprise 무료·과금 날짜는 2027년이고 문안에 쓰려면 연도 명시. 닷츠 작업을 ChatGPT Work·Codex에 맡기면 별도 과금(도움말).",
+      "corrected_claim": "닷츠가 12월 2일 Plus로 확대 발표됐고 지원 지역 18세 이상에게 순차 제공된다(바로 모두에게 열린 것은 아님)",
+      "note": "철회·정정 공지는 이번 확인에서 찾지 못함. 반대 근거 검색은 별도로 하지 못했고 공식 페이지 간 내용이 일치함."
+    },
+    {
+      "cid": "C05",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://claude.com/resources/articles/sheets-whiteboards-data", "source_type": "공식", "published": "2026-11-10", "what": "Sheets·Whiteboards 베타, 모든 유료 요금제 제공(Claude Data 포함). Team은 셋 다 기본 켜짐. Enterprise는 Whiteboards·Sheets 기본 꺼짐이고 Organization settings > Artifacts에서 관리자가 변경, Claude Data는 11월 20일 기본 켜짐. Dashboards가 정식 출시되며 Claude Data로 이름 변경. Sheets는 '기본 스프레드시트 기능'만 있고 전체 엑셀 기능은 .xlsx·CSV 내보내기나 Claude for Excel 이용"},
+        {"url": "https://braindetox.kr/posts/claude_sheets_whiteboards_data_launch.html", "source_type": "실무자", "published": "2026-11-11", "what": "Sheets는 기본 기능만 갖췄다는 설명. 피벗·매크로 언급 없음. Meetings는 '곧 나온다'고만 함(11월 11일 기준)"},
+        {"url": "https://claude.com/resources/articles/interactive-connectors-full-tool", "source_type": "공식", "published": "2026-11-10", "what": "연결 앱 임베드 글로 Meetings·피벗·매크로 근거 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "발표는 11월 10일로 기간 밖이나 공식 페이지가 지금도 같은 내용이라 유효. 확인된 것은 Sheets·Whiteboards·Data(유료 전 요금제 베타, Team 기본 켜짐, Enterprise 관리자 설정, Data 개명). 문안에서 '유료 개인 요금제만'이라 쓰면 틀림. Meetings는 요금제·구글 미트 전용 여부를 공식 출처에서 확인 못 함. Sheets에 피벗·매크로가 없다는 문장도 공식·실무자 글에 직접 없음(공식은 '기본 기능만'이라고만 표현). 한국 적용 여부는 언급 없음.",
+      "corrected_claim": "Sheets·Whiteboards는 11월 10일 모든 유료 요금제에 베타로 나왔다(개인 요금제 한정 아님). Sheets는 기본 스프레드시트 기능만 있고 엑셀 전체 기능은 파일로 주고받는다. Meetings 관련 주장은 문안에서 빼야 한다.",
+      "note": "주장 5개 중 3개(베타·요금제, Team 기본 켜짐·Enterprise 경로, Data 개명) 확인, 피벗·매크로와 Meetings 조건은 미확인. 브런치 글(11-19)은 열어 보지 않음."
+    },
+    {
+      "cid": "C06",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://infoworld.com/article/4255695/google-limits-antigravity-bans-to-the-coding-tool-spells-out-banned-agent-setups.html", "source_type": "언론", "published": "2026-12-02", "what": "구글이 11월 29일 @NewsFromGoogle 성명에서 정지가 'Antigravity나 Gemini 사용 탓이 아니다'라 밝히고 자동 보안 시스템 오탐이라 설명. 개정 약관 6항은 위반 시 Antigravity 접근만 정지, 이의 제기 경로 있고 '더 넓은 구글 계정에는 영향 없음'. SMS 인증 확대 발표. CEO 언급 없음, 개정 발효일 명시 없음"},
+        {"url": "https://9to5google.com/?p=741362", "source_type": "언론", "published": "unknown", "what": "검색 결과 요약으로만 확인(페이지 직접 열지 않음): 약관 개정으로 계정 정지를 분리, 위반 시 Antigravity 접근 정지와 이의 제기 경로, SMS 인증 확대"}
+      ],
+      "freshness_ok": true,
+      "caveats": "구글 공식 페이지(약관 원문·블로그·공식 계정 게시물)를 직접 열지 못했고, 구글 성명은 InfoWorld 인용으로만 확인. 공식 확인이 없어 확인됨 불가. 계정 전체 정지가 불가능하다고 단정은 못 함: 구글 성명은 해당 사례가 사용 탓이 아니라는 취지이고, 약관상 위반 시 제재는 Antigravity 접근에 한정. 약관은 서드파티 소프트웨어에서 Antigravity 자격증명(OAuth 토큰) 사용을 제한. 이 일은 개발도구 Antigravity 맥락이며 일반 업무용 Gemini 앱 사용 문제로 확대하면 안 됨.",
+      "corrected_claim": "구글은 11월 29일 해당 정지가 Antigravity·Gemini 사용 때문이 아니라 자동 보안 시스템 때문이라고 밝혔고, 개정 약관은 위반 시 Antigravity 접근만 정지하며 이의 제기 경로를 둔다. SMS 인증 확대를 밝힌 주체는 구글(회사)이며 CEO 발언은 확인 못 함. 약관 개정일을 12월 1일이라 단정할 근거는 없다.",
+      "note": "주장 1: 매체 인용으로 부분 확인(날짜는 11-29, '사실이 아니다·오탐' 표현은 정리 필요). 주장 2: 내용은 매체로 확인, '12월 1일' 날짜는 미확인. 주장 3: CEO 주체는 근거 없음, 구글이 SMS 인증을 확대한다는 점만 확인. 문안으로 쓰려면 공식 약관·구글 게시물 확인을 보강하거나 매체 보도 기준임을 밝혀야 함."
+    },
+    {
+      "cid": "C09",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt", "source_type": "공식", "published": "unknown", "what": "페이지에 출시일 없음(갱신 표기만 있음). 플러그인 > 해당 플러그인 > ••• > Edit로 이름·요약·설명과 스킬 추가·삭제, 스킬별 지침·파일 수정, Save and publish로 저장. 데스크톱 앱·확장 26.1117.10607 이상 필요. 편집은 생성자나 권한 있는 워크스페이스 소유자·관리자"}
+      ],
+      "freshness_ok": true,
+      "caveats": "'편집 권한 사용자'만 가능: 공유받은 접근만으로는 편집 불가. 다른 소스에서 관리되는 플러그인은 그 소스에서 수정. 데스크톱 앱·확장 버전 요건 있음. 출시일(12-03)은 도움말 페이지에서 확인하지 못했으나 현재 유효한 기능으로 확인. 한국 적용·요금제별 차이는 언급 없음. '채팅 없이' 수정한다는 표현은 문서에 없고 시각 편집기라는 점만 확인.",
+      "corrected_claim": null,
+      "note": "수집 요약의 '채팅을 열지 않고' 표현은 페이지에서 직접 확인되지 않음. 문안에서는 시각 편집기로 수정한다고만 쓰는 것이 안전."
+    }
+  ]
+}
