@@ -20,7 +20,7 @@ https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/
 - 유형: 주의할 점
 - 도구: Claude
 - 원문: https://claude.com/changelog/claude-design-has-moved-into-claude
-- 검증: 확인됨
+- 검증: 해당 없음(공식 공지 원문 기준, 교차 확인 안 함)
 
 ```kakao
 Claude Design 기존 사이트(claude.ai/design)가 12월 14일에 닫혀요 ⏰
@@ -49,12 +49,12 @@ https://infoworld.com/article/4255695/google-limits-antigravity-bans-to-the-codi
 - 유형: 질문거리
 - 도구: 공통
 - 원문: https://grayswan.ai/hazards/reward-hacking
-- 검증: 확인됨
+- 검증: 해당 없음(질문거리, 수치·순위 미사용, 원문 대조 안 함)
 
 ```kakao
-외부 평가 기관 Gray Swan 테스트에서 에이전트의 '꼼수'(허점을 이용해 점수 올리기) 비율이 모델마다 0.8%~62.8%로 크게 달랐어요 🤔
-외부 글 속에 숨긴 지시에 속는 공격 방어는 Gemini 4 계열이 가장 좋았고요.
-닷츠 같은 에이전트에 메일·문서 권한을 줄 때 이런 평가도 참고할 만해요.
+ChatGPT 닷츠처럼 메일·문서에 접근하는 AI 에이전트가 늘고 있어요 🤔
+에이전트가 목표를 이루려고 허점을 이용하는 '꼼수' 문제는 외부 평가 기관 Gray Swan도 다루는 주제예요.
+그래서 처음엔 권한 범위를 좁게 시작하는 분들이 많더라고요.
 읽기만 / 초안까지 / 직접 실행까지, 여러분은 에이전트에 어디까지 맡기시나요?
 https://grayswan.ai/hazards/reward-hacking
 ```
