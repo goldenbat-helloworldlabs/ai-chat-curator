@@ -1,0 +1,41 @@
+{
+  "pick": 1,
+  "drafts": [
+    {
+      "no": 1,
+      "title": "ChatGPT 닷츠 Plus 확대",
+      "type": "소식",
+      "eligible": true,
+      "reason": "공식 출처로 확인됨 + 검증 통과"
+    },
+    {
+      "no": 2,
+      "title": "Claude Design 기존 사이트 종료",
+      "type": "주의할 점",
+      "eligible": false,
+      "reason": "주의할 점인데 교차 확인이 '확인됨'이 아님(없음)"
+    },
+    {
+      "no": 3,
+      "title": "Gemini 계정 전체 정지 이야기",
+      "type": "팩트체크",
+      "eligible": false,
+      "reason": "팩트체크인데 교차 확인이 '확인됨'이 아님(부분 확인)"
+    },
+    {
+      "no": 4,
+      "title": "에이전트에 어디까지 맡길까",
+      "type": "질문거리",
+      "eligible": false,
+      "reason": "검증 중 사실 확인으로 반려된 이력 있음"
+    },
+    {
+      "no": 5,
+      "title": "ChatGPT 플러그인 시각 편집기",
+      "type": "업무 팁",
+      "eligible": true,
+      "reason": "업무 팁, 검증 1회차부터 반려 없이 통과"
+    }
+  ],
+  "rounds": 3
+}
