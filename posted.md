@@ -21,3 +21,4 @@
 | 2026-12-04 | Meet 놓친 회의, AI 영상 요약으로 따라잡기 | 소식 | Gemini | http://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html | 제안 |
 | 2026-12-05 | Meet 실시간 음성 번역이 더 빨라졌어요 | 소식 | Gemini | https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html | 제안 |
 | 2026-12-06 | ChatGPT 닷츠 Plus 확대 | 소식 | ChatGPT | https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/ | 제안 |
+| 2026-12-07 | Claude Design 별도 사이트 12월 14일 종료 | 주의할 점 | Claude | https://claude.com/changelog/claude-design-has-moved-into-claude | 제안 |
