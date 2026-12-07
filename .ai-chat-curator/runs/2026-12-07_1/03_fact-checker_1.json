@@ -1,0 +1,102 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://help.openai.com/ko-kr/articles/20001519-custom-gpt-retirement-and-migration-faq",
+          "source_type": "공식",
+          "published": "unknown",
+          "what": "기본 종료일 2026-12-11. 커스텀 액션(맞춤 작업)·선택 모델은 이전되지 않음(공개 공유 설정, 임시저장·미게시 수정분도 미이전, 마지막 게시본만 이전). 이전 후 원본은 읽기 전용이 되고 종료일까지는 쓸 수 있음. 기존 대화는 종료 후에도 열람 가능. FedRAMP와 승인된 Enterprise 워크스페이스는 2027-02-28까지 연장. 페이지 표기 '4일 전 업데이트'(약 2026-12-03, 정확한 날짜 없음)"
+        },
+        {
+          "url": "https://help.openai.com/en/articles/20001519",
+          "source_type": "공식",
+          "published": "unknown",
+          "what": "영문 FAQ도 기본 종료일 2026-12-11, FedRAMP·승인 Enterprise 연장일 2027-02-28로 한국어판과 같음. 연장일은 모든 워크스페이스에 적용되지 않는다고 명시"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "모든 ChatGPT 요금제에 해당. 이전은 GPT 제작자나 워크스페이스 관리자만 할 수 있고, 이전 기능과 플러그인 이용 가능 여부는 계정·워크스페이스마다 다를 수 있음. 연장(2027-02-28)은 FedRAMP와 승인된 Enterprise 워크스페이스 일부만 해당하며 일반 사용자 대상 연장은 없음. 커스텀 액션 기능은 대체 설정(맞춤 MCP 서버 등)을 해야 플러그인에서 동작함. Work·Codex에서 플러그인을 만들거나 고치면 크레딧이 듦. 지역별 차이에 대한 언급은 없음",
+      "corrected_claim": "Enterprise·FedRAMP 연장일은 공식 FAQ(한국어·영문) 기준 2027-02-28이다. 2027-02-11은 TechRepublic 보도에 나온 날짜로 공식 출처와 다르니 쓰지 않는다",
+      "note": "날짜 불일치 해소: 공식 FAQ 두 언어판 모두 2027-02-28. TechRepublic 원문은 403으로 열지 못함(검색 요약에서만 02-11 확인). 12-11 종료 연기·철회 보도는 검색에서 찾지 못함. FAQ 페이지 정확한 작성일은 표기 없음"
+    },
+    {
+      "cid": "C02",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+          "source_type": "공식",
+          "published": "2026-12-01",
+          "what": "claude.ai/design 독립 사이트 2026-12-14 종료. 프로젝트 소유자가 'Move to Claude'로 옮기거나 ZIP으로 내려받을 수 있음. 이동은 되돌릴 수 없고 원본은 읽기 전용. 대화·댓글은 어느 방법이든 옮겨지지 않음. HIPAA-ready 조직에서 옮긴 프로젝트·디자인 시스템은 BAA 비적용. ZDR 조직에서 옮긴 프로젝트·디자인 시스템은 ZDR 비적용이고 아티팩트도 ZDR 대상 아님"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "Move to Claude 기능은 유료 요금제에 단계적으로 배포 중이라 아직 안 보이는 조직이 있을 수 있음. 옮기지 못하는 것은 12-14 전에 ZIP으로 내려받아야 함. HIPAA-ready·ZDR 조직은 Owner가 아티팩트(와 Design)를 먼저 켜야 이동 가능. BAA 비적용 문구는 HIPAA-ready 조직 대상, ZDR 문구는 Claude Code ZDR 조직 대상이라 일반 사용자에게는 해당 없음",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C03",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://claude.com/ko/resources/articles/claude-meetings",
+          "source_type": "공식",
+          "published": "2026-11-12",
+          "what": "베타. Team·Enterprise 대상 순차 배포. 현재 구글 미트만 지원(다른 화상회의는 곧 지원 예정이라고만 함). 오디오는 저장하지 않고 녹취록·요약·화면 설명을 저장. ZDR·HIPAA-ready·CMEK 조직은 베타 기간 사용 불가. 언어 지원은 언급 없음"
+        },
+        {
+          "url": "https://support.claude.com/en/articles/18325154",
+          "source_type": "공식",
+          "published": "unknown",
+          "what": "도움말 '3주 이상 전 업데이트'. 구글 캘린더를 연결해 회의를 고르며 조직 Owner가 먼저 구글 캘린더를 허용해야 함. Team은 기본 켜짐(Owner가 끌 수 있음), Enterprise는 Owner가 전체나 일부에 켜야 함. 오디오 미저장, ZDR·HIPAA·CMEK 조직 사용 불가 재확인. 언어 지원 언급 없음"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "Team·Enterprise만(개인 Pro·Max 대상 아님), 순차 배포라 아직 안 보일 수 있음. 구글 미트만 지원(Zoom·Teams 미지원). Enterprise는 관리자가 켜야 쓸 수 있고 구글 캘린더 연결도 Owner 허용이 필요. 한국어 지원·정확도는 공식 문서에 언급이 없음(문안에 단정 금지). 후보 요약의 '요약 메일을 받는다'는 열어 본 두 공식 페이지에서 확인하지 못함",
+      "corrected_claim": "요약 메일 발송은 공식 문서에서 확인되지 않았으니 문안에서 빼거나 '확인 안 됨'으로 둔다. 저장되는 것은 녹취록·요약·화면 설명(오디오 제외)이다",
+      "note": "공식 글 작성일 2026-11-12로 기간 밖이지만 베타 운영 중이고 철회·변경 소식이 없어 지금도 유효. claims 4번(한국어 정확도 미확인)은 공식 문서에도 언어 정보가 없어 그대로 미확인"
+    },
+    {
+      "cid": "C05",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "source_type": "언론",
+          "published": "2026-12-04",
+          "what": "OpenAI 직원 Tibo Sottiaux가 11월 25일 X에 'GPT-6.2 출시 때 청구 오류로 Astra·Sol 사용량이 대부분 사용자에게 잘못 할인됐고 고쳤다, Astra는 40%, Sol은 25% 더 빨리 한도에 도달한다'고 올렸다고 보도. 한도 관련 내용은 WSJ 인용이 아님(WSJ는 매출·자산 수치만). 공식 블로그 발표가 아니라 직원 게시글이라고 밝힘"
+        },
+        {
+          "url": "https://bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug",
+          "source_type": "언론",
+          "published": "2026-11-26",
+          "what": "같은 X 게시글을 근거로 보도. 40%·25%는 직전 주 대비. 다른 모델은 기존 계산 유지. 오류로 더 쓴 사용량은 청구하지 않고 Go·Plus·Pro·Business 사용자에게 사용량 초기화 1회(banked reset) 제공, 설정 > 사용량에서 보이며 한 달 뒤 만료(기자가 직접 확인). 별도 공식 발표는 언급 없음"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "근거는 OpenAI 직원(Codex·ChatGPT 담당)의 X 게시글과 이를 인용한 언론 보도뿐이고 OpenAI 블로그·도움말의 공식 안내는 찾지 못함. X 원글은 직접 열지 못함(402). 40%·25%는 '직전 주 대비 더 빨리 도달'이지 한도가 40% 줄었다는 뜻이 아님. Astra·Sol은 요금제가 아니라 모델 이름. 보상(초기화 1회)은 Go·Plus·Pro·Business 대상, ChatGPT·Codex 구독 한도 이야기이며 API 토큰 가격과 무관. 다른 모델은 영향 없음",
+      "corrected_claim": "'안내했다'의 주체는 OpenAI 공식 발표가 아니라 OpenAI 직원의 X 게시글(11-25)이다. 출시일 '11월 17일'은 열어 본 페이지에서 확인하지 못했다. 한도 내용은 WSJ 인용이 아니다",
+      "note": "근거 작성일(11-25~26)이 기간(12-01~07) 밖이지만 12-04 보도까지 같은 내용이고 철회·정정 보도는 찾지 못함. OpenAI 도움말 사용량 문서(20001516)는 검색 결과에만 나왔고 이번 오류를 다루는지 확인 못함"
+    },
+    {
+      "cid": "C06",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+          "source_type": "공식",
+          "published": "2026-12-02",
+          "what": "강화된 Salesforce 플러그인은 ChatGPT에서 베타(Marketing Cloud·Revenue Cloud 워크플로, Sales Cloud 기능 추가), 음성으로 고객 정보를 다룰 수 있음. Tableau 플러그인은 지금 사용 가능. 레코드 수정 제안은 화면에서 사용자가 검토·승인하고 Salesforce 계정 권한·업무 규칙이 그대로 적용. 워크스페이스 관리자가 관리자 콘솔 > 플러그인에서 접근과 쓰기 허용을 제어. 플러그인 접근은 요금제·워크스페이스 설정에 따라 다르며 Business·Enterprise 관리자가 팀에 열어 줄 수 있음"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "Salesforce 플러그인은 베타이고 ChatGPT Business·Enterprise 관리자가 켜야 팀이 쓸 수 있음(개인 요금제 언급 없음). Salesforce 계정이 있어야 함. 지역별 제공 여부는 공식 글에 없음(한국 제공 여부 미확인)",
+      "corrected_claim": null,
+      "note": ""
+    }
+  ]
+}
