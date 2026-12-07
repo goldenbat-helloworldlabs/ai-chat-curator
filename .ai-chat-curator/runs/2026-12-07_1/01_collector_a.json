@@ -1,0 +1,128 @@
+{
+  "perspective": "a",
+  "period": {"from": "2026-12-01", "to": "2026-12-07"},
+  "queries": [
+    "ChatGPT Release Notes (help.openai.com) 2026-12",
+    "Claude changelog 2026-12 (claude.com/changelog)",
+    "Anthropic news 2026-12",
+    "OpenAI news 2026-12",
+    "Gemini release notes 2026-12",
+    "Google Workspace Updates blog 2026-12"
+  ],
+  "items": [
+    {
+      "id": "a-01",
+      "title": "Claude Design이 Claude 안으로 통합, 별도 사이트는 12/14 종료",
+      "summary": "Claude의 디자인 기능이 모든 요금제에서 Claude 안의 아티팩트 형태로 들어왔고, 기존 별도 사이트는 12월 14일에 닫힌다. 프로젝트는 'Claude로 이동'으로 옮기거나 ZIP으로 내려받을 수 있으며, 이동하면 원본은 읽기 전용이 되고 대화·댓글은 옮겨지지 않는다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+      "source_name": "Claude 변경 이력",
+      "source_type": "공식",
+      "published": "2026-12-01",
+      "original_source_url": null,
+      "claims": [
+        "Claude Design 독립 사이트(claude.ai/design)가 2026-12-14에 종료된다",
+        "프로젝트를 Claude로 옮기면 원본은 읽기 전용이 되고 대화·댓글은 이전되지 않는다",
+        "이동된 프로젝트는 BAA 적용 대상이 아니며 ZDR이 아티팩트에는 적용되지 않는다"
+      ],
+      "work_use": "Claude Design으로 PPT·시안 작업을 하던 직장인이 기한 전에 파일을 옮기거나 백업해야 함"
+    },
+    {
+      "id": "a-02",
+      "title": "Claude 자동 연결(auto-connect) 정식 출시",
+      "summary": "관리자가 커넥터별로 켜 두면 이메일이 일치하는 팀원은 처음 쓸 때 로그인 화면 없이 외부 앱에 연결된다. Team·Enterprise 요금제 대상이며 설정에는 Claude 관리자와 연결 앱 관리자가 모두 필요하다. Claude는 조직 소속 여부만 확인하고 SSO·MFA는 강제하지 않는다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/claude-auto-connect-is-generally-available",
+      "source_name": "Claude 변경 이력",
+      "source_type": "공식",
+      "published": "2026-12-01",
+      "original_source_url": null,
+      "claims": [
+        "auto-connect가 Team·Enterprise 요금제에서 정식 출시(GA)되었다",
+        "Claude가 SSO·MFA를 강제하지 않고 조직 소속만 확인한다"
+      ],
+      "work_use": "사내 Claude 도입 담당자가 팀원 앱 연동 설정을 줄일 때"
+    },
+    {
+      "id": "a-03",
+      "title": "조직 관리자가 Claude 모바일 앱 접근을 제한 가능",
+      "summary": "Team·Enterprise 소유자가 모바일 앱 접근을 제한 없음, 비관리 앱 차단, 모든 모바일 앱 차단 중에서 고를 수 있게 됐다. 웹(휴대폰 브라우저 포함)과 데스크톱 앱에는 영향이 없다. 12월 2일 이후 HIPAA를 처음 켠 조직은 모바일이 기본 차단이다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/control-claude-mobile-access",
+      "source_name": "Claude 변경 이력",
+      "source_type": "공식",
+      "published": "2026-12-02",
+      "original_source_url": null,
+      "claims": [
+        "Team·Enterprise 소유자가 조직의 Claude 모바일 앱 접근을 차단할 수 있다",
+        "모바일 차단은 웹 브라우저·Claude Desktop 사용에는 적용되지 않는다"
+      ],
+      "work_use": "회사 계정으로 휴대폰 Claude 앱을 쓰던 직원이 갑자기 접속이 막혔을 때 이유를 알 수 있음"
+    },
+    {
+      "id": "a-04",
+      "title": "ChatGPT에 Salesforce·Tableau 플러그인 확대",
+      "summary": "OpenAI와 Salesforce가 제휴를 넓혀 ChatGPT에서 Sales·Marketing·Revenue Cloud 데이터를 음성으로 다루는 Salesforce 플러그인(베타)과 Tableau 시각화 플러그인이 제공된다. 레코드 수정은 사용자가 승인해야 반영되며, Business·Enterprise는 관리자 콘솔에서 켜고 쓰기 권한도 조절한다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+      "source_name": "OpenAI",
+      "source_type": "공식",
+      "published": "2026-12-02",
+      "original_source_url": null,
+      "claims": [
+        "ChatGPT의 Salesforce 플러그인이 베타로 제공되고 Tableau 플러그인은 즉시 사용 가능하다",
+        "플러그인·dots 접근 가능 여부는 요금제와 워크스페이스 설정에 따라 다르다"
+      ],
+      "work_use": "영업·마케팅 담당자의 파이프라인 점검, 견적·캠페인 준비"
+    },
+    {
+      "id": "a-05",
+      "title": "Google Meet 녹화·자막·메모 표시가 'Capturing' 배지 하나로 통합",
+      "summary": "웹 Meet에서 녹화, 스크립트, 'Take notes for me' 표시가 하나의 Capturing 배지로 합쳐지고, 마우스를 올리면 진행 중인 기능 목록이 나온다. 참석자가 회의가 기록되는 중인지 한눈에 알 수 있다. 신규 관리자 설정은 없고 Scheduled Release 도메인은 12월 10일부터 적용된다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "http://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html",
+      "source_name": "Google Workspace Updates",
+      "source_type": "공식",
+      "published": "2026-12-02",
+      "original_source_url": null,
+      "claims": [
+        "Meet 웹에서 녹화·스크립트·메모 표시가 하나의 Capturing 배지로 통합된다",
+        "Scheduled Release 도메인은 2026-12-10부터 단계적 적용된다"
+      ],
+      "work_use": "회의 중 AI 메모·녹화가 켜졌는지 참석자가 확인하는 장면(회의록 작성, 기록 고지)"
+    },
+    {
+      "id": "a-06",
+      "title": "공유 드라이브 설문에서도 파일 업로드 문항 사용 가능",
+      "summary": "Google Forms의 파일 업로드 문항이 공유 드라이브에 저장된 설문에서도 되며, 응답 파일은 개인 드라이브가 아닌 공유 드라이브에 쌓인다. 설문을 내 드라이브에서 공유 드라이브로 옮길 때는 업로드 폴더도 함께 옮겨야 한다. Gemini와는 직접 관련이 없는 Workspace 업데이트다.",
+      "type_guess": "소식",
+      "tools": ["공통"],
+      "url": "http://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html",
+      "source_name": "Google Workspace Updates",
+      "source_type": "공식",
+      "published": "2026-12-04",
+      "original_source_url": null,
+      "claims": [
+        "공유 드라이브의 Forms에서 파일 업로드 문항을 쓸 수 있다",
+        "Rapid Release는 12월 2일부터, Scheduled Release는 2027-01-06부터 순차 적용된다"
+      ],
+      "work_use": "팀 단위 자료 수집(제출 서류, 이미지)을 공유 드라이브에 바로 모을 때"
+    }
+  ],
+  "skipped": [
+    {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "reason": "이미 제안·게시한 링크 목록에 있음(릴리스 노트 페이지). 이 주 항목 중 Tax Checkup(미국 한정)·Composer predictions(Codex Pro)는 직장인 일반 관련도 낮아 제외"},
+    {"url": "https://gemini.google/release-notes/", "reason": "이미 제안·게시한 링크 목록에 있음. 열어 본 범위에서는 기간 내 항목 없음(최신 2026-11-19)"},
+    {"url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/", "reason": "이미 제안·게시한 링크 목록에 있음"},
+    {"url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch", "reason": "이미 제안·게시한 링크 목록에 있음(Apple Watch)"},
+    {"url": "http://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html", "reason": "이미 제안·게시한 링크 목록에 있음"},
+    {"url": "https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html", "reason": "이미 제안·게시한 링크 목록에 있음"},
+    {"url": "https://openai.com/index/joint-statement-recent-advances-cryptography/", "reason": "암호 기술 관련 공동 성명, 직장인 업무 연결이 약함"},
+    {"url": "https://openai.com/index/openai-aws-reinvent-2026/", "reason": "기업 제휴 소식, 직장인 업무 연결이 약함(본문 미열람)"}
+  ],
+  "notes": "Claude 릴리스 노트 주소(support.claude.com/en/articles/12138966)는 claude.com/changelog로 리디렉션됨. sources.md 갱신 필요. 목록만 보고 열어 보지 않은 기간 내 항목: Claude 추론 훅 파일 업로드 검사(12-04), Terraform 관리(12-03), Purview 민감도 라벨 차단 GA(12-02), Claude Science 통합(12-02), Meet 하드웨어 홈 아젠다(12-03), Slides CSE PPTX 편집 베타(12-04). Gemini 릴리스 노트는 앞 100000자만 확인."
+}
