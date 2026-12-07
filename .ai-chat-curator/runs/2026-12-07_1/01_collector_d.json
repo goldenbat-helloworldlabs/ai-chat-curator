@@ -1,0 +1,66 @@
+{
+  "perspective": "d",
+  "period": {"from": "2026-11-08", "to": "2026-12-07"},
+  "queries": [
+    "ChatGPT 업무 활용 후기 보고서 메일 브런치 2026년 12월",
+    "Claude 회의록 엑셀 기획 업무 활용 경험 velog",
+    "Gemini PPT 구글 시트 직장인 업무 자동화 후기 티스토리 2026",
+    "how I use Claude at work workflow newsletter November 2026",
+    "brunch.co.kr AI 업무 활용 후기 2026년 11월 Claude ChatGPT 팀 보고서",
+    "velog 직장인 ChatGPT Gemini Claude 업무 자동화 2026-11",
+    "스티비 뉴스레터 AI 업무 활용 팁 11월 Claude Gemini ChatGPT 직장인",
+    "\"2026년 11월\" Claude 써보니 업무 후기 직장인",
+    "\"2026년 12월\" 제미나이 ChatGPT 실무 활용 경험 팀장 보고",
+    "ChatGPT Pulse OR Space OR 에이전트 직접 써본 업무 후기 블로그 11월",
+    "medium AI at work lessons Gemini ChatGPT Claude spreadsheet meeting notes December 2026",
+    "Claude Meetings 베타 써봤다 회의 후기",
+    "Gemini 4 업무 써보니 후기 직장인 구글 워크스페이스 브런치",
+    "Cowork 한 달 사용 후기 비개발자 업무 자동화 팁 연말",
+    "gpters 후기 Claude 업무 자동화 2026.11 팀 실무 적용기"
+  ],
+  "items": [
+    {
+      "id": "d-01",
+      "title": "Claude Meetings 베타 사용 흐름 정리",
+      "summary": "클로드 앱에서 구글 캘린더를 연결하고 회의 일정에 클로드를 넣으면, 회의 중 질문이나 문서·화이트보드 작성을 시킬 수 있고 끝난 뒤 요약·할 일·녹취록 페이지와 요약 메일을 받는다고 정리한 글이다. 녹음 파일은 남기지 않고 녹취록과 요약만 저장되며, 지난 회의 내용을 일반 채팅에서 다시 물을 수 있다고 한다. 직접 써 본 후기라기보다 기능 사용 순서와 조건을 풀어 쓴 해설에 가깝다.",
+      "type_guess": "업무 팁",
+      "tools": ["Claude"],
+      "url": "https://www.gpters.org/news/post/ai-meeting-minutes-claude",
+      "source_name": "GPTers (지피터스)",
+      "source_type": "실무자",
+      "published": "2026-11-15",
+      "original_source_url": "https://claude.com/ko/resources/articles/claude-meetings",
+      "claims": [
+        "Claude Meetings는 Team과 Enterprise 요금제에서만 쓸 수 있고 구글 미트 회의만 지원하는 베타 기능이다",
+        "Enterprise는 관리자가 기능을 켜야 하며, 데이터 미보관(ZDR) 설정 조직은 베타 기간에 쓸 수 없다",
+        "회의 중 만든 문서와 화이트보드는 2027년 2월 10일까지 무료다",
+        "녹음 파일은 저장되지 않고 녹취록·요약·화면 설명만 저장된다",
+        "한국어 녹취 정확도는 확인되지 않았다고 글이 밝힌다"
+      ],
+      "work_use": "회의 후 담당자·할 일이 헷갈리는 팀 회의의 회의록과 액션 아이템 정리"
+    }
+  ],
+  "skipped": [
+    {"url": "https://brunch.co.kr/@seorann/7", "reason": "작성일 2026-06-24, 기간 밖"},
+    {"url": "https://brunch.co.kr/@sobioh/147", "reason": "작성일 2026-06-30, 기간 밖"},
+    {"url": "https://brunch.co.kr/@skychang44/685", "reason": "작성일 2026-06-04, 기간 밖"},
+    {"url": "https://www.gpters.org/dev/post/annual-leave-tables-workforce-fsGRVluVzr1NvAu", "reason": "작성일 2026-04-13, 기간 밖"},
+    {"url": "https://brunch.co.kr/@sukistory/127", "reason": "작성일 2026-07-31, 기간 밖이며 강의·할인 안내·단톡방 유도 포함"},
+    {"url": "https://brunch.co.kr/@rhdwhtjdwkd4mbd/43", "reason": "작성일 2025-12-23, 기간 밖"},
+    {"url": "https://brunch.co.kr/@ssuperwasabi/194", "reason": "작성일 2026-03-12, 기간 밖"},
+    {"url": "https://brunch.co.kr/@kim-yezi/37", "reason": "작성일 2026-07-10, 기간 밖"},
+    {"url": "https://brunch.co.kr/@anchor-work/76", "reason": "작성일 2026-10-22, 기간 밖"},
+    {"url": "https://www.gpters.org/news/post/worked-ai-partners-change-MhAgMADLT7XZg0J", "reason": "작성일 2025-02-19, 기간 밖"},
+    {"url": "https://brunch.co.kr/@bread-officelog/3", "reason": "열리지 않음(404)"},
+    {"url": "https://www.gpters.org/nocode/post/review-company-ceo-who-XaCKhUiUGfVP8nb", "reason": "작성일 2026-06-05, 기간 밖"},
+    {"url": "https://brunch.co.kr/@mobiinside/7405", "reason": "작성일 2026-05-28, 기간 밖"},
+    {"url": "https://www.gpters.org/news/post/7-claude-cowork-use-MrqnL1f1CblRFkI", "reason": "작성일 2026-02-13, 기간 밖"},
+    {"url": "https://wikidocs.net/blog/@tasol_blog/20434/", "reason": "열리지 않음(403), 수집 불가"},
+    {"url": "https://www.gpters.org/news/post/claude-code-automation-picks-V17sdSmztTgL1q8", "reason": "작성일 2026-08-18, 기간 밖"},
+    {"url": "https://www.gpters.org/nocode/post/handing-keys-google-workspace-X4uTaFQzaH2BB0q", "reason": "작성일 2026-05-21, 기간 밖"},
+    {"url": "https://www.gpters.org/nocode/post/corporate-sales-proposal-text-ojBbTbAKeJI8NNf", "reason": "작성일 2026-01-18, 기간 밖"},
+    {"url": "https://wikidocs.net/blog/@knarchive/18178/", "reason": "일반론 중심 가이드, 실무 경험담 아님(열어 보지 않음)"},
+    {"url": "https://tilnote.io/pages/6af439cfe0a60254bb9c0bad", "reason": "기능 해설 기사 성격, 실무자 경험담 아님(열어 보지 않음)"}
+  ],
+  "notes": "기간 안 실무자 글은 1건뿐이다. 검색 엔진이 날짜 필터를 지원하지 않아 검색 결과 대부분이 2026-02~10월 글이었고, 브런치·velog·티스토리·스티비·메일리·미디엄에서 11월 8일 이후 경험담은 찾지 못했다. 이 1건은 후기보다 기능 해설에 가깝다. 작성 사이트(GPTers)에 기업교육·AX 문의 링크가 있으나 본문은 판매 유도 중심이 아니라 포함했다. 기간 밖이나 지금도 유효할 만한 팁: (1) 클로드 스킬로 주간 보고서를 회사 양식에 맞추는 방식(2025-12, 단계별 테스트 후 다음 단계로 진행), (2) 회의록은 녹취 파일 대신 클로바 노트 텍스트를 붙여 넣는 편이 편했다는 경험(2026-06). 다만 기능 전제가 바뀌었을 수 있다. 출처 목록 수정 제안 없음."
+}
