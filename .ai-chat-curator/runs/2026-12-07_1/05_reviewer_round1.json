@@ -1,0 +1,21 @@
+{
+  "round": 1,
+  "drafts": [
+    {"no": 1, "verdict": "반려", "failed": ["사실 확인", "표현"],
+     "reasons": "둘째 줄('옮기기는 GPT를 만든 사람이나 워크스페이스 관리자가 할 수 있고')과 첫 줄('이번 주에 옮겨 두세요')을 읽으면 누구나 옮길 수 있는 것처럼 보인다. 교차 확인 caveats에는 '이전 기능과 플러그인 이용 가능 여부는 계정·워크스페이스마다 다를 수 있음'이 있고, 영문 FAQ에도 'Migration and plugin access may differ by account or workspace'라고 적혀 있다(개인 요금제에서 옮길 수 있는지는 명시가 없음). 문안에는 이 조건이 빠졌다. 또 어디로 옮기는지(플러그인)가 문안에 없어 '옮기기'가 무엇인지 풀리지 않는다.",
+     "fix_hint": "둘째 줄을 '내 GPT 목록의 플러그인으로 옮기기(Migrate to plugin)는 만든 사람이나 관리자만 할 수 있고, 계정·워크스페이스에 따라 아직 안 보일 수 있어요'처럼 고친다. 안 보이면 지시문·참고 파일을 따로 저장해 두라는 할 일을 한 구절 넣는다. 300자를 넘지 않게 넷째 줄의 연장 문장을 'Enterprise·FedRAMP 일부만 2027년 2월 28일까지 연장돼요' 정도로 줄인다. 날짜(12-11, 2027-02-28)와 안 넘어가는 항목은 지금 그대로 둔다."},
+    {"no": 2, "verdict": "통과", "failed": [], "reasons": "", "fix_hint": ""},
+    {"no": 3, "verdict": "반려", "failed": ["안전"],
+     "reasons": "넷째 줄의 '참석자에게 미리 알려 주세요'는 원문보다 약하다. 원문(claude.com/ko/resources/articles/claude-meetings)은 'Claude를 추가하거나 자동 참여를 활성화하기 전에 회의 참석자 모두 대화 내용 기록에 동의하는지 확인하세요'라고 동의 확인을 요구한다. 회의 녹취 팁에서 '알리기'만 권하면 동의 없이 기록하는 사용을 부추길 수 있다.",
+     "fix_hint": "'참석자에게 미리 알려 주세요'를 '시작 전에 참석자 모두의 동의를 받으세요'로 바꾼다. 하면 좋은 것(반려 사유는 아님): 셋째 줄에 '구글 캘린더 연결은 관리자(Owner)가 허용해야 해요'를 짧게 넣는다(교차 확인 caveats). 나머지 사실(베타, Team·Enterprise, 구글 미트만, 오디오 미저장, Enterprise는 관리자가 켬)은 원문과 맞으니 그대로 둔다. 요약 메일 언급을 뺀 것도 그대로 유지한다."},
+    {"no": 4, "verdict": "통과", "failed": [], "reasons": "", "fix_hint": ""},
+    {"no": 5, "verdict": "통과", "failed": [], "reasons": "", "fix_hint": ""}
+  ],
+  "run_level": {
+    "fairness": "통과",
+    "fairness_note": "ChatGPT 2·Claude 2·Gemini 1·공통 0. 한 도구가 절반을 넘지 않고 후보 목록에 세 도구가 다 있음. 유형은 소식 1·주의할 점 2·업무 팁 1·질문거리 1.",
+    "candidates_doc": "반려",
+    "candidates_note": "C05 행의 출처가 TechCrunch 매출 기사(2026-12-04)로 적혀 있는데, 문안 5의 원문 링크는 BleepingComputer 기사(2026-11-26)다. C05 출처를 BleepingComputer(https://bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug · 언론 · 2026-11-26)로 바꾸고, 추천 이유에 '12-04 TechCrunch 보도까지 같은 내용이라 지금도 유효'를 적는다. 하면 좋은 것: C09 추천 칸의 '어제(12-06) 같은 내용을 팩트체크 문안으로 냄'은 사실과 다르다. 12-05에 팩트체크 문안(antigravity.google/terms), 12-06에 InfoWorld 링크 문안을 냈다."
+  },
+  "notes": "check-drafts: 5건 모두 형식·과장·중복 문제 없음. 문안 2(Claude Design)는 posted.md에 없어 중복 반려 대상은 아니나 같은 링크가 12-04·12-05·12-06 문안에 세 번 나왔다. 문안 5의 BleepingComputer 기사는 기간 밖(11-26)이나 12-04 보도까지 같은 내용이라 최신성 통과. 문안 3·4는 주제가 겹쳐 보일 수 있으나 도구·유형이 달라 중복 아님."
+}
