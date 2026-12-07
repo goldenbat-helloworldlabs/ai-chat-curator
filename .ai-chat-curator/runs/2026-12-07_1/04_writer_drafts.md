@@ -8,10 +8,10 @@
 - 검증: 확인됨
 
 ```kakao
-ChatGPT 맞춤형 GPT가 12월 11일에 종료돼요. 팀에서 쓰던 GPT가 있다면 이번 주에 옮겨 두세요 ⏰
-옮기기는 GPT를 만든 사람이나 워크스페이스 관리자가 할 수 있고, 마지막 게시본만 넘어가요.
-커스텀 액션·선택 모델·게시 안 한 수정분은 안 넘어가니 설정을 미리 적어 두세요.
-기존 대화는 종료 뒤에도 열어 볼 수 있어요. 2027년 2월 28일 연장은 승인된 Enterprise·FedRAMP 일부만 해당해요.
+ChatGPT 맞춤형 GPT가 12월 11일에 종료돼요. 팀에서 쓰던 GPT가 있다면 이번 주에 챙겨 두세요 ⏰
+내 GPT 목록의 플러그인으로 옮기기(Migrate to plugin)는 만든 사람이나 관리자만 할 수 있고, 계정·워크스페이스에 따라 아직 안 보일 수 있어요. 안 보이면 지시문·참고 파일을 따로 저장해 두세요.
+마지막 게시본만 넘어가고, 커스텀 액션·선택 모델·게시 안 한 수정분은 안 넘어가요.
+기존 대화는 종료 뒤에도 열어 볼 수 있어요. Enterprise·FedRAMP 일부만 2027년 2월 28일까지 연장돼요.
 https://help.openai.com/ko-kr/articles/20001519-custom-gpt-retirement-and-migration-faq
 ```
 
@@ -40,8 +40,8 @@ https://claude.com/changelog/claude-design-has-moved-into-claude
 ```kakao
 Claude Meetings(베타)로 회의 녹취록·요약 정리를 맡겨 볼 수 있어요 📝
 구글 캘린더를 연결해 회의를 고르면 녹취록·요약·화면 설명이 남아요. 녹음 파일은 저장하지 않아요.
-Team·Enterprise 요금제와 구글 미트만 지원하고 순차 배포 중이에요. Enterprise는 관리자가 켜야 해요.
-요약을 받으면 "결정 사항과 담당자별 할 일만 표로 다시 정리해 줘"처럼 이어서 다듬어 보세요. 민감한 회의는 빼고, 참석자에게 미리 알려 주세요.
+Team·Enterprise 요금제와 구글 미트만 지원하고 순차 배포 중이에요. Enterprise는 관리자가 켜야 하고, 캘린더 연결도 관리자가 허용해야 해요.
+요약을 받으면 "결정 사항과 담당자별 할 일만 표로 다시 정리해 줘"처럼 이어서 다듬어 보세요. 민감한 회의는 빼고, 시작 전에 참석자 모두의 동의를 받으세요.
 https://claude.com/ko/resources/articles/claude-meetings
 ```
 
