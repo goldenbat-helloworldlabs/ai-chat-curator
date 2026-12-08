@@ -1,0 +1,66 @@
+{
+  "results": [
+    {
+      "cid": "C06",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/inference-hooks-check-uploaded-files", "source_type": "공식", "published": "2026-12-04", "what": "추론 훅이 claude.ai 채팅과 클래식 프로젝트에 올라온 파일을 파일 정보·Microsoft 민감도 라벨·내용 기준으로 검사해 허용 여부를 정할 수 있음. 'File checks are in beta on Claude Enterprise'로 Enterprise 전용 베타. 기본값 꺼짐이며 소유자가 Organization settings > Data and privacy > Inference hooks에서 'Check files'를 켜야 함. 대상 업로드를 'before Claude stores them' 거부할 수 있음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Claude Enterprise 전용 베타. 기본값 꺼짐(소유자가 직접 켜야 함). 조직이 자체 검사 서버(엔드포인트)를 운영해야 함. 대상은 claude.ai 채팅과 '클래식' 프로젝트 업로드로 표기됨",
+      "corrected_claim": null,
+      "note": "보조 출처(허니토큰 연구)는 열지 않음. 판정은 체인지로그 원문만으로 충분. 철회·수정 공지는 찾지 못함"
+    },
+    {
+      "cid": "C07",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/sensitivity-label-blocking-generally-available", "source_type": "공식", "published": "2026-12-02", "what": "민감도 라벨 차단이 정식 출시(GA)됨. 'on the Enterprise plan'으로 Enterprise 전용. Microsoft 365 커넥터와 Word·Excel·PowerPoint·Outlook용 Claude에 적용. 'a best-effort filter that depends on the labels Microsoft reports', 'Not all files or surfaces are covered'라 사내 접근 통제를 대체하면 안 된다고 명시. HIPAA를 켠 조직 등 일부는 사용 불가. 기본값 꺼짐, 소유자가 켜야 함"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Enterprise 전용, 기본값 꺼짐(소유자가 켜야 함). 최선 노력 방식이라 모든 파일·화면을 막지 못함. HIPAA 사용 조직 등은 쓸 수 없음. Office 추가 기능은 조직의 Claude 계정으로 로그인했을 때 적용. 조직의 Microsoft 테넌트 계정으로 커넥터를 쓰는 사람은 Claude 조직 밖 사람이어도 적용됨",
+      "corrected_claim": null,
+      "note": "철회·수정 공지는 찾지 못함"
+    },
+    {
+      "cid": "C08",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://openai.com/index/expanding-our-salesforce-partnership/", "source_type": "공식", "published": "2026-12-02", "what": "강화된 Salesforce 플러그인이 ChatGPT에서 'now in beta'. Marketing Cloud(캠페인 준비·성과 점검), Revenue Cloud(견적 작성·수정, 승인 절차 연결), Sales Cloud(파이프라인 위험 점검, 미팅 준비, 후속 메일 초안, 영업 기회 업데이트). 'ChatGPT Business and Enterprise admins can make the Salesforce plugin available', Admin Console의 Plugins에서 켜고 쓰기 동작 허용 여부를 통제. 레코드 변경은 사용자가 화면에서 검토·승인. 'Access to plugins and dots depends on plan and workspace settings'"}
+      ],
+      "freshness_ok": true,
+      "caveats": "베타. ChatGPT Business·Enterprise 관리자가 켜야 쓸 수 있음(Plus·Pro 개인 요금제 언급 없음). 회사가 Salesforce를 써야 의미가 있음. 플러그인·dots 이용 여부는 요금제와 워크스페이스 설정에 따라 다름",
+      "corrected_claim": null,
+      "note": "철회·수정 공지는 찾지 못함"
+    },
+    {
+      "cid": "C09",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors", "source_type": "공식", "published": "2026-11-10", "what": "11월 10일 Sheets·Whiteboards·대시보드와 인터랙티브 커넥터(파트너 앱 내장) 공개 확인. 이 글에는 요금제 표기 없음"},
+        {"url": "https://claude.com/blog/claude-meetings", "source_type": "공식", "published": "2026-11-12", "what": "11월 12일 Claude Meetings 베타 공개, Team·Enterprise에 순차 적용, 출시 시점 Google Meet만 지원('other platforms coming soon'). Team은 기본 켜짐, Enterprise는 관리자가 켬. ZDR·HIPAA-ready·고객 관리 암호화 키 조직은 베타 중 제외. 언어 지원과 보관 기간은 언급 없음. 오디오는 저장하지 않고 녹취록·요약·화면 설명을 저장"},
+        {"url": "https://support.claude.com/en/articles/18324300", "source_type": "공식", "published": "unknown", "what": "Claude Sheets는 Pro·Max·Ultra·Team·Enterprise에서 베타. Team 기본 켜짐, Enterprise는 관리자가 켜야 함(페이지에 'Updated today'만 있고 날짜 없음)"},
+        {"url": "https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards", "source_type": "공식", "published": "unknown", "what": "Claude Whiteboards는 Pro·Max·Ultra·Team·Enterprise에서 베타, 웹·데스크톱·모바일. Team 기본 켜짐, Enterprise는 Organization settings > Artifacts에서 관리자가 켬"},
+        {"url": "https://support.claude.com/en/articles/18325154", "source_type": "공식", "published": "unknown", "what": "Meetings 도움말(3주여 전 갱신): Team·Enterprise 베타, Google Meet·Google Calendar 기준 설명만 있고 Zoom·Teams 언급 없음. 언어·보관 기간 언급 없음. 현재도 같은 조건 유지 확인"},
+        {"url": "https://brunch.co.kr/@sungdairi/160", "source_type": "실무자", "published": "2026-11-19", "what": "후보 원문. 발표일·이용 대상 정리와 공식 출처 링크 확인"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Sheets·Whiteboards는 '유료 개인 사용자 베타'만이 아니라 Team·Enterprise에서도 베타로 쓸 수 있음(Team 기본 켜짐, Enterprise는 관리자가 켜야 함). Meetings는 Team·Enterprise 베타, Google Meet 한정, ZDR·HIPAA-ready·고객 관리 키 조직 제외. 무료 요금제에서는 Sheets·Whiteboards 불가. 소식 자체는 11월 10·12일로 이번 기간(12-02~12-08) 이전이며 신규 소식이 아님",
+      "corrected_claim": "Sheets와 Whiteboards는 Pro·Max·Ultra(개인 유료)와 Team·Enterprise 요금제에서 베타로 쓸 수 있다(Enterprise는 관리자가 켜야 함). Meetings는 Team·Enterprise 베타로 Google Meet 회의만 지원한다. 한국어 회의 지원과 녹취록 보관 기간은 공식 출처에 아직 나와 있지 않다.",
+      "note": "발표일·Meetings 조건·미공개 사항은 공식 출처로 확인됨. 'Sheets·Whiteboards는 유료 개인 사용자 대상'이라는 표현이 대상 범위를 좁게 전달해 부분 확인으로 판정. 내용은 지금도 유효하나 기간 밖 소식이라 신선도는 낮음"
+    },
+    {
+      "cid": "C10",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {"url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset", "source_type": "언론", "published": "2026-12-06", "what": "Varun Mohan이 X에서 Antigravity 주간 사용자 500만 돌파와 Gemini 한도 초기화를 알렸다고 보도. 초기화는 Antigravity 안 Gemini 한도에만 해당하고 같은 앱의 Claude 한도, Gemini API 요금, Gemini 앱 한도와는 무관하다고 서술. 근거는 X 게시물 링크뿐이며 Koody는 주요 IT 매체로 보기 어려움"},
+        {"url": "https://antigravity.google/pricing/", "source_type": "공식", "published": "unknown", "what": "Antigravity 요금 페이지: Google AI Pro·Ultra는 'require a personal Google Account'라 회사 Workspace 계정으로는 쓸 수 없고, 회사 계정은 자체 Google Cloud 프로젝트 종량제나 Gemini Enterprise를 안내. 500만 사용자·한도 초기화 언급은 없음"},
+        {"url": "https://9to5google.com/?p=715682", "source_type": "언론", "published": "2026-05-21", "what": "반대·혼동 근거 확인용. 5월의 한도 3배 상향·초기화 기사로 이번 주장(12월, 500만 사용자)과 다른 사건. 500만 언급 없음"}
+      ],
+      "freshness_ok": false,
+      "caveats": "핵심 주장(500만 달성 기념 전원 한도 초기화)은 X 게시물(직접 열기 실패, HTTP 402)과 소규모 매체 1곳 보도뿐이라 공식·주요 매체 확인이 없음. 'Workspace 계정으로는 Google AI Pro·Ultra를 쓸 수 없다'는 주장은 Antigravity 요금 페이지 기준으로만 뒷받침됨(Antigravity에서 Pro·Ultra 혜택은 개인 Google 계정 필요). Google 전체 요금제 차원의 공식 도움말은 찾지 못함",
+      "corrected_claim": "Antigravity에서 Google AI Pro·Ultra 혜택을 쓰려면 개인 Google 계정이 필요하며, 회사 Workspace 계정은 Google Cloud 종량제나 Gemini Enterprise를 쓰도록 안내된다(Antigravity 요금 페이지 기준). 한도 초기화 소식은 공식 확인 전이다.",
+      "note": "확인 시도 실패: X 게시물(x.com/_mohansolo/status/2129336314948681895) HTTP 402로 열지 못함. 검색에서 다른 주요 매체 보도도 찾지 못함. 커뮤니티 출발 후보"
+    }
+  ]
+}
