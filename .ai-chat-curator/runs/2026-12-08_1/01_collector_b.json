@@ -1,0 +1,64 @@
+{
+  "perspective": "b",
+  "period": {"from": "2026-12-02", "to": "2026-12-08"},
+  "queries": [
+    "ChatGPT 업무 기능 출시 2026년 12월",
+    "Anthropic Claude enterprise news December 2026",
+    "Gemini Workspace 직장인 새 기능 12월 2026",
+    "AI타임스 챗GPT 클로드 제미나이 기업 도입 사내 규정",
+    "techcrunch OpenAI Anthropic Google Gemini this week",
+    "Dots ChatGPT Plus worldwide agent techcrunch December 2",
+    "전자신문 생성형 AI 직장인 업무 챗GPT 클로드 제미나이 12월",
+    "Claude Gemini ChatGPT workplace policy employees report December 2026 Reuters",
+    "Anthropic Claude launches new feature office workers Excel Word",
+    "구글 제미나이 신규 기능 출시 기업 업무 지디넷코리아"
+  ],
+  "items": [
+    {
+      "id": "b-01",
+      "title": "ChatGPT Plus에 Dots 에이전트 확대, 업무 앱 연동 언급",
+      "summary": "TechCrunch는 OpenAI가 Pro에서 먼저 내놓은 Dots 에이전트를 월 20달러 Plus 구독자에게도 순차 제공한다고 전했다. Slack, Google Drive, Gmail 같은 플러그인을 연결해 반복 업무를 맡기고, 진행 중인 작업은 활동 화면에서 멈출 수 있다. 전용 이메일 주소와 회의 참여 기능은 앞으로 추가될 예정이라고 한다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source_name": "TechCrunch",
+      "source_type": "언론",
+      "published": "2026-12-02",
+      "original_source_url": null,
+      "claims": [
+        "Dots 에이전트가 ChatGPT Plus 구독자에게 순차 제공되기 시작했다",
+        "EEA, 영국, 스위스 사용자에게도 이용 범위가 넓어졌다",
+        "Dots 전용 이메일 주소와 회의 참여 기능이 곧 추가될 예정이다",
+        "문자 메시지 기능은 미국·캐나다·멕시코 일부 Pro 사용자에게만 제공된다"
+      ],
+      "work_use": "메일 초안, 문서 조회, 페이지 변경 모니터링 같은 반복 업무 위임. 주의: 이미 게시한 openai.com 'bringing dots' 글과 같은 소재라 정리 단계에서 중복 묶기 필요"
+    },
+    {
+      "id": "b-02",
+      "title": "OpenAI·Anthropic 암호 취약점 공동 성명, 즉각 위협은 아니라고",
+      "summary": "OpenAI와 Anthropic이 각자 연구에서 일부 암호 체계의 약점을 찾았지만 당장 위협은 아니라는 공동 성명을 냈다고 TechCrunch가 보도했다. 미 보안 기관과 대형 IT 기업들도 양자내성암호 전환을 서두르겠다는 별도 성명을 냈다. 위협 규모를 두고는 전문가 의견이 엇갈린다.",
+      "type_guess": "주의할 점",
+      "tools": ["공통"],
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source_name": "TechCrunch",
+      "source_type": "언론",
+      "published": "2026-12-05",
+      "original_source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "claims": [
+        "OpenAI와 Anthropic이 암호 약점 관련 공동 성명을 발표했다",
+        "두 회사는 연구 결과 접근을 제한하고 방법과 발견 시점을 공개하지 않겠다고 밝혔다",
+        "해당 약점은 즉각적인 위협이 아니라고 미 보안 기관이 밝혔다",
+        "여러 대형 IT 기업이 양자내성암호 전환 가속을 담은 별도 성명을 냈다"
+      ],
+      "work_use": "IT·보안 담당자의 사내 암호 사용 현황 점검, 협력사 암호 전환 로드맵 문의. 일반 직원은 과도한 불안 없이 공식 성명 확인. AI 도구 업무 활용과는 거리가 있어 관련도 낮음"
+    }
+  ],
+  "skipped": [
+    {"url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/", "reason": "열어 봤으나 직장인 업무 연결이 약함(소송 기사, 대화 보관 기간 정책 언급 없음)"},
+    {"url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/", "reason": "제목만 확인, 열어 보지 않음. 업무 관련도 낮아 제외"},
+    {"url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/", "reason": "작성일 11-19, 기간 밖"},
+    {"url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/", "reason": "작성일 11-30, 기간 밖"},
+    {"url": "https://www.cio.com/article/4184349/", "reason": "삼성 3종 도입 기사, 6월 보도로 기간 밖(열어 보지 않고 검색 결과 날짜만 확인)"}
+  ],
+  "notes": "기간(12-02~12-08) 안의 언론 기사 중 Gemini·Claude 업무 기능 기사는 찾지 못했다(검색 결과에 안 잡힘, 국내 매체 기사도 기간 안 글 미확인). Claude 관련 '12월 신제품' 언급은 단일 뉴스레터에만 있어 확인 못 해 제외. WebSearch 결과 요약에 의존한 부분이 있어 Gemini/Claude 보도는 정리·교차 확인 단계에서 다시 살펴볼 만함. b-01은 이미 게시한 Dots 글과 같은 소재라 b-02와 함께 우선순위 낮음."
+}
