@@ -68,8 +68,8 @@ https://claude.com/changelog/claude-meetings-beta
 - 검증: 확인됨
 
 ```kakao
-Claude Team·Enterprise 관리자가 이제 모바일 앱 접속을 막을 수 있게 됐어요 🤔
-제한 없음 / 관리되지 않는 앱 차단 / 모든 모바일 앱 차단 중에 고르고, 대부분 조직은 기본이 '제한 없음'이에요.
+Claude Team·Enterprise 소유자가 이제 모바일 앱 접속을 막을 수 있게 됐어요 🤔
+제한 없음 / 회사가 관리하는 앱만 허용(Enterprise·iOS Intune) / 모든 모바일 앱 차단 중에 고르고, 대부분 조직은 기본이 '제한 없음'이에요.
 휴대폰 브라우저로 웹에 들어가는 것과 데스크톱 앱에는 적용되지 않아요.
 여러분 회사는 휴대폰으로 업무용 AI 쓰는 것, 그냥 허용 / 앱만 제한 / 아예 금지 중 어느 쪽인가요?
 https://claude.com/changelog/control-claude-mobile-access
