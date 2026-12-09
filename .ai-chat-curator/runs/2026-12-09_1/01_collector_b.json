@@ -1,0 +1,115 @@
+{
+  "perspective": "b",
+  "period": {"from": "2026-12-03", "to": "2026-12-09"},
+  "queries": [
+    "ChatGPT 기업 도입 직장인 업무 2026년 12월",
+    "Claude Anthropic 기업 업무 자동화 전자신문 12월",
+    "Gemini Workspace 업무 AI 도입 ZDNet Korea December 2026",
+    "AI 에이전트 직장인 사내 AI 사용 규정 보안 기사",
+    "OpenAI ChatGPT new feature workplace news this week TechCrunch The Verge",
+    "생성형 AI 기업 직원 업무 도입 뉴스 12월 8일 2026",
+    "Anthropic Claude news December 2026 Reuters OR TechCrunch OR \"The Verge\"",
+    "Google Gemini 4 Workspace announcement December 2026 news"
+  ],
+  "items": [
+    {
+      "id": "b-01",
+      "title": "Anthropic, Claude의 암호 해독 연구 활용 금지",
+      "summary": "Anthropic이 Claude로 널리 쓰이는 암호 방식의 취약점을 찾는 작업을 막는 사용 정책을 도입했다고 TechCrunch가 보도했다. 일부 모델에 적용되며 인증 프로그램 참여자도 예외가 아니고, 암호와 겹치는 정당한 수학 연구가 함께 막힐 수 있다고 회사가 인정했다는 내용이다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude"],
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source_name": "TechCrunch",
+      "source_type": "언론",
+      "published": "2026-12-08",
+      "original_source_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "claims": [
+        "Anthropic이 Claude Opus 5.5 등 일부 모델에서 암호 해독 방법 연구를 금지했고 사이버 검증 프로그램 참여자에게도 적용된다",
+        "이 제한이 정당한 수학 연구 일부를 막을 수 있다",
+        "12월 5일 Anthropic과 OpenAI가 암호 연구 관련 공동 성명을 냈다"
+      ],
+      "work_use": "보안·암호 관련 업무에서 Claude가 거절할 수 있는 범위를 알아 두는 용도 (일반 사무에는 영향 작음)"
+    },
+    {
+      "id": "b-02",
+      "title": "AWS, 고객 데이터센터에서 Claude 구동 가능",
+      "summary": "AWS re:Invent에서 기업이 자사 데이터센터 안에서 Claude를 돌릴 수 있게 하는 방안이 발표됐다고 TechCrunch가 전했다. 보안 격리를 이유로 모델사와 AWS 모두 고객 프롬프트에 접근하지 못한다고 설명하며, 규제 산업의 도입 장벽을 낮추는 움직임으로 해석한다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source_name": "TechCrunch",
+      "source_type": "언론",
+      "published": "2026-12-02",
+      "original_source_url": null,
+      "claims": [
+        "AWS AI Factories와 Bedrock을 통해 Claude를 고객 데이터센터에서 쓸 수 있게 됐다",
+        "Nitro v7로 모델사와 AWS가 고객 프롬프트·출력·파일에 접근하지 못한다"
+      ],
+      "work_use": "사내 보안 때문에 외부 AI를 못 쓰는 회사의 도입 검토 (개인 직장인에겐 간접 영향)"
+    },
+    {
+      "id": "b-03",
+      "title": "병원이 전 직원에 Gemini 기반 업무 에이전트 5종 배포",
+      "summary": "한 병원이 전 직원 대상 AI 업무혁신 프로젝트를 선포하고, 회의록 요약·규정 질의응답·민원 분류·실적 보고서·공문 초안 에이전트를 먼저 배포한다고 지역 언론이 보도했다. 기반은 지난달 체결한 Gemini Enterprise 라이선스이며, 사전 검증에서 심사·근무표 작성 시간이 줄었다고 한다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3776054",
+      "source_name": "국제뉴스",
+      "source_type": "언론",
+      "published": "2026-12-08",
+      "original_source_url": null,
+      "claims": [
+        "병원이 11월에 Gemini Enterprise 라이선스를 계약했다",
+        "PoC에서 심사와 간호 근무표 작성 시간이 줄었다"
+      ],
+      "work_use": "회의록·보고서·공문 초안 등 사무 업무에 전사 에이전트를 도입하는 사례"
+    },
+    {
+      "id": "b-04",
+      "title": "경총 조사: 기업 AI 활용과 채용 전망",
+      "summary": "경총이 국내 기업을 조사한 결과를 언론이 보도했다. AI 때문에 신규 채용이 줄 것이라는 응답이 늘 것이라는 응답보다 많았고, 활용 기업 다수가 채용 때 AI 활용 역량을 평가에 반영하거나 준비 중이며, 5년 안에 직무 구성이 바뀔 것으로 봤다. 헤드라인 수치는 본문 깨짐으로 정확히 해석하지 못했다.",
+      "type_guess": "질문거리",
+      "tools": ["공통"],
+      "url": "https://m.news.nate.com/view/20261206n08905",
+      "source_name": "경향신문(네이트 뉴스 게재)",
+      "source_type": "언론",
+      "published": "2026-12-06",
+      "original_source_url": null,
+      "claims": [
+        "AI로 신규 채용이 줄 것이라는 응답이 43.7%로 늘 것이라는 응답 38.2%보다 많다",
+        "AI 활용 기업의 87.7%가 5년 안에 직무 구성이 바뀔 것이라 답했다",
+        "조사 대상 기업 규모(매출 100억 이상 395곳 vs 100인 이상)가 본문에서 불명확하다",
+        "기사 제목의 99.5%가 무엇을 가리키는지 확인 필요"
+      ],
+      "work_use": "직무 변화와 AI 활용 역량이 채용·평가에 미치는 영향을 이야기할 거리"
+    },
+    {
+      "id": "b-05",
+      "title": "AX 실태조사: 전사 활용 기업이 업무 재설계 더 많이 해",
+      "summary": "직원 500명 이상 기업의 AI 담당자 1천여 명을 조사했다는 보도다. 응답자 다수가 AI로 업무 시간이 줄었다고 했지만 성과 향상 응답은 개인 활용보다 전사 활용 기업에서 훨씬 높았고, 개인 효율화만으로는 한계가 있어 업무 재설계가 필요하다는 분석이다. 본문 깨짐으로 매체·조사 주체는 확인하지 못했다.",
+      "type_guess": "질문거리",
+      "tools": ["공통"],
+      "url": "https://m.news.nate.com/view/20261208n08333",
+      "source_name": "네이트 뉴스 게재 기사(매체 확인 불가)",
+      "source_type": "언론",
+      "published": "2026-12-08",
+      "original_source_url": null,
+      "claims": [
+        "응답자 76.2%가 AI 사용 후 업무 시간이 줄었다고 답했다",
+        "업무 재설계 비율이 전사 활용 기업 43.6%, 부서 활용 24.4%다",
+        "성과 향상 응답이 개인 활용 16.7%, 전사 활용 42.5%다",
+        "조사 주체와 표본(1,003명, 2026-10-28~11-04)이 정확한지 확인 필요"
+      ],
+      "work_use": "내 AI 활용을 개인 효율화에서 업무 방식 재설계로 넓힐지 토론할 거리"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.thepublic.kr/news/articleView.html?idxno=322953", "reason": "기간 밖 (2026-10-20)"},
+    {"url": "https://www.boannews.com/news/articleView.html?idxno=146544", "reason": "기간 밖 (2026-10-20)"},
+    {"url": "https://www.digitaltrends.com/computing/chatgpt-just-got-a-workplace-and-microsoft-should-probably-pay-attention/", "reason": "기간 밖 (2026-09-29), 원출처는 이미 제안·게시된 링크"},
+    {"url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography", "reason": "유료/로그인 가능성, 열지 않음 (TechCrunch 기사로 대체)"},
+    {"url": "https://aiparabellum.com/whats-new-in-chatgpt-nov-30-dec-6/", "reason": "언론 아닌 주간 정리 블로그, 열어 보지 않음"},
+    {"url": "https://daily.hankooki.com/news/articleView.html?idxno=1306415", "reason": "2025년 기사로 기간 밖"}
+  ],
+  "notes": "검색 결과에 전자신문·ZDNet Korea·The Verge 기간 내 기사는 잡히지 않았다. b-04, b-05는 네이트 뉴스 재게재 본문 인코딩이 깨져 제목·매체·수치 해석이 불확실하므로 원 매체 확인이 필요하다. 기간 중 공식 Google Meet Gemini 4 Live Translate 등은 관점 a 영역이라 넣지 않았다. OpenAI 관련 언론 기사는 기간 내 직접 열어 확인한 것이 없다."
+}

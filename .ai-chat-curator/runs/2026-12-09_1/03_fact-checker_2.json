@@ -1,0 +1,74 @@
+{
+  "results": [
+    {
+      "cid": "C03",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html", "source_type": "공식", "published": "2026-12-08", "what": "지원 언어 8개→25개, 한국어는 기존 8개에 포함. Quick notes 탭과 Longer notes 옵션은 기존 8개 언어만, 새 언어는 Standard 길이 노트만. Rapid·Scheduled Release 모두 12-08부터 최대 15일 점진 배포"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Workspace Business Standard·Plus, Enterprise Standard·Plus, Google AI Pro·Ultra(Take notes for me만), Frontline Plus 등 요금제별 기능 범위가 다름. Education Plus·Individual 등은 녹취·자막만. 한국어 사용자는 이미 지원 중이라 변화 없음, 해외 언어 회의에만 영향",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C05",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis", "source_type": "공식", "published": "2026-12-08", "what": "이용 정책에 '널리 쓰이는 암호를 깨는 새롭거나 개선된 방법 개발, 그 안전성이 기대는 수학 문제 풀이' 금지 추가, 사이버 안전장치 확대. Claude Opus 5.5·Fable 5.2·Mythos 5.2에 적용, Cyber Verification Program 참여자 포함 모든 고객에 적용"},
+        {"url": "https://www.anthropic.com/news/joint-statement-cryptography", "source_type": "공식", "published": "2026-12-05", "what": "Anthropic·OpenAI 공동 성명. 미공개 모델 테스트 중 일부 암호의 수학적 약점 발견, NIST 양자내성 표준엔 영향 없음, 미 정부에 보고, 방법 비공개, 모델 안전장치 추가"},
+        {"url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/", "source_type": "언론", "published": "2026-12-08", "what": "정당한 수학 연구가 막힐 수 있다는 평가(후보 단계 요약, 이번 확인에선 미열람)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "적용 모델은 '일부 모델'이 아니라 공식 변경 기록에 Opus 5.5·Fable 5.2·Mythos 5.2로 명시. 일반 업무 사용자 영향은 거의 없음. 철회·정정 검색 결과 없음",
+      "corrected_claim": "안전장치는 Opus 5.5·Fable 5.2·Mythos 5.2에 적용되며 Cyber Verification Program 참여자를 포함한 모든 고객에 적용된다",
+      "note": "TechCrunch의 '정당한 연구 차단 우려'는 직접 열지 않았으므로 문안에 쓰려면 별도 확인 필요"
+    },
+    {
+      "cid": "C06",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://help.openai.com/articles/20001601", "source_type": "공식", "published": "unknown", "what": "도움말 'Composer predictions'(페이지 표시 '3일 전 갱신'). 예측 생성은 사용 한도·크레딧을 쓰지 않으나 수락해 보낸 메시지는 일반 한도 적용. Codex 데스크톱 로컬·SSH 스레드: 개인 Pro·셀프서브 Business·Enterprise(18세 이상, 지원 지역). Codex 클라우드 스레드·ChatGPT Work(데스크톱·웹·모바일): 개인 Pro. 웹·데스크톱 일반 채팅 모드에는 없음. 점진 배포"}
+      ],
+      "freshness_ok": true,
+      "caveats": "일반 ChatGPT 채팅 모드에서는 제공되지 않음. Plus·무료 미제공. Enterprise는 Codex 데스크톱에서 기본 켜짐(관리자 토글 없음), 개인은 설정 > General > Composer에서 끌 수 있음. 지원 지역 한정(한국 포함 여부 페이지에 명시 없음)",
+      "corrected_claim": "제안 생성은 한도를 쓰지 않지만 수락해 보낸 메시지는 한도에 포함된다. Codex 데스크톱 로컬·SSH 스레드는 개인 Pro뿐 아니라 셀프서브 Business·Enterprise에도 제공되고, 개인 Pro는 Codex 클라우드 스레드·ChatGPT Work에서도 점진 제공된다. 일반 채팅 모드에는 없다",
+      "note": "주장 1은 조건부로 맞고, 주장 2는 제공 범위가 후보 설명보다 넓어 부분 확인. 갱신일 정확한 날짜는 페이지에 상대 표기만 있음(약 12-06), 후보의 published 12-04는 릴리스 노트 기준"
+    },
+    {
+      "cid": "C07",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents", "source_type": "공식", "published": "2026-12-02", "what": "AWS AI Factories가 Amazon Bedrock으로 Claude Opus·Sonnet·Haiku·Fable을 고객 데이터센터 안에서 추론 제공. Nitro v7 'Zero Operator Access', 모델사는 고객 콘텐츠에 접근하지 못하고 학습에 쓰지 않음(추론 중 프롬프트·응답 명시). Claude Managed Agents for Bedrock은 프리뷰"},
+        {"url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/", "source_type": "언론", "published": "2026-12-02", "what": "re:Invent 발표, 프롬프트·출력·파일 업로드에 모델사·AWS 접근 불가라는 Amazon 설명 보도(독립 검증 아님). GA·프리뷰 여부 언급 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "AI Factories는 고객이 공간·전력을 대고 AWS가 운영하는 대규모 기업용(일부 매체 5~10MW 규모 언급, 미열람). 온프레미스 제공의 GA·프리뷰 여부와 지역은 공식 페이지에 명시 없음. Fable 접근은 지역별 차이 가능(검색 요약, 미열람). 개인 직장인이 직접 쓸 수 있는 기능 아님. 발표일 12-02로 기간 시작(12-03) 하루 전",
+      "corrected_claim": "공식 페이지는 추론 중 프롬프트·응답(completions)에 대한 접근 차단을 명시하며 파일 업로드는 명시하지 않는다(파일은 TechCrunch 보도 표현)",
+      "note": "주장 1은 공식 확인. 주장 2는 '파일'과 'AWS 접근 불가'의 범위가 공식 문구(Zero Operator Access, 모델사 접근 불가)와 일부 다름. freshness_ok는 기간 밖이지만 철회 없이 유효해 참"
+    },
+    {
+      "cid": "C08",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://www.gukjenews.com/news/articleView.html?idxno=3776054", "source_type": "언론", "published": "2026-12-08", "what": "가톨릭대 의정부성모병원이 12-08 전 직원 대상 생성형 AI 프로젝트 착수, 범용 에이전트 5종(회의록 요약·원내 규정 질의응답·VOC 분류·실적 보고서·공문·결재 문서 초안) 우선 배포. 11월 Google과 Gemini Enterprise 정식 라이선스 계약. 3~7월 4개월 PoC에서 IRB 심사·간호 근무표 작성 시간 감소(수치 없음)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "단일 언론 보도만 있고 병원·Google 공식 발표는 찾지 못함. PoC 효과에 구체 수치 없음. 3월 뉴시스 사진 기사로 병원의 Google Cloud 에이전틱 AI 협력·교육 사실은 검색 요약에서 보였으나 직접 열지 않음",
+      "corrected_claim": "PoC에서 줄었다는 '심사'는 IRB 심사를 가리킨다",
+      "note": "지역 매체 단독 보도라 '부분 확인' 하한. 다른 매체 교차 보도 없음"
+    },
+    {
+      "cid": "C09",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://m.news.nate.com/view/20261206n08905", "source_type": "언론", "published": "2026-12-06", "what": "경향신문 기사(네이트 게재). 경총 조사, 100인 이상 기업 395곳. 채용 감소 43.7%·증가 38.2%, AI 활용 기업 87.7%가 5년 내 직무 구성 변화 예상(본문 일부 깨짐)"},
+        {"url": "https://www.mt.co.kr/article/2026120609394718742", "source_type": "언론", "published": "2026-12-06", "what": "머니투데이. 경총 '기업의 AI 도입 및 활용 실태와 인력 운영 변화 조사', 전국 100인 이상 395곳. 채용 문항은 AI 활용 393곳 기준 감소 43.7%·증가 38.2%. 99.5%는 자율 활용 포함 AI 업무 활용 기업 비율. 87.7%는 5년 내 일하는 방식 근본 변화 예상으로 표현. 조사 기간 미기재"}
+      ],
+      "freshness_ok": true,
+      "caveats": "경총 원 보도자료는 직접 열지 못함. 87.7%가 가리키는 바가 매체마다 '직무 구성 변화'(경향)와 '업종 내 일하는 방식 근본 변화'(머니투데이)로 표현이 갈려 문안에서는 '5년 안에 일하는 방식이 크게 바뀔 것'처럼 넓게 쓰거나 빼는 것이 안전. 99.5%는 공식 도입이 아니라 직원 자율 활용 포함 수치(공식 도입은 53.9%, 검색 요약 기준)",
+      "corrected_claim": "조사 대상은 전국 100인 이상 기업 395곳이며 채용 전망(감소 43.7%·증가 38.2%)은 AI 활용 기업 393곳 기준이다. 제목의 99.5%는 직원 자율 활용까지 포함해 업무에 AI를 쓰는 기업 비율이다",
+      "note": "두 매체 수치 일치. 공식(경총) 원문 미확인이라 부분 확인"
+    }
+  ]
+}

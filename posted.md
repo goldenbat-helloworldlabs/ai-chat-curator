@@ -23,3 +23,4 @@
 | 2026-12-06 | ChatGPT 닷츠 Plus 확대 | 소식 | ChatGPT | https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/ | 제안 |
 | 2026-12-07 | Claude Design 별도 사이트 12월 14일 종료 | 주의할 점 | Claude | https://claude.com/changelog/claude-design-has-moved-into-claude | 제안 |
 | 2026-12-08 | Gemini 시트 캔버스, 한국어로도 써요 | 소식 | Gemini | http://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html | 제안 |
+| 2026-12-09 | Claude Tag, 슬랙에서 정식 출시 | 소식 | Claude | https://claude.com/changelog/claude-tag-in-slack-is-generally-available | 제안 |

@@ -1,0 +1,27 @@
+{
+  "perspective": "d",
+  "period": {"from": "2026-11-10", "to": "2026-12-09"},
+  "queries": [
+    "직장인 ChatGPT 업무 활용 후기 보고서 메일 브런치 2026년 12월",
+    "Claude 회의록 엑셀 정리 업무 자동화 경험 velog 티스토리",
+    "Gemini 기획서 PPT 업무 활용 후기 블로그 11월",
+    "brunch 클로드 업무 활용 팁 2026.11",
+    "velog ChatGPT 업무 자동화 후기 2026-11",
+    "직장인 AI 활용 뉴스레터 보고서 작성 프롬프트 사례 stibee 12월",
+    "how I use Claude at work newsletter workflow November 2026",
+    "\"2026년 11월\" ChatGPT 업무 활용 직접 써보니 후기",
+    "\"2026. 12\" 제미나이 클로드 업무 활용 실무 후기 티스토리"
+  ],
+  "items": [],
+  "skipped": [
+    {"url": "https://www.gpters.org/nocode/post/clobanote-which-only-accumulated-UHMKOafs00VtQ8X", "reason": "작성일 2026-06-04, 기간 밖"},
+    {"url": "https://www.gpters.org/nocode/post/what-used-23-hours-YYUUVMuTErJy7QQ", "reason": "작성일 2026-08-03, 기간 밖"},
+    {"url": "https://brunch.co.kr/@baby/184", "reason": "작성일 2026-08-10, 기간 밖이며 글 하단에 강의 링크가 있어 광고성"},
+    {"url": "https://brunch.co.kr/@skychang44/685", "reason": "작성일 2026-06-04, 기간 밖"},
+    {"url": "https://brunch.co.kr/@designermyo/210", "reason": "작성일 2026-08-07, 기간 밖이며 멤버십 구독 유도, 핵심 내용은 구독자용"},
+    {"url": "https://brunch.co.kr/@skychang44/693", "reason": "작성일 2026-06-14, 기간 밖"},
+    {"url": "https://brunch.co.kr/@antyoon/238", "reason": "작성일 2026-04-05, 기간 밖"},
+    {"url": "https://www.gpters.org/nocode/post/automating-order-collection-process-THKUpkbFhf0Gq3S", "reason": "작성일 2025-01-23, 기간 밖"}
+  ],
+  "notes": "기간(2026-11-10~12-09) 안에 작성된 실무자 글을 열어서 확인하지 못했다. 검색 결과에 나온 글은 모두 열어 본 결과 작성일이 기간 밖이었다. 기간 밖이지만 팁으로 유효할 수 있는 글: 브런치 비광고 글 하나(skychang44/693, 2026-06-14, Claude 데스크톱 Code로 영수증 폴더에서 경비 보고서 엑셀 생성)와 노션 매뉴얼 글(antyoon/238, 2026-04-05, 구글 문서 메모를 Claude에 붙여 노션 매뉴얼화). 둘 다 기능 전제가 오래되어 이번에는 가져오지 않음. 일부 검색 결과(maily.so 뉴스레터, 위키독스)는 열지 않았다."
+}

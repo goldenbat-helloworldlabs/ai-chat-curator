@@ -1,0 +1,440 @@
+{
+  "run_id": "2026-12-09_1",
+  "feedback_applied": "반응 기록 없음이라 기본 비중. 추천은 소식2·질문거리2·주의할 점1·업무 팁1로 한 유형이 절반을 넘지 않게 구성",
+  "candidates": [
+    {
+      "cid": "C01",
+      "title": "ChatGPT dot에 전용 이메일 주소 — 메일 전달·CC로 업무 맡기기",
+      "type": "소식",
+      "tools": [
+        "ChatGPT"
+      ],
+      "primary": {
+        "url": "https://help.openai.com/articles/20001732",
+        "source_type": "공식",
+        "name": "OpenAI 도움말",
+        "published": "2026-12-08"
+      },
+      "secondary": [],
+      "summary": "dot마다 고유 이메일 주소가 생겨 메일을 전달하거나 참조로 넣으면 업무를 맡길 수 있다. 받은편지함 연동 불필요, 본인이 보낸 메일에만 반응. Pro·Business 순차 제공, Plus는 예정, Enterprise는 관리자가 켜야 함.",
+      "claims": [
+        "dot 이메일은 Pro·Business에서 제공되고 Plus는 곧 제공 예정이다",
+        "Enterprise는 미리보기 기간 기본 꺼짐이며 관리자가 켜야 한다",
+        "본인이 보낸 메일에만 반응하고 제3자에게 먼저 메일을 보내지는 못한다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "메일 요약·답장 초안 등 일상 메일 업무에 직접 닿는다",
+      "recommend": true,
+      "recommend_reason": "ChatGPT 후보 중 업무 영향이 가장 큼. 12-06 제안한 닷츠 Plus 확대와는 다른 새 기능이라 중복 아님(요금제 범위 확인 필요)",
+      "from_items": [
+        "a-01"
+      ]
+    },
+    {
+      "cid": "C02",
+      "title": "Claude Tag, 슬랙에서 정식 출시",
+      "type": "소식",
+      "tools": [
+        "Claude"
+      ],
+      "primary": {
+        "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available",
+        "source_type": "공식",
+        "name": "Claude 변경 기록",
+        "published": "2026-12-08"
+      },
+      "secondary": [],
+      "summary": "Team·Enterprise 사용자가 슬랙 채널에서 Claude를 태그해 일을 맡기면 스레드에 체크리스트를 올리고 진행을 갱신해 결과를 공유한다. 12월 7일 GitHub 읽기 전용 접근 옵션 추가.",
+      "claims": [
+        "Claude Tag가 베타를 끝내고 Team·Enterprise에서 정식 출시됐다",
+        "조직 Owner가 설정하고 관리자가 접근 채널 범위를 정한다",
+        "GitHub 읽기 전용 접근 옵션이 12월 7일 추가됐다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "슬랙을 쓰는 팀의 자료 정리·조사 협업에 바로 영향",
+      "recommend": true,
+      "recommend_reason": "슬랙 사용 직장인 많음, Claude 공식 소식",
+      "from_items": [
+        "a-02"
+      ]
+    },
+    {
+      "cid": "C03",
+      "title": "Meet 'Take notes for me' 25개 언어로 확대",
+      "type": "소식",
+      "tools": [
+        "Gemini"
+      ],
+      "primary": {
+        "url": "http://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html",
+        "source_type": "공식",
+        "name": "Google Workspace Updates 블로그",
+        "published": "2026-12-08"
+      },
+      "secondary": [],
+      "summary": "Meet AI 회의록·자막·녹취 지원 언어가 8개에서 25개로 확대. 기존 8개에 한국어 포함, 새 언어는 표준 길이 노트만. 12월 8일부터 최대 15일 순차 적용.",
+      "claims": [
+        "지원 언어가 8개에서 25개로 늘었고 기존 8개에 한국어가 포함돼 있다",
+        "Quick/Longer notes는 기존 8개 언어에서만 가능하다",
+        "점진 배포는 최대 15일 걸린다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "한국어는 이미 지원돼 한국 사용자 변화는 작고 해외 팀 회의에 영향",
+      "recommend": false,
+      "recommend_reason": "한국어는 기존 지원이라 체감 변화 작음. 12-04·12-05 Meet 소식을 이미 제안해 Gemini 소식이 몰림. 예비 후보",
+      "from_items": [
+        "a-03"
+      ]
+    },
+    {
+      "cid": "C04",
+      "title": "파일 업로드를 조직이 검사·차단하는 Claude Enterprise 베타",
+      "type": "주의할 점",
+      "tools": [
+        "Claude"
+      ],
+      "primary": {
+        "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files",
+        "source_type": "공식",
+        "name": "Claude 변경 기록",
+        "published": "2026-12-04"
+      },
+      "secondary": [],
+      "summary": "조직이 만든 inference hooks 엔드포인트가 claude.ai 채팅·프로젝트에 올리는 파일을 저장 전에 거부할 수 있는 Enterprise 베타. 마이크로소프트 민감도 라벨·파일 정보·내용 기준. 기본 꺼짐, Owner가 켠다.",
+      "claims": [
+        "Enterprise 한정 베타이며 기본 꺼짐이다",
+        "마이크로소프트 민감도 라벨을 기준으로 업로드를 막을 수 있다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "회사 기밀이 AI에 올라가는 것을 회사 차원에서 통제하는 정책",
+      "recommend": true,
+      "recommend_reason": "기밀 업로드 주의라는 방 분위기와 맞는 주의할 점 유형. Enterprise 한정이라 대상 명시 필요",
+      "from_items": [
+        "a-04"
+      ]
+    },
+    {
+      "cid": "C05",
+      "title": "Claude 암호 해독 연구 금지 정책",
+      "type": "주의할 점",
+      "tools": [
+        "Claude"
+      ],
+      "primary": {
+        "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+        "source_type": "공식",
+        "name": "Claude 변경 기록",
+        "published": "2026-12-08"
+      },
+      "secondary": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "source_type": "언론",
+          "name": "TechCrunch",
+          "published": "2026-12-08"
+        }
+      ],
+      "summary": "Anthropic이 암호 해독을 새로 가능하게 하거나 개선하는 용도를 막도록 이용 정책을 고치고 사이버 안전장치를 확대. TechCrunch는 일부 모델·인증 프로그램 참여자에게도 적용되며 정당한 수학 연구가 막힐 수 있다고 보도.",
+      "claims": [
+        "이용 정책이 개정되고 암호 해독 관련 안전장치가 확대됐다",
+        "Opus 5.5 등 일부 모델에서 사이버 검증 프로그램 참여자에게도 적용된다",
+        "12월 5일 Anthropic과 OpenAI가 암호 연구 관련 공동 성명을 냈다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "하",
+      "relevance_reason": "보안·암호 담당자 외 일반 직장인 영향 작음",
+      "recommend": false,
+      "recommend_reason": "일반 업무와 거리가 멀다",
+      "from_items": [
+        "a-05",
+        "b-01"
+      ]
+    },
+    {
+      "cid": "C06",
+      "title": "ChatGPT 입력창 다음 문장 제안(Composer predictions)",
+      "type": "업무 팁",
+      "tools": [
+        "ChatGPT"
+      ],
+      "primary": {
+        "url": "https://help.openai.com/articles/20001601",
+        "source_type": "공식",
+        "name": "OpenAI 도움말",
+        "published": "2026-12-04"
+      },
+      "secondary": [],
+      "summary": "답변 뒤 다음 메시지가 제안되고 Tab/Space로 입력창에 넣는다. 제안은 한도를 쓰지 않는다. 현재 개인 Pro의 Codex 데스크톱 스레드 중심이고 점진 확대.",
+      "claims": [
+        "제안 자체는 사용 한도를 소모하지 않는다",
+        "현재 개인 Pro의 Codex 로컬·SSH 데스크톱 스레드에서 제공된다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "하",
+      "relevance_reason": "제공 범위가 좁아 일반 직장인 적용 제한적",
+      "recommend": false,
+      "recommend_reason": "제공 범위 좁음. 본문 미열람(릴리스 노트 항목만)",
+      "from_items": [
+        "a-06"
+      ]
+    },
+    {
+      "cid": "C07",
+      "title": "AWS, 고객 데이터센터에서 Claude 구동 가능",
+      "type": "소식",
+      "tools": [
+        "Claude"
+      ],
+      "primary": {
+        "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+        "source_type": "언론",
+        "name": "TechCrunch",
+        "published": "2026-12-02"
+      },
+      "secondary": [],
+      "summary": "AWS re:Invent에서 AI Factories·Bedrock으로 기업 데이터센터 안에서 Claude를 돌리는 방안이 발표됐다고 TechCrunch가 보도. 모델사와 AWS가 고객 프롬프트에 접근하지 못한다고 설명.",
+      "claims": [
+        "AWS AI Factories와 Bedrock으로 Claude를 고객 데이터센터에서 쓸 수 있게 됐다",
+        "Nitro v7로 모델사와 AWS가 고객 프롬프트·출력·파일에 접근하지 못한다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "사내 보안 때문에 외부 AI를 못 쓰는 회사의 도입 검토에 간접 영향",
+      "recommend": false,
+      "recommend_reason": "개인 직장인에겐 간접적. 공식 원출처(AWS·Anthropic) 확인 필요",
+      "from_items": [
+        "b-02"
+      ]
+    },
+    {
+      "cid": "C08",
+      "title": "병원, 전 직원에 Gemini 기반 업무 에이전트 5종 배포",
+      "type": "소식",
+      "tools": [
+        "Gemini"
+      ],
+      "primary": {
+        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3776054",
+        "source_type": "언론",
+        "name": "국제뉴스",
+        "published": "2026-12-08"
+      },
+      "secondary": [],
+      "summary": "한 병원이 회의록 요약·규정 질의응답·민원 분류·실적 보고서·공문 초안 에이전트를 전 직원에 먼저 배포한다고 지역 언론이 보도. 기반은 Gemini Enterprise 라이선스이며 사전 검증에서 심사·근무표 작성 시간이 줄었다고 한다.",
+      "claims": [
+        "병원이 11월에 Gemini Enterprise 라이선스를 계약했다",
+        "PoC에서 심사와 간호 근무표 작성 시간이 줄었다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "회의록·보고서·공문 사무 업무에 전사 에이전트를 도입한 사례",
+      "recommend": false,
+      "recommend_reason": "단일 지역 언론 보도, 원출처 미확인",
+      "from_items": [
+        "b-03"
+      ]
+    },
+    {
+      "cid": "C09",
+      "title": "경총 조사: AI와 채용 전망, 직무 변화",
+      "type": "질문거리",
+      "tools": [
+        "공통"
+      ],
+      "primary": {
+        "url": "https://m.news.nate.com/view/20261206n08905",
+        "source_type": "언론",
+        "name": "경향신문(네이트 뉴스 게재)",
+        "published": "2026-12-06"
+      },
+      "secondary": [],
+      "summary": "경총 조사 보도. AI로 신규 채용이 줄 것이라는 응답이 늘 것이라는 응답보다 많고 5년 안 직무 구성 변화를 전망. 본문 깨짐으로 수치 해석 불확실.",
+      "claims": [
+        "신규 채용이 줄 것이라는 응답 43.7%, 늘 것 38.2%",
+        "AI 활용 기업 87.7%가 5년 안 직무 구성 변화를 예상",
+        "조사 대상 규모와 제목의 99.5%가 가리키는 바 불명확"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "직무 변화와 AI 활용 역량 평가 이야기거리",
+      "recommend": false,
+      "recommend_reason": "수치·조사 대상이 불명확해 문안화 위험",
+      "from_items": [
+        "b-04"
+      ]
+    },
+    {
+      "cid": "C10",
+      "title": "AX 실태조사: 전사 활용 기업이 업무 재설계를 더 많이 해 — 우리 팀은?",
+      "type": "질문거리",
+      "tools": [
+        "공통"
+      ],
+      "primary": {
+        "url": "https://m.news.nate.com/view/20261208n08333",
+        "source_type": "언론",
+        "name": "네이트 뉴스 게재 기사(매체 확인 불가)",
+        "published": "2026-12-08"
+      },
+      "secondary": [],
+      "summary": "직원 500명 이상 기업 AI 담당자 약 1천 명 조사. 업무 시간이 줄었다는 응답이 다수이나 성과 향상은 개인 활용보다 전사 활용 기업에서 높았고, 개인 효율화만으로는 한계가 있어 업무 재설계가 필요하다는 분석.",
+      "claims": [
+        "76.2%가 AI 사용 후 업무 시간이 줄었다",
+        "업무 재설계 비율 전사 활용 43.6%, 부서 활용 24.4%",
+        "성과 향상 개인 활용 16.7%, 전사 활용 42.5%",
+        "조사 주체·표본(1,003명, 10-28~11-04) 확인 필요"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "개인 효율화를 넘어 업무 방식 재설계를 논의할 거리",
+      "recommend": true,
+      "recommend_reason": "방 참여자가 자기 경험을 말하기 좋은 질문거리. 조사 주체 확인 필요",
+      "from_items": [
+        "b-05"
+      ]
+    },
+    {
+      "cid": "C11",
+      "title": "Gemini 4로 이전 산출물 다시 점검시켜 보기 (커뮤니티 후기)",
+      "type": "업무 팁",
+      "tools": [
+        "Gemini"
+      ],
+      "primary": {
+        "url": "https://www.clien.net/service/board/cm_ai/19303081",
+        "source_type": "커뮤니티",
+        "name": "클리앙",
+        "published": "2026-12-06"
+      },
+      "secondary": [],
+      "summary": "한 이용자가 이전 버전으로 만든 검증 프로그램을 새 Gemini 4로 다시 점검시켰더니 이전에 못 잡던 누락과 명세 충돌이 많이 나왔다는 개인 경험담. 댓글 없음.",
+      "claims": [
+        "Gemini 4가 이전 버전(3.8)보다 점검 성능이 눈에 띄게 좋아졌다",
+        "Gemini 4가 일반 사용자에게 공개돼 있다(출시 시점·요금제 확인 필요)"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "이전 모델로 만든 산출물을 새 모델로 재검토하는 습관",
+      "recommend": true,
+      "recommend_reason": "실무 팁 유형 확보(추천 유형 다양성). 단일 경험담이라 교차 확인 필수",
+      "from_items": [
+        "c-01"
+      ]
+    },
+    {
+      "cid": "C12",
+      "title": "Gemini 사용량이 갑자기 빨리 줄어든다면 — 모델 선택부터 점검",
+      "type": "질문거리",
+      "tools": [
+        "Gemini"
+      ],
+      "primary": {
+        "url": "https://www.clien.net/service/board/cm_ai/19304201",
+        "source_type": "커뮤니티",
+        "name": "클리앙",
+        "published": "2026-12-08"
+      },
+      "secondary": [
+        {
+          "url": "https://help.openai.com/ko-kr/articles/20001625",
+          "source_type": "공식",
+          "name": "OpenAI 도움말(ChatGPT·Codex 한도 통합, 관련 소재)",
+          "published": ""
+        }
+      ],
+      "summary": "Google Pro 이용자가 12월 초 작은 수정에도 할당량이 크게 소진된다고 호소했고, 댓글은 무거운 모델 선택을 추정했다. 서비스 차원 변경 여부는 글에 없다. Ultra 한도 축소 보도는 원문 열람 실패.",
+      "claims": [
+        "12월 초 Google AI 유료 요금제의 Gemini 사용량 한도가 줄었거나 소진이 빨라졌다(공식 확인 필요)",
+        "선택 모델에 따라 소모량이 크게 달라진다",
+        "Ultra 이용자 한도 축소 보도가 있다(미열람)"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "Gemini를 업무에 쓰는 사람의 한도 소진 점검",
+      "recommend": true,
+      "recommend_reason": "질문거리 유형(방 참여 유도). 커뮤니티 출발이므로 공식 확인 후 문안화. 보조 링크는 수집자가 언급한 OpenAI 건이라 관련성 약함",
+      "from_items": [
+        "c-02"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "title": "Sheets canvas 28개 언어 확대",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html",
+      "reason": "posted.md 중복 (2026-12-08 제안)"
+    },
+    {
+      "title": "Meet 영상 요약",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html",
+      "reason": "posted.md 중복 (2026-12-04 제안)"
+    },
+    {
+      "title": "Gemini 릴리스 노트 / ChatGPT 릴리스 노트 목록",
+      "url": "https://gemini.google/release-notes/",
+      "reason": "posted.md 링크 중복(기간 안 신규 항목 없음)"
+    },
+    {
+      "title": "Claude Apple Watch 관련 GeekNews 글",
+      "url": "https://news.hada.io/topic?id=38497",
+      "reason": "posted.md 중복 (2026-12-02 제안과 같은 소재)"
+    },
+    {
+      "title": "에이전트 하네스 개발 비용 실험 글",
+      "url": "https://news.hada.io/topic?id=38526",
+      "reason": "업무 무관(개발자 중심)"
+    },
+    {
+      "title": "Intuit QuickBooks in Claude",
+      "url": "https://claude.com/changelog/intuit-quickbooks-in-claude",
+      "reason": "업무 무관(회계 도구 연동, 내용 미열람)"
+    },
+    {
+      "title": "Claude Enterprise 플러그인 페이지",
+      "url": "https://claude.com/changelog/plugins-page-on-enterprise-plans",
+      "reason": "업무 무관(관리 화면 변경)"
+    },
+    {
+      "title": "ChatGPT 세금 점검",
+      "url": "https://help.openai.com/articles/20001222",
+      "reason": "업무 무관(미국 한정)"
+    },
+    {
+      "title": "Google Pics Nano Banana 3",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html",
+      "reason": "업무 무관(영어 한정 이미지 편집)"
+    }
+  ],
+  "distribution": {
+    "type": {
+      "소식": 5,
+      "주의할 점": 2,
+      "질문거리": 3,
+      "업무 팁": 2,
+      "팩트체크": 0
+    },
+    "tools": {
+      "ChatGPT": 2,
+      "Claude": 4,
+      "Gemini": 4,
+      "공통": 2
+    }
+  },
+  "notes": "총 13건 수집, 후보 12건(수집자 항목 13건 중 a-05·b-01 병합)으로 억지로 채우지 않음. 관점 d(실무자 글) 기간 안 0건이며 기간 밖 유효 팁 2건은 가져오지 않음. 후보 중 팁·팩트체크 유형이 적고 ChatGPT 후보가 2건뿐(기간 내 공식 항목 부족). 추천은 6건으로 검증 탈락 대비 여분 1건 포함. b-04·b-05는 네이트 재게재 본문 깨져 원 매체 확인 필요. 반응 기록 없음."
+}
