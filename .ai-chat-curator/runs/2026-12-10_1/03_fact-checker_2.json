@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "cid": "C06",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [{"url": "https://news.hada.io/topic?id=38581", "source_type": "커뮤니티", "published": "2026-12-08", "what": "GeekNews 글이 실제로 존재하며, 작성자의 경험적 주장(도메인 지식·모델 성능이 품질을 좌우, 복잡한 세팅 기여 작음)과 댓글 의견(오류를 알아채는 도메인 지식, 목표·제약·검증 기준 제시, 설정은 모델이 바뀌면 낡음)을 확인"}],
+      "freshness_ok": true,
+      "caveats": "커뮤니티 의견 글로 공식 근거 없음. 사실 주장이 아니라 한 작성자의 경험임을 문안에서 드러낼 것. 글 자체도 개인 선호·반복 작업에는 작업 방식이 의미 있다고 단서를 단다",
+      "corrected_claim": null,
+      "note": "질문거리로 쓰기에는 무리 없음. 일반화된 사실처럼 쓰지 말 것"
+    },
+    {
+      "cid": "C07",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [{"url": "https://news.ycombinator.com/item?id=50808749", "source_type": "커뮤니티", "published": "2026-12-09", "what": "Ask HN 'I'm burned out' 글 존재 확인(1107점·댓글 616개). AI로 만들기는 쉬워졌지만 관심 얻기는 어렵고 변화에 지쳤다는 개인 사례. 절대 날짜는 없고 '1일 전' 표기만 있어 작성일은 추정"}],
+      "freshness_ok": true,
+      "caveats": "개인 사례이며 통계가 아님. 원문은 개발자 관점(에이전트 코딩)이고 댓글에 자해 언급 등 심각한 내용이 섞여 있으니 문안은 글 내용을 옮기기보다 방 사람들에게 경험을 묻는 질문으로 쓰는 편이 안전함. 작성일은 '1일 전' 표기 기반 추정",
+      "corrected_claim": null,
+      "note": "제목은 번아웃 글이라 '일이 쉬워졌나요, 바빠졌나요'는 수집자의 재해석임. 원글 주장으로 인용하지 말 것"
+    },
+    {
+      "cid": "C08",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [{"url": "https://andybudd.com/archives/2026/11/designers-aren-t-being-replaced-by-ai-they-re-being-replaced-by-colleagues-with-ai", "source_type": "커뮤니티", "published": "2026-11-26", "what": "개인 블로그 글 존재 확인. AI를 쓰는 동료(PM·엔지니어 등)가 '충분히 괜찮은' 디자인을 해내 디자이너 참여가 선택 사항이 된다는 의견. Anthropic 'Working with AI' 연구를 인용"}],
+      "freshness_ok": false,
+      "caveats": "의견 글이며 근거 자료는 글 안에서 인용한 연구 한 건뿐. 작성일 2026-11-26으로 기간(12-04~12-10) 밖이고 지금도 유효한 논점이라 말하기는 어렵다(의견)",
+      "corrected_claim": null,
+      "note": "수집 단계의 '작성일 불명'은 해소됨(11-26). 기간 밖이라 freshness_ok는 거짓"
+    },
+    {
+      "cid": "C09",
+      "status": "확인됨",
+      "evidence": [{"url": "http://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html", "source_type": "공식", "published": "2026-12-09", "what": "Admin 콘솔 Gemini 리포트(생성형 AI > Gemini 리포트 > 조직·사용자 단위 사용량)에서 Gemini 노트북 사용 지표를 볼 수 있음. 조직·사용자 단위 확인, Admin SDK Reports API·BigQuery 로그 내보내기 조회 가능. 지금 제공 중, 기본 켜짐"}],
+      "freshness_ok": true,
+      "caveats": "관리자 전용이며 최종 사용자 설정은 없음. 대상은 Admin 콘솔의 Gemini 리포트를 쓸 수 있는 Workspace 고객. 필터링·내보내기는 공식 글에서 'API·BigQuery 조회'로 확인했고 대시보드 내 내보내기 버튼 여부는 직접 확인하지 못함",
+      "corrected_claim": "관리자가 Gemini 리포트 대시보드에서 조직·사용자 단위 노트북 사용 지표를 보고, Admin SDK Reports API나 BigQuery 로그 내보내기로 이벤트를 조회할 수 있다",
+      "note": "주장 '필터링하고 내보낼 수 있다'는 API·BigQuery 조회 기준으로만 뒷받침됨"
+    },
+    {
+      "cid": "C10",
+      "status": "부분 확인",
+      "evidence": [{"url": "https://help.openai.com/articles/20001601", "source_type": "공식", "published": "unknown", "what": "Composer predictions가 개인 ChatGPT Pro의 Codex 데스크톱 앱 로컬·SSH 스레드에서 제공되고, 자격 있는 Pro 사용자에게 ChatGPT Work·Codex 클라우드 스레드로 순차 적용 중. 예측 생성은 크레딧·사용 한도를 쓰지 않으나, 보내는 메시지(수락한 제안 포함)는 평소처럼 한도·과금 대상. 페이지에는 '3시간 전 갱신'만 있고 절대 날짜 없음"}],
+      "freshness_ok": true,
+      "caveats": "'베타를 마치고 정식 제공'이라는 표현은 페이지에서 확인되지 않음. 일반 ChatGPT 채팅이 아니라 주로 Codex 앱 대상이며 일부는 순차 적용. 작성일은 페이지에 없어 12-04 표기는 수집자 값(미확인)",
+      "corrected_claim": "개인 ChatGPT Pro 사용자에게 Codex 데스크톱 앱(로컬·SSH)에서 다음 메시지 제안이 제공되고, ChatGPT Work·Codex 클라우드에는 순차 적용 중이다. 제안 생성은 크레딧·사용 한도를 쓰지 않지만, 제안을 수락해 보낸 메시지는 일반 한도·과금 대상이다",
+      "note": "관련도 하·추천 제외 후보. 쓴다면 위 수정 주장 기준으로"
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "run_id": "2026-12-10_1",
+  "feedback_applied": "반응 기록 없음이라 기본 비중으로 구성(추천 5건: 소식 2·주의할 점 1·질문거리 2, 도구 ChatGPT 1·Claude 1·Gemini 1·공통 2)",
+  "candidates": [
+    {
+      "cid": "C01",
+      "title": "ChatGPT dot, 전용 이메일 주소로 메일 전달해 일 맡기기",
+      "type": "소식",
+      "tools": [
+        "ChatGPT"
+      ],
+      "primary": {
+        "url": "https://help.openai.com/articles/20001732",
+        "source_type": "공식",
+        "name": "OpenAI 도움말(ChatGPT 릴리스 노트)",
+        "published": "2026-12-08"
+      },
+      "secondary": [],
+      "summary": "dot이 자기 이메일 주소를 가져 메일을 전달·참조하면 작업 결과를 돌려준다. Pro·Business 순차 적용, Plus 예정, Enterprise 미리보기 기본 꺼짐. 전달 스레드 속 타인 정보가 메모리에 남을 수 있고 자동 검토 후 확인 없이 답장이 나갈 수 있다.",
+      "claims": [
+        "12월 8일부터 dot이 자체 이메일 주소를 가질 수 있다",
+        "Pro와 Business에 적용 중이며 Plus는 곧 제공 예정이다",
+        "Enterprise는 미리보기 기간 기본 꺼짐이다",
+        "자동 검토를 거쳐 사용자 확인 없이 답장이 나갈 수 있다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "메일 스레드 정리·회신 초안 등 일상 메일 업무에 직접 닿는다(기존 닷츠 Plus 확대와는 다른 새 기능)",
+      "recommend": true,
+      "recommend_reason": "ChatGPT 대표 소식, 메일 업무 관련도 높음",
+      "from_items": [
+        "a-01"
+      ]
+    },
+    {
+      "cid": "C02",
+      "title": "Claude M365 커넥터 쓰기 도구 순차 켜짐, '항상 허용' 점검",
+      "type": "주의할 점",
+      "tools": [
+        "Claude"
+      ],
+      "primary": {
+        "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
+        "source_type": "공식",
+        "name": "Claude 체인지로그",
+        "published": "2026-12-09"
+      },
+      "secondary": [],
+      "summary": "12월 9일부터 11월 9일 이전에 M365 커넥터를 추가한 Team·Enterprise 조직에서 쓰기 도구가 '항상 묻기'로 순차 켜진다. 관리자 차단 도구는 유지되며 예전에 '항상 허용'을 고른 도구는 승인 없이 쓰일 수 있다.",
+      "claims": [
+        "12월 9일부터 M365 커넥터 쓰기 도구가 단계적으로 켜진다",
+        "대상은 11월 9일 이전에 커넥터를 추가한 Team·Enterprise 조직이다",
+        "기본값은 '항상 묻기'이며 관리자가 차단한 도구는 유지된다",
+        "'항상 허용'을 고른 도구는 승인 없이 쓰일 수 있다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "Outlook·Word·Excel을 Claude와 연결해 쓰는 팀의 권한 점검(Team·Enterprise 한정)",
+      "recommend": true,
+      "recommend_reason": "주의할 점 유형 확보, 이번 주 Claude 변경 중 안전 이슈 직결",
+      "from_items": [
+        "a-02"
+      ]
+    },
+    {
+      "cid": "C03",
+      "title": "Claude Explore 베타, 동료가 공유한 아티팩트 찾아 쓰기",
+      "type": "소식",
+      "tools": [
+        "Claude"
+      ],
+      "primary": {
+        "url": "https://claude.com/changelog/explore-is-now-in-beta",
+        "source_type": "공식",
+        "name": "Claude 체인지로그",
+        "published": "2026-12-09"
+      },
+      "secondary": [
+        {
+          "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+          "source_type": "언론",
+          "name": "TechCrunch",
+          "published": "2026-12-09"
+        }
+      ],
+      "summary": "Team·Enterprise에서 동료가 공유한 대시보드·계산기 등 아티팩트를 모아 보고 '내 것으로 만들기'로 복사해 고칠 수 있다. Team은 기본 켜짐, Enterprise는 소유자가 켜야 하고 복사본에 파일·접근 가능한 저장 데이터가 포함될 수 있다. 모바일·HIPAA·EU/영국은 제외.",
+      "claims": [
+        "Explore는 Team·Enterprise에서 웹·데스크톱 베타다",
+        "Team은 기본 켜짐, Enterprise는 소유자가 설정에서 켜야 한다",
+        "복사본에 파일과 접근 가능한 저장 데이터가 포함될 수 있다",
+        "모바일 앱, HIPAA 대응 조직, EU·영국에서는 쓸 수 없다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "팀 내 업무용 미니 도구 공유·재사용(Team·Enterprise 한정)",
+      "recommend": false,
+      "recommend_reason": "유효한 대체 후보. 추천 구성에서 소식이 절반을 넘지 않도록 백업으로 둠",
+      "from_items": [
+        "a-03",
+        "b-01"
+      ]
+    },
+    {
+      "cid": "C04",
+      "title": "Meet '나를 위한 메모' 지원 언어 25개로 확대",
+      "type": "소식",
+      "tools": [
+        "Gemini"
+      ],
+      "primary": {
+        "url": "http://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html",
+        "source_type": "공식",
+        "name": "Google Workspace Updates",
+        "published": "2026-12-08"
+      },
+      "secondary": [],
+      "summary": "Meet의 Gemini 회의 노트·전사·자막 지원이 8개에서 25개 언어로 늘었다. 한국어는 이미 기존 8개에 포함이라 국내 사용자 변화는 작다. 빠른·긴 노트는 기존 8개 언어만 가능.",
+      "claims": [
+        "Meet 노트·전사 지원 언어가 8개에서 25개로 늘었다",
+        "한국어는 기존 8개 언어에 포함된다",
+        "빠른 노트·긴 노트는 기존 8개 언어에만 제공된다",
+        "12월 8일부터 단계적 적용, 노출까지 최대 15일 걸린다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "하",
+      "relevance_reason": "한국어는 이미 지원이라 당장 업무가 바뀌지 않음(해외 팀 회의만 해당)",
+      "recommend": false,
+      "recommend_reason": "관련도 하라 추천 제외. 이미 제안한 Meet 소식과 결이 겹침",
+      "from_items": [
+        "a-05"
+      ]
+    },
+    {
+      "cid": "C05",
+      "title": "구글 워크스페이스 Gemini 에이전트 출시와 '미니' 에이전트",
+      "type": "소식",
+      "tools": [
+        "Gemini",
+        "Claude",
+        "ChatGPT"
+      ],
+      "primary": {
+        "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+        "source_type": "공식",
+        "name": "Google Workspace 블로그(VentureBeat가 인용한 원출처, 수집자 미열람)",
+        "published": "2026-12-09"
+      },
+      "secondary": [
+        {
+          "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+          "source_type": "언론",
+          "name": "VentureBeat",
+          "published": "2026-12-09"
+        }
+      ],
+      "summary": "프리뷰였던 워크스페이스용 Gemini 에이전트가 단계적으로 출시된다. 연결이 끊겨도 여러 단계 작업을 이어 가는 클라우드 에이전트이며 개인용·팀용 미니가 추가됐다. 관리자가 Claude 모델을 옵트인으로 고를 수 있고 OpenAI 모델은 다음 주 프리뷰 예정이라고 보도됐다.",
+      "claims": [
+        "구글 워크스페이스 Gemini 에이전트가 프리뷰를 끝내고 단계적으로 출시된다",
+        "개인용 미니는 소유자 권한 안에서만 동작하고 외부 메시지는 승인 없이 보낼 수 없다",
+        "팀용 미니 생성은 기업에서 기본 꺼짐이며 관리자가 켜야 한다",
+        "관리자가 Claude Opus 5.5·Sonnet 5.5를 옵트인으로 쓸 수 있다",
+        "OpenAI 모델은 다음 주 프리뷰로 들어간다",
+        "Business Starter·Standard·Plus 요금제로 제공되고 Enterprise Starter·교육용·개인 Google One은 출시 때 제외된다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "구글 워크스페이스(메일·문서·채팅) 회사의 반복 업무 위임. 한국 제공·요금제 확인 필요",
+      "recommend": true,
+      "recommend_reason": "Gemini 대표 소식. 모델명·요금제는 언론 기준이라 공식 확인이 관건",
+      "from_items": [
+        "b-02"
+      ]
+    },
+    {
+      "cid": "C06",
+      "title": "AI 잘 쓰는 능력, 복잡한 세팅보다 도메인 지식일까요?",
+      "type": "질문거리",
+      "tools": [
+        "공통"
+      ],
+      "primary": {
+        "url": "https://news.hada.io/topic?id=38581",
+        "source_type": "커뮤니티",
+        "name": "GeekNews",
+        "published": "2026-12-08"
+      },
+      "secondary": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50796504",
+          "source_type": "커뮤니티",
+          "name": "Hacker News",
+          "published": "2026-12-08"
+        }
+      ],
+      "summary": "위키·스킬 파일 같은 복잡한 AI 세팅이 결과를 크게 높이지는 않는다는 한 작성자의 경험담이 올라왔다. 댓글은 업무 도메인 지식, 검증할 줄 아는 능력, 작업을 잘게 나눠 지시하는 것이 핵심이라는 의견이 많았다. 방 사람들에게 각자의 경험을 묻기 좋다.",
+      "claims": [
+        "AI 출력 품질은 사용자의 도메인 지식과 모델 성능에 좌우되고 복잡한 도구 세팅의 기여는 크지 않다는 것은 한 작성자의 경험적 주장이며 일반화할 근거는 확인되지 않았다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "팀 AI 활용 노하우 공유 때 무엇이 실제로 도움 되는지 토론",
+      "recommend": true,
+      "recommend_reason": "질문거리 1개 이상 조건 충족, 도구 중립이라 방 참여 유도에 좋음",
+      "from_items": [
+        "c-01"
+      ]
+    },
+    {
+      "cid": "C07",
+      "title": "AI 쓰고 나서 일이 쉬워졌나요, 더 바빠졌나요?",
+      "type": "질문거리",
+      "tools": [
+        "공통"
+      ],
+      "primary": {
+        "url": "https://news.ycombinator.com/item?id=50808749",
+        "source_type": "커뮤니티",
+        "name": "Hacker News",
+        "published": "2026-12-09"
+      },
+      "secondary": [],
+      "summary": "AI 도구로 만들기는 쉬워졌지만 관심 얻기는 어려워지고 쏟아지는 변화에 지쳤다는 Ask HN 글이다. 댓글은 일과 정체성 분리, 불확실성 수용, 쉬는 법을 이야기했다. 방에서 도입 후 업무 속도·피로감 변화를 묻는 소재로 쓸 수 있다.",
+      "claims": [
+        "AI 도구 사용으로 업무량·변경 속도가 늘어 번아웃을 겪는 사람이 늘고 있다는 인식은 개인 사례이며 통계로 확인되지 않았다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "AI 도입 후 업무 속도·피로감 변화 공유(작성일은 '1일 전' 표기 기반 추정)",
+      "recommend": true,
+      "recommend_reason": "두 번째 질문거리로 공감도 높음. 개인 사례임을 문안에 드러낼 것",
+      "from_items": [
+        "c-03"
+      ]
+    },
+    {
+      "cid": "C08",
+      "title": "'디자이너를 대체하는 건 AI 쓰는 동료' 글",
+      "type": "질문거리",
+      "tools": [
+        "공통"
+      ],
+      "primary": {
+        "url": "https://andybudd.com/archives/2026/11/designers-aren-t-being-replaced-by-ai-they-re-being-replaced-by-colleagues-with-ai",
+        "source_type": "커뮤니티",
+        "name": "개인 블로그(GeekNews 소개)",
+        "published": "unknown"
+      },
+      "secondary": [],
+      "summary": "AI를 쓰는 동료가 디자인 일을 어느 정도 해내면 전문 인력이 선택 사항이 될 수 있다는 의견 글이다. 직무 경계가 흐려지는 흐름을 다룬다.",
+      "claims": [
+        "AI를 쓰는 비전문가 동료가 전문 디자이너의 일부 업무를 대신하는 사례가 늘고 있다는 주장은 의견이며 근거 자료는 확인되지 않았다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "하",
+      "relevance_reason": "직무 경계 논의. 작성일 불명(URL상 11월)이고 의견 글",
+      "recommend": false,
+      "recommend_reason": "날짜 불명·의견 글이라 추천 제외",
+      "from_items": [
+        "c-04"
+      ]
+    },
+    {
+      "cid": "C09",
+      "title": "Gemini 노트북 사용 현황을 관리자 콘솔 리포트에서 확인",
+      "type": "소식",
+      "tools": [
+        "Gemini"
+      ],
+      "primary": {
+        "url": "http://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html",
+        "source_type": "공식",
+        "name": "Google Workspace Updates",
+        "published": "2026-12-09"
+      },
+      "secondary": [],
+      "summary": "Workspace 관리자가 조직·개인 단위의 Gemini 노트북 사용 현황을 Gemini 리포트 대시보드에서 필터링·내보내기로 볼 수 있다.",
+      "claims": [
+        "Admin 콘솔 Gemini 리포트에서 노트북 사용 지표를 볼 수 있다",
+        "조직·개인 단위로 필터링하고 내보낼 수 있다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "AI 도입 정착도를 점검하는 관리자 한정",
+      "recommend": false,
+      "recommend_reason": "관리자 대상이라 일반 직장인 대상 방에는 파급이 작음",
+      "from_items": [
+        "a-06"
+      ]
+    },
+    {
+      "cid": "C10",
+      "title": "ChatGPT Pro 다음 메시지 추천(Composer predictions) 정식 전환",
+      "type": "소식",
+      "tools": [
+        "ChatGPT"
+      ],
+      "primary": {
+        "url": "https://help.openai.com/articles/20001601",
+        "source_type": "공식",
+        "name": "OpenAI 도움말(ChatGPT 릴리스 노트)",
+        "published": "2026-12-04"
+      },
+      "secondary": [],
+      "summary": "답변 뒤 다음에 보낼 메시지를 제안하는 기능이 베타를 끝내고 Pro에 정식 적용됐다. 제안은 크레딧·사용 한도를 쓰지 않는다.",
+      "claims": [
+        "Composer predictions가 베타를 마치고 Pro에 정식 제공된다",
+        "제안은 크레딧·사용 한도에 포함되지 않는다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "하",
+      "relevance_reason": "Pro 한정, 당장 업무가 크게 바뀌지 않음",
+      "recommend": false,
+      "recommend_reason": "관련도 하, 추천 제외",
+      "from_items": [
+        "a-08"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "title": "Claude Tag in Slack 정식 출시 이후 GitHub 읽기 전용 지원",
+      "url": "https://claude.com/changelog/claude-tag-read-only-github-access",
+      "reason": "개발 저장소 질문 중심으로 업무 무관에 가깝고, 본체인 Claude Tag 슬랙 정식 출시는 posted.md에 이미 제안(2026-12-09)"
+    },
+    {
+      "title": "OpenAI·Anthropic 암호 기술 공동 성명·안전장치(a-07·b-03·c-02 통합)",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "reason": "업무 무관: 일반 직장인 업무 영향이 작음(보안·개발 직군 한정). 사칭 메일 주의 각도는 수집자 추정이라 근거 약함"
+    }
+  ],
+  "distribution": {
+    "type": {
+      "소식": 6,
+      "주의할 점": 1,
+      "질문거리": 3
+    },
+    "tools": {
+      "ChatGPT": 2,
+      "Claude": 2,
+      "Gemini": 3,
+      "공통": 3
+    },
+    "recommend": 5
+  },
+  "notes": "수집 d(실무자 글) 30일로 늘려도 0건. 국내 매체 0건. C05 대표 링크는 VentureBeat가 인용한 구글 공식 글이며 수집자가 열람하지 않아 교차 확인 필요(모델명 Opus 5.5·Sonnet 5.5, 요금제, OpenAI 모델 다음 주 프리뷰). 도구 분포는 C05를 Gemini로 계산. 수집 c 노트에 공식 확인이 필요한 미정 주장이 있으나 원글·링크가 없어 후보로 만들지 못함: ChatGPT Voice 고급·표준 음성 12/11 종료, 맞춤형 GPT 12/11 중단 예정, ChatGPT·Codex 공유 사용 한도 도입. 교차 확인 단계에서 OpenAI 공식 글로 확인되면 추가 후보로 검토할 것. Claude 후보는 C02·C03 2건(추천 1), ChatGPT 단독 소식은 C01·C10뿐."
+}

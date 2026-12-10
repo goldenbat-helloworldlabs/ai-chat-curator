@@ -1,0 +1,20 @@
+{
+  "perspective": "d",
+  "period": {"from": "2026-11-11", "to": "2026-12-10"},
+  "queries": [
+    "ChatGPT 업무 활용 후기 보고서 메일 팁 브런치 2026년 12월",
+    "Claude 직장인 업무 활용 경험담 회의록 엑셀 블로그 2026 11월",
+    "Gemini 업무 활용 후기 직장인 써보니 구글 워크스페이스 정리 팁 2026.11",
+    "brunch.co.kr ChatGPT Claude 직장인 업무 팀장 보고서 써본 후기 12월"
+  ],
+  "items": [],
+  "skipped": [
+    {"url": "https://brunch.co.kr/@baby/184", "reason": "작성일 2026-08-10(기간 밖), 강의 홈페이지·탈잉 강의 링크 포함"},
+    {"url": "https://brunch.co.kr/@rhdwhtjdwkd4mbd/43", "reason": "작성일 2025-12-23(기간 밖), 교육·컨설팅 홍보 링크"},
+    {"url": "https://brunch.co.kr/@humorist/184", "reason": "작성일 2024-09-13(기간 밖)"},
+    {"url": "https://www.gpters.org/chatbot/post/10-use-cases-claude", "reason": "작성일 2026-04-13(기간 밖), 자사 교육 상품 유도"},
+    {"url": "https://promptcorelab.com/claude-pro-vs-chatgpt-plus-comparison-2026/", "reason": "작성일 2026-05-30(11-03은 수정일로 보임, 기간 밖)"},
+    {"url": "https://dpg.danawa.com/board/ai/6065721", "reason": "403으로 열리지 않아 작성일 확인 불가"}
+  ],
+  "notes": "관점 d 30일 확장에도 기간 안 실무자 글 0건. 검색 결과 대부분 2026년 3~9월 글이거나 강의·교육 홍보성. 기간 안 글은 검색 엔진에서 확인되지 않음."
+}

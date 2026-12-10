@@ -1,0 +1,41 @@
+{
+  "pick": 1,
+  "drafts": [
+    {
+      "no": 1,
+      "title": "ChatGPT dot, 전용 이메일 주소로 일 맡기기",
+      "type": "소식",
+      "eligible": true,
+      "reason": "공식 출처로 확인됨 + 검증 통과"
+    },
+    {
+      "no": 2,
+      "title": "Claude M365 커넥터 쓰기 도구, '항상 허용' 점검",
+      "type": "주의할 점",
+      "eligible": true,
+      "reason": "공식 출처로 확인됨 + 검증 통과"
+    },
+    {
+      "no": 3,
+      "title": "Claude Explore 베타, 동료가 공유한 아티팩트 찾기",
+      "type": "소식",
+      "eligible": false,
+      "reason": "소식인데 교차 확인이 '확인됨'이 아님(부분 확인)"
+    },
+    {
+      "no": 4,
+      "title": "구글 워크스페이스 Gemini 에이전트와 미니",
+      "type": "소식",
+      "eligible": false,
+      "reason": "소식인데 교차 확인이 '확인됨'이 아님(부분 확인)"
+    },
+    {
+      "no": 5,
+      "title": "AI 잘 쓰는 힘, 세팅일까 업무 지식일까",
+      "type": "질문거리",
+      "eligible": false,
+      "reason": "검증 중 사실 확인으로 반려된 이력 있음"
+    }
+  ],
+  "rounds": 2
+}

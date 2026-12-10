@@ -1,0 +1,106 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://help.openai.com/articles/20001732", "source_type": "공식", "published": "2026-12-08", "what": "dot 이메일은 Pro·Business 제공, Plus는 곧 제공 예정, Enterprise는 관리자 미리보기로 기본 꺼짐. 자동 검토(수신자·To/Cc 일치) 통과 시 확인 없이 답장 가능. 전달 스레드 속 타인 정보가 메모리 설정에 따라 기억될 수 있음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "페이지에 게시일은 없고 '49분 전 갱신'만 표기(후보의 12월 8일은 수집 기준, 직접 확인 못 함). Enterprise는 미리보기 끝난 뒤 기본 켜짐 예정. 답장 문구를 먼저 보려면 dot에게만 전달해 '보내지 말고 초안만' 요청해야 함. 한국 제공 여부는 페이지에 명시 없음",
+      "corrected_claim": null,
+      "note": "'12월 8일부터' 날짜는 문안에서 빼거나 '이번 주'로 쓰는 편이 안전"
+    },
+    {
+      "cid": "C02",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on", "source_type": "공식", "published": "2026-12-09", "what": "12월 9일부터 11월 9일 이전에 M365 커넥터를 추가한 Team·Enterprise 조직에서 꺼져 있던 쓰기 도구가 '항상 묻기'로 순차 켜짐. 관리자 차단은 유지. '항상 허용' 도구는 묻지 않고 쓰일 수 있고 자동 승인 모드·일부 예약 작업 포함"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Team·Enterprise 조직 한정, 개인 요금제는 해당 없음. 순차 적용이라 조직마다 시점이 다름. 관리자가 커넥터 설정에서 점검·차단 가능",
+      "corrected_claim": null,
+      "note": "반대 근거(철회·연기) 검색에서 정정 없음"
+    },
+    {
+      "cid": "C03",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://claude.com/changelog/explore-is-now-in-beta", "source_type": "공식", "published": "2026-12-09", "what": "Team·Enterprise 웹·데스크톱 베타. Team 기본 켜짐, Enterprise는 소유자가 조직 설정에서 켜야 함. 복사본에 파일과 접근 가능한 저장 데이터가 포함될 수 있음. 공식 글에는 EU·영국 제외만 명시"},
+        {"url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/", "source_type": "언론", "published": "2026-12-09", "what": "모바일 앱 미지원, HIPAA 대응 조직 제외, EU·영국 제외를 보도"}
+      ],
+      "freshness_ok": true,
+      "caveats": "모바일·HIPAA 제외는 공식 글이 아닌 TechCrunch 근거. 한국은 제외 목록에 없어 사용 가능으로 보이나 공식 명시는 없음",
+      "corrected_claim": null,
+      "note": "핵심(대상·기본값·복사 시 데이터 포함)은 공식 확인. 문안에 모바일·HIPAA를 쓰려면 '보도에 따르면'으로 표기"
+    },
+    {
+      "cid": "C04",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "http://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html", "source_type": "공식", "published": "2026-12-08", "what": "노트·전사 지원 8개에서 25개 언어로 확대. 한국어는 기존 8개에 포함. 빠른 노트·긴 노트 옵션은 기존 8개 언어에서만, 새 언어는 표준 길이. 12월 8일부터 단계 적용, 노출까지 최대 15일"}
+      ],
+      "freshness_ok": true,
+      "caveats": "한국어는 이미 지원이라 국내 사용자 변화 작음. 도메인 릴리스 유형에 따라 시점 다름",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C05",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace", "source_type": "공식", "published": "2026-12-09", "what": "직접 열람. Gemini 에이전트는 자격 요금제 신규 셀프서비스 고객부터 단계 출시, 기존 고객은 수주에 걸쳐 적용. Business Standard·Plus는 앱 안 에이전트+독립 에이전트(웹·모바일), Business Starter는 독립 에이전트만. 제외: Enterprise Starter·교육용·개인 Google One. 팀 미니 생성은 기업에서 기본 꺼짐, 관리자가 그룹별로 켬. 미니는 프리뷰로 팀 미니부터, 개인 미니·다중 사용자 협업은 수주에 걸쳐 순차. 미니는 Gemini 4 Neon에 최적화"},
+        {"url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees", "source_type": "언론", "published": "2026-12-09", "what": "관리자가 Google Cloud에서 Claude Opus 5.5·Sonnet 5.5를 옵트인 가능(12월 9일 기준), OpenAI 모델은 출시 다음 주 프리뷰 진입 후 수주 내 확대라고 보도"}
+      ],
+      "freshness_ok": true,
+      "caveats": "구글 워크스페이스 공식 글에는 Claude·OpenAI 모델 언급이 없어 모델명(Opus 5.5·Sonnet 5.5)과 OpenAI '다음 주 프리뷰'는 VentureBeat 보도에만 근거(구글 클라우드 공식 글은 미열람). 개인용 미니의 '소유자 권한 안 동작·외부 메시지 승인 필요' 문구는 열람한 공식 글에서 확인 못 함(개인 미니는 아직 순차 예정). 프리뷰를 끝냈다기보다 단계 출시 중. 에이전트는 10월 8일 처음 공개돼 이번 건은 정식 확대 성격. 한국 제공 여부는 명시 없음. 요금은 Business Standard 연 결제 월 14달러·Plus 22달러(VentureBeat), Business Starter는 독립 에이전트만",
+      "corrected_claim": "Gemini 에이전트는 Business Standard·Plus(앱 안+독립)와 Starter(독립만) 요금제에 단계 출시 중이다. Enterprise Starter·교육용·개인 Google One은 제외다. 팀 미니는 프리뷰로 먼저 열리고 기업에서는 기본 꺼짐이며, 개인 미니는 이후 순차 제공이다. Claude Opus 5.5·Sonnet 5.5 옵트인과 OpenAI 모델 프리뷰는 공식 글이 아닌 VentureBeat 보도다",
+      "note": "문안에는 공식 확인된 범위(에이전트·미니·요금제·제외 대상·팀 미니 기본 꺼짐)만 단정하고, 모델 관련은 쓴다면 '보도에 따르면'으로 한정할 것. 개인 미니 권한 문구는 쓰지 말 것"
+    },
+    {
+      "cid": "C06",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [],
+      "freshness_ok": true,
+      "caveats": "커뮤니티 의견 글. 사실 주장이 아닌 한 작성자의 경험담이며 일반화 근거 없음. 문안은 질문 형태로, 사실처럼 단정 금지",
+      "corrected_claim": null,
+      "note": "질문거리라 공식 확인 대상 아님. 본문 링크를 직접 열지 않았고 후보 정리자 요약에 근거"
+    },
+    {
+      "cid": "C07",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [],
+      "freshness_ok": true,
+      "caveats": "Ask HN의 개인 사례. 통계·일반 경향 아님. 작성일은 '1일 전' 표기 기반 추정. 질문 형태로만 사용",
+      "corrected_claim": null,
+      "note": "직접 열람하지 않음. 질문거리라 공식 확인 대상 아님"
+    },
+    {
+      "cid": "C08",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [],
+      "freshness_ok": false,
+      "caveats": "개인 블로그 의견 글, 작성일 불명(URL상 11월). 근거 자료 없음",
+      "corrected_claim": null,
+      "note": "추천 제외 후보. 직접 열람하지 않음"
+    },
+    {
+      "cid": "C09",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [],
+      "freshness_ok": true,
+      "caveats": "이번 실행에서 공식 글을 열지 않아 미확인(담당 범위 밖 추천 제외 후보)",
+      "corrected_claim": null,
+      "note": "맡은 후보(C01~C05) 밖이라 확인하지 않음"
+    },
+    {
+      "cid": "C10",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [],
+      "freshness_ok": true,
+      "caveats": "이번 실행에서 공식 글을 열지 않아 미확인(담당 범위 밖 추천 제외 후보)",
+      "corrected_claim": null,
+      "note": "맡은 후보(C01~C05) 밖이라 확인하지 않음"
+    }
+  ]
+}
