@@ -1,0 +1,41 @@
+{
+  "pick": 1,
+  "drafts": [
+    {
+      "no": 1,
+      "title": "Claude Duet, 대기자 명단 없이 유료 요금제에 열림",
+      "type": "소식",
+      "eligible": true,
+      "reason": "공식 출처로 확인됨 + 검증 통과"
+    },
+    {
+      "no": 2,
+      "title": "Gemini 앱 플러그인 3종, @로 불러 쓰기",
+      "type": "소식",
+      "eligible": true,
+      "reason": "공식 출처로 확인됨 + 검증 통과"
+    },
+    {
+      "no": 3,
+      "title": "ChatGPT 커스텀 GPT, 오늘부터 실행 중단",
+      "type": "주의할 점",
+      "eligible": false,
+      "reason": "검증 중 사실 확인으로 반려된 이력 있음"
+    },
+    {
+      "no": 4,
+      "title": "\"Claude가 계약 문구를 말없이 바꾼다\"는 테스트, 실제는",
+      "type": "팩트체크",
+      "eligible": false,
+      "reason": "팩트체크인데 교차 확인이 '확인됨'이 아님(부분 확인)"
+    },
+    {
+      "no": 5,
+      "title": "AI 받아쓰기 시대, 회의 녹음 동의는 어떻게?",
+      "type": "질문거리",
+      "eligible": false,
+      "reason": "검증 중 사실 확인으로 반려된 이력 있음"
+    }
+  ],
+  "rounds": 2
+}

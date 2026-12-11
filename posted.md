@@ -25,3 +25,4 @@
 | 2026-12-08 | Gemini 시트 캔버스, 한국어로도 써요 | 소식 | Gemini | http://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html | 제안 |
 | 2026-12-09 | Claude Tag, 슬랙에서 정식 출시 | 소식 | Claude | https://claude.com/changelog/claude-tag-in-slack-is-generally-available | 제안 |
 | 2026-12-10 | ChatGPT dot, 전용 이메일 주소로 일 맡기기 | 소식 | ChatGPT | https://help.openai.com/articles/20001732 | 제안 |
+| 2026-12-11 | Claude Duet, 대기자 명단 없이 유료 요금제에 열림 | 소식 | Claude | https://claude.com/changelog/claude-duet-out-of-research-preview | 제안 |

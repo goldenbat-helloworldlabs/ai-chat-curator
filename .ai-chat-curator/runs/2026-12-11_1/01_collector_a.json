@@ -1,0 +1,133 @@
+{
+  "perspective": "a",
+  "period": {"from": "2026-12-05", "to": "2026-12-11"},
+  "queries": [
+    "workspaceupdates.googleblog.com 최신 글 (Gemini, Docs, Sheets, Gmail, Meet)",
+    "anthropic.com/news 최신 목록",
+    "ChatGPT release notes (help.openai.com) 12월 항목",
+    "claude.com/changelog 12월 항목 (support.claude.com 릴리스 노트는 changelog로 이동)",
+    "gemini.google/release-notes 12월 항목",
+    "openai.com/news 최신 목록"
+  ],
+  "items": [
+    {
+      "id": "a-01",
+      "title": "Claude Duet, 연구 미리보기 종료 - 메일·캘린더 먼저 챙기는 에이전트",
+      "summary": "연결해 둔 메일과 캘린더를 먼저 살펴보고 일을 처리해 주는 Claude의 선제형 에이전트 Duet이 대기자 명단 없이 Pro·Max·Ultra·Team 요금제에 열렸다. 메일 발송이나 결제 같은 중요한 행동 전에는 확인을 구하도록 설계됐지만, 예약 작업 등에서는 묻지 않을 수 있다고 한다. Team 요금제는 12월 17일에 켜지고, 소유자가 먼저 켜거나 꺼 둘 수 있다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "source_name": "Claude 변경 기록(changelog)",
+      "source_type": "공식",
+      "published": "2026-12-10",
+      "original_source_url": null,
+      "claims": [
+        "Claude Duet이 2026-12-10에 연구 미리보기를 끝내고 Pro·Max·Ultra·Team 요금제에서 쓸 수 있다",
+        "Team 요금제에서는 2026-12-17에 자동으로 켜지며 소유자가 미리 켜거나 꺼 둘 수 있다",
+        "EEA·영국·스위스에서는 아직 지원되지 않는다(한국 지원 여부는 별도 확인 필요)"
+      ],
+      "work_use": "메일·일정 정리, 후속 업무 챙기기 같은 비서형 업무와 팀 관리자의 도입 결정"
+    },
+    {
+      "id": "a-02",
+      "title": "Claude의 Microsoft 365 커넥터 쓰기 도구가 기본 켜짐으로 바뀐다",
+      "summary": "11월 9일 이전에 Microsoft 365 커넥터를 추가한 Team·Enterprise 조직에서, 꺼져 있던 쓰기 도구가 12월 9일부터 단계적으로 '항상 묻기' 상태로 켜진다. 관리자가 이미 막아 둔 도구는 그대로 막혀 있다. 다만 구성원이 예전에 '항상 허용'으로 둔 도구는 확인 없이 실행될 수 있어 관리자가 커넥터 설정을 점검하라는 내용이다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
+      "source_name": "Claude 변경 기록(changelog)",
+      "source_type": "공식",
+      "published": "2026-12-09",
+      "original_source_url": null,
+      "claims": [
+        "2026-12-09부터 11월 9일 이전 추가된 Microsoft 365 커넥터의 쓰기 도구가 단계적으로 켜진다",
+        "기본값은 '항상 묻기'이며 관리자가 막아 둔 도구는 유지된다",
+        "'항상 허용'으로 저장된 도구는 승인 없이 실행될 수 있다"
+      ],
+      "work_use": "Outlook·Teams·SharePoint 등을 Claude에 연결해 쓰는 팀의 권한 점검"
+    },
+    {
+      "id": "a-03",
+      "title": "Claude Explore 베타 - 동료가 만든 아티팩트를 찾아 내 것으로 고쳐 쓰기",
+      "summary": "회사 안에서 공유한 대시보드나 계산기 같은 아티팩트를 한곳에서 찾아 그대로 쓰거나 '내 것 만들기'로 복사본을 만들어 Claude로 고칠 수 있는 Explore 페이지가 베타로 열렸다. Team은 기본 켜짐, Enterprise는 소유자가 켜야 한다. 복사본에는 원본 파일과, 복사한 사람이 접근 가능한 저장 데이터가 포함될 수 있다고 안내한다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/explore-is-now-in-beta",
+      "source_name": "Claude 변경 기록(changelog)",
+      "source_type": "공식",
+      "published": "2026-12-09",
+      "original_source_url": null,
+      "claims": [
+        "Explore가 2026-12-09 웹·데스크톱에서 베타로 열렸다",
+        "Team은 기본 켜짐, Enterprise는 조직 설정에서 소유자가 켜야 한다",
+        "복사본에 원본 아티팩트의 파일과 저장 데이터가 포함될 수 있다"
+      ],
+      "work_use": "팀 안에서 만든 보고 대시보드·계산 도구 재사용"
+    },
+    {
+      "id": "a-04",
+      "title": "Gemini 앱 플러그인 3종 공개 - 생산성·여행·비즈니스",
+      "summary": "연결 앱과 스킬을 묶은 플러그인을 설치하고 채팅에서 @로 불러 쓰는 기능이 Gemini 앱에 들어왔다. 처음엔 생산성(일일 브리핑·받은편지함 분류·할 일 추출), 여행, 비즈니스(경쟁사 가격·리뷰 비교, 회의 준비, 마케팅 글) 세 가지다. 모든 Workspace 고객과 개인 계정 사용자가 대상(18세 이상)이며, 이 기능에 대한 관리자 제어는 없고 사용자가 직접 켜야 한다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "http://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+      "source_name": "Google Workspace Updates 블로그",
+      "source_type": "공식",
+      "published": "2026-12-10",
+      "original_source_url": null,
+      "claims": [
+        "Gemini 앱 플러그인이 2026-12-10부터 Rapid·Scheduled Release 도메인에서 제공된다",
+        "모든 Workspace 고객, Workspace Individual, 개인 계정(18세 이상)이 대상이다",
+        "플러그인 자체에 대한 관리자 제어가 없다",
+        "한국어 지원 여부는 글에 나오지 않아 확인이 필요하다"
+      ],
+      "work_use": "받은편지함 정리, 회의 준비, 경쟁사 비교 같은 일상 업무 자동화"
+    },
+    {
+      "id": "a-05",
+      "title": "관리자 콘솔에서 Gemini Notebook 사용 현황 확인",
+      "summary": "Workspace 관리자가 Gemini 보고서 대시보드에서 Gemini Notebook의 조직·사용자별 도입 현황을 볼 수 있게 됐다. 데이터는 Admin SDK Reports API나 BigQuery 내보내기로도 조회한다. 팀에 Gemini 도입을 추진하는 관리자에게 해당하는 소식이다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "http://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html",
+      "source_name": "Google Workspace Updates 블로그",
+      "source_type": "공식",
+      "published": "2026-12-09",
+      "original_source_url": null,
+      "claims": [
+        "관리자 콘솔 Gemini 보고서에서 Gemini Notebook 사용 지표를 볼 수 있다",
+        "Admin SDK Reports API와 BigQuery 내보내기로 조회 가능하다"
+      ],
+      "work_use": "사내 AI 도구 도입 효과 측정(관리자 대상)"
+    },
+    {
+      "id": "a-06",
+      "title": "ChatGPT에서 Labcorp·Quest 검사 결과 연결, 진료 예약 찾기 (미국)",
+      "summary": "ChatGPT의 Health 기능에 Labcorp·Quest 검사 결과를 연결해 변화를 추적하고, Zocdoc 등으로 진료·검사 예약을 찾는 기능이 미국의 Free·Go·Plus·Pro 사용자에게 열리고 있다. 미국 한정이라 한국 직장인에게 직접 해당하지는 않는다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://help.openai.com/en/articles/20001036-health-in-chatgpt",
+      "source_name": "OpenAI 도움말 ChatGPT 릴리스 노트",
+      "source_type": "공식",
+      "published": "2026-12-09",
+      "original_source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "claims": [
+        "2026-12-09 Labcorp·Quest 검사 결과 연결과 예약 찾기가 미국 Free·Go·Plus·Pro에 출시 중이다",
+        "한국에서는 쓸 수 없는 것으로 보인다(확인 필요)"
+      ],
+      "work_use": "업무와의 연결이 약함. 정리자가 비추천 처리해도 무방한 참고 항목(도구 균형용)"
+    }
+  ],
+  "skipped": [
+    {"url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available", "reason": "이미 제안·게시한 링크 목록에 있음"},
+    {"url": "https://help.openai.com/articles/20001732", "reason": "이미 제안·게시한 링크 목록에 있음(dot 이메일, 12-08)"},
+    {"url": "http://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html", "reason": "이미 제안·게시한 링크 목록에 있음"},
+    {"url": "https://gemini.google/release-notes/", "reason": "목록에 있는 링크이고, 열어 보니 기간 안 항목 없음(최신 2026.11.19)"},
+    {"url": "https://www.anthropic.com/news/risk-report-updates", "reason": "위험 평가 보고서 갱신으로 직장인 업무 활용과 거리가 멂(목록 페이지에서만 확인, 본문은 열지 않음)"},
+    {"url": "https://www.anthropic.com/news/joint-statement-cryptography", "reason": "암호학 관련 공동 성명으로 업무 활용과 거리가 멂(12-05, 본문은 열지 않음)"},
+    {"url": "https://openai.com/index/mazda-openai-automotive-design-astra/", "reason": "도입 사례지만 제목·목록만 확인했고 본문은 열지 않아 가져오지 않음. 필요하면 재확인"},
+    {"url": "http://workspaceupdates.googleblog.com/2026/12/shared-drives-in-google-drive-now-support-up-to-1-million-items.html", "reason": "AI 도구 소식이 아님(드라이브 한도)"},
+    {"url": "Real Estate Agent plugin in ChatGPT (12-08)", "reason": "부동산 중개인 전용으로 대상이 좁음. 릴리스 노트 항목으로만 확인"}
+  ],
+  "notes": "a-06 외에는 Claude changelog 개별 글 또는 Workspace 블로그 글을 직접 열어 확인했다. a-06과 OpenAI 항목은 릴리스 노트 목록 페이지에서 확인한 내용이며 개별 글 본문은 열지 않았다. support.claude.com 릴리스 노트 주소(12138966)는 claude.com/changelog로 리다이렉트된다(sources.md 갱신 후보). ChatGPT 릴리스 노트 페이지는 앞 10만 자만 읽었고 기간 안 항목은 그 안에 있었다. 이번 기간 공식 소식은 Claude 쪽이 많고, Gemini 릴리스 노트(gemini.google)에는 기간 내 항목이 없었다. Docs·Sheets·Gmail·Meet 관련 새 글은 이미 제안한 링크 외에는 없었다."
+}
