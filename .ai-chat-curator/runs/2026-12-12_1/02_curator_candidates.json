@@ -1,0 +1,205 @@
+{
+  "run_id": "2026-12-12_1",
+  "feedback_applied": "반응 기록 없음 — 기본 비중으로 유형·도구를 섞었고, 한 유형이 추천의 절반을 넘지 않게 함",
+  "candidates": [
+    {
+      "cid": "C01",
+      "title": "구글 워크스페이스 Gemini 에이전트와 '미니' 공개, 클로드 모델도 고를 수 있음",
+      "type": "소식",
+      "tools": ["Gemini"],
+      "primary": {"url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace", "source_type": "공식", "name": "Google Workspace 블로그", "published": "2026-12-09"},
+      "secondary": [{"url": "https://www.ddaily.co.kr/page/view/2026121009550063484", "source_type": "언론", "name": "디지털데일리", "published": "2026-12-10"}],
+      "summary": "목표만 주면 Gmail·Docs·Sheets·Drive를 오가며 여러 단계 작업을 처리하는 Gemini 에이전트와 역할·프로젝트별 보조 에이전트 '미니'가 공개됐다. 외부 발송 전에는 사용자 승인을 받는다. 신규 셀프서비스 Business Standard·Plus부터 적용되고 기존 고객은 몇 주에 걸쳐 열린다. 언론 보도에 따르면 기업 관리자가 허용하면 클로드 모델도 고를 수 있고 오픈AI 모델은 프리뷰 예정이다(구글 클라우드 쪽 기업용 에이전트 기준, 공식 링크 미확인).",
+      "claims": [
+        "신규 셀프서비스 Business Standard·Plus는 Workspace 앱 안과 독립 앱에서, Business Starter는 독립 앱만 쓸 수 있다",
+        "기존 Business·Enterprise 고객은 몇 주에 걸쳐 단계적으로 접근 권한을 받는다",
+        "Enterprise Starter·교육용·개인 Google One 계정은 제외다",
+        "한국어 지원 여부는 공식 페이지에 없다",
+        "(언론) 관리자가 허용하면 제미나이 에이전트에서 클로드 모델을 쓸 수 있고 오픈AI 모델은 다음 주 프리뷰다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "메일·문서·시트를 오가는 반복 업무를 위임할 수 있어 많은 직장인의 일상 업무에 영향",
+      "recommend": true,
+      "recommend_reason": "이번 주 가장 큰 Workspace 소식. 한국어·플랜별 제공 범위 확인 필요",
+      "from_items": ["a-01", "b-01"]
+    },
+    {
+      "cid": "C02",
+      "title": "GPT-6.3 Astra 출시, ChatGPT 유료 플랜에 단계적 적용",
+      "type": "소식",
+      "tools": ["ChatGPT"],
+      "primary": {"url": "https://openai.com/index/introducing-gpt-6-3-astra/", "source_type": "공식", "name": "OpenAI", "published": "2026-12-11"},
+      "secondary": [],
+      "summary": "OpenAI의 새 주력 모델. 전문 업무·시각 디자인이 좋아졌고 업로드한 영상·음성을 직접 분석한다. ChatGPT에서는 Plus·Pro·Business·Edu·Enterprise에 단계적으로 열리며 사용량은 이전 모델의 3배라고 밝혔다.",
+      "claims": [
+        "ChatGPT Plus·Pro·Business 사용량이 GPT-6.2 Astra의 3배다",
+        "영상·음성 분석은 Work와 Codex에서 Plus 이상 유료 플랜에 열리며 접근 범위가 다를 수 있다",
+        "API 가격은 입력 100만 토큰당 8달러, 출력 40달러로 이전과 같다",
+        "경쟁 모델 대비 벤치마크 최고점은 OpenAI 자체 주장이다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "회의 녹화·녹음 분석, 문서 리서치 등 전문 업무에 바로 영향",
+      "recommend": true,
+      "recommend_reason": "ChatGPT 유료 사용자 다수에게 해당. 발행일은 본문에서 확인 못 해 릴리스 노트 표기(12-11)를 따랐으므로 교차 확인 필요",
+      "from_items": ["a-02"]
+    },
+    {
+      "cid": "C03",
+      "title": "Claude Microsoft 365 커넥터, 쓰기 도구가 기본으로 켜지는 조직이 있어요",
+      "type": "주의할 점",
+      "tools": ["Claude"],
+      "primary": {"url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on", "source_type": "공식", "name": "Claude 체인지로그", "published": "2026-12-09"},
+      "secondary": [],
+      "summary": "11월 9일 이전에 Microsoft 365 커넥터를 추가한 Team·Enterprise 조직은 12월 9일부터 단계적으로 쓰기 도구가 켜진다. 기본은 매번 묻는 방식이지만 예전에 '항상 허용'을 골랐다면 확인 없이 실행될 수 있다. 관리자가 미리 차단할 수 있다.",
+      "claims": [
+        "대상은 11월 9일 이전에 커넥터를 처음 추가한 Team·Enterprise 조직이다",
+        "관리자가 이미 차단한 도구는 계속 차단 상태다",
+        "'항상 허용'을 고른 도구는 자동 승인 모드나 일부 예약 작업에서 확인 없이 쓰일 수 있다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "Outlook·문서를 Claude와 연결해 쓰는 팀의 권한 점검이 필요하나 대상이 Team·Enterprise로 한정",
+      "recommend": true,
+      "recommend_reason": "실수로 메일·파일이 바뀔 수 있는 권한 문제라 방 분위기에 맞는 주의 글",
+      "from_items": ["a-05"]
+    },
+    {
+      "cid": "C04",
+      "title": "ChatGPT 음성 모드 개편: 기본 음성이 GPT-Live로, 고급·표준 음성 종료",
+      "type": "주의할 점",
+      "tools": ["ChatGPT"],
+      "primary": {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "source_type": "공식", "name": "OpenAI 도움말(릴리스 노트, 12-11 항목)", "published": "2026-12-11"},
+      "secondary": [],
+      "summary": "기존 고급·표준 음성 모드가 종료되고 기본 음성이 GPT-Live로 바뀐다. iOS·Android의 실시간 영상·화면 공유는 당분간 고급 음성을 쓴다. 영상·음성 분석은 관리형 워크스페이스에서 설정으로 제한될 수 있다.",
+      "claims": [
+        "ChatGPT 음성 기본값이 GPT-Live로 바뀌고 고급·표준 음성은 종료됐다",
+        "모바일 실시간 영상·화면 공유는 여전히 고급 음성으로 동작한다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "음성으로 업무 질의하는 사용자와 사내 워크스페이스 관리자의 설정 점검",
+      "recommend": false,
+      "recommend_reason": "C02와 같은 날 ChatGPT 소식이라 겹침. 예비 후보",
+      "from_items": ["a-03"]
+    },
+    {
+      "cid": "C05",
+      "title": "Google Meet '나를 위한 메모', 25개 언어로 확대(한국어는 기존 지원)",
+      "type": "소식",
+      "tools": ["Gemini"],
+      "primary": {"url": "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html", "source_type": "공식", "name": "Google Workspace Updates 블로그", "published": "2026-12-08"},
+      "secondary": [],
+      "summary": "회의록 자동 작성과 전사·자막이 8개 언어에서 25개 언어로 늘었다. 한국어는 원래 8개에 포함이라 한국어 회의는 달라진 것이 없다. 짧은·긴 메모 옵션은 기존 8개 언어에서만 된다.",
+      "claims": [
+        "지원 언어가 8개에서 25개로 늘었고 한국어는 기존 8개에 포함된다",
+        "Business·Enterprise Standard·Plus는 전 기능, 일부 플랜은 전사·자막 또는 메모만 제공된다",
+        "롤아웃은 최대 15일에 걸쳐 단계적이다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "해외 팀과의 다국어 회의에서 유용, 한국어 회의만 하는 사용자는 변화 없음",
+      "recommend": false,
+      "recommend_reason": "한국 사용자에게 새로 생긴 이점이 작음",
+      "from_items": ["a-07"]
+    },
+    {
+      "cid": "C06",
+      "title": "Gemini 앱 플러그인: @로 아침 브리핑·메일 할 일 정리 호출",
+      "type": "업무 팁",
+      "tools": ["Gemini"],
+      "primary": {"url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html", "source_type": "공식", "name": "Google Workspace Updates 블로그", "published": "2026-12-10"},
+      "secondary": [],
+      "summary": "연결 앱과 스킬을 묶은 플러그인이 생겼다. 생산성 묶음은 아침 브리핑·받은편지함 정리·메일 스레드 할 일 추출·주간 요약을, 비즈니스 묶음은 경쟁사 비교와 고객 미팅 준비를 돕는다. 직접 켜고 연결한 뒤 대화에서 @로 부른다.",
+      "claims": [
+        "모든 Workspace 고객, 개인 구독자, 만 18세 이상 개인 계정에서 즉시 사용 가능하다",
+        "플러그인만 끄는 관리자 설정은 없고 Gemini 앱 전체 켬·끔으로만 관리된다",
+        "지원 언어는 페이지에 명시되지 않았다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "메일 정리·아침 브리핑·미팅 준비처럼 매일 하는 업무에 바로 써볼 수 있음",
+      "recommend": true,
+      "recommend_reason": "이번 주 후보 중 유일하게 바로 따라 해볼 수 있는 업무 팁. 한국어 동작 여부 확인 필요",
+      "from_items": ["a-08"]
+    },
+    {
+      "cid": "C07",
+      "title": "Claude Explore 페이지: 동료가 만든 아티팩트를 찾아 내 업무에 변형",
+      "type": "소식",
+      "tools": ["Claude"],
+      "primary": {"url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/", "source_type": "언론", "name": "TechCrunch", "published": "2026-12-09"},
+      "secondary": [],
+      "summary": "같은 조직 동료가 만든 문서·대시보드·작은 앱을 찾아보고 고쳐 쓸 수 있는 베타 기능. 회사 페이지는 Team·Enterprise 전용이며 Team은 기본 켜짐, Enterprise는 소유자가 켜야 한다. 웹·데스크톱만 되고 EU·영국은 제외다. Anthropic 공식 발표 링크는 수집 단계에서 확인하지 못했다.",
+      "claims": [
+        "Explore 페이지가 2026-12-09 베타로 공개됐다",
+        "회사 페이지는 Team·Enterprise 요금제에서만 쓸 수 있다",
+        "Team은 기본 켜짐, Enterprise는 계정 소유자가 켜야 한다",
+        "모바일 앱, HIPAA 준수 조직, EU·영국은 제공되지 않는다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "팀 단위로 보고서 템플릿을 공유·재사용하는 Team·Enterprise 사용자에게 해당",
+      "recommend": false,
+      "recommend_reason": "원출처가 언론뿐이고 대상이 Team·Enterprise로 좁음. 공식 링크 확인되면 재검토",
+      "from_items": ["b-02"]
+    },
+    {
+      "cid": "C08",
+      "title": "AI로 초벌 만든 결과물, 외부에 낼 때 사용 사실을 알리시나요?",
+      "type": "질문거리",
+      "tools": ["공통"],
+      "primary": {"url": "https://news.hada.io/topic?id=38706", "source_type": "커뮤니티", "name": "GeekNews", "published": "2026-12-10"},
+      "secondary": [{"url": "https://x.com/bookpot1/status/2130554718439235585", "source_type": "커뮤니티", "name": "X(원글, 수집자가 원출처로 기록)", "published": "2026-12-10"}],
+      "summary": "한 출판사가 AI 초벌 번역을 알리지 않고 가짜 번역자를 표기했다가 사과하고 판매 중단·전액 환불, 재번역 협의, AI 업무 기준 마련 전 신간 중단을 밝혔다. 커뮤니티에서는 기만 자체가 문제라는 의견과 번역가도 이미 AI를 많이 쓴다는 의견이 갈렸다. 사건 소개보다 '우리 회사는 AI 사용을 고지하나' 질문으로 풀 수 있다.",
+      "claims": [
+        "해당 출판사가 AI 초벌 번역을 공개하지 않고 가짜 번역자를 표기했다",
+        "해당 도서 판매를 2026-12-07에 중단하고 전액 환불을 제공한다",
+        "AI 업무 기준을 만들 때까지 신간 출간을 멈추겠다고 밝혔다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "보고서·번역·납품 문서에 AI를 쓰는 직장인 모두에게 해당하는 고지·사내 기준 문제",
+      "recommend": true,
+      "recommend_reason": "질문거리로 대화를 이끌기 좋음. 출판사 사건 사실관계는 교차 확인 필요(특정 업체 비난 표현 주의)",
+      "from_items": ["c-01"]
+    },
+    {
+      "cid": "C09",
+      "title": "AI 코딩 에이전트 지침, 촘촘히 쓸까 줄일까 (Ask GN 토론)",
+      "type": "질문거리",
+      "tools": ["Claude"],
+      "primary": {"url": "https://news.hada.io/topic?id=38651", "source_type": "커뮤니티", "name": "GeekNews", "published": "2026-12-09"},
+      "secondary": [],
+      "summary": "규칙을 촘촘히 쓸지 풀어 줄지 묻는 토론. 프롬프트 규칙보다 훅·린터 같은 코드로 강제하는 편이 믿을 만하고, 작은 프로젝트는 지침을 줄이는 편이 토큰도 아끼고 의도에도 맞았다는 경험이 다수다.",
+      "claims": ["컨텍스트 압축 뒤나 토큰 한도 근처에서 에이전트가 지침을 자주 무시한다는 경험담이 있다"],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "하",
+      "relevance_reason": "개발·자동화 업무 위주로 비개발 직장인과 거리가 있음",
+      "recommend": false,
+      "recommend_reason": "관련도 하",
+      "from_items": ["c-02"]
+    }
+  ],
+  "dropped": [
+    {"title": "Claude Duet 연구 프리뷰 종료, 유료 플랜에 정식 제공", "url": "https://claude.com/changelog/claude-duet-out-of-research-preview", "reason": "posted.md 중복 (2026-12-11 제안, 같은 링크). 참고: Team 플랜 12월 17일 자동 켜짐·예약 작업 무확인 실행은 기존 문안에서 다뤘는지 확인 필요"},
+    {"title": "Claude QuickBooks 플러그인 정식 제공", "url": "https://claude.com/changelog/intuit-quickbooks-in-claude", "reason": "업무 무관 (미국 한정 제공, 한국 직장인 대부분 해당 없음)"}
+  ],
+  "distribution": {
+    "type": {"소식": 3, "주의할 점": 2, "업무 팁": 1, "질문거리": 2, "팩트체크": 0},
+    "tools": {"ChatGPT": 2, "Claude": 3, "Gemini": 3, "공통": 1},
+    "recommended_type": {"소식": 2, "주의할 점": 1, "업무 팁": 1, "질문거리": 1},
+    "recommended_tools": {"ChatGPT": 1, "Claude": 1, "Gemini": 2, "공통": 1}
+  },
+  "notes": "후보 9건(수집이 적어 10개를 채우지 않음). 수집 d(실무자 글, 11-13~12-12)는 0건으로 업무 팁·실무자 글 후보가 없다. 기간 밖이지만 쓸 만한 것으로 c의 Ask GN 'AI 회의록 요약에서 제안이 합의로 정리됨'·'AI가 써 준 메일이 AI 티가 남'(약 1달 전), d의 회의록 자동화 글(brunch seorann/7, 2026-06)이 notes에 남아 있으나 기간 밖이라 후보에서 제외했다. 수집 b는 ChatGPT 직장인 관련 언론 기사를 못 찾았고, c는 Reddit을 열람하지 못했다. 도구 분포: C01의 언론 보도에 Claude·오픈AI 모델 언급이 있으나 대표 도구는 Gemini로 셈. C02·C04 모두 12-11 항목이며 C04의 릴리스 노트 URL은 posted.md에 11-23 다른 항목(음성 받아쓰기 10분 제한 해제)으로 올라 있으나 12-11 새 항목이라 새 소식으로 판단. C01·C02·C05는 공식 발표라도 플랜·지역·한국어 범위 확인이 필요. 추천 5건 중 ChatGPT·Claude는 각 1건에 그쳐 도구 편중은 Gemini 2건 정도로 완만하다. 'Claude Duet' 중복 제외로 Claude 소식 추천이 줄었다."
+}
