@@ -1,0 +1,51 @@
+{
+  "results": [
+    {
+      "cid": "C04",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "source_type": "공식", "published": "2026-12-11", "what": "12-11 항목: Advanced·Standard Voice 종료, ChatGPT Voice 기본값이 GPT-Live. 같은 날 항목: iOS·Android 실시간 영상·화면 공유는 대상 구독자에게 계속 제공되며 여전히 Advanced Voice로 동작, 설정 변경 불필요, 구버전 앱은 업데이트 요구 가능. 영상 접근은 워크스페이스 설정에 따라 달라질 수 있다고 적음. 11-10 항목에서 12-11 종료를 미리 공지"},
+        {"url": "https://help.openai.com/en/articles/20001638", "source_type": "공식", "published": "unknown", "what": "도움말 'Retiring Advanced and Standard Voice in ChatGPT'(갱신 시각 상대 표기만 있음, 2026-12-12 열람). 2026-12-11 종료가 완료형으로 기술, 설정 > 음성에서 제거되고 GPT-Live 기본. 실시간 영상·화면 공유는 GPT-Live가 지원할 때까지 Advanced Voice 자동 사용. 커스텀 GPT에서의 음성도 12-11 종료(워크스페이스의 커스텀 GPT 종료일이 더 늦어도 동일)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "실시간 영상·화면 공유는 iOS·Android 앱의 '대상 구독자'만(플랜 명시 없음)이고 관리형 워크스페이스는 설정에 따라 제한될 수 있음. 커스텀 GPT 안에서의 음성 대화는 12-11로 종료. 구버전 앱은 음성 시작 전 업데이트 요구 가능. 롤백·연기 보도 없음",
+      "corrected_claim": null,
+      "note": "후보 요약의 '영상·음성 분석은 관리형 워크스페이스에서 설정으로 제한될 수 있다'는 릴리스 노트상 실시간 영상 기능에 대한 언급으로 보는 편이 정확함(C02의 영상·음성 분석 기능과 섞이지 않게 주의)"
+    },
+    {
+      "cid": "C05",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html", "source_type": "공식", "published": "2026-12-08", "what": "8개 → 25개 언어 확대. 기존 8개는 영어·프랑스어·독일어·이탈리아어·일본어·한국어·포르투갈어(브라질)·스페인어. Quick notes 요약 탭과 Longer notes 옵션은 기존 8개 언어만, 새 언어 회의는 Standard 길이 메모. Rapid·Scheduled Release 모두 12-08부터 단계적, 기능 표시까지 최대 15일. 메모: Business Standard·Plus, Enterprise Standard·Plus, Frontline Plus, Google AI Pro·Ultra(개인), AI Pro for Education·AI Expanded Access·AI Ultra Access(애드온). 전사·녹화 자막: Education Plus, Enterprise Essentials Plus, Individual, Business Standard·Plus, Enterprise Standard·Plus, Teaching and Learning(애드온)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "한국어는 기존 지원이라 한국어 회의는 변화 없음. 전 기능(메모+전사·자막)은 Business·Enterprise Standard·Plus. Google AI Pro·Ultra 등은 메모만, Education Plus·Enterprise Essentials Plus·Individual 등은 전사·자막만. 롤아웃 최대 15일",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C07",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://claude.com/changelog/explore-is-now-in-beta", "source_type": "공식", "published": "2026-12-09", "what": "Explore 베타, 웹·데스크톱. 대상 Team·Enterprise 요금제. Team은 기본 켜짐, Enterprise는 기본 꺼짐이고 소유자가 조직 설정에서 켬. 공개 Explore 페이지는 EU·영국에서 제공 안 됨(회사 페이지의 지역 제한은 언급 없음)"},
+        {"url": "https://support.claude.com/en/articles/18944548", "source_type": "공식", "published": "unknown", "what": "도움말 'Explore 관리(Team·Enterprise)', 갱신 상대 표기만(2026-12-12 열람 기준 '어제'). Explore (beta), 웹·Claude Desktop. HIPAA 준비 구성에서는 Explore를 쓸 수 없고 켤 수도 없음. 공개 아티팩트는 '일부 지역'에서 제공 안 됨(지역명 미기재). 고객 관리 암호화 키·무보존(ZDR) 조직은 일부 설정 제한"},
+        {"url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/", "source_type": "언론", "published": "2026-12-09", "what": "모바일 앱 미제공, HIPAA 조직 제외, EU·영국 제외(전 세계 제공 단, EU·영국 제외)로 보도"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Team·Enterprise 전용 베타. Team 기본 켜짐, Enterprise는 소유자가 켜야 함. 웹·데스크톱만(공식 문서는 모바일을 언급하지 않음, 모바일 미제공은 TechCrunch 보도). HIPAA 준비 조직 제외는 공식 확인. EU·영국 제외는 공식 출처상 '공개 Explore 페이지(Everyone 섹션)'에 대한 것이고, 회사 페이지까지 EU·영국 제외인지는 공식 확인 안 됨. 한국 제외 언급 없음",
+      "corrected_claim": "EU·영국에서 제공되지 않는 것은 공식 출처 기준 공개 Explore 페이지(Anthropic 선정 아티팩트)이며, 회사(조직) 페이지의 지역 제한은 명시되지 않았다. 모바일 미제공은 언론 보도 기준이다(공식은 '웹·데스크톱 베타'로만 표기).",
+      "note": "공식 출처 확인됨: 원출처를 Claude 체인지로그(https://claude.com/changelog/explore-is-now-in-beta)로 바꿔 쓸 것을 권함. 블로그 글 https://claude.com/blog/explore-artifacts 도 검색에 나왔으나 직접 열지는 않음. 공개일·요금제·기본값·HIPAA는 공식으로 확인, 4번째 주장의 EU·영국 범위만 부분 일치라 부분 확인"
+    },
+    {
+      "cid": "C09",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {"url": "https://news.hada.io/topic?id=38651", "source_type": "커뮤니티", "published": "2026-12-09", "what": "Ask GN 글. 댓글에 컨텍스트 압축 한두 번 뒤 지침이 잘 안 먹힌다는 경험, 토큰 한도 가까이에서 엉뚱한 출력이 잦다는 경험, Claude가 지침 파일을 아예 안 읽을 때가 있다는 경험이 있음. 훅·샌드박스·린터 등 코드로 강제하자는 의견 다수, 작은 프로젝트는 지침을 줄이는 편이 토큰 효율과 의도 반영이 낫다는 경험도 있음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "개인 경험담이며 모델·도구·버전이 제각각. 압축 뒤 지침 무시를 일반적 사실로 쓰면 안 됨",
+      "corrected_claim": null,
+      "note": "'이런 경험담이 있다'는 글 자체로 확인되나, 압축 뒤·토큰 한도 근처에서 지침을 무시한다는 현상 자체는 공식 출처·언론 확인 없음. 문안에서는 '커뮤니티 경험담'으로만 표현할 것"
+    }
+  ]
+}
