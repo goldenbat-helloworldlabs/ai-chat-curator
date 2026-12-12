@@ -1,0 +1,64 @@
+{
+  "perspective": "b",
+  "period": {"from": "2026-12-06", "to": "2026-12-12"},
+  "queries": [
+    "ChatGPT 업무 활용 기업 도입 2026년 12월",
+    "Claude Anthropic 기업 직장인 AI 에이전트 12월 2026",
+    "Gemini Google Workspace 회의록 보고서 AI 12월 2026",
+    "OpenAI ChatGPT enterprise workers news December 2026",
+    "생성형 AI 직장인 업무 챗GPT 클로드 제미나이 (국내 IT 매체 한정)",
+    "ChatGPT Claude Gemini workplace new feature (TechCrunch 한정)",
+    "챗GPT 제미나이 클로드 기업 AI 보안 개인정보 규제 12월 (국내 IT 매체 한정)",
+    "오픈AI 챗GPT 신규 기능 직장인 업무 출시 (국내 IT 매체·TechCrunch 한정)"
+  ],
+  "items": [
+    {
+      "id": "b-01",
+      "title": "구글 기업용 제미나이 에이전트, 클로드 모델도 고를 수 있게",
+      "summary": "구글 클라우드가 기업용 제미나이 에이전트를 웹과 모바일에서 전 세계 기업 고객에게 순차 출시했다. 관리자가 허용하면 제미나이 외에 앤트로픽 클로드 모델을 쓸 수 있고, 오픈AI 모델도 프리뷰로 들어올 예정이다. 워크스페이스 연동, 반복 업무를 맡는 '미니' 에이전트, 관리자의 이용량·승인 통제 기능이 함께 소개됐다.",
+      "type_guess": "소식",
+      "tools": ["Gemini", "Claude", "ChatGPT"],
+      "url": "https://www.ddaily.co.kr/page/view/2026121009550063484",
+      "source_name": "디지털데일리",
+      "source_type": "언론",
+      "published": "2026-12-10",
+      "original_source_url": null,
+      "claims": [
+        "구글 클라우드가 기업용 제미나이 에이전트를 웹·모바일에서 전 세계 기업 고객에게 순차 출시했다",
+        "기업 관리자가 허용하면 제미나이 에이전트에서 클로드 오퍼스 5.5·소넷 5.5를 쓸 수 있다",
+        "오픈AI 모델은 다음 주부터 프리뷰로 도입된다",
+        "기존 비즈니스·엔터프라이즈 고객에게는 향후 수주간 순차 적용된다",
+        "미니 에이전트는 프리뷰로 순차 제공된다"
+      ],
+      "work_use": "회사에서 Workspace·메일·캘린더 기반으로 반복 업무를 맡길 에이전트를 도입 검토할 때"
+    },
+    {
+      "id": "b-02",
+      "title": "Claude Explore 페이지, 동료가 만든 아티팩트 찾아 내 업무에 변형",
+      "summary": "Anthropic이 Claude에 Explore 페이지를 추가해 같은 조직 동료가 만든 문서·대시보드·작은 앱 등 아티팩트를 찾아보고 자기 업무용으로 고쳐 쓸 수 있게 했다. 회사 페이지는 Team·Enterprise 고객 전용이며 Team은 기본 켜짐, Enterprise는 소유자가 켜야 한다. 베타이고 웹·데스크톱에서만 되며 EU·영국은 제외된다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "source_name": "TechCrunch",
+      "source_type": "언론",
+      "published": "2026-12-09",
+      "original_source_url": null,
+      "claims": [
+        "Claude Explore 페이지가 2026-12-09 베타로 공개됐다",
+        "회사 페이지는 Team·Enterprise 요금제에서만 쓸 수 있다",
+        "Team은 기본 켜짐, Enterprise는 계정 소유자가 활성화해야 한다",
+        "모바일 앱, HIPAA 준수 조직, EU·영국에서는 제공되지 않는다"
+      ],
+      "work_use": "팀에서 만든 보고서 템플릿·대시보드를 공유하고 재사용해 중복 작업을 줄일 때"
+    }
+  ],
+  "skipped": [
+    {"url": "https://ddaily.co.kr/page/view/2026121006170569600", "reason": "열어 봤으나 챗GPT 폭력 위험 대화 차단 안전 조치 기사로 직장인 업무와 연결이 약함 (작성일 2026-12-10)"},
+    {"url": "https://aitimes.com/news/articleView.html?idxno=218241", "reason": "클로드 암호 해독 연구 금지 기사. 열지 않았고 업무 관련성 낮음, 작성일 미확인"},
+    {"url": "https://zdnet.co.kr/view/?no=20261204103102", "reason": "챗GPT포스(세일즈포스) 기사로 URL상 날짜가 2026-12-04여서 기간 밖, 열지 않음"},
+    {"url": "https://www.hankyung.com/article/2026120749011", "reason": "AI 업무 활용과 무관한 미중 관련 기사로 보여 제외, 열지 않음"},
+    {"url": "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/", "reason": "기간 밖 (2026-11-10)"},
+    {"url": "https://zdnet.co.kr/view/?no=20260710115130", "reason": "기간 밖 (2026-07, ChatGPT Work 출시 기사)"}
+  ],
+  "notes": "검색 도구가 theverge.com, reuters.com, arstechnica.com, mk.co.kr, biz.chosun.com 도메인을 접근 불가로 거절해 이들 매체는 검색하지 못했다. 영문 검색은 일반 쿼리가 대부분 2026년 12월 이전 자료만 돌려줬다. 이번 주 ChatGPT 직장인 업무 관련 언론 기사는 찾지 못해 도구 분포가 Gemini·Claude 쪽에 쏠렸다. b-01은 기사 본문에 공식 발표 링크가 없어 원출처는 구글 클라우드 공식 블로그에서 찾아야 한다. b-02도 Anthropic 공식 발표 링크는 확인하지 못했다."
+}

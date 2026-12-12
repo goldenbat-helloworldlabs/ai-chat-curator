@@ -1,0 +1,30 @@
+{
+  "perspective": "d",
+  "period": {"from": "2026-11-13", "to": "2026-12-12"},
+  "queries": [
+    "ChatGPT 업무 활용 후기 보고서 엑셀 브런치 2026년 12월",
+    "Claude 회의록 메일 업무 자동화 경험 블로그 velog 티스토리",
+    "Gemini 구글 시트 PPT 기획서 직장인 활용 후기",
+    "브런치 클로드 업무 활용 2026년 12월 직장인 후기",
+    "ChatGPT 직장인 보고서 메일 프롬프트 실무 경험 2026.11",
+    "velog Claude Code 비개발자 업무 자동화 엑셀 12월",
+    "제미나이 노트북LM 업무 활용 후기 기획 PPT 2026년 11월",
+    "gpters 직장인 AI 활용 후기 ChatGPT Claude Gemini 업무 12월 2026",
+    "workplace AI tips ChatGPT Claude Gemini practitioner blog December 2026 meeting notes spreadsheet"
+  ],
+  "items": [],
+  "skipped": [
+    {"url": "https://brunch.co.kr/@seorann/7", "reason": "작성일 2026-06-24, 기간 밖 (Claude+클로바 노트 회의록 자동화, 회의당 20분에서 5분 검수로 줄었다는 경험담)"},
+    {"url": "https://brunch.co.kr/@baby/184", "reason": "작성일 2026-08-10, 기간 밖. 글에 강의 판매 페이지 링크도 있음"},
+    {"url": "https://brunch.co.kr/@gipark2001/31", "reason": "작성일 2026-04-07, 기간 밖"},
+    {"url": "https://brunch.co.kr/@skychang44/685", "reason": "작성일 2026-06-04, 기간 밖"},
+    {"url": "https://maily.so/halinote/posts/10z30qplzlw", "reason": "작성일 2026-02-28, 기간 밖"},
+    {"url": "https://brunch.co.kr/@designermyo/210", "reason": "작성일 2026-08-07, 기간 밖. 핵심 내용이 멤버십 유료 구간 뒤에 있고 판매 링크 있음"},
+    {"url": "https://maily.so/insightlog/posts/3jrk3168z51", "reason": "작성일 2026-03-10, 기간 밖"},
+    {"url": "https://brunch.co.kr/@sukistory/115", "reason": "작성일 2026-05-16, 기간 밖. 강의 할인 링크 다수로 광고 성격"},
+    {"url": "https://maily.so/goodjob/posts/8mo5p8j4z9p", "reason": "작성일 2025-04-09, 기간 밖. 하단에 강의 할인 링크"},
+    {"url": "https://wikidocs.net/blog/@knarchive/15466/", "reason": "열어 보지 않음. 검색 결과상 2026년 5월 무렵 글이고 출처 불명 통계 위주라 기간 밖으로 판단"},
+    {"url": "https://www.inquirer.com/business/ai-work-tools-tips-save-time-effort-chatbot-assistant-chatgpt-claude-20260125.html", "reason": "열어 보지 않음. URL상 2026-01 보도로 기간 밖이며 실무자 글이 아니라 언론 기사"}
+  ],
+  "notes": "기간(2026-11-13~12-12) 안에 작성일을 직접 확인한 실무자 글을 찾지 못했다. 9개 검색어 모두 결과가 2025-04~2026-08 글에 몰렸다. 열어 본 9건은 모두 기간 밖이고, 그중 판매 링크가 붙은 글이 4건이다. 기간 밖이지만 지금도 쓸 만한 팁: 회의록 자동화 글(brunch seorann/7)은 녹취를 텍스트로 변환해 붙여넣고, 회의 유형별 템플릿을 거친 뒤 사람이 검수하는 흐름이다. 단 Claude 스킬 기능이 전제라 기능 변경 여부를 교차 확인해야 한다. 이 도구의 WebSearch는 날짜 필터를 지원하지 않아 최근 글을 직접 걸러내기 어려웠다. 검색 도구가 빠른 시일 내 글을 못 찾은 것일 수도 있다."
+}
