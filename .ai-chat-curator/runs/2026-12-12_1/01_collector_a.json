@@ -1,0 +1,173 @@
+{
+  "perspective": "a",
+  "period": {"from": "2026-12-06", "to": "2026-12-12"},
+  "queries": [
+    "OpenAI ChatGPT new feature announcement December 2026",
+    "Anthropic Claude announcement December 2026",
+    "Gemini Workspace update December 2026 Docs Sheets Gmail",
+    "(직접 열람) help.openai.com ChatGPT release notes",
+    "(직접 열람) claude.com/changelog",
+    "(직접 열람) workspaceupdates.googleblog.com/2026/12/",
+    "(직접 열람) openai.com/news"
+  ],
+  "items": [
+    {
+      "id": "a-01",
+      "title": "구글 워크스페이스에 Gemini 에이전트와 미니 도입",
+      "summary": "구글이 목표만 주면 Gmail·Docs·Sheets·Drive를 오가며 여러 단계 작업을 처리하는 Gemini 에이전트와, 역할·프로젝트별 보조 에이전트인 '미니'를 공개했다. Gmail AI 받은편지함에서 메일 한 통의 후속 업무를 한 번에 Gemini에 넘길 수 있고, 외부 발송 전에는 사용자 승인을 받는다. 신규 셀프서비스 Business Standard·Plus부터 적용하고 기존 고객은 몇 주에 걸쳐 단계적으로 열린다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "source_name": "Google Workspace 블로그",
+      "source_type": "공식",
+      "published": "2026-12-09",
+      "original_source_url": null,
+      "claims": [
+        "신규 셀프서비스 Business Standard·Plus 고객은 Workspace 앱 안과 독립 앱에서 Gemini 에이전트를 쓸 수 있고, Business Starter는 독립 앱(웹·모바일)만 가능하다",
+        "기존 Business·Enterprise 고객은 앞으로 몇 주에 걸쳐 단계적으로 접근 권한을 받는다",
+        "Enterprise Starter, 교육용, 개인 Google One 계정은 대상에서 제외된다",
+        "페이지에는 한국어 지원 여부가 나와 있지 않다"
+      ],
+      "work_use": "메일 정리, 예산표 작성, 일정 조율 같은 여러 앱에 걸친 반복 업무 위임"
+    },
+    {
+      "id": "a-02",
+      "title": "GPT-6.3 Astra 출시, ChatGPT 유료 플랜에 단계적 적용",
+      "summary": "OpenAI가 새 주력 모델 GPT-6.3 Astra를 공개했다. 코딩·시각 디자인·전문 업무가 좋아졌고, 업로드한 영상과 음성을 직접 분석할 수 있다. ChatGPT에서는 Plus·Pro·Business·Edu·Enterprise에 단계적으로 열리며 사용량은 이전 모델 대비 3배라고 밝혔다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source_name": "OpenAI",
+      "source_type": "공식",
+      "published": "2026-12-11",
+      "original_source_url": null,
+      "claims": [
+        "ChatGPT에서 Plus·Pro·Business 사용량이 GPT-6.2 Astra의 3배다",
+        "영상·음성 분석은 Work와 Codex에서 Plus 이상 유료 플랜에 열리며 접근 범위가 서로 다를 수 있다",
+        "API 가격은 입력 100만 토큰당 8달러, 출력 40달러로 이전 모델과 같다",
+        "OpenAI가 Claude·Gemini 모델 대비 여러 벤치마크 최고점을 냈다고 주장한다(자사 발표)"
+      ],
+      "work_use": "회의 녹화·녹음 분석, 재무 모델링, 문서 간 리서치 등 전문 업무"
+    },
+    {
+      "id": "a-03",
+      "title": "ChatGPT 릴리스 노트: 음성 모드 개편과 영상·음성 분석",
+      "summary": "12월 11일 릴리스 노트에 Astra 적용 안내와 함께 기존 고급·표준 음성 모드가 종료되고 기본 음성이 GPT-Live로 바뀐다는 내용이 있다. iOS·Android의 실시간 영상·화면 공유는 당분간 고급 음성을 쓴다. 영상·음성 분석은 관리형 워크스페이스에서 설정으로 제한될 수 있다.",
+      "type_guess": "주의할 점",
+      "tools": ["ChatGPT"],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source_name": "OpenAI 도움말(릴리스 노트)",
+      "source_type": "공식",
+      "published": "2026-12-11",
+      "original_source_url": null,
+      "claims": [
+        "ChatGPT 음성의 기본값이 GPT-Live로 바뀌고 고급·표준 음성은 종료됐다",
+        "모바일 실시간 영상·화면 공유는 여전히 고급 음성으로 동작한다"
+      ],
+      "work_use": "음성으로 업무 질의하는 사용자와 사내 워크스페이스 관리자의 설정 점검"
+    },
+    {
+      "id": "a-04",
+      "title": "Claude Duet 연구 프리뷰 종료, 유료 플랜에 정식 제공",
+      "summary": "메일·캘린더 같은 연결 도구를 살펴보다 먼저 일을 집어 드는 프로액티브 에이전트 Claude Duet이 연구 프리뷰를 마치고 Pro·Max·Ultra·Team에 열렸다. 메일 발송·구매 같은 중요한 행동 전에는 확인을 구하도록 설계됐지만, 예약된 작업은 묻지 않고 실행할 수 있다. Team 플랜은 12월 17일에 자동으로 켜지고, EEA·영국·스위스는 아직 제외다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "source_name": "Claude 체인지로그",
+      "source_type": "공식",
+      "published": "2026-12-10",
+      "original_source_url": null,
+      "claims": [
+        "Team 플랜에서는 2026-12-17에 Duet이 켜지며 소유자가 먼저 켜거나 꺼 둘 수 있다",
+        "iOS·Android·Mac·웹에서 쓸 수 있고 EEA·영국·스위스는 미지원이다",
+        "예약된 작업은 사용자 확인 없이 실행될 수 있다",
+        "한국 제공 여부는 페이지에 명시되지 않았다"
+      ],
+      "work_use": "메일·일정 확인과 후속 업무 처리 자동화, 팀 관리자의 사용 여부 결정"
+    },
+    {
+      "id": "a-05",
+      "title": "Claude Microsoft 365 커넥터 쓰기 도구 기본 활성화 예정",
+      "summary": "Team·Enterprise 조직 중 11월 9일 이전에 Microsoft 365 커넥터를 추가한 곳은 12월 9일부터 단계적으로 쓰기 도구가 켜진다. 기본값은 매번 묻는 방식이지만, 구성원이 예전에 '항상 허용'을 골랐다면 묻지 않고 실행될 수 있다. 관리자가 커넥터 설정에서 미리 차단할 수 있다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
+      "source_name": "Claude 체인지로그",
+      "source_type": "공식",
+      "published": "2026-12-09",
+      "original_source_url": null,
+      "claims": [
+        "대상은 11월 9일 이전에 Microsoft 365 커넥터를 처음 추가한 Team·Enterprise 조직이다",
+        "관리자가 이미 차단한 도구는 계속 차단 상태로 남는다",
+        "이전에 '항상 허용'을 선택한 도구는 자동 승인 모드나 일부 예약 작업에서 확인 없이 쓰일 수 있다"
+      ],
+      "work_use": "Outlook·문서 파일을 Claude와 연결해 쓰는 팀의 권한 설정 점검"
+    },
+    {
+      "id": "a-06",
+      "title": "Claude QuickBooks 플러그인 정식 제공",
+      "summary": "Intuit QuickBooks 플러그인이 정식 출시돼 거래 분류, 청구서·고지서 매칭, 은행 명세서 대조, 손익·현금흐름 보고서 생성을 Claude에서 요청할 수 있다. 미국 한정이며 웹·데스크톱에서 쓴다. 기존 QuickBooks 커넥터는 2027년 1월에 중단된다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/intuit-quickbooks-in-claude",
+      "source_name": "Claude 체인지로그",
+      "source_type": "공식",
+      "published": "2026-12-08",
+      "original_source_url": null,
+      "claims": [
+        "모든 플랜(개인·Team·Enterprise)에서 미국에 한해 제공된다",
+        "기존 QuickBooks 커넥터는 2027년 1월에 작동을 멈춘다"
+      ],
+      "work_use": "소규모 사업자·경리 업무의 장부 정리와 보고서 작성(한국 사용자는 해당 없을 수 있음)"
+    },
+    {
+      "id": "a-07",
+      "title": "Google Meet '나를 위한 메모' 25개 언어로 확대",
+      "summary": "Meet의 회의록 자동 작성과 전사·자막이 기존 8개 언어에서 25개 언어로 늘었다. 한국어는 원래 지원 8개 언어에 포함돼 있다. 짧은 메모·긴 메모 옵션은 여전히 기존 8개 언어에서만 되고 새 언어 회의는 표준 길이로 나온다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html",
+      "source_name": "Google Workspace Updates 블로그",
+      "source_type": "공식",
+      "published": "2026-12-08",
+      "original_source_url": null,
+      "claims": [
+        "지원 언어가 8개에서 25개로 늘었고 한국어는 기존 8개에 포함된다",
+        "Business·Enterprise Standard·Plus에서 전 기능, 일부 플랜은 전사·자막 또는 메모만 제공된다",
+        "롤아웃은 최대 15일에 걸쳐 단계적으로 보인다"
+      ],
+      "work_use": "다국어 회의나 해외 팀과의 회의록 작성"
+    },
+    {
+      "id": "a-08",
+      "title": "Gemini 앱 플러그인: 업무·여행 도구를 @로 호출",
+      "summary": "Gemini 앱에 연결 앱과 스킬을 묶은 플러그인이 생겼다. 생산성 묶음은 아침 브리핑, 받은편지함 정리, 메일 스레드의 할 일 추출, 주간 요약 같은 일을 맡고, 비즈니스 묶음은 경쟁사 비교와 고객 미팅 준비를 돕는다. 사용자가 직접 켜고 연결한 뒤 대화에서 @로 부른다.",
+      "type_guess": "업무 팁",
+      "tools": ["Gemini"],
+      "url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+      "source_name": "Google Workspace Updates 블로그",
+      "source_type": "공식",
+      "published": "2026-12-10",
+      "original_source_url": null,
+      "claims": [
+        "모든 Workspace 고객, 개인 구독자, 만 18세 이상 개인 계정에서 즉시 사용 가능하다",
+        "플러그인만 따로 끄는 관리자 설정은 없고 Gemini 앱 전체 켬·끔으로만 관리한다",
+        "지원 언어는 페이지에 명시되지 않았다"
+      ],
+      "work_use": "아침 업무 브리핑, 메일 할 일 정리, 고객 미팅 준비"
+    }
+  ],
+  "skipped": [
+    {"url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available", "reason": "이미 제안·게시한 링크 목록에 있음"},
+    {"url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/", "reason": "이미 제안·게시한 링크 목록에 있음 (12-08 '이메일로 dot 사용' 항목도 같은 주제라 제외)"},
+    {"url": "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html", "reason": "이미 제안·게시한 링크 목록에 있음"},
+    {"url": "https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more", "reason": "작성일 2026-12-03으로 기간 밖"},
+    {"url": "https://claude.com/changelog/dispatch-is-now-retired", "reason": "열어 보지 않음: 직장인 업무 관련도 낮음(제목만 확인)"},
+    {"url": "https://openai.com/index/violence-interventions-in-chatgpt/", "reason": "열어 보지 않음: 일반 안전 정책으로 업무 연결 약함"},
+    {"url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/", "reason": "열어 보지 않음: 업무 활용과 거리 있음"},
+    {"url": "https://openai.com/index/mazda-openai-automotive-design-astra/", "reason": "열어 보지 않음: 특정 기업 사례로 업무 팁 연결 약함"},
+    {"url": "https://claude.com/changelog/security-center-is-generally-available", "reason": "열어 보지 않음: Enterprise 관리자 전용 기능"},
+    {"url": "https://workspaceupdates.googleblog.com/2026/12/shared-drives-in-google-drive-now-support-up-to-1-million-items.html", "reason": "열어 보지 않음: AI 도구 소식이 아님"}
+  ],
+  "notes": "OpenAI 릴리스 노트는 앞 10만 자만 읽음(12-08~12-11 항목 확인, 12-06~07은 미확인). 릴리스 노트 URL은 links.txt에 이미 있으나 12월 11일 새 항목 기준으로 a-03을 넣었으므로 정리 단계에서 중복 여부 판단 필요. GPT-6.3 Astra 페이지는 작성일을 본문에서 못 찾았고 openai.com/news 목록과 릴리스 노트의 12-11 표기를 따름. Claude 체인지로그는 12-06·07·12일 항목 없음. Anthropic·OpenAI 뉴스룸의 12월 항목은 직접 열람했고 업무 관련 소식은 위 항목으로 정리함. 웹 검색 결과 일부는 날짜가 엇갈려 직접 연 페이지 기준으로만 적음."
+}
