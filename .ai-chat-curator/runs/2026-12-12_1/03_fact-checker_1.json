@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace", "source_type": "공식", "published": "2026-12-09", "what": "신규 셀프서비스 Business Standard·Plus에 단계적 출시(Workspace 앱 안 + 독립 앱 웹·모바일), Business Starter는 독립 앱만, 기존 Business·Enterprise 고객은 몇 주에 걸쳐 단계 적용, Enterprise Starter·Workspace for Education·개인 Google One 계정은 첫 출시에서 제외. 외부 발송 전 확인 단계를 거치고 미니는 명시적 승인 없이 외부로 보내지 못함. 지원 언어(한국어) 언급 없음. Claude·OpenAI 언급 없음"},
+        {"url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent", "source_type": "공식", "published": "2026-12-09", "what": "관리자가 Claude Opus 5.5·Sonnet 5.5를 오늘부터 옵트인할 수 있고, OpenAI 모델은 다음 주 Gemini 에이전트 안에 프리뷰로 들어온 뒤 몇 주에 걸쳐 확대된다고 명시. 외부 모델은 관리자 옵트인으로 통제. 어떤 요금제·에디션에서 외부 모델을 쓸 수 있는지는 밝히지 않음"},
+        {"url": "https://www.ddaily.co.kr/page/view/2026121009550063484", "source_type": "언론", "published": "2026-12-10", "what": "기업 관리자 허용 시 클로드 오퍼스 5.5·소넷 5.5 사용, 오픈AI 모델 다음 주 프리뷰 보도. 한국 출시 언급 없음(전 세계 기업 고객 순차 출시)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "단계적 출시(신규 셀프서비스 Business Standard·Plus 먼저, 기존 고객은 몇 주에 걸쳐). Business Starter는 독립 앱만. Enterprise Starter·교육용·개인 Google One 제외. 한국어 지원 여부는 공식 페이지에 없음. Claude·OpenAI 모델 선택은 Google Cloud 블로그 기준 '관리자 옵트인'이며, 어떤 Workspace 요금제(특히 셀프서비스 Business)에서 가능한지는 공식 출처에 없음 — '누구나 클로드를 고를 수 있다'로 쓰면 안 됨. OpenAI 모델은 아직 출시 전(다음 주 프리뷰 예정).",
+      "corrected_claim": "Claude 모델 관련 주장은 공식 출처(Google Cloud 블로그, 2026-12-09)로 확인됨 — 후보 요약의 '공식 링크 미확인'은 해소. 다만 적용 요금제 범위는 미확인이므로 '기업 관리자가 허용한 경우 Claude Opus 5.5·Sonnet 5.5를 쓸 수 있고, OpenAI 모델은 다음 주 프리뷰 예정(적용 요금제는 공식 미공개)'으로 쓴다.",
+      "note": "Workspace 블로그 주장 4건은 공식 출처로 확인됨. 부분 확인으로 둔 이유는 외부 모델 선택의 적용 범위(요금제·제품)가 공식 출처에 없고 OpenAI 부분은 예정 사항이기 때문"
+    },
+    {
+      "cid": "C02",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://openai.com/index/introducing-gpt-6-3-astra/", "source_type": "공식", "published": "unknown", "what": "ChatGPT·Codex에서 Plus·Pro·Business·Edu·Enterprise에 오늘부터 순차 출시. Plus·Pro·Business 사용량은 GPT-6.2 Astra 대비 3배. API 가격 입력 8달러·캐시 입력 0.40달러·출력 40달러(100만 토큰당), GPT-6.2 Astra와 동일. 벤치마크는 OpenAI 자체 발표이며 일부 지표(AA Intelligence Index 64.0 vs Claude Fable 5.2 64.8, FrontierCode-AA 2.0 48.4% vs 48.8%)는 경쟁 모델이 더 높음. 본문에 작성일 표기 없음"},
+        {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "source_type": "공식", "published": "2026-12-11", "what": "12-11 항목: 대상 Plus·Pro·Business·Enterprise·Edu 단계적 적용. 영상 이해는 ChatGPT Work·Codex에서 Plus·Pro·Business·Enterprise(Edu 미포함), 음성 이해도 같은 플랜에 롤아웃 중이며 Work와 Codex 간 접근이 다를 수 있고 관리형 워크스페이스 설정으로 제한될 수 있음. 철회·연기 언급 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "무료 요금제는 대상에 없음. 단계적 적용이라 아직 안 보일 수 있고 기존 대화는 GPT-6.2 Astra로 표시될 수 있음(특히 모바일). 사용량 3배는 Plus·Pro·Business 기준(Edu·Enterprise 언급 없음). 영상·음성 분석은 Plus·Pro·Business·Enterprise만, Edu 제외, 회사 관리 워크스페이스는 관리자가 막을 수 있음. 벤치마크 '최고'는 OpenAI 자체 주장이며 일부 지표는 경쟁 모델이 앞섬 — '모든 지표 1위'로 쓰면 안 됨.",
+      "corrected_claim": "영상·음성 분석 대상은 'Plus 이상 유료 플랜' 전체가 아니라 Plus·Pro·Business·Enterprise(Edu 제외)다.",
+      "note": "발표 페이지에 작성일이 없어 릴리스 노트 12-11 항목으로 날짜 확인. 'GPT-6.3 Astra' 철회·연기 검색 결과 없음(과거 GPT-6.1 Astra 출시 보류 보도만 있음)"
+    },
+    {
+      "cid": "C03",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on", "source_type": "공식", "published": "2026-12-09", "what": "11월 9일 이전에 Microsoft 365 커넥터를 처음 추가한 적격 Team·Enterprise 조직에서 12월 9일부터 꺼져 있던 쓰기 도구가 '항상 묻기'로 단계적으로 켜짐. 관리자가 차단한 도구·커넥터는 계속 차단. '항상 허용'으로 둔 도구는 '자동 승인' 모드와 일부 예약 작업에서 묻지 않고 쓰일 수 있음. 관리자는 커넥터 설정에서 쓰기 도구를 검토·차단 가능"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Team·Enterprise 조직만 해당(개인 Pro·Max 해당 없음). 11월 9일 이전에 커넥터를 처음 추가한 조직만. 단계적 적용. 기본은 '항상 묻기'이며 위험은 구성원이 예전에 '항상 허용'을 고른 경우.",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C06",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html", "source_type": "공식", "published": "2026-12-10", "what": "생산성 플러그인(아침 브리핑·받은편지함 정리·스레드에서 할 일 추출·주간 요약), 비즈니스 플러그인(소상공인용 가격·리뷰 경쟁사 비교, 고객 미팅 준비), 여행 플러그인. 대화에서 @멘션으로 호출, 사용자가 직접 켜야 함. 모든 Workspace 고객·Workspace Individual 구독자·만 18세 이상 개인 계정, Rapid·Scheduled Release 모두 즉시 사용 가능. 관리자용 플러그인 설정 없음(Gemini 앱 켬·끔만). 지원 언어 언급 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "지원 언어가 공식 페이지에 없어 한국어로 동작하는지는 확인되지 않음 — 문안에 '한국어 지원'이라고 쓰면 안 됨. 비즈니스 플러그인은 소상공인(가격·리뷰 비교) 용도로 소개됨. 회사 계정은 관리자가 Gemini 앱을 꺼 두었으면 쓸 수 없음. 개인 계정은 만 18세 이상.",
+      "corrected_claim": "'개인 구독자'는 Workspace Individual 구독자를 뜻한다.",
+      "note": ""
+    },
+    {
+      "cid": "C08",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://news.hada.io/topic?id=38706", "source_type": "커뮤니티", "published": "2026-12-10", "what": "출판사 글항아리가 콜린 우다드 『분열하는 미국』을 AI로 번역하고 실존하지 않는 번역자(김주헌)를 표기. 12-07 판매 중단, 전액 환불, 재번역 협의, 출판 윤리·AI 업무 기준 마련 전 신간 중단. 근거로 출판사 공식 X 사과문 링크"},
+        {"url": "https://weekly.khan.co.kr/article/202612091723001", "source_type": "언론", "published": "2026-12-09", "what": "AI 번역 미고지·가상 번역가 표기, 7일부터 판매 중단, 환불 절차 진행, 공동대표 명의 사과문 인용('명확한 출판 윤리 규정과 AI 관련 업무 기준을 마련하기까지 신간 출고를 중지')"},
+        {"url": "https://www.koreaherald.com/article/10964603", "source_type": "언론", "published": "2026-12-09", "what": "AI 번역 인정, 가공 번역자·경력 날조(한겨레 취재), 월요일(12-07) 판매 중단, 구매자 환불 제공, 전문 번역가와 새 판 작업. 원저자는 AI 사용을 통보받지 못했다고 밝힘"}
+      ],
+      "freshness_ok": true,
+      "caveats": "커뮤니티 출발 후보. 출판사 공식 사과문(X, https://x.com/bookpot1/status/2130554718439235585)은 열람이 막혀(HTTP 402) 직접 확인하지 못했고 언론 인용으로만 확인. '전액 환불'은 GeekNews 요약과 일부 매체 제목에 있고, 직접 연 기사는 '환불 절차 진행'·'환불 제공'까지만 씀. 책은 2025년 10월 출간. 특정 업체 비난 표현은 피하고 사실만 짧게.",
+      "corrected_claim": "'AI 초벌 번역'보다 'AI로 번역한 책을 실존하지 않는 번역자 이름으로 냄'이 보도 내용에 가깝다(편집장이 AI 초고 작성을 지시, 전문 번역가 재번역 제안은 받아들여지지 않았다는 보도). 환불은 '환불 진행'으로 쓰는 편이 안전하다.",
+      "note": "출판사 X 원문 확인 시도 실패(402). 세 주장 모두 언론 보도로 뒷받침되나 공식 출처 직접 확인 불가로 부분 확인"
+    }
+  ]
+}
