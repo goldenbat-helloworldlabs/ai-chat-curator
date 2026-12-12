@@ -26,3 +26,4 @@
 | 2026-12-09 | Claude Tag, 슬랙에서 정식 출시 | 소식 | Claude | https://claude.com/changelog/claude-tag-in-slack-is-generally-available | 제안 |
 | 2026-12-10 | ChatGPT dot, 전용 이메일 주소로 일 맡기기 | 소식 | ChatGPT | https://help.openai.com/articles/20001732 | 제안 |
 | 2026-12-11 | Claude Duet, 대기자 명단 없이 유료 요금제에 열림 | 소식 | Claude | https://claude.com/changelog/claude-duet-out-of-research-preview | 제안 |
+| 2026-12-12 | ChatGPT 새 모델 GPT-6.3 Astra, 유료 요금제에 순차 적용 | 소식 | ChatGPT | https://openai.com/index/introducing-gpt-6-3-astra/ | 제안 |
