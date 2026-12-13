@@ -1,0 +1,75 @@
+{
+  "perspective": "d",
+  "period": {"from": "2026-11-14", "to": "2026-12-13"},
+  "queries": [
+    "ChatGPT 업무 활용 후기 보고서 메일 브런치 2026년 12월",
+    "Claude 회의록 엑셀 정리 실무 활용 velog 티스토리",
+    "Gemini 기획서 PPT 업무 자동화 후기 블로그 2026",
+    "brunch.co.kr 클로드 업무 활용 경험 2026년 12월",
+    "velog ChatGPT 직장인 업무 자동화 후기 2026-12",
+    "AI 뉴스레터 stibee 업무 프롬프트 팁 11월 2026 Claude ChatGPT Gemini",
+    "practitioner workflow Claude ChatGPT weekly report email automation Substack December 2026",
+    "Claude Meetings 써봤다 회의록 후기 Google Meet",
+    "Gemini 4 써보니 업무 후기 직장인 보고서",
+    "GPT-6.3 Astra 업무 써본 후기 엑셀 메일 블로그",
+    "연말 성과 평가 자기평가서 작성 AI 활용 후기 ChatGPT Claude Gemini 직장인",
+    "brunch 제미나이 업무 활용 12월 2026 후기 팀장 보고"
+  ],
+  "items": [
+    {
+      "id": "d-01",
+      "title": "Claude Meetings로 구글 미트 회의록·할 일 정리하는 법",
+      "summary": "Claude 앱의 미팅 메뉴에 구글 캘린더를 연결하면 Claude가 회의에 참석자로 들어와 회의록과 할 일을 만들고 회의 중 질문에도 답한다는 사용 순서를 정리한 글이다. 회의 후에는 회의별 페이지에 요약·할 일·녹취록이 모이고 같은 회사 초대자에게 요약 메일이 간다. Team·Enterprise 요금제와 구글 미트에서만 되는 베타라는 조건도 함께 적었다. 직접 써 본 후기라기보다 사용법 안내 성격이다.",
+      "type_guess": "업무 팁",
+      "tools": ["Claude"],
+      "url": "https://www.gpters.org/news/post/ai-meeting-minutes-claude",
+      "source_name": "GPTers (공개 글)",
+      "source_type": "실무자",
+      "published": "2026-11-15",
+      "original_source_url": null,
+      "claims": [
+        "Claude Meetings는 2026년 11월 베타로 출시되었고 Team·Enterprise 요금제의 구글 미트에서만 쓸 수 있다",
+        "Claude가 한 회의에 최대 8시간까지 머문다",
+        "데이터 무보존(ZDR)·HIPAA 설정 조직은 베타 동안 사용할 수 없다",
+        "회의 중 만든 문서와 화이트보드는 2027년 2월 10일까지 사용량에서 차감되지 않는다"
+      ],
+      "work_use": "구글 미트 정기 회의의 회의록 작성과 후속 할 일 정리"
+    },
+    {
+      "id": "d-02",
+      "title": "회의록 자동화 3가지 비교: ChatGPT 녹음, Claude Meetings, 미트 메모",
+      "summary": "회의 기록을 AI에 맡기는 세 방법을 요금제 조건과 함께 견줘 본 정리 글이다. ChatGPT는 맥 앱 녹음 모드로 최대 2시간, Claude는 미트 참석형으로 최대 8시간, 구글 미트는 Gemini 메모가 주최자 드라이브에 문서를 남긴다. 어떤 회의 환경이냐에 따라 맞는 방식이 갈린다는 점이 핵심이다. 직접 사용 후기는 아니고 조건 비교 중심이다.",
+      "type_guess": "업무 팁",
+      "tools": ["ChatGPT", "Claude", "Gemini"],
+      "url": "https://tilnote.io/pages/6b0f5278e964421aa77c9135",
+      "source_name": "tilnote (공개 글)",
+      "source_type": "실무자",
+      "published": "2026-12-02",
+      "original_source_url": null,
+      "claims": [
+        "ChatGPT 녹음 모드는 macOS용 ChatGPT Classic 앱에서 Plus 이상 요금제로 쓰며 한 번에 최대 2시간까지 가능하다",
+        "Claude Meetings는 Team·Enterprise 요금제와 구글 미트·캘린더에서만 작동하고 개인 Pro·Max는 대상이 아니다",
+        "구글 미트 Take notes for me는 Google AI Pro·Ultra 또는 자격 있는 Workspace가 필요하고 요금제 기준은 주최자이며 한 회의에 한 언어만 지원한다"
+      ],
+      "work_use": "회의 환경(Mac 녹음, 구글 미트, 기타)에 맞춰 회의록 도구 고르기"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.gpters.org/nocode/post/what-used-23-hours-YYUUVMuTErJy7QQ", "reason": "작성일 2026-08-03, 기간 밖"},
+    {"url": "https://brunch.co.kr/@seorann/7", "reason": "작성일 2026-06-24, 기간 밖"},
+    {"url": "https://brunch.co.kr/@skychang44/685", "reason": "작성일 2026-06-04, 기간 밖"},
+    {"url": "https://brunch.co.kr/@skychang44/693", "reason": "작성일 2026-06-14, 기간 밖"},
+    {"url": "https://newneek.co/@growthmaker/article/36200", "reason": "작성일 2025-10-16, 기간 밖"},
+    {"url": "https://brunch.co.kr/@designermyo/210", "reason": "작성일 2026-08-07 기간 밖, 본문 대부분 멤버십 구독자 전용"},
+    {"url": "https://brunch.co.kr/@baby/184", "reason": "작성일 2026-08-10 기간 밖, 강의 안내 링크 포함"},
+    {"url": "https://brunch.co.kr/@ny0303/391", "reason": "기간 안(2026-11-25)이나 글 끝에 유료 강의 소개와 할인 쿠폰 코드가 있어 광고로 판단"},
+    {"url": "https://brunch.co.kr/@mheeyoon/33", "reason": "작성일 2026-05-05, 기간 밖"},
+    {"url": "https://brunch.co.kr/@maven/580", "reason": "작성일 2026-09-09 기간 밖, 실사용 결과 없는 예시 시나리오이고 끝에 유료 첨삭·오픈채팅 안내"},
+    {"url": "https://maily.so/halinote/posts/10z30qplzlw", "reason": "작성일 2026-02-28, 기간 밖"},
+    {"url": "https://brunch.co.kr/@clap/216", "reason": "작성일 2026-09-23 기간 밖, 자사 솔루션 홍보"},
+    {"url": "https://maily.so/insightlog/posts/8do7kp3yrgq", "reason": "작성일 2025-11-25, 기간 밖"},
+    {"url": "https://kr.linkedin.com/in/us4c0d3", "reason": "링크드인 게시물, 로그인 필요 가능성이 있어 열지 않음"},
+    {"url": "https://wikidocs.net/blog/@knarchive/14254/", "reason": "2026-05 글로 검색 결과에 표시, 기간 밖(열지 않음)이며 측정 근거 없는 과장 제목"}
+  ],
+  "notes": "기간 안 실무자 글이 적다. 확인한 두 건은 경험담이라기보다 Claude Meetings(2026-11-12 베타) 등 신기능 사용법 안내이므로 교차 확인이 기능 전제를 먼저 볼 것. 기간 밖이지만 유효해 보이는 팁(날짜는 모두 열어 확인): (1) 회의 녹취를 회사 서식 견본 PDF와 함께 주고 '확인 필요' 항목을 분리해 받는 방식(gpters, 2026-08-03). (2) 숫자는 원본 시트를 참조하는 수식으로 받고 검산 시트를 따로 만들며 출처 없는 수치는 '확인 필요'로 표시하게 하는 방식(2026-11-25 브런치 글이나 광고 판정으로 제외, 원칙 자체만 참고). GPT-6.3 Astra는 공식 확인 없는 커뮤니티 명칭이라는 검색 결과가 있어 해당 이름의 후기는 수집하지 않음(열어 확인하지는 않은 검색 요약이므로 c·b 관점이나 교차 확인에서 점검 필요). 후기형 검색에서 velog·스티비 글은 나오지 않았다."
+}

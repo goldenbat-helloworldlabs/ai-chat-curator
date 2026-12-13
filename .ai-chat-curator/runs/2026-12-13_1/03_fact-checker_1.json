@@ -1,0 +1,68 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace", "source_type": "공식", "published": "2026-12-09", "what": "Business Standard·Plus 신규 자율가입 고객은 앱 안+독립형, Business Starter는 독립형 웹·모바일 에이전트만, 기존 Business·Enterprise 고객은 몇 주에 걸쳐 단계 적용(또는 Gemini Beta 프로그램). Enterprise Starter·Education·개인 Google One은 제외. 워크스페이스 콘텐츠는 명시적 허락 없이 사람이 검토하거나 기반 모델 학습에 쓰지 않음. 미니는 미리보기로 팀 미니부터, 개인 미니는 몇 주에 걸쳐. 언어 지원 언급 없음. Claude·OpenAI 모델 선택은 원문에 언급 없음"},
+        {"url": "https://knowledge.workspace.google.com/p/gemini-agent-beta", "source_type": "공식", "published": "2026-12-10", "what": "Gemini Beta 에이전트 기능 도움말(갱신 2026-12-10): 12-07부터 수 주간 단계 적용, Enterprise Plus·Standard, Business Plus·Standard 대상. 외부 모델 선택·언어 지원 언급 없음"},
+        {"url": "https://www.ddaily.co.kr/page/view/2026121009550063484", "source_type": "언론", "published": "2026-12-10", "what": "관리자가 허용하면 Claude Opus 5.5·Sonnet 5.5 사용 가능, OpenAI 모델은 다음 주부터 프리뷰라고 보도. 구글 관계자 직접 확인 표기는 없음"},
+        {"url": "https://9to5google.com/2026-12-09/gemini-agent-google-workspace", "source_type": "언론", "published": "2026-12-09", "what": "Gemini 4 외에 Claude 사용 가능, OpenAI 모델도 '이제 지원'이라고 보도. 새 관리 콘솔에서 에이전트·모델·지출 관리. 미니는 개인 미니부터라고 써 구글 공식 원문(팀 미니부터)과 다름"}
+      ],
+      "freshness_ok": true,
+      "caveats": "공식 원문으로 확인된 것: 요금제별 적용 범위(Starter는 독립형만, Enterprise Starter·교육용·개인 Google One 제외), 학습 미사용, 순차 적용. 한국어 지원은 공식 원문·도움말 어디에도 명시 없음. Claude·OpenAI 모델 선택은 구글 공식 원문에 없고 언론 보도뿐이며, OpenAI 시점은 매체마다 다름(디지털데일리 '다음 주 프리뷰' vs 9to5Google '이제 지원'). 문안에서 모델 선택은 '보도에 따르면'으로만 쓰고 OpenAI 시점은 단정하지 말 것. 미니는 미리보기이며 공식 원문 기준 팀 미니부터 시작",
+      "corrected_claim": "claims 1~3은 공식 원문과 일치. claim 4(Claude·OpenAI 모델 선택)는 공식 미확인·언론 보도만 있음. OpenAI 모델 시점은 매체 간 불일치",
+      "note": "반대 근거(롤백·연기) 검색 결과 이 기능의 중단·연기 보도는 찾지 못함. Android Authority의 연기 보도는 별개 기능(Gemini skills)"
+    },
+    {
+      "cid": "C03",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html", "source_type": "공식", "published": "2026-12-10", "what": "모든 Google Workspace 고객, Workspace Individual 구독자, 만 18세 이상 개인 구글 계정 사용 가능. 초기 3종(생산성·여행·비즈니스)은 18세 이상. 관리자는 플러그인별 제어 없이 Gemini 앱 전체만 켜고 끔. 사용자가 직접 플러그인을 켜고 대화에서 @멘션으로 호출. 생산성 플러그인: 아침 브리핑(회의·할 일·놓친 메일), 받은편지함 분류, 스레드 액션 아이템, 집중 시간, 주간 요약. Rapid·Scheduled Release 모두 즉시 제공"}
+      ],
+      "freshness_ok": true,
+      "caveats": "언어·국가 제한은 원문에 언급 없음(한국어 지원 여부 미명시). 플러그인은 사용자가 직접 켜야 함. 만 18세 이상 조건",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C04",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on", "source_type": "공식", "published": "2026-12-09", "what": "11월 9일 이전에 M365 커넥터를 처음 추가한 자격 있는 Team·Enterprise 조직에서, 꺼져 있고 관리자가 차단하지 않은 쓰기 도구가 12-09부터 단계적으로 '항상 묻기'로 켜짐. 차단된 도구·커넥터는 유지. 관리자가 커넥터 설정에서 쓰기 도구를 검토·차단 가능하며 저장 즉시 적용(차단 안 한 도구는 바로 켜짐). '항상 허용'으로 된 도구는 자동 승인 모드·일부 예약 작업 포함 확인 없이 쓰일 수 있음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Team·Enterprise 조직만 해당(개인 Pro·Max 무관). 관리자가 설정을 저장하면 구성원이 예전에 고른 '항상 허용'이 적용될 수 있음 — 저장 즉시 차단 안 한 도구가 켜진다는 점도 함께 알릴 것",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C09",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/resources/articles/claude-meetings", "source_type": "공식", "published": "2026-11-12", "what": "Claude Meetings 베타 발표. Team·Enterprise에 순차 제공, 현재 구글 미트만(다른 플랫폼은 추후). 회의 중 음성·채팅 질문에 답함. 회의별 페이지에 노트·액션 아이템·녹취록·만든 문서 정리. ZDR·HIPAA·CMEK 조직은 베타 동안 제외. 노트·녹취록 무료, 연결 도구 쓴 답변은 사용량 차감, 문서·화이트보드는 2027-02-10까지 무료. 오디오는 저장 안 함"},
+        {"url": "https://claude.com/changelog/claude-meetings-beta", "source_type": "공식", "published": "2026-11-12", "what": "변경 기록: 2026-11-12 베타, Team·Enterprise, 구글 미트. Team은 기본 켜짐, Enterprise는 소유자가 켬. ZDR·HIPAA·CMEK 제외. 이후 변경 항목 없음"},
+        {"url": "https://support.claude.com/en/articles/18325154-use-claude-meetings", "source_type": "공식", "published": "unknown", "what": "도움말(약 3주 전 갱신): 소유자가 구글 캘린더를 먼저 켜고, 사용자가 캘린더 연결 후 회의 선택→'Add Claude'. 자동 참여는 설정>기능>Meetings. 한 회의 최대 8시간, 떠나기 전 알림. 문서·화이트보드 2027-02-10까지 무료"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Team·Enterprise만(개인 Pro·Max 불가), 구글 미트·구글 캘린더만. Enterprise는 소유자가 켜야 하고, 조직 소유자가 구글 캘린더 연동을 먼저 켜야 함. 외부 게스트가 있는 회의는 Team 기본 허용·Enterprise는 소유자 허용 필요(불허 시 외부인 입장하면 Claude 퇴장). ZDR·HIPAA·CMEK 조직 제외(후보 claim엔 CMEK 누락). 한국어 녹취 지원 여부는 공식 문서에 언급 없음. 녹취 전 참석자 동의 확인 권고. 기능은 기간(12-07~12-13) 밖 11-12 출시이나 현재 유효함을 확인",
+      "corrected_claim": "claim 3의 제외 대상에 CMEK(고객 관리 암호화 키) 조직도 포함. claim 4는 '문서·화이트보드'만 2027-02-10까지 무료이고, 연결 도구를 쓴 답변은 사용량에서 차감됨",
+      "note": "대표 링크 교체 가능: 공식 발표 https://claude.com/resources/articles/claude-meetings (2026-11-12)를 primary로, 사용 순서는 도움말 https://support.claude.com/en/articles/18325154-use-claude-meetings 로 뒷받침 가능. GPTers 글은 작성자가 직접 써 보지 않은 안내 글이며 위 두 공식 링크를 인용함"
+    },
+    {
+      "cid": "C10",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://help.openai.com/en/articles/11487532-chatgpt-record", "source_type": "공식", "published": "unknown", "what": "도움말(약 11일 전 갱신): Record는 Plus·Pro·Business·Enterprise·Edu, macOS용 ChatGPT Classic 앱에서 동작, 새 데스크톱 앱 사용자는 Meetings 플러그인 사용. 세션당 최대 2시간(일시정지 시간 제외). Enterprise·Edu는 기본 꺼짐"},
+        {"url": "https://claude.com/changelog/claude-meetings-beta", "source_type": "공식", "published": "2026-11-12", "what": "Claude Meetings는 Team·Enterprise, 구글 미트만"},
+        {"url": "https://support.claude.com/en/articles/18325154-use-claude-meetings", "source_type": "공식", "published": "unknown", "what": "Team·Enterprise 베타, 구글 캘린더 연결 필요, 한 회의 최대 8시간"},
+        {"url": "https://support.google.com/meet/answer/14754931?hl=en", "source_type": "공식", "published": "unknown", "what": "Take notes for me는 자격 있는 Workspace 버전 또는 Google AI 요금제 필요, 주최자 요금제 기준, 한 회의에 한 언어, 노트는 주최자 드라이브 'Google Meet' 폴더에 저장. 지원 언어 25개(길게 보기·빠른 노트는 8개 언어만)"},
+        {"url": "https://blog.google/products-and-platforms/products/workspace/take-notes-for-me/", "source_type": "공식", "published": "2026-06-29", "what": "Google AI Pro·Ultra 구독자도 사용 가능(본인이 주최하는 회의)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "ChatGPT 녹음은 macOS Classic 앱 한정이며 새 데스크톱 앱은 Meetings 플러그인으로 대체, Enterprise·Edu는 관리자가 켜야 함. Claude Meetings는 Team·Enterprise·구글 미트만, ZDR·HIPAA·CMEK 조직 제외, 한국어 지원 미명시. 구글 미트 메모는 주최자 요금제 기준이며 한국어 지원(길게 보기 포함). 원문 tilnote 글의 '8개 언어' 목록은 12-08 확대로 지금은 25개 언어(C02와 연결). 실무자 글 작성일은 원문 기준 2026-12-01(후보 파일의 12-02와 다름), 기간 밖이나 내용은 현재 공식 문서와 일치",
+      "corrected_claim": "구글 미트 Take notes for me 지원 언어는 이제 25개(8개는 길게 보기·빠른 노트 기준). tilnote 글 작성일은 2026-12-01",
+      "note": "세 도구 주장 모두 공식 도움말로 뒷받침됨. 문안 링크는 실무자 글 대신 공식 도움말 병기 고려 가능"
+    }
+  ]
+}

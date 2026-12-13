@@ -1,0 +1,51 @@
+{
+  "results": [
+    {
+      "cid": "C02",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "http://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html", "source_type": "공식", "published": "2026-12-08", "what": "기존 지원 8개 언어(영어·프랑스어·독일어·이탈리아어·일본어·한국어·포르투갈어(브라질)·스페인어)에 한국어 포함, 25개 언어로 확대. Quick notes 탭과 Longer 노트 길이는 기존 8개 언어에서만 가능, 새 언어는 Standard 길이. Take notes for me는 Meet의 Gemini 기능이 켜진 지원 에디션에서 기본 켜짐, 관리자가 도메인·OU·그룹 단위로 켜고 끌 수 있음. 새 언어에 대한 별도 관리자 설정은 없음. Rapid·Scheduled Release 모두 12-08부터 단계적 적용(기능 표시까지 최대 15일)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "한국어 사용자에게는 새 기능이 아님(외국어 회의에만 해당). 지원 에디션: Business Standard·Plus, Enterprise Standard·Plus, Frontline Plus, 개인 Google AI Pro·Ultra(Take notes for me만). Education Plus·Enterprise Essentials Plus 등 일부 에디션은 전사·녹화 자막만. 전사는 교육용 학생 라이선스에서 기본 꺼짐. 최대 15일에 걸쳐 단계적으로 보임",
+      "corrected_claim": "후보 요약의 'Business·Enterprise 계열에 단계적으로 열린다'는 맞지만, 개인 Google AI Pro·Ultra 구독자도 Take notes for me 대상에 포함된다",
+      "note": "반대 근거(철회·연기) 없음"
+    },
+    {
+      "cid": "C05",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/explore-is-now-in-beta", "source_type": "공식", "published": "2026-12-09", "what": "자격 있는 Team·Enterprise 요금제 대상 베타. Team은 기본 켜짐, Enterprise는 소유자가 조직 설정에서 켜기 전까지 꺼짐. 공개 Explore 페이지는 로그인 없이 볼 수 있으나 EU·영국에서는 제공되지 않음. 동료가 만든 내 아티팩트 사본에 아티팩트 파일과 그 동료가 볼 수 있는 저장 데이터가 포함될 수 있음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Team·Enterprise 전용 베타(개인 Free·Pro·Max 대상 아님). Enterprise는 소유자가 직접 켜야 함. 공개 페이지는 EU·영국 제외(한국 제외 언급은 없음). 사본에 원본 파일·저장 데이터가 딸려 갈 수 있어 공유 전 점검 필요",
+      "corrected_claim": null,
+      "note": "반대 근거(철회·연기) 없음"
+    },
+    {
+      "cid": "C06",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/dispatch-is-now-retired", "source_type": "공식", "published": "2026-12-11", "what": "Cowork의 Dispatch가 모든 사용자 대상으로 종료(Deprecated, Individual·Team·Enterprise 데스크톱). Dispatch로 만든 예약 작업은 더 이상 컴퓨터에서 실행되지 않음. 메모리·대화는 자동으로 옮겨지지 않음. 내보내기 옵션은 종료 공지 표시 후 최소 30일 유지, 정확한 마감일은 원문에 없음. 대체 수단은 클라우드 Cowork(웹·데스크톱·모바일), 또는 자격 요금제의 Projects(베타)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "내보내기는 설정 > 데스크톱 앱에서, 조직이 허용한 경우에만 가능. 메모리·대화·작업 목록 다운로드는 모든 요금제, 대화·메모리를 비공개 프로젝트로 복사하는 것은 Pro·Max·Ultra만. 공지 표시일이 원문에 없어 마감일을 계산할 수 없음 — 문안에 날짜를 쓰지 말 것",
+      "corrected_claim": null,
+      "note": "반대 근거(종료 철회·연기) 없음"
+    },
+    {
+      "cid": "C07",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://zdnet.co.kr/view/?no=20261210143847", "source_type": "언론", "published": "2026-12-10", "what": "ACC 2026 행사에서 세일즈포스코리아 관계자 발언 보도. 9월에 'AI포스'를 공개했고 챗GPT·클로드·제미나이 등에서 세일즈포스 데이터·업무 기능을 쓰게 지원, Claude용 영업 스킬 40여 개, 외부 AI 사용 시에도 기존 데이터 접근 권한·보안 정책 유지(회사 주장). 시연은 Claude로 진행"},
+        {"url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-and-Anthropic-Announce-Claudeforce-The-1-AI-Meets-the-1-AI-CRM", "source_type": "공식", "published": "2026-08-26", "what": "Claudeforce 발표. AIforce를 '모든 에이전트에 업무 데이터·워크플로를 연결하는 하네스'로 소개(MCP 서버·API·CLI). Claude용 사전 구축 영업 스킬은 37개, 추가 스킬은 2026년 말부터 출시. Salesforce in Claude는 일부 파일럿 고객 대상, 2026년 9월 오픈 베타 예정. 인증·권한은 중앙에서 관리하고 새 권한 모델이 필요 없다는 설명"},
+        {"url": "https://www.salesforce.com/ap/news/press-releases/2026/09/11/salesforce-introduces-the-trusted-enterprise-ai-harness?bc=OTH", "source_type": "공식", "published": "2026-09-11", "what": "Trusted Enterprise AI Harness 발표를 'AIforce 전략'의 일환으로 소개. Claude·Slack·Teams 등으로 확장 언급, ChatGPT·Gemini는 본문에 없음. 신원·권한·데이터 보호를 AI 접근 범위에 적용한다고 설명. 새 기능·통합 경험은 FY28 초(2027년 상반기)부터 적용 예정"},
+        {"url": "https://www.cmswire.com/customer-experience/salesforce-openai-launch-chatgptforce-integration/", "source_type": "언론", "published": "2026-12-03", "what": "Salesforce·OpenAI의 ChatGPTforce 발표 보도. 강화된 Salesforce in ChatGPT 플러그인(MCP 서버, 영업·매출·마케팅 클라우드 스킬)은 이미 제공 중. ChatGPT를 통한 작업은 기존 Salesforce 권한·승인 절차를 따른다고 보도"}
+      ],
+      "freshness_ok": true,
+      "caveats": "영업·CRM(세일즈포스 고객사) 직무 한정. 기업 계약·관리자 설정이 필요한 기능으로 개인이 바로 쓸 수 없음. Salesforce in Claude의 9월 오픈 베타가 실제로 열렸는지는 공식 출처로 확인하지 못함. 한국 제공 여부는 공식 원문에 언급 없음. 권한·보안 유지는 회사 주장",
+      "corrected_claim": "AIforce라는 이름은 9월 이전(2026-08-26 Claudeforce 발표)부터 쓰였고, 9월 11일 발표는 AIforce 전략 아래 'Trusted Enterprise AI Harness' 공개다. Claude용 영업 스킬은 공식 발표 기준 37개(추가 스킬은 2026년 말부터)이며 '40여 개'는 행사 발언 보도로만 확인된다. ChatGPT 연동은 2026-12-03 ChatGPTforce로 별도 발표됐다(언론 보도로 확인, 공식 원문은 직접 열지 않음)",
+      "note": "후보 대표 링크가 언론 보도이므로 문안에 쓸 경우 공식 링크(Claudeforce 발표 등)로 보강하거나 '회사 측 설명'으로 표기 권장. 숫자 '40여 개'는 쓰지 않거나 공식 37개로 바꿀 것"
+    }
+  ]
+}
