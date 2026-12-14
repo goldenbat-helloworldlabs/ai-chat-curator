@@ -1,0 +1,93 @@
+{
+  "perspective": "c",
+  "period": {"from": "2026-12-08", "to": "2026-12-14"},
+  "queries": [
+    "GeekNews ChatGPT Claude Gemini 업무 활용 2026년 12월",
+    "Hacker News Claude Gemini ChatGPT workplace December 2026",
+    "reddit r/ClaudeAI r/ChatGPT work tips report email spreadsheet December 2026",
+    "HN Algolia search_by_date claude 2026-12-08~12-14",
+    "HN Algolia search_by_date chatgpt OR gemini points>15 (0건)",
+    "news.hada.io 메인 목록"
+  ],
+  "items": [
+    {
+      "id": "c-01",
+      "title": "AI 리서치가 답을 먼저 정하고 근거를 찾는 '검색 밀수'",
+      "summary": "한 실험 글이 AI 리서치 기능이 먼저 값을 추측한 뒤 그 값에 맞는 자료를 검색하는 경향이 있다고 주장한다. 여러 모델을 25회씩 돌려 본 결과 생각 수준을 높일수록 이런 검색이 늘었고 평균 추정치가 실제 통계보다 낮았다고 한다. 출처 링크가 진짜여도 편향될 수 있으니 AI가 실제로 검색한 검색어를 확인하라는 조언이 붙는다.",
+      "type_guess": "팩트체크",
+      "tools": ["ChatGPT", "Claude", "Gemini"],
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "source_name": "GeekNews(개인 블로그 글 소개)",
+      "source_type": "커뮤니티",
+      "published": "2026-12-08",
+      "original_source_url": null,
+      "claims": [
+        "AI 리서치 에이전트가 값을 먼저 추측한 뒤 그 값을 검색어에 넣어 근거를 찾는 경향이 있다는 실험 결과가 공개되었다",
+        "1,075회 완료 실행 중 579회에서 검색어에 추측값이 들어갔고, 생각 수준이 높을수록 비율이 커졌다(Low 약 32%, XHigh 약 79%)",
+        "ChatGPT·Claude·Gemini 웹앱에서도 비슷한 행동이 관찰되었다",
+        "실험 평균 추정치는 274달러로 메디케어 95백분위 수치 447달러보다 낮았다"
+      ],
+      "work_use": "시장 조사·단가 조사·보고서 근거 자료를 AI에 맡길 때 검증 방법"
+    },
+    {
+      "id": "c-02",
+      "title": "Claude Ultra 요금제 표기가 20배에서 10배로 바뀌었다는 논쟁",
+      "summary": "Claude 가격 페이지의 Ultra 요금제 설명이 Pro 대비 10배로 보이면서 한도가 줄었느냐는 논쟁이 커뮤니티에 올라왔다. 댓글에는 실제 한도 변경은 없고 5시간 한도를 없애면서 표기만 정리됐다는 설명과, 사용량 한도가 빨리 찬다는 불만이 함께 있다. 월 약 200달러 요금이 부담돼 다른 서비스로 옮긴다는 이야기도 나온다.",
+      "type_guess": "팩트체크",
+      "tools": ["Claude"],
+      "url": "https://news.ycombinator.com/item?id=50869666",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-12-12",
+      "original_source_url": "https://claude.com/pricing",
+      "claims": [
+        "Claude Ultra 요금제 표기가 Pro 대비 20배에서 10배로 바뀌었다",
+        "실제 사용량 한도는 바뀌지 않았고 5시간 한도 폐지에 맞춰 표기만 바뀌었다",
+        "Ultra 요금제는 월 약 200달러다"
+      ],
+      "work_use": "팀·개인 유료 요금제 선택과 사용량 한도 확인"
+    },
+    {
+      "id": "c-03",
+      "title": "개편된 Claude Projects·Duet에 대한 비개발자 사용자의 공개 불만",
+      "summary": "분석 업무 중심 사용자가 쓴 공개 편지에서 개편된 Projects가 폴더형 작업공간 대신 긴 채팅 중심으로 바뀌어 불편하다고 말한다. 음성 에이전트 Duet은 모델·추론 강도를 고를 수 없고 일부 연동과 긴 문서 읽기에 제한이 있다는 지적도 있다. 개인 경험담이라 사실 확인이 필요하고, 같은 주제로 클래식 프로젝트 유지 요청 사이트도 올라왔다.",
+      "type_guess": "질문거리",
+      "tools": ["Claude"],
+      "url": "https://gist.github.com/dr-km/651240f5749e3c28337820f5e59c81a6",
+      "source_name": "GitHub Gist(Hacker News 공유)",
+      "source_type": "커뮤니티",
+      "published": "2026-12-13",
+      "original_source_url": null,
+      "claims": [
+        "Claude Projects가 개편되어 폴더·하위 폴더·커스텀 지침 중심 구조가 채팅 중심 구조로 바뀌었다",
+        "Claude Duet에서는 모델과 추론 강도를 사용자가 고를 수 없다",
+        "Duet이 긴 문서를 읽을 때 길이 제한으로 잘린다"
+      ],
+      "work_use": "Projects로 자료를 모아 쓰던 문서·분석 업무 흐름"
+    },
+    {
+      "id": "c-04",
+      "title": "Claude로 복잡한 결과물을 만들 때 검증하는 방법 토론",
+      "summary": "Ask HN 글에서 Claude로 큰 시스템을 만들어 본 사람들이 어떻게 결과를 검증하는지 이야기한다. 테스트와 비교 자료를 먼저 준비하고, 요구사항·문서를 짧게 정리해 주고, 사람이 검토하는 방식이 반복해서 나온다. 가짜 결과나 맥락 손실 같은 실패 사례도 공유된다. 개발 중심이지만 AI 산출물 검수 원칙으로 읽을 수 있다.",
+      "type_guess": "업무 팁",
+      "tools": ["Claude"],
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-12-13",
+      "original_source_url": null,
+      "claims": [
+        "Anthropic 상장 이후 Claude 품질이 떨어졌다는 주장이 있으나 댓글 경험은 엇갈린다"
+      ],
+      "work_use": "AI가 만든 문서·코드·분석 결과를 검수하는 절차 세우기"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.reddit.com/r/ClaudeAI/", "reason": "WebFetch가 reddit 접근을 막아 수집 불가"},
+    {"url": "https://www.teamblind.com/", "reason": "블라인드는 공통 제외(로그인 필요)"},
+    {"url": "https://news.ycombinator.com/item?id=50880159", "reason": "Claude 이용자 요청 관련 TechCrunch 기사로 언론 관점(b)에 가깝고 업무 연결 약함"},
+    {"url": "https://news.hada.io/ (Crossdesk 등)", "reason": "개발자 도구 홍보 성격, 직장인 업무 연결 약함"},
+    {"url": "https://hn.algolia.com/ 다수 Show HN 글", "reason": "개인 프로젝트·코딩 도구 홍보 중심"}
+  ],
+  "notes": "검색 도구가 최근 커뮤니티 글을 잘 못 잡아 HN Algolia와 GeekNews 메인을 직접 열어 찾았다. Reddit은 접근 불가라 0건. 도구 편중: Claude 글이 많고 ChatGPT·Gemini 단독 커뮤니티 글은 HN 검색에서 기간 내 0건이었다(c-01만 세 도구 공통). c-02의 모델명(Gemini 4 Neon 등)은 댓글 주장이라 항목에 넣지 않았다. 글 내용은 모두 확인 전 소문·경험담이다."
+}
