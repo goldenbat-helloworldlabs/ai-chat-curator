@@ -1,0 +1,81 @@
+{
+  "perspective": "b",
+  "period": {"from": "2026-12-08", "to": "2026-12-14"},
+  "queries": [
+    "ChatGPT 직장인 업무 활용 2026년 12월 기업 도입",
+    "Claude Anthropic enterprise workplace news December 2026",
+    "Gemini 구글 업무 보고서 회의록 12월 2026 보도",
+    "OpenAI ChatGPT new feature announced December 2026",
+    "챗GPT 클로드 제미나이 업데이트 직장인 12월",
+    "Anthropic Claude announces new feature Cowork Claude Opus 5.5 week",
+    "생성형 AI 기업 도입 직장인 업무 보안 규제 12월 2026"
+  ],
+  "items": [
+    {
+      "id": "b-01",
+      "title": "구글 제미나이 에이전트 정식 출시, 클로드 모델도 선택 가능",
+      "summary": "구글이 업무용 제미나이 에이전트를 웹과 모바일에서 전 세계 기업 고객에게 단계적으로 내놓았다. 자체 제미나이 4 계열 외에 클로드 오퍼스 5.5와 소넷 5.5를 고를 수 있고, OpenAI 모델은 다음 주부터 프리뷰로 들어온다. 지메일·문서·스프레드시트 등 워크스페이스와 MS 365, 슬랙 같은 외부 업무 도구와 연동된다.",
+      "type_guess": "소식",
+      "tools": ["Gemini", "Claude", "ChatGPT"],
+      "url": "https://zdnet.co.kr/view/?no=20261210114343",
+      "source_name": "지디넷코리아",
+      "source_type": "언론",
+      "published": "2026-12-10",
+      "original_source_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "claims": [
+        "구글이 12월 9일(현지) 제미나이 에이전트를 웹·모바일에서 전 세계 기업 고객 대상으로 출시했다",
+        "제미나이 에이전트에서 클로드 오퍼스 5.5와 소넷 5.5를 선택할 수 있다",
+        "OpenAI 모델은 다음 주부터 제미나이 에이전트에서 프리뷰로 제공된다",
+        "신규 워크스페이스 셀프서비스 고객은 즉시, 기존 고객은 단계적으로 적용된다",
+        "Business Standard 연간 결제 기준 월 14달러 등 요금제가 공개됐다(VentureBeat 보도)"
+      ],
+      "work_use": "메일·문서·시트를 오가는 업무 자동화와 한 화면에서 여러 AI 모델을 골라 쓰는 장면"
+    },
+    {
+      "id": "b-02",
+      "title": "OpenAI GPT-6.3 Astra 공개, 오디오·영상 파일 질문 가능",
+      "summary": "OpenAI가 새 모델 GPT-6.3 Astra를 ChatGPT와 Codex에 순차 제공하기 시작했다. 녹음이나 영상을 올려 내용을 묻는 기능이 들어갔고, 유료 요금제(Plus, Pro, Business, Edu, Enterprise)에 먼저 적용된다. Plus·Pro·Business는 Astra 포함 사용량이 3배로 늘었다고 한다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+      "source_name": "VentureBeat",
+      "source_type": "언론",
+      "published": "2026-12-11",
+      "original_source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "claims": [
+        "GPT-6.3 Astra가 ChatGPT와 Codex에서 Plus, Pro, Business, Edu, Enterprise 요금제에 순차 제공된다",
+        "ChatGPT에 녹음·영상 파일을 올려 질문할 수 있다",
+        "Plus, Pro, Business의 Astra 포함 사용량이 3배로 늘었다",
+        "무료 요금제 제공 여부는 기사에 언급되지 않았다"
+      ],
+      "work_use": "회의 녹음·교육 영상을 올려 요약·질문하는 장면"
+    },
+    {
+      "id": "b-03",
+      "title": "회사 AI 계정 대화기록, 퇴사 때 누구 것인가",
+      "summary": "한경닷컴·리멤버가 직장인 투표와 변호사 자문으로, 회사 AI로 만든 도구와 대화기록의 소유·반출 문제를 짚었다. 회사 계정 대화는 요금제와 회사 설정에 따라 관리자가 내려받을 수 있고, 개인 계정이나 USB로 옮기면 비밀유지·영업비밀 문제가 될 수 있다고 한다. 퇴사 전 취업규칙과 AI 사용지침을 확인하라는 조언이 담겼다.",
+      "type_guess": "주의할 점",
+      "tools": ["공통"],
+      "url": "https://www.hankyung.com/article/202612114394g",
+      "source_name": "한경닷컴",
+      "source_type": "언론",
+      "published": "2026-12-14",
+      "original_source_url": null,
+      "claims": [
+        "ChatGPT 비즈니스는 관리자가 비공개 대화를 기본적으로 열람할 수 없다",
+        "ChatGPT 엔터프라이즈는 별도 권한의 관리자가 컴플라이언스 기능으로 대화를 확보할 수 있다",
+        "Claude 팀·엔터프라이즈는 최고 관리자가 대화 기록을 포함한 데이터를 내려받을 수 있다",
+        "Gemini는 구글 볼트로 권한 있는 관리자가 직원별 대화를 검색·내려받을 수 있다",
+        "리멤버 투표(141명)에서 71%가 회사 AI로 만든 도구는 회사 자산이라고 답했다"
+      ],
+      "work_use": "회사 계정으로 AI를 쓸 때 사적 대화·자료 취급과 이직·퇴사 전 정리"
+    }
+  ],
+  "skipped": [
+    {"url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/", "reason": "작성일 12-02로 기간 밖"},
+    {"url": "https://venturebeat.com/technology/anthropics-answer-to-muse-is-here-claude-duet-a-mobile-and-desktop-ai-agent-that-takes-actions-proactively", "reason": "작성일 10-21로 기간 밖"},
+    {"url": "https://www.bloter.net/news/articleView.html?idxno=676919", "reason": "작성일 10-28로 기간 밖"},
+    {"url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees", "reason": "b-01과 같은 사건. 12-09 작성이라 기간 밖이며 b-01의 보조 근거(요금)로만 참고"}
+  ],
+  "notes": "Claude 단독 12월 8~14일 언론 보도는 찾지 못함(Claude는 b-01에서 모델 제공 소식으로만 등장). 공식 링크(openai.com GPT-6.3, workspace.google.com 블로그)는 원문 직접 확인 안 함. 기간 밖이지만 유효: 파수AI 조사(10-28) 개인 계정 생성형 AI 사용 88.7%, 정책 부재가 섀도우 AI 1위 이유."
+}
