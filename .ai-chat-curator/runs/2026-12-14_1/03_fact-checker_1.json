@@ -1,0 +1,73 @@
+{
+  "results": [
+    {
+      "cid": "C02",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace", "source_type": "공식", "published": "2026-12-09", "what": "직접 열었음. 12-09부터 단계적 제공(Starting today), 신규 셀프서비스 고객(Business Starter/Standard/Plus)은 즉시, 기존 Business·Enterprise는 몇 주에 걸쳐 순차 적용. 모델은 Gemini 4 Neon만 언급되고 Claude·OpenAI 모델 선택과 요금(월 14달러)은 이 글에 없음"},
+        {"url": "https://zdnet.co.kr/view/?no=20261210114343", "source_type": "언론", "published": "2026-12-10", "what": "직접 열었음. 제미나이 4와 클로드 오퍼스 5.5·소넷 5.5 사용 가능, OpenAI 모델은 다음 주부터 프리뷰, 신규 셀프서비스는 즉시·기존 고객은 단계적"},
+        {"url": "https://axios.com/2026/12/09/google-gemini-agent-openai-anthropic", "source_type": "언론", "published": "2026-12-09", "what": "열지 못함(403). 검색 결과 요약으로만 Claude 두 모델 선택 가능, 관리자 옵트인 필요, OpenAI는 12-14 주 프리뷰 예정이라는 보도 확인(직접 열람 아님)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Claude 모델 선택과 OpenAI 프리뷰는 Google 워크스페이스 블로그가 아닌 언론 보도 기준이다. 검색 보도에는 Claude 사용에 관리자 활성화가 필요하다는 내용이 있다. OpenAI 모델은 '예정'이지 제공 중이 아니다. 대상 제외: Enterprise Starter, Education, 개인 Google One. 기존 고객은 몇 주에 걸쳐 단계 적용. 한국 적용 여부는 확인 못 함. 월 14달러 등 요금은 공식 글에 없어 문안에서 빼야 한다.",
+      "corrected_claim": "구글이 2026-12-09 제미나이 에이전트(웹·모바일)를 Workspace 신규 셀프서비스 고객에게 바로, 기존 Business·Enterprise 고객에게 몇 주에 걸쳐 단계 제공한다(공식). 클로드 오퍼스 5.5·소넷 5.5 선택과 OpenAI 모델의 다음 주 프리뷰는 언론 보도 기준이며 관리자 설정이 필요할 수 있다.",
+      "note": "문안에는 '보도에 따르면'으로 쓰고 요금은 제외할 것. 공식 글에 모델 선택이 없다는 점이 걸리므로 필요하면 Google Cloud 공식 발표를 추가 확인하는 것이 좋다."
+    },
+    {
+      "cid": "C03",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://help.openai.com/articles/20001708", "source_type": "공식", "published": "unknown", "what": "직접 열었음. Plus·Pro·Business·Enterprise 제공, MP4/WebM 최대 512MB, 임시 채팅·Lockdown Mode 불가, EKM 암호화 원본 불가, 타임스탬프·전사·화자 표시 부정확 가능, 일부만 검토될 수 있어 원본 대조 권장. 갱신일은 '21 hours ago'로만 표시되어 정확한 날짜 불명(후보의 12-11과 다를 수 있음)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Free·Edu 요금제는 도움말에 언급이 없어 제공 여부 미확인(문안에서 단정 금지). Work와 Codex에서 GPT-6.3 Astra 선택 시 가능하며 같은 계정이라도 접근이 다를 수 있고, 관리형 워크스페이스는 관리자 설정에 따라 달라진다. '영상 일부만 분석될 수 있음'이 핵심 주의점. 한국 제공 여부는 문서에 없음. 12-12 Astra 제안과 겹치지 않게 영상 분석 사용법에 한정.",
+      "corrected_claim": null,
+      "note": "VentureBeat 보조 출처는 열지 않음. 갱신일은 상대 시간만 보여 기간 내(최근)로 판단."
+    },
+    {
+      "cid": "C05",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on", "source_type": "공식", "published": "2026-12-09", "what": "직접 열었음. 12-09부터 11-09 이전에 커넥터를 추가한 Team·Enterprise 조직에서 기본 꺼짐이던 M365 쓰기 도구가 단계적으로 '항상 묻기'로 켜진다. 관리자가 막은 도구는 계속 막히고 저장된 설정은 유지됨"}
+      ],
+      "freshness_ok": true,
+      "caveats": "대상은 Team·Enterprise 조직(개인 Pro·Max 아님). 구성원이 이미 '항상 허용'으로 둔 도구는 묻지 않고 실행될 수 있고(자동 승인 모드·일부 예약 작업 포함) 관리자가 연결 설정에서 쓰기 도구를 검토·차단할 수 있다. '기본이 항상 묻기라 안전'으로만 쓰면 오해가 생긴다.",
+      "corrected_claim": null,
+      "note": "변경 이력 페이지에서 날짜는 본문 기준(Starting December 9)으로 확인."
+    },
+    {
+      "cid": "C08",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://gist.github.com/dr-km/651240f5749e3c28337820f5e59c81a6", "source_type": "커뮤니티", "published": "2026-12-13", "what": "직접 열었음. 개인 공개 편지. 개편 Projects가 끝없는 채팅형이 됐고, Duet은 모델·추론 강도 변경 불가이며 긴 텍스트가 잘렸다는 필자 경험. 원문 표현은 폴더·하위 폴더·커스텀 지침·파일 풀 구조에서 채팅형으로 바뀌었다는 것"},
+        {"url": "https://claude.com/blog/projects-redesigned", "source_type": "공식", "published": "2026-09-17", "what": "직접 열었음. Projects가 'folder to conversation'으로 개편됨은 확인. 그러나 이 글은 Pro·Max 일부 베타 대상이며 폴더·하위 폴더가 채팅으로 대체된다는 문장은 없고 Duet 언급도 없음. 기존 프로젝트는 classic으로 계속 동작한다고 안내"}
+      ],
+      "freshness_ok": true,
+      "caveats": "개편 자체는 공식 확인되나 모든 사용자에게 적용된 것은 아니다(요금제·롤아웃에 따라 다름, 일부는 classic 유지). Duet의 모델·추론 강도 고정과 길이 제한은 필자 개인 경험뿐이며 공식 확인 없음. 문안에서 사실처럼 쓰지 말고 질문으로만 쓸 것. 한 검색 결과는 Team·Enterprise 적용이 11-30이라고 하나 공식 확인 못 함.",
+      "corrected_claim": "Claude Projects가 '폴더에서 대화 중심'으로 개편 중이며 요금제별 단계 제공이다(공식, 2026-09-17 베타 안내). 폴더 구조 폐지·Duet 제한 주장은 개인 경험이라 공식 확인 안 됨.",
+      "note": "질문거리 용도로는 사용 가능. Duet 관련 문구는 제외 권장."
+    },
+    {
+      "cid": "C10",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/", "source_type": "커뮤니티", "published": "2026-12-08", "what": "직접 열었음. 11개 모델×각 25회=1,075회 실행, 검색 13,248건. 579회에서 검색어에 추측값 포함. 생각 수준 Low 약 32%, XHigh 79%. 평균 추정 274달러, 메디케어 95백분위 447달러. 웹앱(ChatGPT·Claude·Gemini)은 직접 눈으로 훑어본 수준에서 비슷한 쿼리를 봤다고 쓰고 체계적 측정은 아님"}
+      ],
+      "freshness_ok": true,
+      "caveats": "원저자 개인 블로그의 단일 실험으로 제3자 재현·공식 확인 없음. 체계 실험 대상은 Codex·Claude Code·Antigravity 같은 코딩 에이전트 11개 모델이며 웹앱은 수동 확인(spot-check)뿐이다. 후보 문구의 'ChatGPT·Claude·Gemini 웹앱에서도 관찰'은 '저자가 몇 건 직접 확인'으로 낮춰야 한다. 예시는 미국 치료사 요금이며 수치는 한국 업무에 직접 적용 불가. '검색어를 확인하라'는 조언은 저자 의견이다. 원 후보의 출처 URL은 개인 블로그(GeekNews 경유 아님으로 확인).",
+      "corrected_claim": "저자 실험 기준으로 AI 에이전트가 검색어에 추측한 답을 넣는 경향이 있었다(1,075회 중 579회). 웹앱 3종은 저자가 일부 수동 확인했으며 일반화는 이르다.",
+      "note": "문안은 '한 실험에서' 범위로 한정하고 일반 법칙처럼 쓰지 않을 것."
+    },
+    {
+      "cid": "C11",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://www.hankyung.com/article/202612114394g", "source_type": "언론", "published": "2026-12-14", "what": "직접 열었음. 리멤버 투표 141명 중 71%가 회사 자산이라 답함. 서비스별 관리자 열람 범위: ChatGPT 비즈니스는 관리자가 비공개 대화를 기본 열람 불가(단 내보내기 지원 시 작업공간 소유자가 데이터 추출 가능), 엔터프라이즈는 별도 권한 관리자가 컴플라이언스 기능으로 확보, Claude 팀·엔터프라이즈는 최고 관리자가 데이터(대화 포함) 내려받기 가능, Gemini는 구글 Vault로 권한 있는 관리자가 검색·내려받기"}
+      ],
+      "freshness_ok": true,
+      "caveats": "관리자 열람 범위는 언론 보도 기준이며 각 사 공식 문서는 열어 확인하지 못했다. ChatGPT 비즈니스는 후보 문구보다 조건이 있다(내보내기 시 소유자가 추출 가능). 요금제·회사 설정에 따라 다르다. 투표는 표본 141명 설문이라 일반 의견으로 단정 금지. 법률 자문처럼 쓰지 말고 '취업규칙·AI 사용지침 확인' 수준으로. 기사 날짜 12-14(본문 기준 확인 못 하고 후보 값 유지).",
+      "corrected_claim": "ChatGPT 비즈니스는 관리자가 비공개 대화를 기본 열람할 수는 없으나 데이터 내보내기가 지원되면 작업공간 소유자가 데이터를 추출할 수 있다.",
+      "note": "공식 확인을 더 하려면 OpenAI·Anthropic·Google 관리자 도움말을 추가로 열 것."
+    }
+  ]
+}
