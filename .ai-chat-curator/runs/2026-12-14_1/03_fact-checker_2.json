@@ -1,0 +1,61 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "http://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html", "source_type": "공식", "published": "2026-12-08", "what": "나를 위한 메모·녹취록·녹화 자막 지원 언어 8개에서 25개로 확대, 긴 메모는 한국어 포함 기존 8개 언어만, 12월 8일부터 점진 출시·표시까지 최대 15일 확인"}
+      ],
+      "freshness_ok": true,
+      "caveats": "한국어는 이미 지원돼 한국어 사용자에겐 새 변화 없음. 새 언어는 표준 길이 메모만. 점진 출시라 계정마다 보이는 시점이 다름. 지원 요금제·에디션은 직접 연 페이지 요약에서 확인하지 못함",
+      "corrected_claim": null,
+      "note": "추천 대상 아님(C01). 검증된 사실만 기록"
+    },
+    {
+      "cid": "C04",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://help.openai.com/en/articles/20001638", "source_type": "공식", "published": "2026-12-11", "what": "Advanced Voice·Standard Voice가 2026-12-11 종료, 음성은 GPT-Live 기본, 설정에서 이전 음성 선택 불가. iOS·Android 구독자의 라이브 영상·화면 공유는 GPT-Live가 지원할 때까지 Advanced Voice 사용. 페이지에는 '2일 전 갱신'만 표시(절대 날짜 없음)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "영상·화면 공유는 모바일 앱 구독자 대상이고 당분간 Advanced Voice를 계속 씀. 종료일 12-11은 페이지 문구 기준",
+      "corrected_claim": null,
+      "note": "철회·연기 근거는 이번 확인에서 따로 검색하지 않음"
+    },
+    {
+      "cid": "C07",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://claude.com/pricing", "source_type": "공식", "published": "unknown", "what": "직접 열어 확인: Ultra를 'Pro 사용량의 10배(매주)', 월 200달러, '5시간 한도 없음(인증 계정)'으로 표기. 페이지에 날짜 없음"},
+        {"url": "https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan", "source_type": "공식", "published": "unknown", "what": "도움말: Max 20x가 Ultra로 이름 변경(기존 구독자 자동 이전, 가격 변동 없음), 매주 Pro의 10배, 인증된 계정은 5시간 한도 없음, 월 200달러(웹). '이번 주 갱신'만 표시. 주간 한도가 이전과 같다는 문구는 없음"},
+        {"url": "https://news.ycombinator.com/item?id=50869666", "source_type": "커뮤니티", "published": "2026-12-12", "what": "댓글: '20배'는 5시간 한도에만 해당했고 주간 한도는 원래 10배, 변경 없음이라는 주장. 앤트로픽 직원 답변 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "표기가 10배이고 5시간 한도가 사라진 것, 월 200달러는 공식 확인. 그러나 '실제 한도는 그대로'는 공식 문구가 없고 커뮤니티 댓글과 2차 블로그 주장뿐이라 단정 금지. 'Max 20x가 이름만 Ultra로 바뀐 것'이라 '20배→10배'는 플랜 이름·표기 변경과 한도 구조(5시간 한도 폐지) 변경이 섞인 설명. 5시간 한도 폐지는 인증 계정에 한정",
+      "corrected_claim": "Max 20x가 Ultra로 이름이 바뀌었고 공식 페이지는 'Pro 사용량의 10배(매주)·월 200달러·인증 계정은 5시간 한도 없음'으로 표기한다. 한도가 줄지 않았다는 점은 공식 확인이 없다",
+      "note": "원 후보의 '실제 한도 불변' 주장은 문안에 사실로 쓰지 말 것. 커뮤니티 출발이라 확인됨 불가. 웹검색 결과(2차 매체)는 근거에 넣지 않음"
+    },
+    {
+      "cid": "C09",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://brunch.co.kr/@ainote/284", "source_type": "실무자", "published": "2026-11-23", "what": "글이 Claude Meetings 베타의 Team 기본 열림·관리자 끔, Enterprise 관리자 활성화, 외부 손님 회의 기본 미참여·관리자 허용 시 손님 발언 기록 포함을 서술. 필자가 직접 써 보지 않았고 공식 발표(11-12)와 TechCrunch(11-10)를 근거로 했다고 밝힘. 정보 기준일 11-16"}
+      ],
+      "freshness_ok": false,
+      "caveats": "Anthropic 공식 안내 페이지를 직접 열지 못함(support 링크가 changelog로 리다이렉트됨). 매체 요약 검색에서 베타 시작(11-12), Team·Enterprise 대상, Google Meet만 지원, 외부 손님 기본 미참여·관리자 허용은 일치했으나 Team 기본 설정(특히 외부 손님 허용 여부)은 출처마다 달라 미확정. 보관 기간 정보 없음. 글 기준일이 11-16이라 이후 변경 가능. 지원은 현재 Google Meet만",
+      "corrected_claim": null,
+      "note": "대표 링크를 공식으로 바꾸려면 공식 발표 'Introducing Claude Meetings, now in beta'(2026-11-12) 원문을 직접 열어 확인해야 함. 기간(12-08~14) 밖 11-23 글이라 freshness_ok는 거짓"
+    },
+    {
+      "cid": "C12",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "http://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html", "source_type": "공식", "published": "2026-12-10", "what": "Drive 웹 미리보기가 HTML을 렌더링해 표시, 스타일시트·스크립트·이미지는 단일 파일에 포함해야 하며 상대 경로·외부 리소스는 불러오지 않음, 관리자 설정 없음, 12월 8일부터 점진 출시(표시까지 최대 15일)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "자체 포함형 HTML만 해당. Drive 기능이며 특정 AI 도구의 기능이 아님. 점진 출시라 계정마다 시점 다름. 도메인 출시 유형(Rapid·Scheduled Release)은 모두 12-08 시작",
+      "corrected_claim": null,
+      "note": "문서의 'AI가 만든 HTML'은 글감 해석이고 공식 글은 AI를 언급하지 않는 것으로 보임"
+    }
+  ]
+}
