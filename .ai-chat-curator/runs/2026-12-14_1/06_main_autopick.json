@@ -1,0 +1,41 @@
+{
+  "pick": 1,
+  "drafts": [
+    {
+      "no": 1,
+      "title": "ChatGPT에 회의 녹화 영상 올려 요약 맡기기",
+      "type": "업무 팁",
+      "eligible": true,
+      "reason": "업무 팁, 검증 1회차부터 반려 없이 통과"
+    },
+    {
+      "no": 2,
+      "title": "Claude M365 쓰기 도구, 내 설정 확인해 보세요",
+      "type": "주의할 점",
+      "eligible": true,
+      "reason": "공식 출처로 확인됨 + 검증 통과"
+    },
+    {
+      "no": 3,
+      "title": "구글 제미나이 에이전트, 업무용으로 단계 제공",
+      "type": "소식",
+      "eligible": false,
+      "reason": "소식인데 교차 확인이 '확인됨'이 아님(부분 확인)"
+    },
+    {
+      "no": 4,
+      "title": "AI 리서치가 답을 먼저 정하고 검색한다?",
+      "type": "팩트체크",
+      "eligible": false,
+      "reason": "팩트체크인데 교차 확인이 '확인됨'이 아님(부분 확인)"
+    },
+    {
+      "no": 5,
+      "title": "개편된 Claude Projects, 어떠세요?",
+      "type": "질문거리",
+      "eligible": false,
+      "reason": "자동 발송 대상 유형 아님(질문거리)"
+    }
+  ],
+  "rounds": 1
+}
