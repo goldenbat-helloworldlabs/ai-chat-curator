@@ -1,0 +1,41 @@
+{
+  "pick": 2,
+  "drafts": [
+    {
+      "no": 1,
+      "title": "ChatGPT, 채팅 탭과 작업 탭이 하나로",
+      "type": "소식",
+      "eligible": false,
+      "reason": "검증 중 사실 확인으로 반려된 이력 있음"
+    },
+    {
+      "no": 2,
+      "title": "ChatGPT 음성, 예전 음성 종료 후 달라진 점",
+      "type": "주의할 점",
+      "eligible": true,
+      "reason": "공식 출처로 확인됨 + 검증 통과"
+    },
+    {
+      "no": 3,
+      "title": "Claude, 흩어진 대화를 프로젝트로 모으기",
+      "type": "업무 팁",
+      "eligible": false,
+      "reason": "업무 팁인데 검증 중 반려 이력 있음"
+    },
+    {
+      "no": 4,
+      "title": "Gemini 에이전트, 한국어로 무료 제공 시작",
+      "type": "질문거리",
+      "eligible": false,
+      "reason": "검증 중 사실 확인으로 반려된 이력 있음"
+    },
+    {
+      "no": 5,
+      "title": "\"Claude가 계약서 조건을 말없이 바꾼다\"는 이야기",
+      "type": "팩트체크",
+      "eligible": false,
+      "reason": "팩트체크인데 교차 확인이 '확인됨'이 아님(부분 확인)"
+    }
+  ],
+  "rounds": 2
+}

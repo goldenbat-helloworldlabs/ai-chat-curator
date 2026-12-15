@@ -29,3 +29,4 @@
 | 2026-12-12 | ChatGPT 새 모델 GPT-6.3 Astra, 유료 요금제에 순차 적용 | 소식 | ChatGPT | https://openai.com/index/introducing-gpt-6-3-astra/ | 제안 |
 | 2026-12-13 | Gemini 앱 플러그인 — @로 불러 쓰는 아침 브리핑·메일 정리 | 소식 | Gemini | http://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html | 제안 |
 | 2026-12-14 | ChatGPT에 회의 녹화 영상 올려 요약 맡기기 | 업무 팁 | ChatGPT | https://help.openai.com/articles/20001708 | 제안 |
+| 2026-12-15 | ChatGPT 음성, 예전 음성 종료 후 달라진 점 | 주의할 점 | ChatGPT | https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt | 제안 |
