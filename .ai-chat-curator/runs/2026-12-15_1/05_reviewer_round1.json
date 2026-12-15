@@ -1,0 +1,17 @@
+{
+  "round": 1,
+  "drafts": [
+    {"no": 1, "verdict": "반려", "failed": ["사실 확인"], "reasons": "넷째 줄 'Enterprise는 관리자가 고른 역할부터 베타로 열려요'는 바뀐 원문 링크(help.openai.com/en/articles/20001733)에 없는 내용이다. 전용 도움말에는 Plus·Pro·Business에 전 세계 순차 적용, Enterprise는 몇 주 안에라고만 되어 있고 베타나 역할 선택 이야기는 없다. 이 페이지는 교차 확인 근거(12-14 릴리스 노트)보다 나중에 고쳐졌을 수 있다. 후보 문서의 '같은 내용의 전용 도움말' 설명도 맞지 않는다. 나머지 문장은 전용 도움말과 맞는다.", "fix_hint": "넷째 줄의 Enterprise 부분을 링크한 페이지 기준으로 바꾼다. 예: 'Plus·Pro·Business부터 순차 적용 중이고 Enterprise는 몇 주 안에 열려요.' 아니면 Enterprise 언급을 뺀다."},
+    {"no": 2, "verdict": "통과", "failed": [], "reasons": "", "fix_hint": ""},
+    {"no": 3, "verdict": "반려", "failed": ["안전"], "reasons": "셋째 줄이 실제 회사 업무 자료(주간보고)를 Claude에 계속 넣어 쓰라는 팁인데 '민감한 내용은 지우고' 같은 조건이 없다. 사실 문장은 원문과 교차 확인 결과에 맞는다.", "fix_hint": "셋째 줄에 '고객명·내부 수치 같은 민감한 내용은 빼고, 회사 보안 규정 안에서' 같은 조건을 붙이고 300자 안에 맞추도록 다른 줄을 줄인다."},
+    {"no": 4, "verdict": "반려", "failed": ["사실 확인"], "reasons": "셋째 줄 '전화·결제 기능은 미국만 돼요'가 원문 링크(gemini.google/overview/agent/)와 맞지 않는다. 원문 FAQ는 전화가 미국·캐나다·호주에서 되고 Google Pay 결제만 미국 한정이라고 한다. 교차 확인 근거에도 '미국만'이라는 말은 없다. 나머지는 원문과 맞는다.", "fix_hint": "'업체 전화는 미국·캐나다·호주, 결제는 미국만 돼요'로 정확히 적거나 한국 기준으로 '일부 기능은 한국에선 아직 안 돼요'로 고친다."},
+    {"no": 5, "verdict": "통과", "failed": [], "reasons": "", "fix_hint": ""}
+  ],
+  "run_level": {
+    "fairness": "통과",
+    "fairness_note": "도구 초점 없음. 문안 기준 ChatGPT 2·Claude 2·Gemini 1. 4번을 빼야 하면 Gemini인 C07로 바꿔야 분포가 유지된다.",
+    "candidates_doc": "통과",
+    "candidates_note": "손볼 점 세 가지: (1) 1번 행의 '같은 내용의 전용 도움말' 설명 정정, (2) 6번 행의 '전화·결제는 미국만' 정정, (3) 10번 행 작성일 2026-12-12는 요금 페이지가 아니라 HN 글 날짜."
+  },
+  "notes": "check-drafts 5건 모두 형식 OK, 링크 중복·posted.md 중복 없음. 2번·5번은 원문과 맞아 통과. gemini.google/overview/agent/에는 'Coming soon'과 'Subscription may apply' 문구가 있으나 공식 제품 소개 페이지라 광고 배제 항목은 통과."
+}
