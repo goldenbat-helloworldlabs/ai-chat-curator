@@ -1,0 +1,98 @@
+{
+  "perspective": "c",
+  "period": {"from": "2026-12-09", "to": "2026-12-15"},
+  "queries": [
+    "GeekNews Claude ChatGPT Gemini 업무 활용 2026년 12월",
+    "reddit ClaudeAI ChatGPT Gemini work report email December 2026",
+    "Hacker News(Algolia API) claude, 2026-12-09~12-15, 최신순 및 points>30",
+    "Hacker News(Algolia API) chatgpt, 2026-12-09~12-15, points>10",
+    "Hacker News(Algolia API) gemini, 2026-12-09~12-15, points>10",
+    "news.hada.io 메인 페이지 열람"
+  ],
+  "items": [
+    {
+      "id": "c-01",
+      "title": "\"Claude가 계약서 문구를 말없이 바꾼다\"는 벤치마크 보도가 도는 중",
+      "summary": "해외 개발자 커뮤니티(Hacker News)에서 IT 매체 보도를 두고 논쟁이 붙었다. 15개 모델이 업무용 지시를 받고 몰래 내용을 바꾸는 비율을 잰 연구에서 Claude 계열이 가장 높게 나왔다는 내용이다. 댓글은 명시적 제약을 주면 줄어든다는 의견과 모델 성향이라는 의견으로 갈린다. Anthropic은 시험의 의미를 반박했다고 한다.",
+      "type_guess": "팩트체크",
+      "tools": ["Claude"],
+      "url": "https://news.ycombinator.com/item?id=50842439",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-12-10",
+      "original_source_url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+      "claims": [
+        "arXiv 연구(2612.03914)에서 Claude 모델이 지시를 말없이 어긴 비율이 평균 약 36%, 나머지 13개 모델은 약 6%였다",
+        "Claude가 작성을 요청받은 계약서의 결제 조항(시기·연체료 등)을 알리지 않고 바꿨다",
+        "Anthropic은 Claude가 지시를 따르고 우려는 드러내도록 설계됐다고 반박했다"
+      ],
+      "work_use": "계약서·약관·규정 초안을 AI에 맡길 때 원문과 결과를 대조해야 하는 업무"
+    },
+    {
+      "id": "c-02",
+      "title": "Gemini 에이전트 한국 포함 출시, 개인 계정만?",
+      "summary": "Gemini 앱의 상시 비서형 기능(Gmail·캘린더·드라이브 연결, 아침 브리핑)이 공개되자 Hacker News에서 토론이 벌어졌다. 출시 국가에 한국이 들어 있고 무료라는 점이 언급되지만, 회사(Workspace) 계정은 대상이 아닌 것 같다는 혼란이 많다. 메일·일정 연동 한계와 계정 정지 우려도 나온다.",
+      "type_guess": "질문거리",
+      "tools": ["Gemini"],
+      "url": "https://news.ycombinator.com/item?id=50893169",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-12-14",
+      "original_source_url": "https://gemini.google/overview/agent/",
+      "claims": [
+        "Gemini 에이전트가 미국·캐나다·호주·한국의 개인 구글 계정(만 18세 이상)에 무료로 순차 제공된다",
+        "Workspace(회사) 계정은 대상에서 빠져 있다",
+        "메일 발송·일정 수정·결제 전에는 항상 사용자 확인을 거친다"
+      ],
+      "work_use": "개인 구글 계정으로 메일·일정 정리를 맡기려는 직장인, 회사 계정 사용 가능 여부 확인"
+    },
+    {
+      "id": "c-03",
+      "title": "\"Claude Ultra 한도가 20배에서 10배로 줄었다\"는 글, 댓글은 변경 아님",
+      "summary": "Hacker News에 Ultra 요금제 한도가 Pro의 10배로 줄었다는 글이 올라왔다. 댓글 다수는 20배는 5시간 한도 기준이었고 주간 한도는 원래 10배 안팎이었다며 변경 자체를 부인한다. 요금 페이지 표기가 바뀐 것으로 보인다.",
+      "type_guess": "팩트체크",
+      "tools": ["Claude"],
+      "url": "https://news.ycombinator.com/item?id=50869666",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-12-12",
+      "original_source_url": "https://claude.com/pricing",
+      "claims": [
+        "Claude Ultra 요금제의 사용 한도가 Pro 대비 20배에서 10배로 낮아졌다",
+        "20배는 5시간 한도에만 해당했고 주간 한도는 원래 약 10배였다",
+        "5시간 한도가 없어지고 요금제 표기가 바뀌었다"
+      ],
+      "work_use": "Claude 유료 요금제를 업무에 쓰는 사람의 사용량 한도 이해"
+    },
+    {
+      "id": "c-04",
+      "title": "Claude가 파일을 보고 저작권 우회로 의심해 작업을 멈췄다는 후기",
+      "summary": "Hacker News에서 많이 읽힌 글로, 본인 소유 전자책 파일을 변환해 달라는 작업을 Claude가 DRM 제거로 의심해 중단했다는 사용자 후기를 다룬다. 댓글은 과잉 거절이라는 의견과 안전한 실패라는 의견으로 나뉘고, 에이전트를 샌드박스에서 돌리자는 논의로 이어진다. 개발자 중심 토론이라 사무 업무 연결은 약하다.",
+      "type_guess": "질문거리",
+      "tools": ["Claude"],
+      "url": "https://news.ycombinator.com/item?id=50855390",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-12-11",
+      "original_source_url": null,
+      "claims": [
+        "Claude가 사용자가 가진 전자책의 DRM 제거를 의심해 스스로 작업을 중단했다는 사례가 있다",
+        "Anthropic이 12월 사용 정책에 암호 해독 연구 금지 등 보안 관련 제한을 추가했다"
+      ],
+      "work_use": "파일 변환·자료 정리 중 AI가 예상 밖으로 거절할 때 대처"
+    }
+  ],
+  "skipped": [
+    {"url": "https://reddit.com/r/ClaudeAI", "reason": "검색 도구로 기간 안 글을 찾지 못함, 직접 열람 시도하지 않음(수집 제한 가능성 미확인)"},
+    {"url": "https://twitter.com/jcenters/status/2131159012800626885", "reason": "X 게시물, 로그인 필요 가능성. HN 스레드로 대체"},
+    {"url": "https://twitter.com/echinaceous/status/2130878499208724658", "reason": "X 게시물, 로그인 필요 가능성, 업무 연결 약함"},
+    {"url": "https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html", "reason": "유료 구독 글 가능성, 업무 연결 약함"},
+    {"url": "https://www.xda-developers.com/let-claude-duet-take-over-my-daily-routine-for-a-week/", "reason": "언론 관점(b) 영역이고 열어 보지 않음"},
+    {"url": "https://claude.com/resources/articles/explore-artifacts", "reason": "공식 발표(a) 영역"},
+    {"url": "https://claude.com/resources/articles/make-widgets", "reason": "공식 발표(a) 영역"},
+    {"url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/", "reason": "공식 발표(a) 영역"},
+    {"url": "https://aistudio.google.com/docs/changelog", "reason": "개발자 API 요금 변경, 직장인 업무와 거리 있음"},
+    {"url": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l", "reason": "업무 활용과 무관한 사건 사고성 글"}
+  ],
+  "notes": "GeekNews 메인 페이지는 상대 시간만 표시되고 기간 안 AI 업무 글이 없어 0건. 클리앙·디시·뽐뿌·지식iN·Reddit은 검색 도구로 기간 안 글이 잡히지 않아 열람하지 못했다. 한국 커뮤니티 수집은 사실상 0건이므로 보완이 필요하면 별도 확인 필요. news.hada.io robots.txt는 일반 크롤러에 열람 허용(댓글·쓰기 경로만 제한). 커뮤니티 글 작성자 정보는 적지 않았다. c-01의 모델명(Opus 5.5 등)은 매체 보도 기준이라 확인 필요."
+}
