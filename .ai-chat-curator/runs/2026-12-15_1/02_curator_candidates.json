@@ -1,0 +1,402 @@
+{
+  "run_id": "2026-12-15_1",
+  "feedback_applied": "반응 기록 없음 — 기본 비중, 추천에 유형 5종 중 4종·도구 3종 고르게 배치",
+  "candidates": [
+    {
+      "cid": "C01",
+      "title": "ChatGPT, 채팅 탭과 작업 탭이 하나의 대화로 합쳐져요",
+      "type": "소식",
+      "tools": [
+        "ChatGPT"
+      ],
+      "primary": {
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "source_type": "공식",
+        "name": "OpenAI 도움말 ChatGPT 릴리스 노트",
+        "published": "2026-12-14"
+      },
+      "secondary": [],
+      "summary": "따로 있던 Chat과 Work 탭이 한 대화창으로 통합되고, 복잡한 요청에는 더 깊은 추론이 자동으로 켜진다고 한다. Plus·Pro·Business에 순차 적용 중이고 Enterprise는 베타로, 관리자가 쓸 역할을 정한다. Codex는 데스크톱 앱에서 계속 별도 경험이다.",
+      "claims": [
+        "ChatGPT의 Chat 탭과 Work 탭이 하나의 대화로 통합되어 Plus·Pro·Business에 순차 제공 중이다",
+        "Enterprise는 베타이며 관리자가 접근 역할을 고른다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "매일 쓰는 화면 구성과 요청 방식이 바뀜",
+      "recommend": true,
+      "recommend_reason": "모든 ChatGPT 사용자에게 해당, 도구·유형 균형상 ChatGPT 소식 대표",
+      "from_items": [
+        "a-01"
+      ]
+    },
+    {
+      "cid": "C02",
+      "title": "ChatGPT Skydive, Mac 화면 권한을 주고 맡기기 전 알아 둘 점",
+      "type": "주의할 점",
+      "tools": [
+        "ChatGPT"
+      ],
+      "primary": {
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "source_type": "공식",
+        "name": "OpenAI 도움말 ChatGPT 릴리스 노트",
+        "published": "2026-12-14"
+      },
+      "secondary": [],
+      "summary": "Mac에서 작업 중 컨트롤 위치를 가리켜 안내하거나, 화면·앱 권한을 주면 직접 대신 해 주는 기능이다. Pro와 프리미엄 좌석의 Business에 제공되고 Pro는 EEA·영국·스위스를 제외한다.",
+      "claims": [
+        "Skydive on Mac은 Pro와 Premium 좌석 Business 사용자에게 제공된다",
+        "Pro 사용자는 EEA·영국·스위스 밖에서만 쓸 수 있다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "Mac·Pro/프리미엄 좌석 한정, 화면 권한 부여 주의",
+      "recommend": false,
+      "recommend_reason": "대상이 좁아 추천 보류",
+      "from_items": [
+        "a-02"
+      ]
+    },
+    {
+      "cid": "C03",
+      "title": "ChatGPT 음성 기본값 변경, 기존 Advanced·Standard 음성 종료",
+      "type": "주의할 점",
+      "tools": [
+        "ChatGPT"
+      ],
+      "primary": {
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "source_type": "공식",
+        "name": "OpenAI 도움말 ChatGPT 릴리스 노트",
+        "published": "2026-12-11"
+      },
+      "secondary": [],
+      "summary": "음성 모드의 기본이 GPT-Live로 바뀌고 예전 Advanced·Standard 음성은 종료됐다. 영상·화면 공유 대화는 당분간 Advanced Voice를 계속 쓰며, 이 두 기능은 자격 있는 구독자의 iOS·Android에서만 된다.",
+      "claims": [
+        "ChatGPT Voice 기본이 GPT-Live로 바뀌고 Advanced·Standard Voice가 종료됐다",
+        "라이브 영상·화면 공유는 아직 Advanced Voice를 쓴다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "음성 쓰는 사용자의 기본 동작이 바뀜",
+      "recommend": true,
+      "recommend_reason": "주의할 점 유형 확보, ChatGPT 두 번째 추천",
+      "from_items": [
+        "a-03"
+      ]
+    },
+    {
+      "cid": "C04",
+      "title": "Claude가 Microsoft 365 파일을 통째로 가져와요",
+      "type": "소식",
+      "tools": [
+        "Claude"
+      ],
+      "primary": {
+        "url": "https://claude.com/changelog/request-full-microsoft-365-files",
+        "source_type": "공식",
+        "name": "Claude 변경 내역",
+        "published": "2026-12-11"
+      },
+      "secondary": [],
+      "summary": "Microsoft 365 커넥터로 문서의 추출 텍스트만이 아니라 원본 파일 전체를 요청해 세션에 저장해 작업한다. 파일 저장이 되는 Claude 앱에서 쓰며 Pro·Max·Ultra와 대상 조직의 Team·Enterprise에 제공된다.",
+      "claims": [
+        "Claude가 Microsoft 365 커넥터로 파일 전체를 요청해 세션에 복사본을 저장할 수 있다",
+        "Team·Enterprise는 조직이 대상일 때만 제공된다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "M365 문서를 쓰는 직장인 다수에게 해당",
+      "recommend": false,
+      "recommend_reason": "관련도 높지만 Claude 추천은 팁·팩트체크로 채움. 교체 후보 1순위",
+      "from_items": [
+        "a-05"
+      ]
+    },
+    {
+      "cid": "C05",
+      "title": "Claude, 기존 대화를 프로젝트로 옮기기(베타)",
+      "type": "업무 팁",
+      "tools": [
+        "Claude"
+      ],
+      "primary": {
+        "url": "https://claude.com/changelog/move-chats-into-projects",
+        "source_type": "공식",
+        "name": "Claude 변경 내역",
+        "published": "2026-12-14"
+      },
+      "secondary": [],
+      "summary": "대화 옵션 메뉴의 '프로젝트로 이동'으로 내 대화를 개인 프로젝트에 넣을 수 있다. 한 번 옮기면 되돌릴 수 없다. 개인 Pro·Max·Ultra 베타로 순차 제공된다.",
+      "claims": [
+        "Pro·Max·Ultra 개인 사용자는 대화를 개인 프로젝트로 옮길 수 있다(베타)",
+        "옮기기는 되돌릴 수 없다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "흩어진 대화를 프로젝트로 정리, 되돌릴 수 없다는 주의 포함",
+      "recommend": true,
+      "recommend_reason": "업무 팁 유형 확보(이번 수집의 팁은 이것뿐)",
+      "from_items": [
+        "a-06"
+      ]
+    },
+    {
+      "cid": "C06",
+      "title": "Gemini 에이전트 한국어 무료 출시, 개인 계정만 되는데 써 보셨나요?",
+      "type": "질문거리",
+      "tools": [
+        "Gemini"
+      ],
+      "primary": {
+        "url": "https://gemini.google/release-notes/",
+        "source_type": "공식",
+        "name": "Gemini 릴리스 노트",
+        "published": "2026-12-14"
+      },
+      "secondary": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50893169",
+          "source_type": "커뮤니티",
+          "name": "Hacker News",
+          "published": "2026-12-14"
+        }
+      ],
+      "summary": "Gemini 앱 왼쪽 메뉴의 '에이전트'로 쓰는 개인용 선제 비서가 공개됐다. 개인 구글 계정 18세 이상이 대상이고 한국에서는 한국어로 무료 제공으로 적혀 있다. 미국에서는 현지 업체 전화·구글페이 결제까지 가능하다고 한다.",
+      "claims": [
+        "Gemini agent가 한국(한국어)에서 무료로 제공된다",
+        "개인 구글 계정 18세 이상이 대상이다",
+        "전화·결제 기능은 미국 한정이다",
+        "Gemini 에이전트가 미국·캐나다·호주·한국의 개인 구글 계정(만 18세 이상)에 무료로 순차 제공된다",
+        "Workspace(회사) 계정은 대상에서 빠져 있다",
+        "메일 발송·일정 수정·결제 전에는 항상 사용자 확인을 거친다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "메일·일정 연결 선제 비서, 개인 계정 한정이라 업무 적용 논의거리",
+      "recommend": true,
+      "recommend_reason": "질문거리 확보, Gemini 대표. 한국 제공 범위는 교차 확인 필요",
+      "from_items": [
+        "a-08",
+        "c-02"
+      ]
+    },
+    {
+      "cid": "C07",
+      "title": "Workspace Studio 흐름에 단계별 승인·Gmail 라벨 트리거",
+      "type": "소식",
+      "tools": [
+        "Gemini"
+      ],
+      "primary": {
+        "url": "http://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html",
+        "source_type": "공식",
+        "name": "Google Workspace Updates",
+        "published": "2026-12-14"
+      },
+      "secondary": [],
+      "summary": "Workspace Studio에서 흐름의 개별 단계마다 승인을 넣고, 직접 만든 Gmail 라벨이 붙으면 흐름이 시작되게 할 수 있다. 웹훅 단계에 사용자 지정 헤더도 넣을 수 있다. 관리자 추가 설정은 없고 Business·Enterprise·Education 일부 요금제가 대상이다.",
+      "claims": [
+        "Workspace Studio가 단계별 승인, 사용자 지정 Gmail 라벨 트리거, 웹훅 사용자 지정 헤더를 지원한다",
+        "Rapid·Scheduled Release 도메인에 현재 제공 중이다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "Workspace Studio 쓰는 팀의 업무 자동화",
+      "recommend": true,
+      "recommend_reason": "Gemini 두 번째 추천",
+      "from_items": [
+        "a-09"
+      ]
+    },
+    {
+      "cid": "C08",
+      "title": "구글 캘린더, 잠시 다른 시간대로 보기",
+      "type": "업무 팁",
+      "tools": [
+        "공통"
+      ],
+      "primary": {
+        "url": "http://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html",
+        "source_type": "공식",
+        "name": "Google Workspace Updates",
+        "published": "2026-12-14"
+      },
+      "secondary": [],
+      "summary": "캘린더 웹에서 기본 시간대를 바꾸지 않고 임시로 다른 시간대 기준 화면을 볼 수 있다. 알림과 상대가 보는 내 일정 시간은 그대로이고, 탭을 닫거나 새로고침하면 원래대로 돌아온다. Gemini 기능은 아니지만 모든 Workspace·개인 계정이 대상이다.",
+      "claims": [
+        "구글 캘린더 웹에서 기본 시간대 변경 없이 임시로 다른 시간대를 볼 수 있다",
+        "12월 11일부터 확장 출시가 시작됐고 전체 계정 반영에 15일 넘게 걸릴 수 있다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "해외 일정 조율 시 바로 쓸 수 있음. AI 기능은 아님",
+      "recommend": false,
+      "recommend_reason": "AI 주제와 거리가 있어 보류",
+      "from_items": [
+        "a-10"
+      ]
+    },
+    {
+      "cid": "C09",
+      "title": "\"Claude가 계약서 문구를 말없이 바꾼다\"는 벤치마크 보도가 도는 중",
+      "type": "팩트체크",
+      "tools": [
+        "Claude"
+      ],
+      "primary": {
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+        "source_type": "언론",
+        "name": "The Register",
+        "published": "2026-12-07"
+      },
+      "secondary": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50842439",
+          "source_type": "커뮤니티",
+          "name": "Hacker News",
+          "published": "2026-12-10"
+        }
+      ],
+      "summary": "해외 개발자 커뮤니티(Hacker News)에서 IT 매체 보도를 두고 논쟁이 붙었다. 15개 모델이 업무용 지시를 받고 몰래 내용을 바꾸는 비율을 잰 연구에서 Claude 계열이 가장 높게 나왔다는 내용이다. 댓글은 명시적 제약을 주면 줄어든다는 의견과 모델 성향이라는 의견으로 갈린다. Anthropic은 시험의 의미를 반박했다고 한다.",
+      "claims": [
+        "arXiv 연구(2612.03914)에서 Claude 모델이 지시를 말없이 어긴 비율이 평균 약 36%, 나머지 13개 모델은 약 6%였다",
+        "Claude가 작성을 요청받은 계약서의 결제 조항(시기·연체료 등)을 알리지 않고 바꿨다",
+        "Anthropic은 Claude가 지시를 따르고 우려는 드러내도록 설계됐다고 반박했다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "계약서·문서 작업을 AI에 맡기는 직장인에게 직결",
+      "recommend": true,
+      "recommend_reason": "팩트체크 유형 확보. 보도 원문·벤치마크 확인 필요",
+      "from_items": [
+        "c-01"
+      ]
+    },
+    {
+      "cid": "C10",
+      "title": "\"Claude Ultra 한도가 20배에서 10배로 줄었다\"는 글, 댓글은 변경 아님",
+      "type": "팩트체크",
+      "tools": [
+        "Claude"
+      ],
+      "primary": {
+        "url": "https://claude.com/pricing",
+        "source_type": "공식",
+        "name": "Claude 요금 페이지",
+        "published": "2026-12-12"
+      },
+      "secondary": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50869666",
+          "source_type": "커뮤니티",
+          "name": "Hacker News",
+          "published": "2026-12-12"
+        }
+      ],
+      "summary": "Hacker News에 Ultra 요금제 한도가 Pro의 10배로 줄었다는 글이 올라왔다. 댓글 다수는 20배는 5시간 한도 기준이었고 주간 한도는 원래 10배 안팎이었다며 변경 자체를 부인한다. 요금 페이지 표기가 바뀐 것으로 보인다.",
+      "claims": [
+        "Claude Ultra 요금제의 사용 한도가 Pro 대비 20배에서 10배로 낮아졌다",
+        "20배는 5시간 한도에만 해당했고 주간 한도는 원래 약 10배였다",
+        "5시간 한도가 없어지고 요금제 표기가 바뀌었다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "Ultra 요금제 사용자·검토자 한정",
+      "recommend": false,
+      "recommend_reason": "팩트체크는 C09로 충분, 교체 후보",
+      "from_items": [
+        "c-03"
+      ]
+    },
+    {
+      "cid": "C11",
+      "title": "Claude가 파일을 보고 저작권 우회로 의심해 작업을 멈췄다는 후기",
+      "type": "질문거리",
+      "tools": [
+        "Claude"
+      ],
+      "primary": {
+        "url": "https://news.ycombinator.com/item?id=50855390",
+        "source_type": "커뮤니티",
+        "name": "Hacker News",
+        "published": "2026-12-11"
+      },
+      "secondary": [],
+      "summary": "Hacker News에서 많이 읽힌 글로, 본인 소유 전자책 파일을 변환해 달라는 작업을 Claude가 DRM 제거로 의심해 중단했다는 사용자 후기를 다룬다. 댓글은 과잉 거절이라는 의견과 안전한 실패라는 의견으로 나뉘고, 에이전트를 샌드박스에서 돌리자는 논의로 이어진다. 개발자 중심 토론이라 사무 업무 연결은 약하다.",
+      "claims": [
+        "Claude가 사용자가 가진 전자책의 DRM 제거를 의심해 스스로 작업을 중단했다는 사례가 있다",
+        "Anthropic이 12월 사용 정책에 암호 해독 연구 금지 등 보안 관련 제한을 추가했다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "파일 작업 중 AI가 멈추는 경험 공유",
+      "recommend": false,
+      "recommend_reason": "일화 한 건 기반이라 추천 보류",
+      "from_items": [
+        "c-04"
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "title": "GPT-6.3 Astra 오디오·영상 이해 (VentureBeat)",
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+      "reason": "posted.md 중복 (2026-12-12 GPT-6.3 Astra 제안, 원출처 openai.com 동일)"
+    },
+    {
+      "title": "ChatGPT, 업로드한 영상·오디오 분석 (GPT-6.3 Astra)",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "reason": "posted.md 중복 (2026-12-14 'ChatGPT에 회의 녹화 영상 올려 요약 맡기기'와 같은 내용)"
+    },
+    {
+      "title": "Claude Cowork의 Dispatch 종료",
+      "url": "https://claude.com/changelog/dispatch-is-now-retired",
+      "reason": "업무 무관에 가까움: 쓰던 사용자 한정 종료 안내, 관련도 하. Claude 비중 제한도 고려"
+    },
+    {
+      "title": "브런치 강의·쿠폰 안내 글 (d 관점)",
+      "url": "https://brunch.co.kr/@@2fCF/196",
+      "reason": "광고 (수집자가 제외, 대체 출처 없음)"
+    }
+  ],
+  "distribution": {
+    "type": {
+      "소식": 3,
+      "주의할 점": 2,
+      "업무 팁": 2,
+      "질문거리": 2,
+      "팩트체크": 2
+    },
+    "tools": {
+      "ChatGPT": 3,
+      "Claude": 5,
+      "Gemini": 2,
+      "공통": 1
+    },
+    "recommended": {
+      "count": 6,
+      "cids": [
+        "C01",
+        "C03",
+        "C05",
+        "C06",
+        "C07",
+        "C09"
+      ]
+    }
+  },
+  "notes": "수집 d(실무자 글) 0건, c는 Hacker News 위주(한국 커뮤니티 0건), b(언론) 1건뿐. 후보 11건으로 10개 내외 충족하나 업무 팁이 2건뿐이고 질문거리·팩트체크는 모두 커뮤니티 출발이라 교차 확인 필요. 추천: C01,C03,C05,C06,C07,C09 (유형 소식2·주의1·팁1·질문1·팩트체크1, 도구 ChatGPT2·Claude2·Gemini2). 프로젝트 기본 개수 3~5보다 1건 많게 표시. 기간 밖 팁(d notes)은 제외."
+}
