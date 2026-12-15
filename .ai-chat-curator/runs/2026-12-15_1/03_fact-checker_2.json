@@ -1,0 +1,108 @@
+{
+  "results": [
+    {
+      "cid": "C02",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "source_type": "공식",
+          "published": "2026-12-14",
+          "what": "'Skydive in ChatGPT for Mac' 항목(2026-12-14): Mac에서 방법을 가리켜 보여 주거나 직접 대신 해 준다(예: 프레젠테이션 차트 컨트롤 위치 안내, 말한 대로 수정). 말이나 입력으로 지시하고 중간에 방향을 바꾸거나 언제든 멈출 수 있다. Mac 앱 사이드바 맨 아래 Skydive를 고르고 화면 보기·앱 조작 권한을 줘야 시작된다. 대상: EEA·영국·스위스 밖의 Pro 사용자, 그리고 ChatGPT가 제공되는 모든 곳의 Premium 좌석 Business 사용자"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "ChatGPT Mac 앱 전용(Windows·웹·모바일 아님). Pro는 EEA·영국·스위스 제외(한국 Pro는 대상), Business는 Premium 좌석만 해당하며 지역 제한이 없다. Plus·Free·Enterprise는 언급이 없다. 화면 보기·앱 조작 권한을 줘야 동작한다",
+      "corrected_claim": null,
+      "note": "릴리스 노트 앞부분(약 10만 자)에서 철회·수정 항목은 보이지 않음"
+    },
+    {
+      "cid": "C04",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://claude.com/changelog/request-full-microsoft-365-files",
+          "source_type": "공식",
+          "published": "2026-12-11",
+          "what": "정식 출시(Generally available). 파일 저장이 되는 Claude 앱에서 Microsoft 365 파일의 추출 텍스트만이 아니라 원본 파일 전체를 요청할 수 있고, 세션에 저장한 복사본으로 작업한다. Pro·Max·Ultra는 지금 순차 제공 중이고, Team·Enterprise는 대상 조직에만 순차 제공한다"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "'파일 저장이 되는 Claude 앱'에서만 동작하며 구체적인 플랫폼은 적혀 있지 않다. Free는 언급이 없다. Team·Enterprise는 모든 조직이 아니라 대상 조직만이고, 순차 적용이라 아직 안 보일 수 있다. Microsoft 365 커넥터를 연결해야 한다",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C08",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "http://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html",
+          "source_type": "공식",
+          "published": "2026-12-14",
+          "what": "구글 캘린더 웹에서 기본 시간대 설정을 바꾸거나 새로고침하지 않고 다른 시간대로 임시로 볼 수 있다(기본 시간대 열의 + 버튼으로 검색하거나 보조 시간대 라벨 클릭). 캘린더 안에서 이동해도 유지되고, 탭을 닫거나 새로고침하면 저절로 풀린다. x 버튼으로도 되돌린다. Rapid·Scheduled Release 모두 2026-12-11부터 확장 출시(기능이 보이기까지 15일 넘게 걸릴 수 있음). 대상: 모든 Workspace 고객, Workspace Individual, 개인 구글 계정. 관리자 설정 없음"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "웹 전용(모바일 앱 아님). 확장 출시라 12월 말까지 안 보일 수 있다. 요약의 '알림과 상대가 보는 내 일정 시간은 그대로'는 원문에 직접 적혀 있지 않다. 원문은 기본 시간대가 바뀌지 않는다고 하고, 예전 방식이 알림과 상대가 보는 일정에 영향을 줬다고 대비할 뿐이다. 문안에서는 '기본 시간대는 그대로' 정도로 쓰는 편이 안전하다. AI 기능은 아니다",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C10",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://claude.com/pricing",
+          "source_type": "공식",
+          "published": "unknown",
+          "what": "요금 페이지 표기: Ultra(월 200달러)는 'No 5-hour limit'(인증된 계정 한정), 주간 한도 'Pro의 10배'. Max(월 100달러)는 5시간·주간 모두 Pro의 5배. 페이지에 갱신일 없음"
+        },
+        {
+          "url": "https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan",
+          "source_type": "공식",
+          "published": "unknown",
+          "what": "도움말 센터: 'Max 20x 플랜이 이제 Ultra 플랜'이고, 기존 구독자는 가격 변화 없이 자동 이전된다. 인증된 Ultra 계정은 5시간 한도가 없고, 미인증 계정은 인증 전까지 임시 한도가 걸린다. 주간 사용량은 Pro의 10배이고, Fable 모델은 주간 한도가 따로 있다. 이전 Max 20x 주간 한도와 비교하는 내용은 없다. 페이지 표기는 'Updated this week'"
+        },
+        {
+          "url": "https://www.buildmvpfast.com/blog/claude-max-plan-changes-ultra-5-hour-limit-2026",
+          "source_type": "언론",
+          "published": "2026-11-04",
+          "what": "2026-10-30 @claudeai 공지를 인용: 인증된 Ultra 계정의 5시간 한도 제거, 'weekly limits remain unchanged'(주간 한도는 그대로). 옛 20배가 5시간 창 기준이었다는 해석은 기사와 사용자 의견이며 Anthropic 발언은 아니라고 명시"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50869666",
+          "source_type": "커뮤니티",
+          "published": "2026-12-12",
+          "what": "'Claude Ultra Plan now only 10x Pro' 글. 댓글 다수가 주간 한도는 원래 10배였고 바뀐 게 없다고 반박. Anthropic 직원으로 확인되는 댓글은 없음"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "개편(Max 20x에서 Ultra로 이름 변경, 5시간 한도 제거)은 2026-10-30 일로, 이번 기간(12-09~12-15)의 새 변경이 아니다. 기간 안에 새로 생긴 것은 HN 글뿐이다. 5시간 한도 제거는 '인증된 계정'만 해당한다. Pro·Max는 5시간 한도가 그대로다",
+      "corrected_claim": "주장 1('20배에서 10배로 줄었다'): 공식 출처에 한도를 줄였다는 내용은 없다. 지금 공식 표기는 Ultra 주간 한도 Pro의 10배, 인증된 계정은 5시간 한도 없음이다. 매체가 인용한 Anthropic 공지(10-30)는 주간 한도가 그대로라고 했다(공지 원문은 직접 열지 못함). 주장 2('20배는 5시간 한도 기준이었다'): 커뮤니티와 매체의 해석이며 공식 확인은 없다. 주장 3('5시간 한도가 없어지고 표기가 바뀌었다'): 공식 확인됨. 단 인증된 계정만이고, 바뀐 시점은 10월 30일이다",
+      "note": "@claudeai 공지 원문(x.com) 열기 실패(HTTP 402), 도움말 11014257(Max 플랜) 404. 그래서 '주간 한도 그대로'는 매체 인용으로만 확인했고, '사실 아님'까지는 판정하지 않음"
+    },
+    {
+      "cid": "C11",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50855390",
+          "source_type": "커뮤니티",
+          "published": "unknown",
+          "what": "제목 'Claude suspected I was removing DRM from Kindle books I own and shut itself down', 529점·댓글 364개, 원문은 X(twitter.com/jcenters) 게시물. 읽은 페이지 앞부분 댓글에는 12월 사용 정책 변경 언급이 없음. 날짜는 '3 days ago'로만 표시(후보 기재 2026-12-11)"
+        },
+        {
+          "url": "https://www.anthropic.com/aup",
+          "source_type": "공식",
+          "published": "2026-12-08",
+          "what": "사용 정책(시행일 2026-12-08)에 'Do Not Develop Cryptographic Attacks' 조항: 실제 시스템에 널리 쓰이는 암호를 깨는 새로운·개선된 방법 개발, 그 암호의 바탕인 수학 문제를 푸는 새 기법 개발을 금지. 공개된 연구를 배우고 가르치고 설명하는 것은 금지 대상이 아님. DRM은 언급 없음(지식재산권 침해 금지, 무단 보안 통제 우회 금지 조항은 따로 있음)"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "전자책 사례는 개인 SNS 글 한 건으로, 공식 확인도 매체 확인도 없다. 12월 정책 변경은 DRM이나 전자책과 관련이 없다. 이 사례와 엮어 '정책 때문에 멈췄다'고 쓰면 사실과 다르다. 시행일 12-08은 기간 시작(12-09) 하루 전이지만 지금 유효하다",
+      "corrected_claim": "주장 1(DRM 의심으로 작업 중단 사례): 아직 공식 확인 안 됨, 커뮤니티 일화 한 건이다. 주장 2: Anthropic은 2026-12-08 사용 정책에 '널리 쓰이는 암호를 깨는 새 공격 방법 개발 금지' 조항을 넣었다. '암호 해독 연구 전반 금지'는 아니다. 공개된 암호 연구를 배우고 설명하는 일과 일반 암호화 작업은 허용된다. DRM과는 무관하다",
+      "note": "anthropic.com/news/usage-policy-update는 2025-08-15 글로, 이번 조항과 무관함"
+    }
+  ]
+}
