@@ -11,7 +11,7 @@
 ChatGPT의 채팅·작업 탭이 하나로 합쳐져요
 간단한 질문부터 슬라이드 만들기까지 탭을 오가지 않고 한 대화에서 이어 갈 수 있어요.
 복잡한 요청이면 더 깊게 생각하는 모드로 알아서 바꾸거나, 바꿀지 먼저 물어봐요.
-Plus·Pro·Business부터 순차 적용 중이고, Enterprise는 관리자가 고른 역할부터 베타로 열려요.
+Plus·Pro·Business부터 전 세계에 순차 적용 중이고, Enterprise는 몇 주 안에 열려요.
 ChatGPT와 Codex가 사용량 한도를 같이 쓰게 된 점도 알아 두세요.
 https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt
 ```
@@ -41,8 +41,8 @@ https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voic
 ```kakao
 Claude에서 흩어진 업무 대화를 프로젝트로 옮겨 모을 수 있어요(베타)
 대화 옵션 메뉴의 '프로젝트로 이동'을 누르면 내 개인 프로젝트로 들어가요.
-주간보고 대화를 한곳에 모으고 프로젝트 지침에 "보고는 세 줄 요약 다음에 표로 정리해 줘"를 적어 두면 같은 형식으로 이어 쓰기 편해요.
-한 번 옮기면 되돌릴 수 없어요. 새 프로젝트 화면을 쓰는 개인 Pro·Max·Ultra에 순차 제공이라 아직 안 보일 수 있어요.
+주간보고 대화를 모으고 지침에 "세 줄 요약 다음 표로 정리해 줘"를 적어 두면 같은 형식으로 이어 쓰기 편해요. 고객명·내부 수치 같은 민감한 내용은 빼고 회사 보안 규정 안에서 쓰세요.
+옮기면 되돌릴 수 없고, 새 프로젝트 화면을 쓰는 개인 Pro·Max·Ultra에 순차 제공이라 아직 안 보일 수 있어요.
 https://claude.com/changelog/move-chats-into-projects
 ```
 
@@ -56,7 +56,7 @@ https://claude.com/changelog/move-chats-into-projects
 ```kakao
 Gemini '에이전트'가 한국에서도 한국어로 무료로 열리고 있어요
 앱 왼쪽 메뉴 맨 위 '에이전트'에서 Gmail·캘린더를 연결해 일을 맡기고, 실제로 실행하기 전에는 사용자에게 확인을 받는 방식이에요.
-대상은 만 18세 이상 개인 구글 계정이고, 순차 제공이라 아직 안 보일 수 있어요. 전화·결제 기능은 미국만 돼요.
+대상은 만 18세 이상 개인 구글 계정이고, 순차 제공이라 아직 안 보일 수 있어요. 업체 전화는 미국·캐나다·호주, 결제는 미국에서만 돼요.
 개인 계정 일정·메일 정리에 써 보실 건가요, 아니면 업무 메일과 섞일까 봐 지켜보실 건가요?
 https://gemini.google/overview/agent/
 ```
