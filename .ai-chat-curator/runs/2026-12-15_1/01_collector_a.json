@@ -1,0 +1,195 @@
+{
+  "perspective": "a",
+  "period": {"from": "2026-12-09", "to": "2026-12-15"},
+  "queries": [
+    "ChatGPT release notes December 2026 (help.openai.com 릴리스 노트 직접 열람)",
+    "Claude changelog December 2026 (claude.com/changelog 직접 열람)",
+    "Gemini release notes 2026.12 (gemini.google/release-notes 직접 열람)",
+    "Google Workspace Updates blog December 2026 (workspaceupdates.googleblog.com 직접 열람)",
+    "Gemini agent Korean Gemini app December 2026 release notes"
+  ],
+  "items": [
+    {
+      "id": "a-01",
+      "title": "ChatGPT, 채팅 탭과 작업 탭이 하나의 대화로 합쳐져요",
+      "summary": "따로 있던 Chat과 Work 탭이 한 대화창으로 통합되고, 복잡한 요청에는 더 깊은 추론이 자동으로 켜진다고 한다. Plus·Pro·Business에 순차 적용 중이고 Enterprise는 베타로, 관리자가 쓸 역할을 정한다. Codex는 데스크톱 앱에서 계속 별도 경험이다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source_name": "OpenAI 도움말 ChatGPT 릴리스 노트",
+      "source_type": "공식",
+      "published": "2026-12-14",
+      "original_source_url": null,
+      "claims": [
+        "ChatGPT의 Chat 탭과 Work 탭이 하나의 대화로 통합되어 Plus·Pro·Business에 순차 제공 중이다",
+        "Enterprise는 베타이며 관리자가 접근 역할을 고른다"
+      ],
+      "work_use": "매일 쓰는 ChatGPT 화면 구성이 바뀌므로 업무 요청 방식과 팀 도입 설정에 영향"
+    },
+    {
+      "id": "a-02",
+      "title": "ChatGPT Skydive, Mac 화면을 짚어 주거나 대신 조작",
+      "summary": "Mac에서 작업 중 컨트롤 위치를 가리켜 안내하거나, 화면·앱 권한을 주면 직접 대신 해 주는 기능이다. Pro와 프리미엄 좌석의 Business에 제공되고 Pro는 EEA·영국·스위스를 제외한다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source_name": "OpenAI 도움말 ChatGPT 릴리스 노트",
+      "source_type": "공식",
+      "published": "2026-12-14",
+      "original_source_url": null,
+      "claims": [
+        "Skydive on Mac은 Pro와 Premium 좌석 Business 사용자에게 제공된다",
+        "Pro 사용자는 EEA·영국·스위스 밖에서만 쓸 수 있다"
+      ],
+      "work_use": "낯선 Mac 프로그램 작업(설정, 반복 클릭)을 안내받거나 맡기는 장면. 화면 권한을 주는 만큼 주의 필요"
+    },
+    {
+      "id": "a-03",
+      "title": "ChatGPT 음성 기본값 변경, 기존 Advanced·Standard 음성 종료",
+      "summary": "음성 모드의 기본이 GPT-Live로 바뀌고 예전 Advanced·Standard 음성은 종료됐다. 영상·화면 공유 대화는 당분간 Advanced Voice를 계속 쓰며, 이 두 기능은 자격 있는 구독자의 iOS·Android에서만 된다.",
+      "type_guess": "주의할 점",
+      "tools": ["ChatGPT"],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source_name": "OpenAI 도움말 ChatGPT 릴리스 노트",
+      "source_type": "공식",
+      "published": "2026-12-11",
+      "original_source_url": null,
+      "claims": [
+        "ChatGPT Voice 기본이 GPT-Live로 바뀌고 Advanced·Standard Voice가 종료됐다",
+        "라이브 영상·화면 공유는 아직 Advanced Voice를 쓴다"
+      ],
+      "work_use": "이동 중 음성으로 아이디어 정리·회의 준비하던 사람의 사용 경험 변화"
+    },
+    {
+      "id": "a-04",
+      "title": "ChatGPT, 업로드한 영상·오디오 분석 (GPT-6.3 Astra)",
+      "summary": "업로드한 영상 속 장면과 소리를 물어볼 수 있고, 오디오 파일 분석은 데스크톱 Work·Codex에서 가능하다. 정확하지 않거나 빠진 내용이 있을 수 있다고 공식 문서가 밝힌다. 자격 있는 Plus·Pro·Business·Enterprise에 순차 적용 중이다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source_name": "OpenAI 도움말 ChatGPT 릴리스 노트",
+      "source_type": "공식",
+      "published": "2026-12-11",
+      "original_source_url": null,
+      "claims": [
+        "GPT-6.3 Astra로 업로드 영상·오디오를 분석할 수 있다",
+        "영상은 Work·Codex 모두 가능하나 접근 범위가 다를 수 있다"
+      ],
+      "work_use": "회의 녹화·녹음 요약. 이미 제안한 '회의 녹화 영상 요약' 팁(help 20001708)과 같은 주제라 정리자가 중복 판단 필요"
+    },
+    {
+      "id": "a-05",
+      "title": "Claude가 Microsoft 365 파일을 통째로 가져와요",
+      "summary": "Microsoft 365 커넥터로 문서의 추출 텍스트만이 아니라 원본 파일 전체를 요청해 세션에 저장해 작업한다. 파일 저장이 되는 Claude 앱에서 쓰며 Pro·Max·Ultra와 대상 조직의 Team·Enterprise에 제공된다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/request-full-microsoft-365-files",
+      "source_name": "Claude 변경 내역",
+      "source_type": "공식",
+      "published": "2026-12-11",
+      "original_source_url": null,
+      "claims": [
+        "Claude가 Microsoft 365 커넥터로 파일 전체를 요청해 세션에 복사본을 저장할 수 있다",
+        "Team·Enterprise는 조직이 대상일 때만 제공된다"
+      ],
+      "work_use": "엑셀·워드·PPT 원본을 두고 서식·수식까지 포함해 검토·수정시키는 장면"
+    },
+    {
+      "id": "a-06",
+      "title": "Claude, 기존 대화를 프로젝트로 옮기기(베타)",
+      "summary": "대화 옵션 메뉴의 '프로젝트로 이동'으로 내 대화를 개인 프로젝트에 넣을 수 있다. 한 번 옮기면 되돌릴 수 없다. 개인 Pro·Max·Ultra 베타로 순차 제공된다.",
+      "type_guess": "업무 팁",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/move-chats-into-projects",
+      "source_name": "Claude 변경 내역",
+      "source_type": "공식",
+      "published": "2026-12-14",
+      "original_source_url": null,
+      "claims": [
+        "Pro·Max·Ultra 개인 사용자는 대화를 개인 프로젝트로 옮길 수 있다(베타)",
+        "옮기기는 되돌릴 수 없다"
+      ],
+      "work_use": "흩어진 업무 대화를 프로젝트별로 정리해 맥락 재사용"
+    },
+    {
+      "id": "a-07",
+      "title": "Claude Cowork의 Dispatch 종료",
+      "summary": "Cowork의 Dispatch 기능이 종료됐고, 데스크톱에 있던 데이터는 한시적으로 저장 가능하다고 한다. 쓰던 사람은 데이터 백업 필요 여부를 확인해야 한다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/dispatch-is-now-retired",
+      "source_name": "Claude 변경 내역",
+      "source_type": "공식",
+      "published": "2026-12-11",
+      "original_source_url": null,
+      "claims": [
+        "Claude Cowork의 Dispatch가 종료됐다",
+        "데스크톱 데이터는 제한된 기간 동안 저장할 수 있다"
+      ],
+      "work_use": "Dispatch로 업무를 돌리던 사용자의 대체 수단·데이터 보관 점검. 본문은 목록 요약만 확인, 개별 글은 열지 않음"
+    },
+    {
+      "id": "a-08",
+      "title": "Gemini 앱 에이전트, 한국어로 무료 제공",
+      "summary": "Gemini 앱 왼쪽 메뉴의 '에이전트'로 쓰는 개인용 선제 비서가 공개됐다. 개인 구글 계정 18세 이상이 대상이고 한국에서는 한국어로 무료 제공으로 적혀 있다. 미국에서는 현지 업체 전화·구글페이 결제까지 가능하다고 한다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "https://gemini.google/release-notes/",
+      "source_name": "Gemini 릴리스 노트",
+      "source_type": "공식",
+      "published": "2026-12-14",
+      "original_source_url": null,
+      "claims": [
+        "Gemini agent가 한국(한국어)에서 무료로 제공된다",
+        "개인 구글 계정 18세 이상이 대상이다",
+        "전화·결제 기능은 미국 한정이다"
+      ],
+      "work_use": "일정·메일·할 일을 한 대화에서 맡기는 개인 업무 비서. 업무용 Workspace 계정은 대상이 아닐 수 있어 확인 필요. 검색으로는 한국 12월 노트를 따로 확인하지 못함"
+    },
+    {
+      "id": "a-09",
+      "title": "Workspace Studio 흐름에 단계별 승인·Gmail 라벨 트리거",
+      "summary": "Workspace Studio에서 흐름의 개별 단계마다 승인을 넣고, 직접 만든 Gmail 라벨이 붙으면 흐름이 시작되게 할 수 있다. 웹훅 단계에 사용자 지정 헤더도 넣을 수 있다. 관리자 추가 설정은 없고 Business·Enterprise·Education 일부 요금제가 대상이다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "http://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html",
+      "source_name": "Google Workspace Updates",
+      "source_type": "공식",
+      "published": "2026-12-14",
+      "original_source_url": null,
+      "claims": [
+        "Workspace Studio가 단계별 승인, 사용자 지정 Gmail 라벨 트리거, 웹훅 사용자 지정 헤더를 지원한다",
+        "Rapid·Scheduled Release 도메인에 현재 제공 중이다"
+      ],
+      "work_use": "메일 라벨 기준 자동 처리 흐름에 사람 승인 단계를 끼워 넣는 업무 자동화. 글감으로는 다소 전문적"
+    },
+    {
+      "id": "a-10",
+      "title": "구글 캘린더, 잠시 다른 시간대로 보기",
+      "summary": "캘린더 웹에서 기본 시간대를 바꾸지 않고 임시로 다른 시간대 기준 화면을 볼 수 있다. 알림과 상대가 보는 내 일정 시간은 그대로이고, 탭을 닫거나 새로고침하면 원래대로 돌아온다. Gemini 기능은 아니지만 모든 Workspace·개인 계정이 대상이다.",
+      "type_guess": "소식",
+      "tools": ["공통"],
+      "url": "http://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html",
+      "source_name": "Google Workspace Updates",
+      "source_type": "공식",
+      "published": "2026-12-14",
+      "original_source_url": null,
+      "claims": [
+        "구글 캘린더 웹에서 기본 시간대 변경 없이 임시로 다른 시간대를 볼 수 있다",
+        "12월 11일부터 확장 출시가 시작됐고 전체 계정 반영에 15일 넘게 걸릴 수 있다"
+      ],
+      "work_use": "해외 거래처·지사와 회의 시간 잡을 때. AI 도구 글은 아니라 정리자가 범위 판단 필요"
+    }
+  ],
+  "skipped": [
+    {"url": "https://openai.com/index/introducing-gpt-6-3-astra/", "reason": "이미 제안한 링크(12-12 GPT-6.3 Astra)라 제외. 단 릴리스 노트의 영상·오디오 분석은 별도 항목 a-04로 수집"},
+    {"url": "https://claude.com/changelog/claude-duet-out-of-research-preview", "reason": "이미 제안한 링크"},
+    {"url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available", "reason": "이미 제안한 링크"},
+    {"url": "https://help.openai.com/articles/20001732", "reason": "이미 제안한 링크"},
+    {"url": "http://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html", "reason": "이미 제안한 링크"},
+    {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes (Dec 9 건강 검사결과, Dec 10 Images 선물 주문)", "reason": "미국 한정 기능이거나 직장인 업무와 거리가 멀어 제외"},
+    {"url": "https://claude.com/changelog/plugins-api-is-generally-available", "reason": "Enterprise 관리자·개발 파이프라인용이라 일반 직장인 글감으로 부적합, 열어 보지 않음"},
+    {"url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs", "reason": "개발자 전용(VS Code), 직장인 일반 업무와 거리가 멀어 제외"}
+  ],
+  "notes": "확인한 공식 출처는 ChatGPT 릴리스 노트(300,000자 중 앞 100,000자만 읽음; 12월 항목은 맨 앞에 있어 충분), Claude 변경 내역, Gemini 릴리스 노트(앞 100,000자만), Workspace Updates 블로그. support.claude.com 릴리스 노트 주소는 claude.com/changelog로 리다이렉트되므로 sources.md의 Anthropic 항목 주소 갱신 권장. 요금 페이지·OpenAI·Anthropic 뉴스 페이지는 이번 수집에서 열지 않음. 이번 주 Claude 변경 내역에 Team/Enterprise 조직 설정(Home, 새 메뉴, 태그, 모델 라우터 베타)도 있으나 관리자용이라 제외."
+}
