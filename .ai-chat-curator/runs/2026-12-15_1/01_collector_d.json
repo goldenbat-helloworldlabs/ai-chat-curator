@@ -1,0 +1,30 @@
+{
+  "perspective": "d",
+  "period": {"from": "2026-11-16", "to": "2026-12-15"},
+  "queries": [
+    "ChatGPT 업무 활용 후기 보고서 작성 브런치 2026년 12월",
+    "Claude 회의록 엑셀 정리 업무 자동화 경험 velog OR tistory 2026",
+    "Gemini 직장인 메일 PPT 기획 활용 팁 블로그 후기",
+    "brunch.co.kr 클로드 업무 활용 후기 2026.12",
+    "gpters 12월 2026 ChatGPT 업무 자동화 사례 보고서 엑셀",
+    "직장인 AI 활용 뉴스레터 2026년 12월 제미나이 클로드 챗GPT 실무 팁",
+    "velog Claude Projects ChatGPT work report workflow lessons December 2026",
+    "\"2026.12\" OR \"2026년 12월\" 챗GPT 제미나이 클로드 직장인 써보니 후기 블로그",
+    "tistory 제미나이 업무 활용 회의 요약 보고서 초안 후기 11월"
+  ],
+  "items": [],
+  "skipped": [
+    {"url": "https://brunch.co.kr/@@2fCF/196", "reason": "작성일 2026-11-25로 기간 안이나, 글 말미에 강의 링크와 할인 쿠폰 안내가 있어 광고로 판단(SKILL 3절 기준)"},
+    {"url": "https://brunch.co.kr/@baby/184", "reason": "작성일 2026-08-10, 기간 밖. 강의 페이지 링크도 있음"},
+    {"url": "https://brunch.co.kr/@baby/189", "reason": "작성일 2026-08-11, 기간 밖. 강의 링크 있음"},
+    {"url": "https://brunch.co.kr/@designermyo/210", "reason": "작성일 2026-08-07, 기간 밖. 핵심 방법이 유료 구간에 가려져 있고 멤버십 구독 유도"},
+    {"url": "https://brunch.co.kr/@ny0303/391", "reason": "작성일 2026-03-26, 기간 밖"},
+    {"url": "https://brunch.co.kr/@1dayliterature/762", "reason": "작성일 2026-03-31, 기간 밖"},
+    {"url": "https://brunch.co.kr/@seorann/7", "reason": "작성일 2026-06-24, 기간 밖"},
+    {"url": "https://www.gpters.org/nocode/post/clobanote-which-only-accumulated-UHMKOafs00VtQ8X", "reason": "작성일 2026-06-04, 기간 밖"},
+    {"url": "https://maily.so/halinote/posts/10z30qplzlw", "reason": "작성일 2026-02-28, 기간 밖"},
+    {"url": "https://wikidocs.net/blog/@ai_agent_skill/40443/", "reason": "열람 시 HTTP 403, 내용과 작성일 확인 못함(재시도 안 함)"},
+    {"url": "https://wikidocs.net/blog/@jaemini/33619/", "reason": "열람 시 HTTP 403, 내용과 작성일 확인 못함(재시도 안 함)"}
+  ],
+  "notes": "기간(2026-11-16~12-15) 안에서 광고 아닌 실무자 글을 열어 확인하지 못해 수집 0건. 검색 엔진이 날짜 필터를 못 줘서 대부분 3~8월 글이 나옴. 기간 밖이지만 팁으로 유효할 수 있는 글: 클로바노트 녹취를 Claude로 회의록화하고 템플릿에 맞춰 컨플루언스에 올리는 흐름(2026-06-24, 브런치), 클로바노트 텍스트를 Notion 회의록 DB로 자동 이관(2026-06-04, GPTers), Gemini로 메일 톤 보정·스레드 요약·일정 등록(2026-02-28, 메일리). 모두 기능 전제가 바뀌었을 수 있어 교차 확인 필요. 이전 실행들과 달리 이번에도 d는 비었으며, 검색 도구가 작성일 기준 필터를 제공하지 않는 점이 원인으로 보임. 참고: Claude 관련 글은 2026-11-25 이후 브런치 글을 더 찾지 못함."
+}
