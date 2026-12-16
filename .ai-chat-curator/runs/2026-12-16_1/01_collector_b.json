@@ -1,0 +1,160 @@
+{
+  "perspective": "b",
+  "period": {"from": "2026-12-10", "to": "2026-12-16"},
+  "queries": [
+    "ChatGPT 기업 업무 도입 2026년 12월",
+    "Claude Anthropic 기업 보고서 업무 자동화 뉴스 December 2026",
+    "Gemini 구글 워크스페이스 직장인 회의록 메일 AI타임스",
+    "AI workplace employees policy ChatGPT Claude Gemini TechCrunch The Verge December 2026",
+    "생성형 AI 직장인 업무 활용 기사 전자신문 ZDNet Korea 12월 2026",
+    "OpenAI GPT-6.3 Astra ChatGPT news workers",
+    "AI 개인정보 저작권 규제 기업 사내 AI 사용 금지 2026년 12월",
+    "Claude Duet 클로드 듀엣 출시 선제형 AI 에이전트",
+    "AI 기본법 개인정보위 생성형 AI 가이드 직장인 주의 12월",
+    "제미나이 구글 AI 업데이트 12월 보도",
+    "Gemini Google announces TechCrunch",
+    "챗GPT 클로드 직장인 업무 AI 에이전트 기업 도입 사례 12월 15일"
+  ],
+  "items": [
+    {
+      "id": "b-01",
+      "title": "Claude Duet, 먼저 일을 찾아 처리하는 업무 에이전트 정식 출시 보도",
+      "summary": "Anthropic이 사용자 지시 없이 메일·캘린더·메신저를 살펴 할 일을 파악하고 결과물까지 준비하는 업무용 에이전트 Claude Duet을 내놨다는 보도. 매일 아침 우선순위와 야간 변동, 회의 준비 내용을 정리해 주며, 결제·삭제 같은 고위험 작업은 여전히 사용자 승인을 받는다. 유료 요금제(Pro, Max, Ultra, Team) 대상이다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://www.mt.co.kr/en/tech/2026/12/11/2026121107462793221",
+      "source_name": "머니투데이(영문판)",
+      "source_type": "언론",
+      "published": "2026-12-11",
+      "original_source_url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "claims": [
+        "Claude Duet이 리서치 프리뷰를 마치고 Pro, Max, Ultra, Team 요금제에 제공된다",
+        "승인 요청 빈도가 베타 대비 약 3분의 2 줄었다",
+        "15,000개 이상의 커넥터·플러그인과 연결된다",
+        "iOS, Android, Mac 앱과 웹에서 쓸 수 있다"
+      ],
+      "work_use": "아침 업무 브리핑, 일정 충돌 확인, 회의 준비, 메일 답장 초안",
+      "note": "기사에 원출처 링크 없음. original_source_url은 이미 제안한 링크(links.txt)와 같은 공식 글이라 정리 단계에서 중복 판단 필요"
+    },
+    {
+      "id": "b-02",
+      "title": "ChatGPT 채팅과 워크 탭 통합, 대화 중 바로 에이전트 실행",
+      "summary": "OpenAI가 ChatGPT의 채팅 탭과 워크 탭을 하나로 합쳐, 대화하다 복잡한 요청이 나오면 추론 수준을 올리거나 워크로 넘어가게 했다는 보도. 추론 수준이 중간 이상이면 슬라이드·웹사이트 제작, 클라우드 파일 편집, 브라우저 업무 처리 도구를 쓸 수 있다. 일부 유료 이용자는 고성능 모델 사용 시간이 줄었다고 지적했고 OpenAI도 한도에 더 빨리 닿을 수 있다고 인정했다.",
+      "type_guess": "주의할 점",
+      "tools": ["ChatGPT"],
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218460",
+      "source_name": "AI타임스",
+      "source_type": "언론",
+      "published": "2026-12-15",
+      "original_source_url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt",
+      "claims": [
+        "ChatGPT의 채팅 탭과 워크 탭이 하나로 통합됐다",
+        "적용 대상은 Plus, Pro, Business이며 Enterprise는 수주 내 순차 제공된다",
+        "ChatGPT와 Codex가 사용량 한도를 공유하고 인스턴트 텍스트 대화는 기존처럼 무제한이다",
+        "헤비 유저는 이전보다 빨리 한도에 도달할 수 있다"
+      ],
+      "work_use": "자료 작성·슬라이드 제작·구독 해지 같은 반복 업무를 대화창에서 에이전트에 맡길 때, 한도 소진 주의"
+    },
+    {
+      "id": "b-03",
+      "title": "구글 제미나이 에이전트 한국 무료 출시, 일정·메일 먼저 알림",
+      "summary": "구글이 일정·메일 관리와 웹 작업을 맡는 제미나이 에이전트를 한국을 시작으로 미국·캐나다·호주에 무료로 내놨다는 보도. 매일 아침 Gmail·캘린더 기반으로 일정과 우선순위를 브리핑하고, 일정 겹침이나 급한 메일이 있을 때만 알린다. 제미나이 라이브에도 문서 작성 등 에이전트 기능이 붙었다. 결제, 업체 전화 대행 등 일부 기능은 미국에서만 된다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "https://byline.network/2026/12/15_google/",
+      "source_name": "바이라인네트워크",
+      "source_type": "언론",
+      "published": "2026-12-15",
+      "original_source_url": null,
+      "claims": [
+        "제미나이 에이전트가 한국에서 무료로 출시됐다",
+        "Gmail·캘린더·Drive·사진 연동 개인화(Personal Intelligence)를 쓴다",
+        "구글 페이 결제, 업체 전화 대행, 구글 메시지 연동은 미국 한정이다",
+        "제미나이 라이브 무료 제공은 70개 이상 언어, 영국·EEA 제외"
+      ],
+      "work_use": "아침 일정·메일 브리핑, 일정 충돌 확인, 급한 메일 알림"
+    },
+    {
+      "id": "b-04",
+      "title": "Claude 매니지드 에이전트에 위험 행동 감시 기능 추가",
+      "summary": "Anthropic이 자체 호스팅 환경의 클로드 매니지드 에이전트에 위험 감지 기능을 더했다는 보도. 클로드가 매일 에이전트 작업 기록을 검토해 데이터 유출, 인증정보 오용, 프롬프트 인젝션 같은 행동을 찾아 관리자에게 알린다. 사후 검토 방식이라 실시간 차단은 못 하고 현재 비공개 베타다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude"],
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218427",
+      "source_name": "AI타임스",
+      "source_type": "언론",
+      "published": "2026-12-14",
+      "original_source_url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/risk-detection",
+      "claims": [
+        "위험 감지 기능은 자체 호스팅 클로드 매니지드 에이전트의 비공개 베타로만 제공된다",
+        "24시간 내 고위험 세션이 3건 이상이면 설정에 따라 에이전트가 자동 중단된다"
+      ],
+      "work_use": "사내에 AI 에이전트를 운영하는 IT·보안 담당자의 감독 체계. 일반 직장인에게는 거리가 있음"
+    },
+    {
+      "id": "b-05",
+      "title": "개인 AI 에이전트에 일상 업무 맡겨 보니, 접근 제한과 책임 소재 쟁점",
+      "summary": "한국경제 칼럼형 기사로, 식당 예약·상품 비교·고객센터 상담을 대신하는 개인 AI 에이전트(Claude Duet, OpenAI의 닷츠 등)를 소개한다. 국내 이통 3사는 대리 상담에 응하지 않기로 했고 네이버도 제한 중이며, 대리 권한과 사고 책임은 정부가 논의 중이라고 전한다. 결과를 그대로 믿지 말고 직접 검증하라는 조언이 핵심이다.",
+      "type_guess": "주의할 점",
+      "tools": ["공통"],
+      "url": "https://www.hankyung.com/article/202612114469g",
+      "source_name": "한국경제",
+      "source_type": "언론",
+      "published": "2026-12-12",
+      "original_source_url": null,
+      "claims": [
+        "국내 이동통신 3사가 AI 대리 고객센터 상담에 응하지 않기로 했다",
+        "네이버가 대리 상담을 제한하고 로그인 연동에 제동을 걸었다",
+        "OECD가 AI 비교 추천이 제휴 업체 상품에 치우칠 수 있다고 지적했다"
+      ],
+      "work_use": "에이전트에 메일·일정·예약 업무를 맡길 때 최종 확인은 사람이 해야 한다는 점"
+    },
+    {
+      "id": "b-06",
+      "title": "제미나이 노트북에 제미나이 4 적용, 자료 기반 분석 개선",
+      "summary": "구글이 리서치 도구 제미나이 노트북의 모델을 제미나이 4로 바꿨다는 보도. 구글 자체 평가로 환각이 93% 줄고 최대 600개 자료 분석과 스프레드시트 수치 계산 신뢰성이 좋아졌다고 한다. 웹 검색을 끄고 올린 자료만으로 답하게 설정하는 기능도 있다. 성능 개선은 구글 AI 유료 구독자에게 순차 적용 중이다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722146",
+      "source_name": "디지털투데이",
+      "source_type": "언론",
+      "published": "2026-12-11",
+      "original_source_url": null,
+      "claims": [
+        "제미나이 노트북이 제미나이 4 기반으로 바뀌어 환각이 93% 줄었다(구글 자체 평가)",
+        "최대 600개 자료를 넣은 분석을 지원한다",
+        "웹 검색 제어 기능은 전체 이용자에게 제공되고 성능 개선은 유료 구독자 대상이다"
+      ],
+      "work_use": "다수 문서·예산 자료를 올려 요약·수치 분석할 때, 올린 자료만 근거로 답하게 하기",
+      "note": "기사는 Ars Technica 보도를 인용했다고만 밝힘, 링크 없음"
+    },
+    {
+      "id": "b-07",
+      "title": "GPT-6.3 Astra, ChatGPT 유료 요금제에 배포, 사용량 3배",
+      "summary": "OpenAI가 새 플래그십 GPT-6.3 Astra를 ChatGPT와 Codex에 순차 배포한다는 보도. Plus, Pro, Business, Edu, Enterprise 대상이며 Plus·Pro·Business는 직전 모델 대비 Astra 사용량이 3배다. 음성·영상 인식과 장시간 지속 모드가 추가됐고 API 가격은 이전 모델과 같다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+      "source_name": "9to5Mac",
+      "source_type": "언론",
+      "published": "2026-12-11",
+      "original_source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "claims": [
+        "Plus, Pro, Business 구독자의 Astra 사용량이 GPT-6.2 Astra 대비 3배다",
+        "무료 요금제는 배포 대상에 포함되지 않는다",
+        "API 가격은 GPT-6.2 Astra와 같고 속도는 25% 빨라졌다"
+      ],
+      "work_use": "유료 요금제 사용 한도 변화. 다만 기사는 코딩 중심이라 일반 사무 업무와의 연결은 약함",
+      "note": "original_source_url이 이미 제안한 링크(links.txt)와 같음. 정리 단계에서 중복 판단 필요. 벤치마크 수치는 회사 발표"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.itworld.co.kr/article/4247615/anthropic-claude-meetings를-통해-업무-현장-협업-강화에-주력.html", "reason": "작성일 2026-11-12로 기간 밖 (Claude Meetings 도입 시 참석자 동의·관리자 승인 거버넌스 권고는 지금도 유효한 주의점)"},
+    {"url": "https://www.etnews.com/20261207000360", "reason": "작성일 2026-12-07로 기간 밖 (AWS·Anthropic, 고객 데이터센터에서 Claude 구동)"},
+    {"url": "https://thenewstack.io/openai-gpt-6-3-astra", "reason": "HTTP 403으로 열리지 않음"},
+    {"url": "https://zdnet.co.kr/view/?no=20261212212202", "reason": "열어 봤으나 에이전트 플랫폼·통신사·메모리 시장 분석 칼럼으로 직장인 업무 장면과 연결이 약함"},
+    {"url": "https://openai.com/index/introducing-gpt-6-3-astra/", "reason": "이미 제안한 링크 목록에 있음 (공식 원문)"},
+    {"url": "https://claude.com/changelog/claude-duet-out-of-research-preview", "reason": "이미 제안한 링크 목록에 있음 (공식 원문)"}
+  ],
+  "notes": "기간 안 보도는 에이전트형 기능(Duet, ChatGPT Work 통합, 제미나이 에이전트)에 몰려 있다. b-01과 b-07은 원출처가 이미 제안한 공식 링크와 같으므로 중복 병합 대상일 수 있다. b-02(ChatGPT 워크 통합)와 b-03(제미나이 에이전트 한국 출시)은 원출처 공식 글이 links.txt에 없다. 영문 검색은 해외 매체(The Verge, Reuters, Ars Technica 등)가 도구 접근 제한으로 도메인 지정이 막혀 TechCrunch 최근 글(기간 밖 11-19 이전)만 확인했다. 규제·개인정보 기사는 기간 안 신규 보도를 찾지 못했다(개인정보위 생성형 AI 가이드는 2026-05 자료). 요약 속 수치는 모두 보도 기준이며 판정하지 않았다."
+}

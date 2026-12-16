@@ -1,0 +1,154 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "source_type": "공식",
+          "published": "2026-12-14",
+          "what": "구글 공식 블로그 'Meet the new Gemini agent'(Josh Woodward). 미국·캐나다·호주·한국의 '자격 있는 이용자'에게 무료(at no cost to eligible users), Android·iOS·웹·macOS·Windows, 다른 국가는 내년 초. 매일 아침 대화창에 우선순위·일정 겹침·메일·캘린더 요약, 겹치기 예약·급한 메일 등은 필요할 때만 알림. Google Pay 결제는 미국 한정, 업체 전화는 미국·캐나다·호주·뉴질랜드(한국 제외), Google Messages 연동은 Android 베타로 미국 모바일·Google AI 구독자 한정. Gemini Live 에이전트 기능은 70개 이상 언어로 무료, 영국·EEA 제외. 페이지 자체에는 날짜 표기 없음, 게시일은 blog.google RSS 피드 기준"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+          "source_type": "공식",
+          "published": "2026-12-14",
+          "what": "업그레이드된 Gemini Live가 Android·iOS에서 전 세계 순차 제공, 70개 이상 언어·방언 무료. 일부 기능은 설정 또는 구독 필요. 이 글에는 영국·EEA 제외 문구 없음(제외 문구는 위 에이전트 글에 있음). 게시일은 RSS 피드 기준"
+        },
+        {
+          "url": "https://byline.network/2026/12/15_google/",
+          "source_type": "언론",
+          "published": "2026-12-15",
+          "what": "원 보도. 구글이 14일 발표, 한국·미국·캐나다·호주 순차 제공·무료, 결제·업체 전화·구글 메시지는 미국 한정이라고 보도. 구글 공식 글 링크는 없음"
+        },
+        {
+          "url": "https://9to5google.com/2026/12/15/googles-gemini-agent-will-win-because-its-already-everywhere",
+          "source_type": "언론",
+          "published": "2026-12-15",
+          "what": "12월 14일 Gemini 앱에 출시, 미국·캐나다·호주·한국 무료로 순차 제공, 더 많은 국가는 내년 초"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "무료지만 '자격 있는 이용자' 대상이며 순차 제공이라 아직 안 보이는 계정이 있을 수 있음. 한국에서는 Google Pay 결제·업체 전화·Google Messages 연동을 쓸 수 없음. Google Messages 연동은 미국 Android, Google AI 구독자만 쓸 수 있는 베타. Gemini Live 새 기능은 Android·iOS 앱에서만 제공되고 영국·EEA는 제외. 11월 17~18일 발표된 '제미나이 태스크' 무료화(6개국)와는 별도 발표이므로 문안에서 섞지 말 것",
+      "corrected_claim": "업체 전화 대행은 '미국 한정'이 아니라 미국·캐나다·호주·뉴질랜드에서 제공(한국은 해당 없음). Google Messages 연동은 미국 Android에서 Google AI 구독자만 쓸 수 있는 베타. Google Pay 결제는 미국 한정이 맞음",
+      "note": "핵심 주장(한국 무료 출시, 아침 브리핑)은 공식 출처로 확인. 업체 전화가 미국 한정이라는 세부 주장이 공식 내용과 달라 부분 확인으로 판정함. 순차 제공 조건도 있음"
+    },
+    {
+      "cid": "C02",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://claude.com/changelog/request-full-microsoft-365-files",
+          "source_type": "공식",
+          "published": "2026-12-11",
+          "what": "파일을 저장할 수 있는 Claude 앱에서 Microsoft 365 커넥터로 텍스트만이 아니라 원본 파일 전체를 요청하고, 세션에 저장된 사본으로 작업. 대상은 개인 Pro·Max·Ultra와 조건을 갖춘 Team·Enterprise 조직. 정식 출시(generally available)로 표기"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "유료 요금제만 해당(Pro·Max·Ultra, 조건 갖춘 Team·Enterprise). 무료 요금제는 해당 없음. Microsoft 365 커넥터를 연결해야 하고, 파일을 저장할 수 있는 Claude 앱에서만 됨. Team·Enterprise의 조건은 페이지에 나오지 않음",
+      "corrected_claim": "변경 기록은 '순차 제공'이 아니라 정식 출시(generally available)로 표기함. 순차 적용 여부는 페이지에 나오지 않음",
+      "note": "철회·변경 공지는 찾지 못함"
+    },
+    {
+      "cid": "C03",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt",
+          "source_type": "공식",
+          "published": "unknown",
+          "what": "OpenAI 도움말(절대 날짜 없이 '최근 갱신'만 표시). 채팅·워크 탭을 없애고 하나로 합침. Plus·Pro·Business는 전 세계 순차 제공, Enterprise는 몇 주 안에 제공. Plus·Pro·Business는 ChatGPT와 Codex가 사용량 한도 하나를 같이 씀. Instant 텍스트 채팅은 무제한이며 한도에 포함되지 않음. 고급 모델·복잡한 작업이 한도를 더 많이 쓴다고 하면서도 '대부분은 전보다 자주 초기화를 기다릴 필요가 없을 것'이라고 함. Plus는 주간 한도 외에 5시간 한도에도 걸릴 수 있음. Codex는 데스크톱 앱에서 따로 씀"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218460",
+          "source_type": "언론",
+          "published": "2026-12-15",
+          "what": "12월 14일(현지) 발표, @ChatGPT 공식 X 게시 인용. 일부 유료 구독자가 고성능 모델 사용 시간이 줄었다고 불만. OpenAI가 TechCrunch에 '일부 헤비 유저는 전보다 빨리 한도에 닿을 수 있다'고 밝혔다고 보도"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "Plus·Pro·Business에 순차 제공되고 Enterprise는 몇 주 뒤에 제공. 한도 공유는 Plus·Pro·Business만 해당. Instant 텍스트 채팅은 무제한이라 한도에 들어가지 않음. 고급 추론·음성·이미지 생성은 한도를 씀(AI타임스 보도)",
+      "corrected_claim": "'헤비 유저는 전보다 빨리 한도에 닿는다'는 공식 도움말에 그대로 나오지 않는다. 도움말에는 '고급 모델과 복잡한 작업이 한도를 더 쓰지만 대부분은 전보다 자주 기다리지 않을 것'이라고만 있다. '일부 헤비 유저는 빨리 닿을 수 있다'는 OpenAI 발언은 TechCrunch를 인용한 AI타임스 보도로만 확인했다. 적용 대상은 Plus·Pro·Business(순차)이고 Enterprise는 몇 주 안에 제공",
+      "note": "탭 통합·대상·한도 공유는 공식 도움말로 확인. 헤비 유저 관련 주장은 언론 보도로만 확인돼 부분 확인. TechCrunch·TechRepublic 원문은 열리지 않음(403, 다시 시도하지 않음). 롤백·중단 보도는 찾지 못함"
+    },
+    {
+      "cid": "C04",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://www.hankyung.com/article/202612114469g",
+          "source_type": "언론",
+          "published": "2026-12-12",
+          "what": "한국경제 기사. 이통 3사가 개인 AI 에이전트 '피클'을 통한 고객센터 대리 상담에 응하지 않기로 했다고 보도(회사명은 명시하지 않음). 네이버가 피클의 대리 상담을 먼저 제한했고, 12월 초 네이버 계정 로그인 연동도 막았다고 보도. OECD가 지난달 보고서에서 AI 에이전트가 판매자·AI 제공자의 이해관계 때문에 더 맞는 상품을 놓치게 할 수 있다고 지적했다고 인용(보고서 링크 없음). '제휴 숙소만 비교' 예시는 기자의 설명"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "이통 3사·네이버의 제한은 특정 서비스(피클)의 대리 상담에 관한 것이며, AI 대리 상담 전반을 막았다는 뜻이 아님. 이통 3사·네이버의 공식 입장문은 확인하지 못함. OECD 내용은 기사 인용이며, 검색으로 찾은 OECD 'Competition and Agentic AI' 보고서 페이지는 열리지 않아(403) 직접 확인하지 못함",
+      "corrected_claim": "이통 3사는 AI 대리 상담 전반이 아니라 AI 에이전트 '피클'을 통한 고객센터 대리 상담에 응하지 않기로 했다(한국경제 보도). 네이버도 피클의 대리 상담을 제한하고 12월 초 로그인 연동을 막았다(한국경제 보도). OECD는 AI 에이전트 추천이 판매자·제공자 이해관계 때문에 소비자에게 가장 맞는 상품을 놓치게 할 수 있다고 지적했다(기사 인용)",
+      "note": "공식 출처 없이 신뢰할 수 있는 매체 보도만 있어 부분 확인. 질문거리 문안이라면 '보도에 따르면'으로 써야 함"
+    },
+    {
+      "cid": "C05",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://workspaceupdates.googleblog.com/2026/07/notebooklm-now-gemini-notebook.html",
+          "source_type": "공식",
+          "published": "2026-07-16",
+          "what": "NotebookLM이 Gemini Notebook으로 이름이 바뀜. 기존 공유 노트북·링크는 자동으로 넘어감"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/",
+          "source_type": "공식",
+          "published": "2026-11-16",
+          "what": "자료로 대화형 사이트 만들기 기능을 웹에서 전 세계 순차 제공, 모바일 앱은 곧 제공, 18세 이상(Workspace 포함)"
+        },
+        {
+          "url": "https://support.google.com/gemininotebook/answer/18945748",
+          "source_type": "공식",
+          "published": "unknown",
+          "what": "사이트 만들기 도움말. 18세 이상만, 사용량 한도 적용. 'PC 전용'이라는 표현은 없음"
+        },
+        {
+          "url": "https://support.google.com/gemininotebook/answer/16213268",
+          "source_type": "공식",
+          "published": "unknown",
+          "what": "노트북당 자료(메모 제외) 수: 무료 50, Plus 100, Pro 300, Ultra 500/600. 변경될 수 있다고 명시"
+        },
+        {
+          "url": "https://support.google.com/gemininotebook/answer/17670842",
+          "source_type": "공식",
+          "published": "unknown",
+          "what": "사용량은 주간 한도에 닿을 때까지 5시간마다 다시 채워짐. Plus 2배·Pro 4배·Ultra는 Pro의 5배 또는 20배. 숫자로 된 주간 한도는 없음"
+        },
+        {
+          "url": "https://www.gpters.org/news/post/제미나이-노트북옛-노트북lm-사용법-정리-무료-한도와-사이트-만들기-mx474dxx",
+          "source_type": "실무자",
+          "published": "2026-12-01",
+          "what": "원 글. 위 공식 페이지들을 인용해 정리. 내용이 공식 출처와 일치"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "사이트 만들기는 18세 이상만 가능(Workspace 계정 포함). 지금은 웹에서만 되고 모바일 앱은 '곧' 제공 예정. 무료 계정은 노트북당 자료 50개(메모 제외)이고 한도는 바뀔 수 있음. 주간 한도는 숫자로 공개되지 않음. 원 글 작성일(12-01)은 기간 밖이지만 공식 페이지로 지금도 유효함을 확인함",
+      "corrected_claim": "사이트 만들기는 'PC 웹만'이라기보다 '웹에서 제공, 모바일 앱은 예정'이 공식 표현이다. 나머지(11월 16일 추가, 무료 노트북당 50개, 주간 한도, 이름 변경)는 그대로 맞다",
+      "note": ""
+    },
+    {
+      "cid": "C06",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://openai.com/index/meet-skydive/",
+          "source_type": "공식",
+          "published": "2026-12-14",
+          "what": "macOS용 ChatGPT 데스크톱 앱에서 EEA·스위스·영국을 뺀 모든 Pro 이용자와 전 세계 Business Premium 이용자에게 순차 제공. 제외 지역 Pro와 Windows는 나중에 제공. 한도를 모두 Skydive에 쓸 때 주간 사용 시간: Pro 100 5시간, Pro 200 10시간, Pro 500 기본 25시간·최고 속도 2.7시간, Business Premium 5시간. 속도는 기존 컴퓨터 사용 기능보다 '10배 이상' 빠르고(응답 17배·26배), OSWorld 2.1 작업 완료는 5배 이상 빠름(약 2분 대 11분, 자체 테스트). 메시지 전송·영구 삭제 같은 작업 전에 확인을 받고 몇 초 멈춤. 마우스를 움직이면 언제든 사용자가 직접 조작"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "맥 앱에서만, Pro·Business Premium 이용자만(Plus·무료·일반 Business 해당 없음). 한국 Pro 이용자는 포함(제외는 EEA·스위스·영국). Windows는 추후 제공. 주간 사용 시간은 Pro 등급별로 다르며, 수치는 한도를 모두 Skydive에 썼을 때 기준. 속도 수치는 OpenAI 자체 테스트 결과",
+      "corrected_claim": "'약 5배 빠름'은 OSWorld 2.1 작업 완료 시간 기준(자체 테스트)이다. OpenAI가 내세운 대표 수치는 기존 컴퓨터 사용 기능보다 '10배 이상 빠름'이므로, 문안에 쓸 때 어느 기준인지 밝힐 것",
+      "note": "철회·연기 보도는 찾지 못함"
+    }
+  ]
+}

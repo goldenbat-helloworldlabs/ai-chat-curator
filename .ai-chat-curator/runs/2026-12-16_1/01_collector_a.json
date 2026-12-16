@@ -1,0 +1,178 @@
+{
+  "perspective": "a",
+  "period": {"from": "2026-12-10", "to": "2026-12-16"},
+  "queries": [
+    "workspaceupdates.googleblog.com 목록 (2026-12 게시물)",
+    "anthropic.com/news 목록",
+    "openai.com/news 목록",
+    "claude.com/changelog 목록",
+    "gemini.google/release-notes 목록"
+  ],
+  "items": [
+    {
+      "id": "a-01",
+      "title": "ChatGPT 데스크톱 Skydive: 화면을 보고 앱을 대신 조작",
+      "summary": "맥용 ChatGPT 데스크톱 앱에 음성·텍스트로 화면을 보며 클릭·입력·앱 이동을 대신해 주는 기능이 나왔다. 메시지 전송이나 영구 삭제 같은 행동 전에는 사용자 확인을 거치고, 마우스를 움직이면 바로 직접 제어로 돌아온다. 기존 ChatGPT·Codex 사용량에서 차감되며 요금제별 주간 사용 가능 시간이 다르다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://openai.com/index/meet-skydive/",
+      "source_name": "OpenAI",
+      "source_type": "공식",
+      "published": "2026-12-14",
+      "original_source_url": null,
+      "claims": [
+        "Skydive는 EEA·영국·스위스를 제외한 Pro 사용자와 전 세계 Business Premium 사용자에게 맥에서 먼저 제공된다",
+        "Business Premium 기준 전체 한도를 쓰면 주당 약 5시간 사용할 수 있다",
+        "이전 컴퓨터 사용 기능보다 약 5배 빠르다(OpenAI 자체 벤치마크 기준)"
+      ],
+      "work_use": "반복적인 앱 입력·양식 작성·여러 단계 업무를 맡길 때"
+    },
+    {
+      "id": "a-02",
+      "title": "OpenAI가 본 기업 AI 활용 격차와 에이전트 비중",
+      "summary": "OpenAI가 자사 기업 고객 데이터를 바탕으로 기업 AI 사용이 빠르게 늘고 상위 기업과 일반 기업의 격차가 커진다고 밝혔다. 기업 출력의 상당 부분이 에이전트 제품에서 나오고, 직군별로는 법무·행정·경영 쪽이 아직 일반 채팅 비중이 높다고 한다. 조직이 업무 흐름을 에이전트 중심으로 다시 짜고 권한·승인 기준을 일찍 정하라는 권고가 들어 있다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://openai.com/index/enterprise-ai-in-2027/",
+      "source_name": "OpenAI",
+      "source_type": "공식",
+      "published": "2026-12-15",
+      "original_source_url": null,
+      "claims": [
+        "2026년 11월 기준 에이전트 제품이 기업 출력 토큰의 76%를 차지한다",
+        "상위 10% 기업의 사용자당 출력 토큰이 일반 기업의 8.1배다",
+        "한 금융사 법무팀이 에이전트로 계약 검토 시간을 75% 줄였다(OpenAI 소개 사례)"
+      ],
+      "work_use": "팀·조직에서 AI 도입 수준을 점검하거나 에이전트 업무 분담 기준을 세울 때"
+    },
+    {
+      "id": "a-03",
+      "title": "Workspace Studio 흐름에 단계별 승인과 Gmail 라벨 트리거 추가",
+      "summary": "구글 Workspace Studio에서 흐름의 개별 단계마다 사람의 승인을 요구하는 설정이 생겼다. 직접 만든 Gmail 라벨을 시작 조건으로 쓸 수 있고, 웹훅 단계에 사용자 지정 헤더를 최대 50개 넣을 수 있다. 라벨 트리거는 메일 도착 시 필터가 라벨을 붙이는 경우에만 작동한다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "http://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html",
+      "source_name": "Google Workspace Updates",
+      "source_type": "공식",
+      "published": "2026-12-14",
+      "original_source_url": null,
+      "claims": [
+        "단계별 승인 토글은 기본 꺼짐이며 켜면 자동 승인 설정보다 우선한다",
+        "이미 받은 메일에 나중에 라벨을 붙여도 흐름이 시작되지 않는다",
+        "Business·Enterprise·Education 등 여러 Workspace 요금제에서 즉시 제공된다"
+      ],
+      "work_use": "메일 접수·보고 승인 같은 반복 업무 자동화 흐름에 사람 확인 단계를 넣을 때"
+    },
+    {
+      "id": "a-04",
+      "title": "Claude가 Microsoft 365 파일 원본을 통째로 가져온다",
+      "summary": "Microsoft 365 커넥터를 쓰면 Claude가 파일의 텍스트만이 아니라 원본 파일 전체를 세션에 복사해 작업할 수 있게 됐다. 파일 저장이 되는 Claude 앱에서 쓸 수 있고, 개인 유료 요금제와 조건을 갖춘 Team·Enterprise에 제공된다.",
+      "type_guess": "업무 팁",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/request-full-microsoft-365-files",
+      "source_name": "Claude 변경 기록",
+      "source_type": "공식",
+      "published": "2026-12-11",
+      "original_source_url": null,
+      "claims": [
+        "Pro·Max·Ultra와 조건을 갖춘 Team·Enterprise에 순차 제공된다",
+        "Microsoft 365 커넥터 설정이 필요하다"
+      ],
+      "work_use": "엑셀·워드·PPT 파일을 서식 포함 그대로 넘겨 수정·분석시킬 때"
+    },
+    {
+      "id": "a-05",
+      "title": "Claude 채팅을 프로젝트로 옮기기(베타)",
+      "summary": "이미 진행한 Claude 채팅을 개인 프로젝트로 옮길 수 있는 기능이 베타로 나왔다. 채팅 옵션 메뉴에서 옮길 프로젝트를 고르면 되고, 한 번 옮기면 되돌릴 수 없다. 새 버전 Projects가 필요하다.",
+      "type_guess": "업무 팁",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/move-chats-into-projects",
+      "source_name": "Claude 변경 기록",
+      "source_type": "공식",
+      "published": "2026-12-14",
+      "original_source_url": null,
+      "claims": [
+        "개인 Pro·Max·Ultra 계정에서 점진적으로 제공되는 베타다",
+        "옮긴 뒤에는 되돌릴 수 없다"
+      ],
+      "work_use": "흩어진 업무 대화를 프로젝트별로 정리해 맥락을 이어 쓸 때"
+    },
+    {
+      "id": "a-06",
+      "title": "Claude의 Salesforce 연동 정식 출시",
+      "summary": "Claude에서 Salesforce 계정 조사, 통화 준비, 파이프라인 검토, 데이터 업데이트를 할 수 있는 연동이 정식 출시됐다. 기존 영업 스킬에 마케팅·Revenue Cloud·B2B Commerce 스킬이 더해졌다. 관리자가 조직 연결을 먼저 해야 하고 사용자는 각자 계정으로 로그인한다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/salesforce-in-claude-is-generally-available",
+      "source_name": "Claude 변경 기록",
+      "source_type": "공식",
+      "published": "2026-12-15",
+      "original_source_url": null,
+      "claims": [
+        "Team·Enterprise 요금제에서 제공된다",
+        "기존 Salesforce 권한이 그대로 적용된다"
+      ],
+      "work_use": "영업·마케팅 담당자의 고객 미팅 준비와 CRM 정리"
+    },
+    {
+      "id": "a-07",
+      "title": "Claude Cowork의 Dispatch 종료, 데이터는 직접 저장",
+      "summary": "Claude Cowork의 Dispatch 기능이 모든 사용자에게 종료됐다. Dispatch 대화·메모리·예약 작업은 자동 이전되지 않아, 필요하면 데스크톱 앱 설정에서 내려받거나 프로젝트로 복사해야 한다. 대안으로 클라우드에서 도는 Cowork를 쓰라는 안내다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/dispatch-is-now-retired",
+      "source_name": "Claude 변경 기록",
+      "source_type": "공식",
+      "published": "2026-12-11",
+      "original_source_url": null,
+      "claims": [
+        "Dispatch로 만든 예약 작업은 더 이상 실행되지 않는다",
+        "데이터 내보내기는 공지 후 최소 30일 가능하나 정확한 마감일은 명시되지 않았다"
+      ],
+      "work_use": "Dispatch로 휴대폰에서 업무를 맡기던 사용자의 데이터 백업과 대체 수단 전환"
+    },
+    {
+      "id": "a-08",
+      "title": "Google Meet, Gmail에서 1:1 통화 걸고 받기",
+      "summary": "Workspace 사용자가 iOS Gmail 앱의 Meet 탭에서 연락처 검색, 새 통화, 통화 기록을 쓸 수 있게 됐다. 안드로이드는 2027년 초, 웹은 추후 제공된다. AI 기능은 아니지만 Workspace 업무 도구 변화로 참고할 만하다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "http://workspaceupdates.googleblog.com/2026/12/make-and-receive-1-1-calls-across-google-meet-in-gmail.html",
+      "source_name": "Google Workspace Updates",
+      "source_type": "공식",
+      "published": "2026-12-15",
+      "original_source_url": null,
+      "claims": [
+        "iOS Gmail 앱은 2026-12-14부터 점진 제공되고 안드로이드는 2027년 초 시작이다"
+      ],
+      "work_use": "메일 앱 안에서 동료와 바로 통화할 때. AI와의 직접 관련성은 낮음"
+    },
+    {
+      "id": "a-09",
+      "title": "Workspace에서 Google Antigravity 사용과 AI 탐색 허브",
+      "summary": "Workspace 업무 계정으로 별도 클라우드 프로젝트 없이 구글 AI 에이전트 개발 플랫폼 Antigravity를 쓸 수 있게 됐다. 조직이 쓸 수 있는 구글 AI 앱·기능·모델을 한곳에서 찾는 AI 탐색 허브도 함께 나왔다. 관리자는 팀 요금제나 선불 크레딧으로 유료 사용을 켠다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "http://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html",
+      "source_name": "Google Workspace Updates",
+      "source_type": "공식",
+      "published": "2026-12-15",
+      "original_source_url": null,
+      "claims": [
+        "Antigravity 접근은 기본 켜짐이고 유료 결제는 기본 꺼짐이다",
+        "Education·Frontline·Essentials·Nonprofits 요금제는 현재 대상이 아니다",
+        "팀 요금제는 최대 200석까지다"
+      ],
+      "work_use": "개발·자동화 담당자가 회사 계정으로 에이전트를 만들고 관리자가 비용을 통제할 때"
+    }
+  ],
+  "skipped": [
+    {"url": "https://openai.com/index/introducing-gpt-6-3-astra/", "reason": "이미 제안·게시한 링크"},
+    {"url": "https://claude.com/changelog/claude-duet-out-of-research-preview", "reason": "이미 제안·게시한 링크"},
+    {"url": "https://claude.com/changelog/claude-design-built-into-claude", "reason": "이미 제안한 Claude Design 변경 기록(claude-design-has-moved-into-claude)과 같은 주제로 보여 중복 가능성, 열어 보지 않음"},
+    {"url": "https://gemini.google/release-notes/", "reason": "이미 제안·게시한 링크(목록에 있음). 12-14~15일 항목에 Gemini 에이전트·맥 컴퓨터 사용·Gemini Live 개선이 있어 별도 URL을 못 찾았음"},
+    {"url": "https://www.anthropic.com/news (보안·정책 글 3건)", "reason": "직장인 업무 활용과 관련도가 낮음(보안 사례, 정책 원칙, 위험 보고서)"},
+    {"url": "https://openai.com/index/ (the-judgement-bubble, dynamic-weird-machine-programming 등)", "reason": "연구·논의성 글로 업무 활용과 거리가 멂, 열어 보지 않음"}
+  ],
+  "notes": "기간 안 공식 발표는 많으나 일부는 이미 제안한 링크라 제외. Gemini 릴리스 노트(이미 제안한 URL) 12-14~15일 항목: 한국 무료 사용자 대상 Mac 컴퓨터 사용, Gemini Agent의 한국어(한국) 무료 제공 등 한국 관련 내용이 있으니 오케스트레이터가 필요하면 해당 URL의 새 항목을 재검토할 것(열어 본 범위는 앞 100000자). claude.com 변경 기록 그 밖의 항목: Salesforce 외 Plugins API GA, 모델 라우터 베타(Enterprise), 채팅 태그 베타(Enterprise), 홈스크린 위젯 베타, VS Code 터미널 읽기 등은 열어 보지 않았다."
+}
