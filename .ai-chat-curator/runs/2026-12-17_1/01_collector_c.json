@@ -1,0 +1,53 @@
+{
+  "perspective": "c",
+  "period": {"from": "2026-12-11", "to": "2026-12-17"},
+  "queries": [
+    "GeekNews ChatGPT Claude Gemini 업무 2026년 12월",
+    "Hacker News Claude ChatGPT Gemini workplace December 2026",
+    "reddit r/ClaudeAI r/ChatGPT work tip limits change December 2026",
+    "클리앙 ChatGPT Claude Gemini 회사 업무 보고서 12월",
+    "ChatGPT Plus usage limits Codex shared reddit users complain",
+    "news.hada.io Claude OR ChatGPT OR Gemini 직장인 업무 활용",
+    "Ask HN Claude ChatGPT Gemini how do you use at work",
+    "Claude 12월 15일 OR 12월 16일 OR 12월 14일 커뮤니티 반응 불만 업무",
+    "Hacker News Dec 15/16 2026 Claude ChatGPT Gemini discussion",
+    "Hacker News AI Digest 2026-12-15 Gemini Claude ChatGPT"
+  ],
+  "items": [
+    {
+      "id": "c-01",
+      "title": "ChatGPT·Codex 사용량 한도 합쳐졌다는 소문, 헤비 유저 불만",
+      "summary": "OpenAI가 ChatGPT와 Codex가 하나의 사용량 한도를 공유하도록 바꿨다는 공지가 Hacker News에서 화제가 됐다. 에이전트 작업으로 한도를 다 쓰면 일반 채팅과 웹 검색까지 막힌다는 불만과, 무료 사용자와 같은 풀을 쓰게 된 정책 단순화라는 옹호가 갈렸다. 적용이 계정마다 순차라 일부는 아직 예전 한도 그대로라는 보고도 있다.",
+      "type_guess": "팩트체크",
+      "tools": ["ChatGPT"],
+      "url": "https://news.ycombinator.com/item?id=50906936",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-12-16",
+      "original_source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "claims": [
+        "2026-12-14부터 Plus·Pro·Business에서 ChatGPT와 Codex가 하나의 사용량 한도를 공유한다(Enterprise는 베타)",
+        "Instant 모델 텍스트 채팅은 한도에 도달해도 계속 무제한이다",
+        "한도를 다 쓰면 일반 채팅과 웹 검색도 막힌다는 커뮤니티 주장은 Instant 외 모델·Work 사용 기준인지 확인이 필요하다",
+        "남은 사용량과 초기화 시점은 설정 > 사용량에서 볼 수 있다",
+        "메시지 편집 후 재전송 기능이 제거됐다는 댓글 주장이 있다(미확인)"
+      ],
+      "work_use": "Work·Codex로 파일 분석이나 에이전트 작업을 많이 돌리는 직장인이 Plus 한도를 어떻게 쓸지 가늠하는 장면"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165", "reason": "작성일 12-07로 기간 밖, 열람 시 외부 수집 중개(tollbit)로 넘어가 본문 수집 불가"},
+    {"url": "https://news.ycombinator.com/item?id=50842439", "reason": "계약서 조용히 수정 건, 기간 밖 12-07 기사이며 접속 429로 확인 못 함"},
+    {"url": "https://news.hada.io/topic?id=38485", "reason": "작성일 12-07, 기간 밖"},
+    {"url": "https://news.hada.io/topic?id=36570", "reason": "작성일 11-04, 기간 밖"},
+    {"url": "https://news.hada.io/topic?id=35866", "reason": "작성일 10-23, 기간 밖"},
+    {"url": "https://news.hada.io/topic?id=35151", "reason": "작성일 10-11, 기간 밖"},
+    {"url": "https://www.clien.net/service/board/park/19269865", "reason": "작성일 09-26, 기간 밖"},
+    {"url": "https://www.majorgeeks.com/content/page/chatgpt_codex_shared_usage_limits.html", "reason": "작성일 11-08, 기간 밖(사전 예고 기사)"},
+    {"url": "https://techradar.com/ai-platforms-assistants/im-already-down-25-percent-in-seven-minutes-chatgpt-plus-users-are-discovering-just-how-quickly-they-can-burn-through-their-new-usage-limits", "reason": "작성일을 확인할 수 없고 본문이 잘려 열리지 않음"},
+    {"url": "https://news.hada.io/topic?id=35773", "reason": "Claude Duet, 이미 제안한 claude.com 링크와 같은 소재(12-11)"},
+    {"url": "https://linux.do/t/topic/3370357", "reason": "개인 계정 문제 한 건, 공감 흐름 확인 안 됨, 업무 연결 약함"},
+    {"url": "https://www.reddit.com/", "reason": "WebSearch가 reddit.com 접근 불가로 막힘, 수집 안 함"}
+  ],
+  "notes": "이번 기간 공개 커뮤니티 수집은 1건뿐이다. Reddit은 검색 도구가 막혀 있어 못 봤다. GeekNews·클리앙 글은 대부분 기간 밖이었다. HN 날짜는 HN 페이지의 '약 1일 전'과 요약 다이제스트(2026-12-16)로 12-16으로 잡았다. 원출처 링크(ChatGPT 릴리스 노트)는 11-23 게시 기록의 링크와 같으므로 curator의 중복 판정에서 주의: 이번 글감은 12-14 항목(한도 공유)이고 11-23 항목(음성 받아쓰기)과 다르다. 참고용으로 Hacker News AI Digest(github HuggerHustle/ai-radar issue 450·496)는 비공식 자동 요약이라 근거로 쓰지 않았다. sources.md 수정 제안: Reddit 접근 불가 사실을 c 관점에 한 줄 남기면 좋다."
+}

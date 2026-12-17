@@ -1,0 +1,91 @@
+{
+  "perspective": "a",
+  "period": {"from": "2026-12-11", "to": "2026-12-17"},
+  "queries": ["ChatGPT release notes December 2026", "Claude release notes December 2026 support.claude.com", "Google Workspace Updates Gemini December 2026", "help.openai.com ChatGPT release notes (fetch)", "claude.com/changelog (fetch)", "workspaceupdates.googleblog.com/2026/12 (fetch)"],
+  "items": [
+    {
+      "id": "a-01",
+      "title": "ChatGPT, Chat·Work 탭 합쳐 한 화면으로",
+      "summary": "ChatGPT에서 Chat과 Work 탭이 사라지고 질문부터 슬라이드·사이트 제작, 웹 작업까지 한 대화에서 이어서 할 수 있게 됐다. 복잡한 요청에는 높은 추론이 자동으로 켜지거나 제안된다. ChatGPT와 Codex는 하나의 사용량을 함께 쓴다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://help.openai.com/en/articles/20001733",
+      "source_name": "OpenAI 도움말",
+      "source_type": "공식",
+      "published": "2026-12-14",
+      "original_source_url": null,
+      "claims": ["12월 14일 ChatGPT에서 별도 Chat·Work 탭이 제거되고 한 화면으로 통합됐다", "Pro·Business에서 제공되고 Plus에는 순차 적용 중이며 Enterprise는 관리자가 켜야 하는 베타다", "ChatGPT와 Codex가 하나의 사용량 한도를 공유하고 Plus는 5시간·주간 한도가 모두 적용된다"],
+      "work_use": "업무에서 ChatGPT로 질문, 자료 작성, 슬라이드 제작을 하는 사람의 화면 구성과 사용량 한도 이해",
+      "note": "상세 페이지에 절대 날짜가 없고 릴리스 노트 12월 14일 항목으로 날짜 확인"
+    },
+    {
+      "id": "a-02",
+      "title": "구글 워크스페이스 비즈니스 요금제에 Gemini 에이전트 확대",
+      "summary": "Business Starter·Standard·Plus에 Gemini for business가 열린다. Standard 이상은 Gmail·문서·드라이브·캘린더에서 에이전트가 여러 단계 작업과 예약 작업을 수행한다. 기존 고객은 관리자가 직접 켜야 한다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "http://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+      "source_name": "Google Workspace Updates 블로그",
+      "source_type": "공식",
+      "published": "2026-12-16",
+      "original_source_url": null,
+      "claims": ["신규 고객은 12월 11일부터, 기존 고객은 12월 16일부터 관리자 옵트인으로 2027년 1월까지 단계적 제공된다", "기존 자가 가입 비즈니스 계정은 관리자 옵트인 전까지 꺼져 있다", "타사 모델과 선불 크레딧은 모든 조직에서 기본 꺼짐이다", "Vault·데이터 리전·셀프 Takeout은 출시 시점에 적용되지 않는다"],
+      "work_use": "회사에서 구글 워크스페이스를 쓰는 직장인이 Gemini 에이전트를 쓰려면 관리자 설정이 필요한 점",
+      "note": "한국 제공 여부는 글에 명시 없음, 교차 확인 필요"
+    },
+    {
+      "id": "a-03",
+      "title": "Claude for PowerPoint, 슬라이드 여러 장 동시에 만들어요",
+      "summary": "Claude for PowerPoint가 슬라이드를 한 장씩이 아니라 여러 장 동시에 만들어 전체 덱이 더 빨리 나온다. 추가하는 덱이나 템플릿의 모양을 따르고 데이터에 맞는 차트를 고른다.",
+      "type_guess": "업무 팁",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides",
+      "source_name": "Claude 변경 내역",
+      "source_type": "공식",
+      "published": "2026-12-16",
+      "original_source_url": null,
+      "claims": ["Claude for PowerPoint가 여러 슬라이드를 병렬로 만든다", "Pro·Max·Team·Enterprise에서 정식 제공되고 웹·Windows·Mac에서 쓸 수 있다"],
+      "work_use": "발표 자료를 회사 템플릿에 맞춰 빠르게 초안 잡을 때"
+    },
+    {
+      "id": "a-04",
+      "title": "Claude for Word, 상대방 수정본에 단 수정을 변경 내용으로 한곳에서 검토",
+      "summary": "상대방이 수정한 문서를 Claude가 검토하면 Claude의 수정이 변경 내용 추적으로 한곳에 모여 하나씩 수락·거절할 수 있다. 계약서 검토 같은 업무에 맞춘 기능이다.",
+      "type_guess": "업무 팁",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/claude-for-word-redlining",
+      "source_name": "Claude 변경 내역",
+      "source_type": "공식",
+      "published": "2026-12-16",
+      "original_source_url": null,
+      "claims": ["Claude for Word가 상대방 수정본에 대한 수정을 변경 내용 추적으로 한곳에 보여 준다", "Pro·Max·Team·Enterprise 요금제의 Word 애드인에서 제공된다"],
+      "work_use": "계약서·보고서 수정본을 주고받는 검토 업무"
+    },
+    {
+      "id": "a-05",
+      "title": "Claude, 내 대화를 프로젝트로 옮길 수 있어요(베타)",
+      "summary": "대화 옵션 메뉴에서 '프로젝트로 이동'을 눌러 내 개인 프로젝트로 기존 대화를 옮길 수 있다. 한 번 옮기면 되돌릴 수 없다. 개인 계정 Pro·Max·Ultra 베타이며 새 버전 프로젝트가 필요하다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/move-chats-into-projects",
+      "source_name": "Claude 변경 내역",
+      "source_type": "공식",
+      "published": "2026-12-14",
+      "original_source_url": null,
+      "claims": ["대화를 개인 프로젝트로 옮기는 기능이 Pro·Max·Ultra 개인 계정에서 베타로 나왔다", "대화 이동은 되돌릴 수 없다", "새 버전 프로젝트가 필요하고 순차 제공 중이라 모두에게 보이지는 않는다"],
+      "work_use": "업무별로 흩어진 대화를 프로젝트로 정리할 때"
+    }
+  ],
+  "skipped": [
+    {"url": "https://help.openai.com/articles/20001732", "reason": "이미 제안한 링크 (Plus 확대 항목은 12-15 날짜지만 같은 링크)"},
+    {"url": "https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt", "reason": "posted.md 중복"},
+    {"url": "https://help.openai.com/articles/20001708", "reason": "posted.md 중복"},
+    {"url": "https://claude.com/changelog/claude-design-built-into-claude", "reason": "같은 주제를 12-07 항목으로 이미 제안(Claude Design 이전)"},
+    {"url": "https://openai.com/index/introducing-gpt-6-3-astra/", "reason": "posted.md 중복"},
+    {"url": "https://help.openai.com/articles/20001745", "reason": "Skydive는 Mac·Pro 및 프리미엄 Business 한정이라 일반 직장인 관련도 낮음"},
+    {"url": "http://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html", "reason": "개발자·관리자 중심, 업무 관련도 낮음"},
+    {"url": "https://claude.com/changelog/mcp-tunnels-is-generally-available", "reason": "IT 관리자·개발자용"},
+    {"url": "https://claude.com/changelog/voice-conversations-in-claude-code", "reason": "Claude Code 개발자용"}
+  ],
+  "notes": "ChatGPT 릴리스 노트 12월 15일 항목 'Read Aloud 새 음성(기존 음성 2027-01-05 종료)'은 개별 링크가 없어 제외. ChatGPT 도움말 20001733 상세 글에는 절대 날짜가 없다. sources.md의 gemini.google.com/updates는 이번에 열지 않았다."
+}

@@ -31,3 +31,4 @@
 | 2026-12-14 | ChatGPT에 회의 녹화 영상 올려 요약 맡기기 | 업무 팁 | ChatGPT | https://help.openai.com/articles/20001708 | 제안 |
 | 2026-12-15 | ChatGPT 음성, 예전 음성 종료 후 달라진 점 | 주의할 점 | ChatGPT | https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt | 제안 |
 | 2026-12-16 | Claude에서 엑셀·워드·PPT 원본 파일 통째로 불러와 작업하기 | 업무 팁 | Claude | https://claude.com/changelog/request-full-microsoft-365-files | 제안 |
+| 2026-12-17 | Gemini 에이전트 한국 포함 제공 | 소식 | Gemini | https://gemini.google/kr/release-notes/ | 제안 |

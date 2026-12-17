@@ -1,0 +1,215 @@
+{
+  "run_id": "2026-12-17_1",
+  "feedback_applied": "반응 기록 없음 — 기본 비중으로 고름(유형 4종·도구 4분류가 섞이게, 질문거리 1건 포함)",
+  "candidates": [
+    {
+      "cid": "C01",
+      "title": "ChatGPT, Chat·Work 탭 합치고 ChatGPT·Codex 사용량 한도도 공유",
+      "type": "소식",
+      "tools": ["ChatGPT"],
+      "primary": {"url": "https://help.openai.com/en/articles/20001733", "source_type": "공식", "name": "OpenAI 도움말", "published": "2026-12-14"},
+      "secondary": [
+        {"url": "https://news.ycombinator.com/item?id=50906936", "source_type": "커뮤니티", "name": "Hacker News", "published": "2026-12-16"},
+        {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "source_type": "공식", "name": "OpenAI 릴리스 노트(12-14 항목)", "published": "2026-12-14"}
+      ],
+      "summary": "12월 14일 ChatGPT에서 Chat·Work 탭이 한 화면으로 합쳐졌고, ChatGPT와 Codex가 하나의 사용량 한도를 함께 쓴다. Pro·Business 제공, Plus 순차 적용, Enterprise는 관리자가 켜는 베타. 커뮤니티에서는 한도를 다 쓰면 일반 채팅·웹 검색까지 막힌다는 불만이 나왔으나 Instant 모델 텍스트 채팅은 무제한이라는 공식 설명과 엇갈려 확인이 필요하다.",
+      "claims": [
+        "12월 14일 ChatGPT에서 별도 Chat·Work 탭이 제거되고 한 화면으로 통합됐다",
+        "Pro·Business에서 제공되고 Plus에는 순차 적용 중이며 Enterprise는 관리자가 켜야 하는 베타다",
+        "ChatGPT와 Codex가 하나의 사용량 한도를 공유하고 Plus는 5시간·주간 한도가 모두 적용된다",
+        "Instant 모델 텍스트 채팅은 한도에 도달해도 무제한이다",
+        "한도를 다 쓰면 일반 채팅과 웹 검색도 막힌다는 커뮤니티 주장은 Instant 외 모델·Work 사용 기준인지 확인 필요",
+        "남은 사용량과 초기화 시점은 설정 > 사용량에서 볼 수 있다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "ChatGPT를 매일 쓰는 직장인의 화면 구성과 사용량 한도가 바뀜. 한도 소진 시 업무가 막힐 수 있음",
+      "recommend": true,
+      "recommend_reason": "영향 범위가 넓고 이번 주 가장 큰 ChatGPT 변화. 커뮤니티 과장 가능성이 있어 확인 후 정확한 범위만 전달. 11-23 게시 기록의 릴리스 노트 링크와 주소만 같고 내용은 다른 항목(음성 받아쓰기 vs 한도 공유)",
+      "from_items": ["a-01", "c-01"]
+    },
+    {
+      "cid": "C02",
+      "title": "Gemini 에이전트, 한국 포함 4개국 전체 사용자에게 제공",
+      "type": "소식",
+      "tools": ["Gemini"],
+      "primary": {"url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/", "source_type": "언론", "name": "TechCrunch", "published": "2026-12-14"},
+      "secondary": [],
+      "summary": "Gemini 앱에 에이전트 탭이 열려 Gmail·캘린더·드라이브를 연결하고 메일 처리·조사·업체 전화 문의를 한 번의 요청으로 맡길 수 있다. 미국·캐나다·호주·한국 전체 사용자에게 순차 제공. 공식 발표 확인이 필요하다.",
+      "claims": [
+        "Gemini 에이전트가 2026-12-14부터 미국·캐나다·호주·한국의 모든 사용자에게 제공되기 시작했다",
+        "Gemini 에이전트는 Gmail·캘린더·드라이브·문서·시트와 웹을 한 요청으로 오가며 작업한다",
+        "Gemini 에이전트가 업체에 전화해 재고·가격 확인과 예약을 한다",
+        "Gemini Live가 70개 이상 언어로 확대됐다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "메일·일정·문서를 오가는 반복 업무를 맡길 수 있고 한국 포함이라 바로 써 볼 수 있음. 12-13 게시 기록의 Gemini 앱 플러그인과는 다른 기능",
+      "recommend": true,
+      "recommend_reason": "Gemini 쪽 유일한 상 관련도 소식. 공식 출처가 없어 교차 확인 필수(한국 제공 여부, 요금제 조건)",
+      "from_items": ["b-01"]
+    },
+    {
+      "cid": "C03",
+      "title": "회사 Workspace에서 Gemini 에이전트 쓰려면 관리자가 켜야 해요",
+      "type": "주의할 점",
+      "tools": ["Gemini"],
+      "primary": {"url": "http://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html", "source_type": "공식", "name": "Google Workspace Updates 블로그", "published": "2026-12-16"},
+      "secondary": [],
+      "summary": "Business Starter·Standard·Plus에 Gemini 에이전트가 확대된다. 기존 고객은 관리자 옵트인 전까지 꺼져 있고 타사 모델·선불 크레딧은 기본 꺼짐, Vault·데이터 리전은 출시 시점에 적용되지 않는다. 한국 제공 여부는 글에 명시가 없다.",
+      "claims": [
+        "신규 고객은 12월 11일부터, 기존 고객은 12월 16일부터 관리자 옵트인으로 2027년 1월까지 단계적 제공된다",
+        "기존 자가 가입 비즈니스 계정은 관리자 옵트인 전까지 꺼져 있다",
+        "타사 모델과 선불 크레딧은 모든 조직에서 기본 꺼짐이다",
+        "Vault·데이터 리전·셀프 Takeout은 출시 시점에 적용되지 않는다",
+        "한국 포함 제공 지역 확인 필요"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "회사 계정으로 워크스페이스를 쓰는 직장인에게 해당하나 관리자 설정이 전제라 직접 바꿀 수 있는 범위가 제한적",
+      "recommend": true,
+      "recommend_reason": "C02와 같은 Gemini 에이전트 줄기라 C02와 겹치면 하나만 쓰는 예비 후보. 유형을 주의할 점으로 다양화",
+      "from_items": ["a-02"]
+    },
+    {
+      "cid": "C04",
+      "title": "Claude for PowerPoint, 슬라이드 여러 장을 동시에 만들어요",
+      "type": "업무 팁",
+      "tools": ["Claude"],
+      "primary": {"url": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides", "source_type": "공식", "name": "Claude 변경 내역", "published": "2026-12-16"},
+      "secondary": [],
+      "summary": "Claude for PowerPoint가 슬라이드를 한 장씩이 아니라 여러 장 동시에 만들어 덱 전체가 빨리 나온다. 추가한 덱·템플릿의 모양을 따르고 데이터에 맞는 차트를 고른다. Pro·Max·Team·Enterprise, 웹·Windows·Mac.",
+      "claims": [
+        "Claude for PowerPoint가 여러 슬라이드를 병렬로 만든다",
+        "Pro·Max·Team·Enterprise에서 정식 제공되고 웹·Windows·Mac에서 쓸 수 있다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "발표 자료 초안을 회사 템플릿에 맞춰 빠르게 만드는 일상 업무",
+      "recommend": true,
+      "recommend_reason": "바로 써 볼 수 있는 팁. 12-16 게시 기록(Claude 원본 파일 불러오기)과는 다른 기능이라 중복 아님",
+      "from_items": ["a-03"]
+    },
+    {
+      "cid": "C05",
+      "title": "Claude for Word, 상대방 수정본에 단 수정을 변경 내용으로 한곳에서 검토",
+      "type": "업무 팁",
+      "tools": ["Claude"],
+      "primary": {"url": "https://claude.com/changelog/claude-for-word-redlining", "source_type": "공식", "name": "Claude 변경 내역", "published": "2026-12-16"},
+      "secondary": [],
+      "summary": "상대방이 수정한 문서를 Claude가 검토하면 Claude의 수정이 변경 내용 추적으로 모여 하나씩 수락·거절할 수 있다. 계약서 검토 같은 업무용. Pro·Max·Team·Enterprise Word 애드인.",
+      "claims": [
+        "Claude for Word가 상대방 수정본에 대한 수정을 변경 내용 추적으로 한곳에 보여 준다",
+        "Pro·Max·Team·Enterprise 요금제의 Word 애드인에서 제공된다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "계약서·보고서 수정본을 주고받는 직무(법무·영업·기획)에 해당",
+      "recommend": false,
+      "recommend_reason": "좋은 팁이나 Claude 후보가 이미 추천에 2건(C04·C06)이라 한 도구 쏠림을 피하려 비추천. C04 탈락 시 대체",
+      "from_items": ["a-04"]
+    },
+    {
+      "cid": "C06",
+      "title": "Claude 대화를 프로젝트로 옮기면 되돌릴 수 없어요(베타)",
+      "type": "주의할 점",
+      "tools": ["Claude"],
+      "primary": {"url": "https://claude.com/changelog/move-chats-into-projects", "source_type": "공식", "name": "Claude 변경 내역", "published": "2026-12-14"},
+      "secondary": [],
+      "summary": "대화 옵션 메뉴의 '프로젝트로 이동'으로 기존 대화를 개인 프로젝트로 옮길 수 있다. 한 번 옮기면 되돌릴 수 없고 새 버전 프로젝트가 필요하며 순차 제공이라 모두에게 보이지는 않는다. 개인 계정 Pro·Max·Ultra 베타.",
+      "claims": [
+        "대화를 개인 프로젝트로 옮기는 기능이 Pro·Max·Ultra 개인 계정에서 베타로 나왔다",
+        "대화 이동은 되돌릴 수 없다",
+        "새 버전 프로젝트가 필요하고 순차 제공 중이라 모두에게 보이지는 않는다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "업무별로 흩어진 대화를 정리하려는 개인 계정 사용자. 12-01 게시 기록(Team 프로젝트 기본 켜짐)과는 다른 변경",
+      "recommend": true,
+      "recommend_reason": "'되돌릴 수 없다'는 실수 방지 정보라 주의할 점 유형으로 적합",
+      "from_items": ["a-05"]
+    },
+    {
+      "cid": "C07",
+      "title": "회사 CRM 데이터를 ChatGPT·Claude·Gemini에서 바로 쓰게 된다면?",
+      "type": "질문거리",
+      "tools": ["공통"],
+      "primary": {"url": "https://zdnet.co.kr/view/?no=20261216140039", "source_type": "언론", "name": "ZDNet Korea", "published": "2026-12-16"},
+      "secondary": [],
+      "summary": "세일즈포스가 기업이 고른 외부 AI(ChatGPT·Claude·Gemini)에서 자사 데이터·기능을 쓰게 하는 'AI포스'를 내놨다. 기존 접근 권한·보안 정책이 유지되고 제미나이로 정보를 바꿀 때는 사용자 승인을 거친다. 아데코그룹의 93% 시간 단축은 회사 측 주장. 소식을 '여러분 회사 데이터는 어디까지 AI에 연결하나요?' 질문거리로 바꿈.",
+      "claims": [
+        "세일즈포스 AI포스로 챗GPT·클로드·제미나이에서 세일즈포스 데이터와 기능을 쓸 수 있다",
+        "외부 AI 사용 시에도 기존 데이터 접근 권한과 보안 정책이 유지된다",
+        "아데코그룹이 클로드 연동 후 채용 마케팅 준비 시간을 93% 줄였다(회사 측 주장)"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "영업·CRM 데이터를 쓰는 직장인과 회사의 AI 연동 정책에 관한 토론 소재",
+      "recommend": true,
+      "recommend_reason": "질문거리 1건 확보, 세 도구 공통이라 한 도구 쏠림 방지. 벤더 발표라 효과 수치는 문안에서 빼거나 '회사 측 주장'으로 표기",
+      "from_items": ["b-06"]
+    },
+    {
+      "cid": "C08",
+      "title": "ChatGPT 데스크톱 'Skydive': 음성으로 컴퓨터 조작, Pro 한정에 사용 한도 빠듯",
+      "type": "주의할 점",
+      "tools": ["ChatGPT"],
+      "primary": {"url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/", "source_type": "언론", "name": "TechCrunch", "published": "2026-12-14"},
+      "secondary": [{"url": "https://help.openai.com/articles/20001745", "source_type": "공식", "name": "OpenAI 도움말", "published": "unknown"}],
+      "summary": "데스크톱 ChatGPT 앱에서 말로 컴퓨터를 조작하는 Skydive가 Pro 이용자에게 나왔다. 토큰을 많이 써서 100달러 요금제는 주 약 5시간, 500달러 요금제는 주 약 25시간이 한도로 보도됐다.",
+      "claims": [
+        "ChatGPT 데스크톱 앱의 Skydive가 2026-12-14 Pro 이용자에게 제공됐다",
+        "Skydive는 기존 음성보다 17배 빠르다고 OpenAI가 밝혔다",
+        "100달러 요금제에서 주 약 5시간, 500달러 요금제에서 주 약 25시간 사용 가능하다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "하",
+      "relevance_reason": "고가 Pro 요금제 일부에만 해당해 대부분의 직장인 업무는 바뀌지 않음",
+      "recommend": false,
+      "recommend_reason": "관련도 하라 추천하지 않음. ChatGPT 후보 수 채우기용",
+      "from_items": ["b-04"]
+    },
+    {
+      "cid": "C09",
+      "title": "Claude로 내 폰 위젯 만들기(iOS·안드로이드)",
+      "type": "소식",
+      "tools": ["Claude"],
+      "primary": {"url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/", "source_type": "언론", "name": "TechCrunch", "published": "2026-12-15"},
+      "secondary": [],
+      "summary": "채팅으로 원하는 위젯을 설명하면 앱스토어 심사 없이 홈 화면 위젯을 만들 수 있다. 연결한 앱·웹사이트를 지식 소스로 쓸 수 있고 Pro·Max·Ultra, Android 12 이상 또는 iOS/iPadOS 26.4 이상이 필요하다.",
+      "claims": [
+        "Claude에서 채팅으로 iOS·안드로이드 위젯을 만들 수 있다",
+        "Pro·Max·Ultra 구독자에게 제공된다",
+        "Android 12 이상, iOS·iPadOS 26.4 이상이 필요하다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "하",
+      "relevance_reason": "업무 지표·일정 요약 위젯 정도로 활용되며 당장 업무가 바뀌지는 않음",
+      "recommend": false,
+      "recommend_reason": "관련도 하라 추천하지 않음",
+      "from_items": ["b-03"]
+    }
+  ],
+  "dropped": [
+    {"title": "Claude 탐색(Explore) 페이지, 동료 아티팩트 찾아 쓰기", "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/", "reason": "기간 밖(12-09, 기간 12-11~12-17). 기능은 유효하나 다음 기간 이월 후보"},
+    {"title": "Chrome 속 Gemini, 저장한 스킬 자동 적용", "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/", "reason": "기간 밖(12-10). 업무 팁으로 유효해 Gemini 팁 보강이 필요하면 예외로 재검토 가능"},
+    {"title": "Claude Duet 한국 첫날 써보기(실무자 글)", "url": "https://develog.develrocket.com/@wnqudgus1234/claude-duet-korea", "reason": "중복·업무 약함: Duet 공식 소식을 12-11에 이미 제안했고, 글 내용은 쇼핑 가격 비교로 업무 연동 후기가 아님"},
+    {"title": "ChatGPT 닷츠 전용 이메일 등 수집자가 건너뛴 항목", "url": "https://help.openai.com/articles/20001732", "reason": "posted.md 중복 (2026-12-10 제안)"}
+  ],
+  "distribution": {
+    "type": {"소식": 3, "업무 팁": 2, "주의할 점": 3, "질문거리": 1, "팩트체크": 0},
+    "tools": {"ChatGPT": 2, "Claude": 4, "Gemini": 2, "공통": 1},
+    "recommend_type": {"소식": 2, "업무 팁": 1, "주의할 점": 2, "질문거리": 1},
+    "recommend_tools": {"ChatGPT": 1, "Claude": 2, "Gemini": 2, "공통": 1}
+  },
+  "notes": "후보가 9건으로 10건 내외에 약간 못 미친다: 이번 기간(12-11~12-17)의 유효 수집이 a 5건·b 6건(기간 밖 2건 제외)·c 1건·d 1건뿐이었다. 추천은 6건(C01·C02·C03·C04·C06·C07)이며 문안 한도 5건에 맞추려면 C03(C02와 같은 Gemini 에이전트 줄기)이 예비. 검증에서 빠질 경우 대체 순서는 C05. 중복 판정 메모: 수집 c의 원출처 링크(ChatGPT 릴리스 노트)는 11-23 게시 기록(음성 받아쓰기)과 주소가 같으나 내용이 12-14 한도 공유 항목이라 중복이 아니다. C01은 community_origin이므로 교차 확인에서 '한도 소진 시 채팅·검색까지 막히는지' 주장을 반드시 다룰 것. C02(b-01)와 C03(a-02)은 소비자용 Gemini 앱과 Workspace Business 요금제로 범위가 달라 분리했으나 같은 에이전트 기능일 수 있어 교차 확인에서 관계를 확인할 것. 도구 분포: Claude 후보가 4건으로 절반 미만(44%)이나 추천은 2건으로 제한함. 수집 한계: Reddit 접근 불가, d 관점은 30일 범위에서도 유효 실무자 글 1건뿐."
+}
