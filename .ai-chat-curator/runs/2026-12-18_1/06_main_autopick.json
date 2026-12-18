@@ -1,0 +1,41 @@
+{
+  "pick": 2,
+  "drafts": [
+    {
+      "no": 1,
+      "title": "ChatGPT Chat·Work 탭이 한 대화로 합쳐졌어요",
+      "type": "소식",
+      "eligible": false,
+      "reason": "검증 중 사실 확인으로 반려된 이력 있음"
+    },
+    {
+      "no": 2,
+      "title": "Claude Sheets, 무료 포함 전 요금제 정식 출시",
+      "type": "소식",
+      "eligible": true,
+      "reason": "공식 출처로 확인됨 + 검증 통과"
+    },
+    {
+      "no": 3,
+      "title": "상대방 수정본, Claude for Word로 변경 내용 추적 정리",
+      "type": "업무 팁",
+      "eligible": true,
+      "reason": "업무 팁, 검증 1회차부터 반려 없이 통과"
+    },
+    {
+      "no": 4,
+      "title": "구글과 직접 계약한 Workspace Business, Gemini 에이전트는 관리자가 켜야 해요",
+      "type": "주의할 점",
+      "eligible": false,
+      "reason": "주의할 점인데 교차 확인이 '확인됨'이 아님(부분 확인)"
+    },
+    {
+      "no": 5,
+      "title": "동료가 AI로 쓴 긴 글을 \"검토해 달라\"고 보낸다면?",
+      "type": "질문거리",
+      "eligible": false,
+      "reason": "자동 발송 대상 유형 아님(질문거리)"
+    }
+  ],
+  "rounds": 2
+}

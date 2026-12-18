@@ -1,0 +1,73 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://help.openai.com/en/articles/20001733", "source_type": "공식", "published": "unknown", "what": "도움말 'Bringing Chat and Work together in ChatGPT'(절대 날짜 없이 'Updated' 표기만 있음). 별도 Chat·Work 탭 제거, 한 대화에서 질문부터 사이트·슬라이드 작업까지 이어 감, Codex는 데스크톱 앱에서 별도 유지. Pro·Business 제공, Plus는 롤아웃 중, Enterprise는 소유자가 베타 옵트인하고 역할별 접근 선택. Pro, 대상 셀프서브 워크스페이스의 Business Standard·Premium 좌석, 사용량 공유 Plus 계정은 ChatGPT와 Codex가 사용량 하나를 공유함. 'Text chats on Instant are unlimited', 'You can keep chatting on Instant even after you reach your limit' 확인"},
+        {"url": "https://www.tokenpost.com/news/technology/75079", "source_type": "언론", "published": "2026-12-14", "what": "12월 14일 Pro부터 롤아웃, 같은 주 Plus·Business로 확대 예정, Enterprise는 수 주 안 테스트. 웹 검색·파일 질문·Python 실행은 한도에 포함 안 됨. Plus·Business Standard는 5시간·주간 한도, Pro·상위 Business는 주간 한도"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Plus는 순차 적용이라 아직 안 보일 수 있음. Enterprise는 소유자 옵트인 베타. Business는 워크스페이스 설정에 따라 다를 수 있음. 한도 공유 대상은 Pro·대상 Business 좌석·사용량 공유 Plus 계정. 한도 소진 후에도 Instant 텍스트 채팅은 무제한(남용 방지 조치 적용)이며, 높은 추론·고급 모델·Codex는 한도 초기화를 기다리거나 크레딧 구매(가능 지역). 한국 적용 여부는 공식 문서에 별도 언급 없음",
+      "corrected_claim": null,
+      "note": "도움말 페이지에 절대 작성일이 없어 날짜는 언론(TokenPost 2026-12-14) 기준. 철회·롤백·연기 검색 결과 없음. 수집자가 못 연 대표 링크(20001733)는 직접 열어 내용 일치 확인함. 'Instant 무제한' 주장은 공식 문서로 확인되어 언론 단독 주장 아님"
+    },
+    {
+      "cid": "C02",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://help.openai.com/articles/20001745", "source_type": "공식", "published": "unknown", "what": "도움말 'Using Skydive on your Mac'(절대 날짜 없음). Pro 100·200·500 포함(EEA·영국·스위스 제외), Business Premium 좌석은 ChatGPT 제공 지역 어디서나, Plus·Business Standard 미포함(Standard는 Premium 좌석 요청 가능). macOS 26 이상, ChatGPT Mac 데스크톱 앱 전용. 화면 기록 권한과 손쉬운 사용(또는 'Device Control and Data Access') 권한 필요, 마이크는 선택. 5시간·주간 한도 50% 이상 사용을 처음 감지하면 일시 정지 후 계속 여부를 물음(한도별 1회). Work·Codex와 사용량 공유, 말하지 않을 때도 백그라운드 듣기가 사용량에 포함, 셋 중 하나가 소진되면 나머지도 제한"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Mac 데스크톱 앱 전용, macOS 26 이상. Pro 요금제는 EEA·영국·스위스 제외(한국은 제외 지역 아님). Business Premium 좌석만, Plus·Business Standard 불가. 백그라운드 듣기도 사용량을 소모함. 화면 기록 권한을 주면 화면 내용이 보이므로 민감 정보 노출 주의",
+      "corrected_claim": null,
+      "note": "공식 페이지에 절대 작성일 없음. 후보의 published 2026-12-14는 수집 단계 값이며 이번 확인에서 날짜를 따로 확인하지 못함. 현재 페이지가 게시 중이므로 지금 유효함은 확인"
+    },
+    {
+      "cid": "C03",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/claude-sheets-is-generally-available", "source_type": "공식", "published": "2026-12-17", "what": "'Claude Sheets is now generally available and rolling out on all plans, including Free'. 채팅에서 트래커·예산·모델 요청 시 탭·수식 있는 스프레드시트 생성. Enterprise는 설정을 고르지 않은 대상 조직에 1월 6일 기본 켜짐. 커넥터 연결 시트(원클릭 새로고침), 슬라이더 시나리오·수식 추적, 차트 배치, 워크스루, 피벗 테이블·필터 뷰·함수 추가·대용량 시트 지원"}
+      ],
+      "freshness_ok": true,
+      "caveats": "'롤아웃 중'이라 계정에 따라 바로 안 보일 수 있음. Enterprise 기본 켜짐은 설정을 정하지 않은 '대상 조직'에 한정(대상은 도움말 센터 기준). 한국 관련 별도 언급 없음",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C04",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides", "source_type": "공식", "published": "2026-12-16", "what": "'Claude for PowerPoint now builds several slides at once' 여러 장을 동시에 만들어 덱을 더 빨리 받음. Pro·Max·Team·Enterprise. 웹·Windows·Mac의 지원 버전 PowerPoint에서 정식 제공, 기존 Claude 계정·사용 한도 사용"}
+      ],
+      "freshness_ok": true,
+      "caveats": "무료 요금제 제외. 지원되는 PowerPoint 버전에서만. Claude 사용 한도를 함께 씀",
+      "corrected_claim": null,
+      "note": "claims 두 건은 확인됨. 다만 summary의 '기존 덱·템플릿 모양을 따르고 데이터에 맞는 차트를 고른다'는 이번에 연 변경 내역 페이지에서 확인되지 않았으므로 문안에 쓰지 말 것"
+    },
+    {
+      "cid": "C05",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/claude-for-word-redlining", "source_type": "공식", "published": "2026-12-16", "what": "상대방 수정본(markup) 검토를 요청하면 Claude가 자기 수정을 추적 변경으로 한곳에 모아 하나씩 수락·거부 가능. 변경 내용 추적 모드가 켜져 있을 때 각 수정이 추적 변경으로 표시. Claude for Word 추가 기능, Pro·Max·Team·Enterprise"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Claude for Word 추가 기능 설치 필요, 무료 요금제 제외. Word에서 변경 내용 추적 모드를 켜야 추적 변경으로 표시됨",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C06",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html", "source_type": "공식", "published": "2026-12-16", "what": "Business Starter·Standard·Plus 대상. 기존 직접 셀프서브 Business 고객은 관리자가 1회 옵트인할 때까지 기본 꺼짐(admin.google.com 'AI and agents > Settings > Gemini for business'). 옵트인 롤아웃은 2026-12-16 시작, 2027년 1월까지 확대, 기능 노출에 15일 이상 걸릴 수 있음. 'Google Vault, Data Regions, and self-serve Google Takeout do not apply at launch'. 제3자 모델과 선불 종량제 크레딧은 모든 조직에서 기본 꺼짐. Claude 이름은 언급 없음"},
+        {"url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent", "source_type": "공식", "published": "2026-12-09", "what": "Google Cloud 블로그 'Scaling the Gemini agent for every business'. 관리자가 'Anthropic Claude Opus 5.5 and Claude Sonnet 5.5 on Google Cloud' 옵트인 가능, 외부 모델은 관리자 옵트인으로 제어. 다만 Workspace Business 요금제에서 Claude를 고를 수 있는지는 명시하지 않음"},
+        {"url": "https://letsdatascience.com/news/google-adds-gemini-agent-to-workspace-business-plans-8c6c4143", "source_type": "언론", "published": "2026-12-16", "what": "제3자 모델·선불 크레딧 기본 꺼짐, 관리자 명시적 활성화 필요. Claude 언급 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "기존 고객은 슈퍼 관리자가 옵트인해야 하며 일반 직원이 켤 수 없음. 옵트인 대상은 기존 '직접 셀프서브' Business 고객으로 명시됨(리셀러 경유 고객은 별도 언급 없음). 출시 시점에 Vault·데이터 리전·셀프서브 Takeout 미적용. 제3자 모델·선불 크레딧은 기본 꺼짐. 한국 관련 별도 언급 없음",
+      "corrected_claim": "Workspace Business 요금제 공지(12-16)는 '제3자 모델은 기본 꺼짐'이라고만 하고 Claude를 명시하지 않는다. Claude Opus 5.5·Sonnet 5.5 관리자 옵트인은 Google Cloud 블로그(12-09, 기간 밖)에서 'Google Cloud' 기준으로 발표됐으며, Workspace Business에서 Claude를 고를 수 있는지는 공식 확인되지 않았다. 문안에는 '제3자 모델은 관리자가 켜야 함' 수준으로만 쓸 것",
+      "note": "주장 1~3(요금제·옵트인 일정·Vault/데이터 리전 미지원)은 공식 확인. 주장 4(Workspace 관리자가 Claude 모델 선택)는 일부만 뒷받침되어 전체를 부분 확인으로 판정. Claude 항목을 빼면 나머지는 확인됨 수준"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "perspective": "b",
+  "period": {"from": "2026-12-12", "to": "2026-12-18"},
+  "queries": [
+    "ChatGPT Claude Gemini 직장인 업무 활용 2026년 12월",
+    "Claude Anthropic enterprise news December 2026",
+    "ChatGPT 업데이트 기업 도입 보도 12월 2026 전자신문 OR 지디넷코리아 OR 연합뉴스",
+    "Gemini Google Workspace new feature this week news",
+    "OpenAI ChatGPT announcement this week TechCrunch OR Verge OR Reuters",
+    "Anthropic Claude new feature launch news Cowork OR Claude Code OR Excel December 2026",
+    "AI 직장인 생성형 AI 보안 규제 기업 가이드라인 챗GPT 클로드 제미나이 뉴스 12월",
+    "Claude for Outlook generally available paid plans"
+  ],
+  "items": [
+    {
+      "id": "b-01",
+      "title": "ChatGPT, Chat과 Work 탭 합쳐지고 사용 한도도 하나로",
+      "summary": "OpenAI가 ChatGPT의 Chat과 Work를 한 대화 공간으로 합쳤다. 일상 질문부터 슬라이드 제작, 클라우드 파일 편집, 브라우저 작업까지 한 곳에서 하고, 고급 기능과 Codex 사용량은 Plus·Pro·Business가 공유하는 한도에서 차감된다. Pro부터 12월 14일(미국 동부 기준) 적용이 시작됐고 Plus·Business는 같은 주 후반 적용 예정이다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://www.tokenpost.com/news/technology/75079",
+      "source_name": "TokenPost",
+      "source_type": "언론",
+      "published": "2026-12-14",
+      "original_source_url": null,
+      "claims": [
+        "ChatGPT의 Chat과 Work가 하나의 대화 환경으로 통합됐다",
+        "Plus·Pro·Business에서 고급 기능과 Codex 사용량이 공유 한도로 합산된다",
+        "Instant 모드 텍스트 대화는 무제한이고 웹 검색·파일 질문·Python 실행은 한도를 차감하지 않는다",
+        "Pro는 12월 14일부터, Plus·Business는 같은 주 후반에 순차 적용된다"
+      ],
+      "work_use": "보고서·슬라이드·파일 작업을 한 대화에서 하는 직장인의 ChatGPT 사용 방식과 한도 관리"
+    },
+    {
+      "id": "b-02",
+      "title": "구글 Workspace에 Gemini 에이전트와 '미니' 도입",
+      "summary": "구글이 Workspace에서 큰 목표만 주면 여러 단계를 처리하는 Gemini 에이전트와, 코드 없이 만드는 AI 동료 '미니'를 공개했다. 개인용 미니는 반복 업무를 맡고 외부 발송은 사용자 승인 뒤에만 한다. 팀용 미니는 Chat·Gmail·Docs 댓글에서 멘션해 부를 수 있고 곧 나온다고 안내됐다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "https://www.computerworld.com/article/4259866/google-unveils-gemini-mini-agents-for-personal-and-team-tasks.html",
+      "source_name": "Computerworld",
+      "source_type": "언론",
+      "published": "2026-12-11",
+      "original_source_url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/",
+      "claims": [
+        "Google이 Workspace용 Gemini 에이전트와 개인·팀용 minis를 발표했다",
+        "개인 minis는 발표일에 출시됐고 팀 minis는 coming soon이며 프리뷰 단계다",
+        "팀 mini는 사용자당 최대 8개까지 만들 수 있고 자체 계정과 이메일 주소를 받는다",
+        "외부 커뮤니케이션 발송 전에는 사용자의 명시적 승인을 받는다"
+      ],
+      "work_use": "주간 보고서·고객 온보딩 같은 반복 업무를 Gmail·Chat·Docs 안에서 에이전트에 맡기는 장면"
+    },
+    {
+      "id": "b-03",
+      "title": "Workspace Gemini for business, 신규 Business 고객부터 기본 포함",
+      "summary": "구글이 Business Standard·Plus(및 Starter) 요금제에 Gemini for business를 별도 라이선스 없이 넣고 있다. 신규 셀프서비스 고객은 12월 11일부터 순차 적용되고 기존 고객은 관리자가 직접 켜야 하며 2027년 1월까지 확대된다. 제3자 모델과 선불 크레딧은 기본으로 꺼져 있다. 관리자가 Claude·OpenAI 모델을 선택해 쓸 수 있다는 보도도 있어 확인이 필요하다.",
+      "type_guess": "주의할 점",
+      "tools": ["Gemini", "Claude"],
+      "url": "https://letsdatascience.com/news/google-adds-gemini-agent-to-workspace-business-plans-8c6c4143",
+      "source_name": "Let's Data Science",
+      "source_type": "언론",
+      "published": "2026-12-16",
+      "original_source_url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+      "claims": [
+        "Business Standard·Plus에 Gemini for business와 앱 내 에이전트가 별도 라이선스 없이 포함된다",
+        "기존 셀프서비스 고객은 슈퍼 관리자가 옵트인해야 켜진다",
+        "제3자 모델과 선불 크레딧은 기본으로 꺼져 있다",
+        "관리자가 Gemini 에이전트에서 Anthropic Claude 모델을 선택해 쓸 수 있다(OpenAI 모델은 프리뷰)"
+      ],
+      "work_use": "회사 Workspace 관리자나 팀이 Gemini 기능을 켜기 전에 확인할 요금제·옵트인 조건"
+    },
+    {
+      "id": "b-04",
+      "title": "정부, 국가핵심기술 기업용 생성형 AI 활용 가이드라인 마련 중",
+      "summary": "산업통상부가 반도체·자동차·조선 등 79종 국가핵심기술 보유 기관을 대상으로 생성형 AI와 AI 에이전트 활용 기준을 만든다. 기술자료를 외부 AI 서비스에 넣는 것이 산업기술보호법상 수출에 해당하는지 기업이 스스로 판단할 원칙을 담는다. 초안은 12월 말, 최종 지침은 내년 1분기 안에 확정할 계획이다.",
+      "type_guess": "주의할 점",
+      "tools": ["공통"],
+      "url": "https://www.ajunews.com/view/20261210143653303",
+      "source_name": "아주경제",
+      "source_type": "언론",
+      "published": "2026-12-10",
+      "original_source_url": null,
+      "claims": [
+        "산업통상부가 79종 국가핵심기술 보유 기관 대상 생성형 AI·AI 에이전트 활용 가이드라인을 마련한다",
+        "초안은 12월 말까지, 최종 지침 개정은 내년 1분기 안에 마친다",
+        "기술자료를 외부 AI에 입력하는 행위가 '수출'에 해당하는지 판단 원칙을 제시한다"
+      ],
+      "work_use": "제조·기술 기업 직원이 설계도면·공정 데이터를 ChatGPT 등에 넣을 때의 보안과 법적 주의"
+    },
+    {
+      "id": "b-05",
+      "title": "개인정보위, 연말 AI 에이전트 가이드라인 예고",
+      "summary": "개인정보보호위원회가 연말 안에 AI 에이전트 관련 가이드라인을 발표할 예정이라고 밝혔다. 네이버·카카오 등 플랫폼 업계는 개인정보 제3자 제공에 대한 포괄적 동의를 허용해 달라고 요청했다. 업무에서 AI 에이전트에 고객·직원 정보를 맡길 때 기준이 될 수 있어 발표 내용을 지켜볼 만하다. 이 항목은 검색 요약만 확인했고 기사 본문은 열어 보지 못했다.",
+      "type_guess": "소식",
+      "tools": ["공통"],
+      "url": "https://view.asiae.co.kr/article/2026121409453700146",
+      "source_name": "아시아경제",
+      "source_type": "언론",
+      "published": "2026-12-14",
+      "original_source_url": null,
+      "claims": [
+        "개인정보보호위원회가 연말 중 AI 에이전트 관련 가이드라인을 발표할 예정이다",
+        "네이버·카카오 등 5대 플랫폼이 AI 규제 완화와 예방 인센티브를 요청했다"
+      ],
+      "work_use": "고객·직원 개인정보를 다루는 업무에서 AI 에이전트를 쓸 때의 기준"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.neowin.net/news/openai-merges-chat-and-work-into-a-single-chatgpt-experience/", "reason": "열람 차단(403), 같은 소식은 TokenPost로 대체"},
+    {"url": "https://windowsreport.com/openai-merges-chatgpt-chat-and-work-with-automatic-reasoning-upgrades/", "reason": "열람 차단(403), 같은 소식은 TokenPost로 대체"},
+    {"url": "https://claude.com/changelog/claude-for-outlook-generally-available", "reason": "작성일 2026-11-12(또는 11-17)로 기간 밖, 공식 자료라 관점 a 영역"},
+    {"url": "https://cryptobriefing.com/openai-hints-new-chatgpt-image-model", "reason": "OpenAI가 공식 확인하지 않은 추측 보도"},
+    {"url": "https://www.solnews.co.kr/news/articleView.html?idxno=85171", "reason": "작성일 2026-11-12로 기간 밖"},
+    {"url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/", "reason": "작성일 12-09로 기간 밖(b-02의 원출처 참고로만 사용)"},
+    {"url": "https://blog.mean.ceo/anthropic-claude-news-december-2026/", "reason": "개인 블로그형 집계, 날짜·모델명 불일치로 신뢰 어려움"}
+  ],
+  "notes": "Claude 관련 언론 보도는 기간 안에서 1차 매체 기사를 열어 보지 못했다. 검색 요약 수준의 리드: Claude Code 음성 대화·SSH 원격 세션(12-15경), Cowork Dispatch 종료(12-11경), Projects 개편 Team 기본 적용(12-09, 기간 밖). 모두 공식 릴리스 노트(관점 a)에서 확인할 것. 도구 균형상 Claude 단독 언론 항목이 없고 b-03에서 Claude가 함께 언급될 뿐이다. 한국 매체의 ChatGPT·Claude 도입 사례 기사는 이번 검색에서 확인되지 않았다. 2026-12-11 GPT-6.3 Astra는 links.txt에 이미 있어 제외."
+}
