@@ -1,0 +1,199 @@
+{
+  "perspective": "a",
+  "period": {"from": "2026-12-13", "to": "2026-12-19"},
+  "queries": [
+    "Google Workspace Updates Gemini December 2026",
+    "Anthropic Claude changelog December 2026 new feature",
+    "OpenAI ChatGPT release notes December 2026"
+  ],
+  "items": [
+    {
+      "id": "a-01",
+      "title": "Workspace Business 요금제에 Gemini 에이전트 도입",
+      "summary": "구글이 Business Starter·Standard·Plus에 Gmail·Docs·Drive·캘린더를 넘나들며 여러 단계 업무를 처리하는 Gemini 에이전트를 붙였다. 기존 고객은 관리자가 한 번 켜야 하고(기본 꺼짐), 신규 고객은 기본 켜짐으로 내년 1월까지 순차 적용된다. 서드파티 모델과 선불 크레딧은 기본 꺼짐이다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "http://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+      "source_name": "Google Workspace Updates 블로그",
+      "source_type": "공식",
+      "published": "2026-12-16",
+      "original_source_url": null,
+      "claims": [
+        "기존 Business 고객은 관리자 옵트인 전까지 Gemini for business가 꺼져 있다",
+        "Gemini for business에는 Google Vault와 데이터 리전이 출시 시점에 적용되지 않는다",
+        "문서에는 한국 제공 여부·한국어 지원이 언급되지 않았다"
+      ],
+      "work_use": "회사 Workspace 관리자가 켜면 메일·문서 기반 보고서 작성과 예약 작업에 쓸 수 있음"
+    },
+    {
+      "id": "a-02",
+      "title": "Gemini Helium 모델이 Gemini 앱과 Docs·Sheets·Slides에 적용",
+      "summary": "구글의 새 모델 Gemini Helium이 Gemini 앱에서 바로 쓸 수 있게 되었고, Docs 공동 편집, Sheets 표 작성, Slides 발표자료 생성·수정에도 단계적으로 적용된다. 일부 Workspace 기능은 12월 18일부터 15일 넘게 걸쳐 확대된다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "http://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
+      "source_name": "Google Workspace Updates 블로그",
+      "source_type": "공식",
+      "published": "2026-12-18",
+      "original_source_url": null,
+      "claims": [
+        "무료 개인 계정은 자동 모델 선택으로 상황에 따라 Helium을 쓸 수 있다",
+        "Docs·Sheets·Slides 기능은 지원되는 시장·언어의 해당 구독자에게만 적용된다"
+      ],
+      "work_use": "제안서 비교, 요약, 이메일 초안, 슬라이드·스프레드시트 작성"
+    },
+    {
+      "id": "a-03",
+      "title": "ChatGPT에서 Chat과 Work 탭 통합, 사용량 한도 공유",
+      "summary": "ChatGPT의 Chat·Work 탭이 사라지고 한 대화에서 간단한 질문부터 큰 작업까지 이어갈 수 있다. 추론 수준은 슬라이더로 고르고 어려운 질문에는 자동으로 올릴 수 있다. ChatGPT와 Codex가 하나의 사용량 한도를 공유하며 Instant 텍스트 대화는 무제한이다. Enterprise는 베타이고 관리자가 허용 역할을 정한다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://help.openai.com/en/articles/20001733",
+      "source_name": "OpenAI 도움말(ChatGPT 릴리스 노트 연결 문서)",
+      "source_type": "공식",
+      "published": "2026-12-14",
+      "original_source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "claims": [
+        "Plus는 최대 medium 추론까지, Pro는 최상위 Pro 수준까지 고를 수 있다",
+        "Plus에는 5시간·주간 한도가 있고 Pro는 주간 한도만 있다",
+        "Plus는 순차 적용 중이다"
+      ],
+      "work_use": "한 대화 안에서 질문, 파일 작성, 웹 작업을 이어서 하는 업무 흐름, 한도 관리"
+    },
+    {
+      "id": "a-04",
+      "title": "ChatGPT 음성 Live 1.2, 모바일에서 카메라·화면 공유",
+      "summary": "ChatGPT 음성 대화가 Live 1.2로 바뀌어 끼어들기가 가능하고 새 목소리가 15개 추가되었다. Plus·Pro는 iOS·안드로이드 앱에서 카메라나 화면을 공유할 수 있고, 웹·데스크톱에서는 공유되지 않는다. 한국어 목소리 2종이 제공된다. Free·Go는 음성만 쓸 수 있다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://help.openai.com/en/articles/20001274",
+      "source_name": "OpenAI 도움말",
+      "source_type": "공식",
+      "published": "2026-12-18",
+      "original_source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "claims": [
+        "영상·화면 공유는 Plus와 Pro에서 iOS·안드로이드 앱만 지원한다",
+        "영상을 켜도 Plus·Pro·Business 사용량이 더 빨리 줄지 않는다",
+        "Enterprise·Edu는 분당 크레딧 또는 달러로 과금한다"
+      ],
+      "work_use": "이동 중 음성으로 회의 준비, 화면 공유로 화면 보며 질문"
+    },
+    {
+      "id": "a-05",
+      "title": "Claude, 한 대화에서 구글 계정 여러 개 연결",
+      "summary": "Claude가 Gmail·캘린더·Drive에 계정을 둘 이상 연결할 수 있게 되었다. 한 대화에서 여러 받은편지함을 함께 검색하고 여러 캘린더에 맞춰 회의 시간을 찾는다. 베타이며 개인 요금제(Free·Pro·Max)에 적용된다.",
+      "type_guess": "업무 팁",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/connect-multiple-google-accounts",
+      "source_name": "Claude 체인지로그",
+      "source_type": "공식",
+      "published": "2026-12-16",
+      "original_source_url": null,
+      "claims": [
+        "설정 경로는 Customize에서 Gmail·Calendar·Drive를 열고 Add another account를 누르는 것이다",
+        "베타이며 Individual 계정 대상이고 연결 가능 개수 상한은 문서에 없다"
+      ],
+      "work_use": "회사·개인 계정을 함께 쓰는 사람의 일정 조율, 메일 검색"
+    },
+    {
+      "id": "a-06",
+      "title": "Claude 브라우저 작업에 로그인 저장 기능(베타)",
+      "summary": "Claude 클라우드 브라우저가 한 번 입력한 로그인을 저장해 다음 방문 때 자동으로 로그인한다. 기본은 패스키로 잠그고 매번 승인하며, Always allow를 켜면 Anthropic이 암호화 키를 쥐게 되어 보호 수준이 낮다고 문서가 밝힌다. 은행 사이트와 SSO 등 일부는 저장되지 않는다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+      "source_name": "Claude 체인지로그",
+      "source_type": "공식",
+      "published": "2026-12-18",
+      "original_source_url": null,
+      "claims": [
+        "미국 Pro·Max·Ultra 요금제에 순차 제공되는 베타다",
+        "Claude는 비밀번호 입력란을 볼 수 없다",
+        "Always allow에서는 Anthropic이 암호화 키를 보유한다"
+      ],
+      "work_use": "사내·업무 사이트 반복 작업을 맡길 때 계정 보안 설정 점검"
+    },
+    {
+      "id": "a-07",
+      "title": "Claude 대면 통역 기능(베타)",
+      "summary": "휴대폰 하나를 두 사람이 나눠 쓰며 Claude가 양방향으로 소리 내어 통역한다. iPhone·Android의 Pro·Max·Ultra에서 쓸 수 있고 음성 모드 50개 언어를 지원한다고 한다. 한국어 포함 여부는 문서에 없고, 중요한 내용은 직접 확인하라는 안내가 있다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/claude-translates-face-to-face-conversations",
+      "source_name": "Claude 체인지로그",
+      "source_type": "공식",
+      "published": "2026-12-17",
+      "original_source_url": null,
+      "claims": [
+        "음성 모드 50개 언어에서 작동한다",
+        "한국어 지원 여부는 공식 문서에서 확인되지 않았다"
+      ],
+      "work_use": "해외 거래처 대면 미팅·출장 시 간단한 통역"
+    },
+    {
+      "id": "a-08",
+      "title": "Gemini 앱 Mac·Windows 데스크톱 기능 확대",
+      "summary": "Mac용 Gemini 앱에 컴퓨터 사용(무료), Apple 메일·캘린더 등 연결, 파일 생성과 Docs·Sheets 실시간 편집이 추가되었다. Windows용에는 Alt+G 미니 채팅, 창 공유, 로컬 폴더 연결이 들어갔다. 일부는 개인 계정 18세 이상, 영어, 미국 우선 등 조건이 붙는다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "https://gemini.google/release-notes/",
+      "source_name": "Gemini 릴리스 노트",
+      "source_type": "공식",
+      "published": "2026-12-15",
+      "original_source_url": null,
+      "claims": [
+        "Mac 컴퓨터 사용은 무료이며 영어, 미국·인도·일본·한국 개인 계정 18세 이상 대상이다",
+        "Windows 미니 채팅·창 공유는 Workspace 포함 전체 사용자에게 순차 적용된다",
+        "로컬 폴더 연결은 EEA·스위스·영국 등을 제외한 개인 계정 대상이다"
+      ],
+      "work_use": "데스크톱에서 창 공유로 문서·시트를 보며 질문하고 파일을 만드는 작업"
+    },
+    {
+      "id": "a-09",
+      "title": "Google Chat에 AI 에이전트 전용 섹션",
+      "summary": "Chat 대화 목록에 Agents 섹션이 생겨 Gemini, 팀 미니, 맞춤·서드파티 에이전트를 한곳에서 찾고 정리한다. 에이전트가 하나라도 있는 계정에는 전체 적용된다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "http://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html",
+      "source_name": "Google Workspace Updates 블로그",
+      "source_type": "공식",
+      "published": "2026-12-18",
+      "original_source_url": null,
+      "claims": [
+        "목록 페이지 요약만 확인했고 개별 글은 열지 않았다. 적용 대상 요금제는 별도 확인이 필요하다"
+      ],
+      "work_use": "팀 채팅에서 여러 AI 에이전트를 찾아 쓰는 업무"
+    },
+    {
+      "id": "a-10",
+      "title": "Google Vids, 문서·PDF를 영상으로 변환 옵션 확대",
+      "summary": "Google Vids에서 Docs와 PDF를 영상으로 만들 때 유형, 길이(30초~3분), 시각 스타일을 고를 수 있고 문서 속 이미지도 가져온다. Business·Enterprise 등 여러 요금제에 적용된다.",
+      "type_guess": "업무 팁",
+      "tools": ["Gemini"],
+      "url": "http://workspaceupdates.googleblog.com/2026/12/turn-google-docs-and-pdfs-into-higher-quality-customizable-videos-with-Google-Vids.html",
+      "source_name": "Google Workspace Updates 블로그",
+      "source_type": "공식",
+      "published": "2026-12-17",
+      "original_source_url": null,
+      "claims": [
+        "목록 페이지 요약만 확인했고 개별 글은 열지 않았다",
+        "Business Starter 이상, Enterprise Starter 이상, Google AI Plus·Pro·Ultra 등에 제공된다"
+      ],
+      "work_use": "보고서·안내문 PDF를 짧은 설명 영상으로 만드는 사내 공유"
+    }
+  ],
+  "skipped": [
+    {"url": "https://claude.com/changelog/claude-sheets-is-generally-available", "reason": "이미 제안·게시한 링크 목록에 있음 (12-17 GA)"},
+    {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "reason": "링크 목록에 있는 인덱스 페이지. 기간 안 항목은 개별 도움말 URL로 따로 수집"},
+    {"url": "https://gemini.google/release-notes/", "reason": "링크 목록에 있는 인덱스 페이지지만 a-08은 12-15 항목이라 같은 URL로 넣었음. 정리자가 중복으로 볼 수 있음"},
+    {"url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available", "reason": "열어 보지 않음(체인지로그 목록에서만 확인), 상한 10건으로 제외"},
+    {"url": "https://claude.com/changelog/claude-motion-is-now-generally-available", "reason": "열어 보지 않음, 상한 10건으로 제외"},
+    {"url": "https://claude.com/changelog/claude-finds-verification-codes", "reason": "열어 보지 않음, 상한 10건으로 제외"},
+    {"url": "https://claude.com/changelog/dictate-with-quick-write", "reason": "열어 보지 않음, 상한 10건으로 제외"},
+    {"url": "https://claude.com/changelog/more-voice-and-dictation-languages", "reason": "열어 보지 않음, 상한 10건으로 제외"},
+    {"url": "https://help.openai.com/articles/20001756", "reason": "Intel Mac 지원 종료(12-18). 업무 관련도 낮아 제외"},
+    {"url": "https://help.openai.com/articles/20001745", "reason": "Skydive for Mac(12-14). 열어 보지 않음, Pro·Business Premium 한정이라 제외"},
+    {"url": "http://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html", "reason": "개발자·관리자 대상, 열어 보지 않음"}
+  ],
+  "notes": "Claude 체인지로그는 12-16~18 항목만 확인했고 12-13~15 항목과 '더 보기' 2쪽은 열지 않았다. a-09·a-10은 Workspace Updates 월별 목록 요약만 근거로 하며 개별 글은 열지 않았다. ChatGPT 릴리스 노트의 12-17 항목(Apple Watch 앱 dots, iPhone 미리알림·연락처 연동)도 기간 안이나 열어 보지 않아 넣지 않았다. 구글 Workspace 주간 정리(12-18)는 열지 않았다. 지난 주 이전 글이라 제외한 항목: ChatGPT GPT-6.3 Astra(12-11), Gemini 에이전트 초기 발표(12-09)."
+}

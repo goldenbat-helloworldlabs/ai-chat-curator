@@ -1,0 +1,106 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://help.openai.com/en/articles/20001733",
+          "source_type": "공식",
+          "published": "2026-12-18",
+          "what": "직접 열어 확인. Chat·Work 탭 제거, 한 대화에서 에이전트 작업까지 진행(Codex는 데스크톱 앱에서 별도). 추론 슬라이더는 Instant에서 시작하고 자동 상향·제안 가능(설정 > 일반에서 자동 전환 끌 수 있음). Plus 상한은 GPT-6.2 Sol은 High, GPT-6.3 Astra는 Medium. Pro는 GPT-6.3 Astra에 Pro 추론 수준 추가(Codex에서는 Ultra). ChatGPT·Codex 한도 공유: Plus·Business Standard는 5시간·주간 한도 둘 다, Pro·Business Premium은 주간 한도만. Instant 텍스트 대화는 무제한(남용 방지 조건)이며 한도에 안 잡힘. Pro·Business 제공, Enterprise는 베타(워크스페이스 소유자가 옵트인하고 역할 선택), Plus는 순차 적용 중이라 계정마다 다를 수 있음. 페이지에는 절대 날짜 없이 'Updated: 22 hours ago'만 표시(약 2026-12-18 갱신)."
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "Plus는 순차 적용 중이라 아직 안 보이는 계정이 있음. Plus 추론 상한은 모델마다 다름(Sol은 High, Astra는 Medium). 한도 공유는 Pro, 자격 있는 셀프서비스 워크스페이스의 Business Standard·Premium 좌석, 사용량 공유가 켜진 Plus 계정에 적용. 음성·이미지 생성·고급 모델·높은 추론은 한도에 포함. 지역 제한 언급 없음. 반대 근거 검색(롤백·연기)에서 철회 보도는 찾지 못함(검색 결과 요약 기준).",
+      "corrected_claim": "Plus는 GPT-6.2 Sol에서는 High까지, GPT-6.3 Astra에서는 Medium까지 고를 수 있다('최대 medium'은 Astra 기준일 때만 맞음). Pro는 GPT-6.3 Astra에서 최상위 Pro 수준까지 고를 수 있다.",
+      "note": "후보의 published 2026-12-14는 릴리스 노트 항목 날짜로 보이며 도움말 페이지 자체에는 절대 날짜가 없음. 나머지 주장(Plus 5시간·주간, Pro 주간만, Plus 순차 적용)은 공식 문서로 확인됨."
+    },
+    {
+      "cid": "C02",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://claude.com/changelog/connect-multiple-google-accounts",
+          "source_type": "공식",
+          "published": "2026-12-16",
+          "what": "직접 열어 확인. Gmail·Google Calendar·Google Drive에 여러 계정 연결 가능, 한 대화에서 여러 받은편지함 검색·여러 캘린더 기준 회의 시간 찾기. 설정: Customize(claude.ai/customize/connectors)에서 Gmail·Calendar·Drive를 열고 'Add another account'. 베타, Individual 계정 유형, Free·Pro·Max 요금제. 연결 개수 상한은 문서에 없음. claude.ai·데스크톱 앱·iOS·Android에서 동작."
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "베타. 개인 요금제(Free·Pro·Max)만 해당하고 Team·Enterprise는 대상 아님. 지역 제한 언급 없음(한국 별도 언급도 없음). 연결 개수 상한 미공개.",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C03",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+          "source_type": "공식",
+          "published": "2026-12-18",
+          "what": "직접 열어 확인. 클라우드 브라우저가 저장한 로그인으로 다음 방문 때 로그인. 미국 Pro·Max·Ultra, 베타, 순차 제공. 비밀번호 입력란은 Claude에게 숨겨짐. 기본은 패스키로 잠그고 로그인마다 승인. 'Always allow'로 두면 Anthropic이 암호화 키를 보유하고 비밀번호를 열 수 있음. 많은 은행·SSO 로그인은 저장 불가. 웹·Mac·iOS의 클라우드 브라우저(베타), Claude와 Claude Duet에서 동작."
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "미국 한정(한국 미제공). Pro·Max·Ultra만. 베타·순차 제공. Always allow 시 Anthropic이 키 보유로 보호 수준이 낮아짐.",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C04",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+          "source_type": "공식",
+          "published": "2026-12-16",
+          "what": "직접 열어 확인. Business Starter·Standard·Plus 대상(Standard·Plus가 한도·연동 더 많음). 기존 직접 셀프서비스 Business 고객은 관리자 1회 옵트인 전까지 꺼짐, 신규 직접 셀프서비스 고객은 기본 켜짐. 신규는 2026-12-11부터, 기존 고객 옵트인은 2026-12-16부터 2027년 1월까지 순차 확대(15일 넘게 걸릴 수 있음). Google Vault·데이터 리전은 출시 시점 미적용(셀프서비스 Takeout도 미적용, 지원팀 수동 내보내기 가능). 서드파티 모델·선불 종량 크레딧은 모든 조직에서 기본 꺼짐. 국가·언어(한국·한국어 포함) 언급 없음."
+        },
+        {
+          "url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/about-gemini-for-business",
+          "source_type": "공식",
+          "published": "2026-12-17",
+          "what": "직접 열어 확인(최종 갱신 2026-12-17). Business Starter·Standard·Plus 지원, 신규 고객은 옵트인 불필요, 기존 고객은 관리 콘솔에서 허용해야 하며 허용 시 전체에 켜지고 조직 단위·그룹별 조정 가능. 종량 크레딧·서드파티 모델은 설정 전까지 꺼짐. 국가·지역·한국어 언급 없음."
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "기존 Business 고객은 관리자가 관리 콘솔에서 켜야 함. 블로그는 '직접 셀프서비스' 고객 기준으로 기술(리셀러 경유 고객 언급 없음). 2027년 1월까지 순차 적용. Vault·데이터 리전 미적용이라 규정 준수가 필요한 회사는 주의. 공식 문서 두 곳 모두 한국 제공 여부·한국어 지원을 밝히지 않음 — 문안에 '한국 제공'이라 쓰면 안 됨.",
+      "corrected_claim": null,
+      "note": "세 주장(기존 고객 꺼짐, Vault·데이터 리전 미적용, 한국·한국어 언급 없음) 모두 공식 문서로 확인. 검색 결과 요약상 언론은 '전 세계' 출시로 보도했으나 직접 열지 않아 근거로 쓰지 않음."
+    },
+    {
+      "cid": "C05",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
+          "source_type": "공식",
+          "published": "2026-12-18",
+          "what": "직접 열어 확인. Gemini Helium이 Gemini 앱에서 바로 제공(웹·모바일·데스크톱). 무료 개인 계정은 자동 모델 선택으로 Helium이 가장 알맞을 때 사용. Docs 공동 편집, Sheets 표 작성, Slides 발표자료·슬라이드 생성·편집, Apps Script 코딩에 적용. 일부 Workspace 기능은 2026-12-18부터 확대 적용, 15일 넘게 걸릴 수 있음. Workspace 기능은 '지원되는 시장·언어'에서 해당 인앱 Gemini 기능을 쓸 수 있는 Workspace·Google AI 구독자에게 적용. Business·Enterprise·Education·Frontline·Essentials·Nonprofits·개인 계정·Google AI Plus·Pro·Ultra에 앱 제공."
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "Docs·Sheets·Slides 기능은 순차 적용(15일 이상)이고 지원 시장·언어 목록이 문서에 없어 한국·한국어 적용 여부 불명. 관리자 콘솔 Gemini 설정을 따름.",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C06",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://help.openai.com/en/articles/20001274",
+          "source_type": "공식",
+          "published": "2026-12-19",
+          "what": "직접 열어 확인(절대 날짜 없이 'Updated: 1 minute ago'). Plus·전체 Pro는 Live 1.2 사용, Business는 순차 적용. 말하는 중 끼어들기 가능. 프리셋 목소리 9개, 언어별 목소리 15개에 더해 15개 추가 중. 한국어 목소리 햇살(Haetsal)·한울(Hanul). 영상·화면 공유는 Plus·전체 Pro의 iOS·Android 앱만(웹·데스크톱·Codex 불가), 앱 1.2026.314 이상, 순차 적용. Free·Go는 음성만(Go는 24시간당 3시간 Live 1.2 Quip, Free는 제한). Plus·Pro·Business는 영상을 켜도 한도가 더 빨리 줄지 않음(영상·화면 공유 별도 한도는 있을 수 있음). Enterprise·Edu: 크레딧 기준 분당 1.25크레딧, USD 종량 Enterprise는 연결 분당 $0.05+토큰 요금(영상 켜면 분당 $0.02 추가), 레거시 Enterprise·Edu는 3시간."
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "영상·화면 공유는 모바일 앱 Plus·Pro만, 순차 적용 중. Business는 워크스페이스 권한에 따라 다름. 영상·화면 공유에 별도 한도가 있을 수 있음. 레거시 Enterprise·Edu는 분당 과금이 아니라 3시간 제공. 기존 Advanced·Standard Voice는 2026-12-11 종료.",
+      "corrected_claim": null,
+      "note": "요약의 '새 목소리 15개 추가'는 언어별 목소리 15개가 추가되는 중이라는 뜻으로 맞으나, 추가 대상 언어는 터키어·중국어·스페인어(스페인)·아랍어(이집트)·영어 변형 등이며 한국어 목소리 2종은 기존 언어별 목소리에 포함됨."
+    }
+  ]
+}

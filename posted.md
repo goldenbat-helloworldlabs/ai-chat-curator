@@ -33,3 +33,4 @@
 | 2026-12-16 | Claude에서 엑셀·워드·PPT 원본 파일 통째로 불러와 작업하기 | 업무 팁 | Claude | https://claude.com/changelog/request-full-microsoft-365-files | 제안 |
 | 2026-12-17 | Gemini 에이전트 한국 포함 제공 | 소식 | Gemini | https://gemini.google/kr/release-notes/ | 제안 |
 | 2026-12-18 | Claude Sheets, 무료 포함 전 요금제 정식 출시 | 소식 | Claude | https://claude.com/changelog/claude-sheets-is-generally-available | 제안 |
+| 2026-12-19 | Claude에 구글 계정 여러 개 연결해 메일·일정 한 번에 찾기 | 업무 팁 | Claude | https://claude.com/changelog/connect-multiple-google-accounts | 제안 |

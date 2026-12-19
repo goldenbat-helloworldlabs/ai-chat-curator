@@ -1,0 +1,126 @@
+{
+  "results": [
+    {
+      "cid": "C07",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://claude.com/changelog/claude-translates-face-to-face-conversations",
+          "source_type": "공식",
+          "published": "2026-12-17",
+          "what": "대면 통역 베타, Pro·Max·Ultra, iPhone·Android, 휴대폰 하나를 두 사람이 나눠 쓰며 양방향 음성 통역, '음성 모드 50개 언어 전체'에서 작동. 상대에게 Claude가 통역 중임을 알리고 중요한 내용은 다시 확인하라는 안내. 페이지에 한국어가 따로 언급되지는 않음"
+        },
+        {
+          "url": "https://claude.com/changelog/voice-mode-models-tools-languages",
+          "source_type": "공식",
+          "published": "2026-07-23",
+          "what": "음성 모드(베타)가 지원하는 언어 예시에 한국어(Korean)가 명시됨"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "베타. Pro·Max·Ultra 요금제만(Free·Team 언급 없음). iPhone·Android 앱만(웹·데스크톱 언급 없음). 통역 기능 글에는 한국어가 따로 적혀 있지 않고, 7월 음성 모드 글에 한국어가 지원 언어로 나와 있어 '음성 모드 언어 전체'에 한국어가 들어간다고 볼 수 있는 정도(추론). 지역 제한은 문서에 없음. 통역 오류 가능성 안내 있음",
+      "corrected_claim": "'한국어 지원 여부는 공식 문서에서 확인되지 않았다'는 정확하지 않음. 통역 글에 한국어가 직접 언급되지는 않지만, 2026-07-23 체인지로그에 한국어가 음성 모드 지원 언어로 명시되어 있고 통역은 음성 모드 언어 전체에서 작동한다고 되어 있다. 문안에는 '음성 모드 지원 언어(한국어 포함)에서 작동'처럼 쓰되 통역 글에 한국어가 직접 적혀 있지는 않다는 점을 감안할 것",
+      "note": "50개라는 숫자는 통역 글에만 나오고 7월 음성 모드 글에는 개수가 없음"
+    },
+    {
+      "cid": "C08",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://gemini.google/release-notes/",
+          "source_type": "공식",
+          "published": "2026-12-15",
+          "what": "Mac 컴퓨터 사용: 무료, 영어, 미국·인도·일본·한국 개인 구글 계정 18세 이상에 순차 제공, 별도 가상 화면, 민감 작업은 확인 필요. Apple 메일·메모·미리 알림·캘린더·메시지 연결: 미국 영어 개인 계정 18세 이상 먼저, 다른 국가는 이후. 채팅 파일 생성·Docs·Sheets 실시간 편집·미리보기: 전 세계 순차. Windows Alt+G 미니 채팅·창 공유: Workspace 포함 전 사용자 전 세계 순차. Windows 로컬 폴더 연결: Task 모드, Gemini 앱 지원 지역 개인 계정 18세 이상, EEA·나이지리아·스위스·영국 제외, 샌드박스·자동 백업"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "한국에서 Mac 컴퓨터 사용은 개인 계정 18세 이상만 쓸 수 있고 영어로만 작동(Workspace 계정 아님). Apple 앱 연결은 현재 미국·영어만이라 한국은 아직 해당 없음. Windows 미니 채팅·창 공유는 회사 Workspace 계정도 해당. 로컬 폴더 연결과 Mac의 연결 폴더 파일 생성은 개인 계정만. 모두 순차 적용이라 아직 안 보일 수 있음",
+      "corrected_claim": null,
+      "note": "주장 3개 모두 공식 릴리스 노트(2026.12.15 항목)와 일치. 로컬 폴더 제외 지역에 나이지리아도 포함"
+    },
+    {
+      "cid": "C10",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://www.hankyung.com/article/2026121646321",
+          "source_type": "언론",
+          "published": "2026-12-16",
+          "what": "기사 원문에서 네 가지 수치·사례 표현 확인(갱신 2026-12-17). 덴마크 조사 출처는 시카고대·코펜하겐대 연구진, 아마존 사례 출처는 FT, 컨설팅 업체는 딜로이트(서호주 주정부 대학 통합 보고서)"
+        },
+        {
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+          "source_type": "공식",
+          "published": "2026-12-15",
+          "what": "개인 요금제 Claude 사용자 설문에서 매달 3분의 2 이상이 생산성이 '크게·엄청나게' 올랐다고 답함. AI 노출이 큰 직무의 재응답 패널에서 이 비율이 73%에서 84%로 상승"
+        },
+        {
+          "url": "https://thenightly.com.au/business/deloitte-apologises-for-ai-mistakes-in-wa-uni-merger-report-confirms-166000-refund-to-state-government-c-23222306",
+          "source_type": "언론",
+          "published": "2026-11-27",
+          "what": "딜로이트가 서호주 정부에 보고서 비용 16만6천 호주달러를 전액 환불했다고 확인하고 사과. 오류는 주로 참고문헌(잘못된 제목·발행일·저자). 딜로이트는 결론은 그대로라고 밝힘"
+        },
+        {
+          "url": "https://techradar.com/pro/amazon-admits-it-accidentally-shelled-out-usd1-8-million-for-claude-to-finish-menial-coding-tasks",
+          "source_type": "언론",
+          "published": "2026-08-04",
+          "what": "FT 보도 인용: 아마존 내부에서 Claude Sonnet으로 저자 정보를 상품 목록에 맞추는 작업이 180만 달러, 원래 배정보다 860% 초과, 약 5개월간 파악 못 함. 아마존은 '실험하며 배우는 중'이라고 답변"
+        },
+        {
+          "url": "https://bfi.uchicago.edu/wp-content/uploads/2025/04/BFI_WP_2025-56-3.pdf",
+          "source_type": "언론",
+          "published": "2025-05-09",
+          "what": "Humlum·Vestergaard 워킹페이퍼(시카고대 BFI): 2023년 말·2024년 두 차례 조사, 11개 직종 약 2만5천 명. 챗봇이 노동자 8.4%에게 새 업무를 만들었고 '도구를 쓰지 않는 사람 일부도 포함'. 비사용자 40%, 새 업무 중 품질 확인·규정 점검 35% 수치는 읽은 부분(초록·서론)에서 확인 못 함"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "기사 자체는 기간 안이지만 인용 사례는 기간 밖 일(아마존 2026년 7월 내부 회의·8월 보도, 딜로이트 2026-11-27 환불, 덴마크 조사는 2023~2024년 자료·2025년 논문). 앤트로픽 설문은 개인 요금제 Claude 사용자 대상이라 전체 노동자 대표 표본이 아님. 84%는 AI 영향 큰 직무의 재응답 패널 수치. 아마존 사례는 FT 보도(내부 회의 내용) 기반이고 아마존 공식 발표 아님",
+      "corrected_claim": "덴마크 조사 수치(비사용자 40%가 일이 늘었다고 답함, 새 업무의 35%가 품질 확인·규정 점검)는 원 논문 초록·서론에서 확인되지 않음(논문은 '노동자 8.4%에게 새 업무가 생겼고 비사용자 일부도 포함'이라고만 밝힘). 문안에 쓰려면 이 두 수치는 빼거나 '기사에 따르면'으로 한정할 것. 딜로이트 사례는 '실재하지 않는 출처'보다 '잘못된 참고문헌(제목·발행일·저자 오류)'이 확인된 표현이며, 환불은 서호주 주정부 대상 전액 환불로 확인됨",
+      "note": "질문거리용 기사라 핵심 흐름(검토 부담 증가)은 쓸 만하나 수치는 확인된 것만 쓸 것"
+    },
+    {
+      "cid": "C11",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+          "source_type": "공식",
+          "published": "2026-12-15",
+          "what": "보고서 'Anthropic Economic Index report: Undercurrents' 2026-12-15 공개. 취업 중인 응답자 약 1만7,650명의 Claude 대화 연결 분석. 영업직 업무 대화 중 컴퓨팅 34%, 실제 영업 업무 6%. AI 단독 수행 가능 업무 비중 2026년 4월 36.3% → 2026년 10월 44.2%(약 650명 패널, 2027년 4월 예상 50.8%). AI 노출 상위 4분의 1 산업의 연간 노동생산성 증가가 다른 산업보다 약 6%포인트 더 빨라짐(AI만의 원인은 아닐 수 있으며 AI 기여 추정은 연 0.3~1%포인트)"
+        },
+        {
+          "url": "https://www.etnews.com/20261217000482",
+          "source_type": "언론",
+          "published": "2026-12-17",
+          "what": "기사 내용이 보고서 수치와 일치(1만7,650명, 34%·6%, 36.3%→44.2%, 6%포인트). 기사는 원문 링크 없음"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "표본은 Claude 사용자(설문 응답자)라 전체 노동자 대표 아님. 36.3%→44.2%는 약 650명 패널의 자기 평가. 생산성 6%포인트 차이는 AI 때문만이라고 보기 어렵다고 보고서가 직접 밝힘(AI 기여 추정 연 0.3~1%포인트). 미국 산업 자료 기준",
+      "corrected_claim": "'2025년 4월 36.3%에서 10월 44.2%'는 연도가 틀림. 2026년 4월 36.3%에서 2026년 10월 44.2%. 대표 링크는 기사 대신 보고서 원문 https://www.anthropic.com/research/economic-index-december-2026-report 사용 권장",
+      "note": "연도 오류 하나를 빼면 네 주장 모두 공식 보고서로 확인됨. 보고서 원문 URL 확보"
+    },
+    {
+      "cid": "C12",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+          "source_type": "공식",
+          "published": "2026-12-09",
+          "what": "구글 클라우드·세일즈포스 Geminiforce 발표. Gemini 에이전트용 'Salesforce in Gemini' 플러그인 베타(통화 준비·제안 자료·후속 메일 작성). Salesforce 데이터 변경은 직원이 하나씩 승인. Gemini에서 Slack 검색·메시지 발송 지금 가능, 'Gemini in Slack'은 곧 제공. Tableau in Gemini는 자체 호스팅 MCP 서버로 제공, 호스팅 플러그인은 곧"
+        },
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261216140039",
+          "source_type": "언론",
+          "published": "2026-12-16",
+          "what": "세일즈포스코리아 'AI포스 데이'(12-16 서울)에서 ChatGPT·Claude·Gemini·MS 코파일럿 등 외부 AI 연동 방식 소개. 아데코 그룹이 클로드포스로 채용 담당자 마케팅 준비 시간 93% 단축 사례. Geminiforce 발표일을 12월 15일로 적음"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "Geminiforce 공식 발표일은 2026-12-09로 기간(12-13~12-19) 밖이며, 기사의 '12월 15일'과 다름. 플러그인은 베타이고 요금·라이선스·대상 Gemini 요금제와 한국 제공 여부는 공식 글·기사 모두 언급 없음. 세일즈포스를 쓰는 회사만 해당. 'Gemini 안에서 Slack 호출해 문서 만들기'는 아직 미출시(곧 제공)",
+      "corrected_claim": "Geminiforce는 2026-12-09 발표(기사의 12월 15일 아님). AI포스 데이 외부 AI 연동 발표(주장 1)와 아데코 93% 사례(주장 4)는 언론 보도로만 확인, 공식 출처 미확인",
+      "note": "주장 2·3·5는 세일즈포스 공식 글로 확인. 주장 1·4는 기사로만 확인"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{"round":1,"drafts":[
+{"no":1,"verdict":"반려","failed":["사실 확인","표현"],"reasons":"요금제 조건 누락(Pro·Business, Enterprise 베타, Plus 순차), Codex 설명 없음","fix_hint":"대상 요금제 명시, Codex 풀어 쓰기"},
+{"no":2,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":3,"verdict":"반려","failed":["사실 확인","표현"],"reasons":"문서 기능 대상이 구독자·관리자 설정으로 한정되는데 무료 계정도 쓰는 것처럼 읽힘; 'Docs 공동 편집' 표현","fix_hint":"구독자 대상·관리자 설정 명시, 'Gemini와 함께 고쳐 쓰기'"},
+{"no":4,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":5,"verdict":"반려","failed":["사실 확인"],"reasons":"Starter는 앱 안 기능 불가(웹·모바일만), Standard·Plus만 앱 안 사용 — 요금제 조건 누락","fix_hint":"요금제별 차이 명시, 한국 제공 여부는 쓰지 말 것"}],
+"run_level":{"fairness":"통과","candidates_doc":"통과"}}

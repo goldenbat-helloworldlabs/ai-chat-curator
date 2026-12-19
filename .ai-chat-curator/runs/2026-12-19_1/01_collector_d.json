@@ -1,0 +1,32 @@
+{
+  "perspective": "d",
+  "period": {"from": "2026-11-20", "to": "2026-12-19"},
+  "options": {"type_focus": null, "tool_focus": null},
+  "queries": [
+    "ChatGPT 업무 활용 후기 보고서 메일 브런치 2026년 12월",
+    "Claude 회의록 엑셀 업무 자동화 경험 velog 티스토리",
+    "Gemini 직장인 PPT 기획서 활용법 블로그 후기 2026",
+    "brunch.co.kr 클로드 업무 활용 후기 2026.12",
+    "velog ChatGPT Claude Gemini 업무 효율 실무 후기 12월",
+    "직장인 AI 활용 뉴스레터 2026년 12월 보고서 엑셀 프롬프트 실전",
+    "\"2026.12\" OR \"2026년 12월\" 클로드 코워크 실무 활용기 팀 업무",
+    "GPT 워크 ChatGPT Work 실무 후기 사용해보니 직장인 11월",
+    "Gemini 4 Gems NotebookLM 업무 활용 팁 후기 티스토리 12월"
+  ],
+  "items": [],
+  "skipped": [
+    {"url": "https://brunch.co.kr/@baby/184", "reason": "기간 밖(2026-08-10). 글 하단에 강의 소개·탈잉 강의 링크가 있어 판매 유도 여부도 불확실"},
+    {"url": "https://brunch.co.kr/@skychang44/685", "reason": "기간 밖(2026-06-04)"},
+    {"url": "https://www.gpters.org/nocode/post/clobanote-which-only-accumulated-UHMKOafs00VtQ8X", "reason": "기간 밖(2026-06-04)"},
+    {"url": "https://maily.so/halinote/posts/10z30qplzlw", "reason": "기간 밖(2026-02-28)"},
+    {"url": "https://brunch.co.kr/@f1f75b7743d443a/85", "reason": "기간 밖(1편 2026-05-26)"},
+    {"url": "https://brunch.co.kr/@5f3bb0c00204441/14", "reason": "기간 밖(2026-11-03)"},
+    {"url": "https://brunch.co.kr/@9eec7057ec5d4d4/69", "reason": "기간 밖(2026-07-10)"},
+    {"url": "https://brunch.co.kr/@heoboram/196", "reason": "기간 밖(2026-03-26)"},
+    {"url": "https://www.gpters.org/-o7fg78sg/post/how-use-chatgpt-work-NreTNNbewvwiJv3", "reason": "기간 밖(2026-07-13), 기업교육 링크 있음"},
+    {"url": "https://www.gpters.org/nocode/post/how-use-claude-cowork-0CdQIT9LWrd3Zbl", "reason": "기간 밖(2026-04-29)"},
+    {"url": "https://www.datacamp.com/ko/tutorial/chatgpt-work-for-business", "reason": "실무자 개인 글이 아닌 교육업체 튜토리얼, 작성일 미확인(열어 보지 않음)"},
+    {"url": "https://wikidocs.net/blog/@knarchive/18346/", "reason": "열어 보지 않음. 검색 결과상 품질이 낮고 출처 불분명한 수치 중심, 작성일 미확인"}
+  ],
+  "notes": "기간(11-20~12-19) 안에 작성된 것으로 확인된 실무자 글을 찾지 못해 0건. 검색에서 나온 실무자 글은 모두 열어 본 결과 2026-11-03 이전 작성. 11월 3일 글(브런치 Claude Cowork 5화)은 팁 가치가 낮고 기간 밖. 기간 밖이지만 지금도 유효할 수 있는 팁: 브런치 skychang44 글(2026-06-04)의 제미나이로 견적서·출장경비 보고서를 엑셀로 만드는 방법(기능 전제: Gemini 문서 파일 생성, 무료는 고성능 모델 한도 있음, 기능 변경 가능성 확인 필요). velog·티스토리 글은 검색에서 나오지 않았음. 링크드인 프로필 검색 결과는 로그인 제외 대상이라 열지 않음. 웹 검색 한도 오류는 없었음."
+}
