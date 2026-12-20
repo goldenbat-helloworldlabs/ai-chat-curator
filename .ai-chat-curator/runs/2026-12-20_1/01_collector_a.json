@@ -1,0 +1,195 @@
+{
+  "perspective": "a",
+  "period": {"from": "2026-12-14", "to": "2026-12-20"},
+  "queries": [
+    "Claude changelog December 2026 (claude.com/changelog 목록 열람)",
+    "ChatGPT release notes December 2026 (help.openai.com 릴리스 노트 열람)",
+    "Google Workspace Updates blog Gemini December 2026 (workspaceupdates.googleblog.com 열람)"
+  ],
+  "items": [
+    {
+      "id": "a-01",
+      "title": "ChatGPT, Chat·Work 탭이 하나로 합쳐졌어요",
+      "summary": "ChatGPT에서 따로 있던 Chat 탭과 Work 탭이 없어지고 한 화면에서 쓰게 됐다. 어려운 작업이면 빠른 응답에서 깊은 추론으로 알아서 바뀐다. ChatGPT와 Codex는 사용량 한도도 하나로 묶였다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source_name": "OpenAI 도움말 ChatGPT 릴리스 노트",
+      "source_type": "공식",
+      "published": "2026-12-14",
+      "original_source_url": null,
+      "claims": [
+        "Plus·Pro·Business에 먼저 제공되고 Enterprise는 베타로 시작하며 관리자가 역할별 접근을 정한다",
+        "ChatGPT와 Codex가 하나의 사용량 한도를 공유한다"
+      ],
+      "work_use": "매일 쓰는 ChatGPT 화면 구성과 사용량 한도가 바뀌어 업무 습관에 영향"
+    },
+    {
+      "id": "a-02",
+      "title": "Gemini for business, Workspace 비즈니스 요금제로 확대",
+      "summary": "Business Starter·Standard·Plus에 Gemini 에이전트가 들어온다. Gmail 스레드나 드라이브 파일을 보고서로 만들고, 딥리서치와 반복 업무용 스킬을 쓸 수 있다. 기존 고객은 슈퍼 관리자가 한 번 켜야 쓸 수 있다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+      "source_name": "Google Workspace Updates 블로그",
+      "source_type": "공식",
+      "published": "2026-12-16",
+      "original_source_url": null,
+      "claims": [
+        "신규 고객은 12월 11일부터, 기존 고객은 12월 16일부터 단계적으로 열리고 2027년 1월까지 이어진다",
+        "기존 직접 구매 고객은 슈퍼 관리자의 옵트인 전까지 꺼져 있다",
+        "Business Starter는 웹·모바일에서만 에이전트를 쓰고 Standard·Plus는 Gmail·Docs 등 안에서도 쓴다",
+        "Vault·데이터 리전 등은 출시 시점에 적용되지 않는다",
+        "한국 제공 여부는 글에 없다"
+      ],
+      "work_use": "회사가 Workspace 비즈니스 요금제면 메일·문서 정리를 에이전트에 맡길 수 있고, 관리자 설정 확인이 필요"
+    },
+    {
+      "id": "a-03",
+      "title": "Gemini Helium 모델, 문서·시트·슬라이드 작업에 들어와요",
+      "summary": "속도와 효율에 초점을 둔 새 모델 Helium이 Gemini 앱에 나왔다. Docs에서는 함께 편집하고, Sheets에서는 스프레드시트를 만들고, Slides에서는 발표자료를 통째로 만들거나 고친다. 일부 Workspace 기능은 순차 적용된다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
+      "source_name": "Google Workspace Updates 블로그",
+      "source_type": "공식",
+      "published": "2026-12-18",
+      "original_source_url": null,
+      "claims": [
+        "Gemini 앱은 즉시, Workspace 일부 기능은 12월 18일부터 15일 이상 걸릴 수 있는 확대 배포",
+        "무료 개인 계정은 자동 모델 선택이 Helium을 고를 때만 쓴다",
+        "지원 시장·언어에서만 제공된다(한국어 여부는 글에 없음)"
+      ],
+      "work_use": "보고서·엑셀·PPT 초안 작업 속도에 닿음"
+    },
+    {
+      "id": "a-04",
+      "title": "Claude, MCP 서버가 주는 스킬 정식 출시 — 팀 플랜은 1월 21일 기본 켜짐",
+      "summary": "연결한 MCP 서버가 도구와 함께 작업 지침(스킬)을 내려주는 기능이 베타를 끝냈다. Pro·Max·Ultra는 기본으로 켜져 있고, Team·Enterprise는 현재 꺼져 있다가 2027년 1월 21일부터 대상 구성원에게 기본으로 켜진다. 원치 않으면 그 전에 관리자가 설정을 바꿔야 한다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available",
+      "source_name": "Claude 체인지로그",
+      "source_type": "공식",
+      "published": "2026-12-18",
+      "original_source_url": null,
+      "claims": [
+        "Team·Enterprise는 2027-01-21에 기본으로 켜진다",
+        "Pro·Max·Ultra는 끌 수 있는 설정이 없다"
+      ],
+      "work_use": "회사에서 외부 도구를 Claude에 연결해 쓰는 팀의 보안·관리 설정"
+    },
+    {
+      "id": "a-05",
+      "title": "Claude 데스크톱, 어느 앱에서나 말로 입력하는 Quick write(베타)",
+      "summary": "단축키를 누른 채 말하면 커서가 있는 곳에 글자가 입력된다. 긴 메일 초안을 말로 쓰는 식으로 활용한다. 말 더듬이나 고쳐 말한 부분을 정리해 주는 기능이 기본으로 켜져 있어 그대로 받아 적으려면 끄면 된다.",
+      "type_guess": "업무 팁",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/dictate-with-quick-write",
+      "source_name": "Claude 체인지로그",
+      "source_type": "공식",
+      "published": "2026-12-17",
+      "original_source_url": null,
+      "claims": [
+        "Free·Pro·Max·Ultra에서 macOS·Windows·Linux(X11) 데스크톱 앱에 제공된다",
+        "설정의 Desktop app에서 Dictate anywhere를 켜고, macOS는 오른쪽 Command, Windows·Linux는 오른쪽 Ctrl을 누른 채 말한다",
+        "기기 정책으로 관리되는 PC는 관리자가 켜기 전까지 꺼져 있다"
+      ],
+      "work_use": "메일·문서 초안 작성, 회의 후 메모를 말로 입력"
+    },
+    {
+      "id": "a-06",
+      "title": "Claude 모바일 앱, 대면 통역(베타)",
+      "summary": "한 대의 폰을 둘이 같이 쓰며 Claude가 양쪽 말을 소리 내어 통역해 준다. 대화창에서 특정 언어를 쓰는 사람과 이야기하도록 도와 달라고 하면 시작된다. 중요한 내용은 직접 확인하고 상대에게 통역 중임을 알리라는 안내가 있다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/claude-translates-face-to-face-conversations",
+      "source_name": "Claude 체인지로그",
+      "source_type": "공식",
+      "published": "2026-12-17",
+      "original_source_url": null,
+      "claims": [
+        "Pro·Max·Ultra에서 iPhone·Android 앱 업데이트 후 쓸 수 있다",
+        "음성 모드가 지원하는 50개 언어를 지원한다(한국어 포함 여부는 확인 필요)"
+      ],
+      "work_use": "해외 거래처·외국인 동료와의 대면 소통, 출장"
+    },
+    {
+      "id": "a-07",
+      "title": "ChatGPT 음성, Live 1.2와 영상·화면 공유",
+      "summary": "ChatGPT 음성 대화가 새 버전으로 바뀌었다. 무료·Go는 음성 대화만, Plus·Pro는 모바일 앱에서 카메라나 화면을 공유할 수 있다. 새 음성 15종도 추가됐다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source_name": "OpenAI 도움말 ChatGPT 릴리스 노트",
+      "source_type": "공식",
+      "published": "2026-12-18",
+      "original_source_url": null,
+      "claims": [
+        "Plus·Pro는 iOS·Android 앱에서 카메라·화면 공유가 된다",
+        "Live 1.2가 Plus·Pro의 Work 음성에도 쓰인다",
+        "새 음성 15종이 Free·Go 포함 해당 요금제에 추가됐다"
+      ],
+      "work_use": "화면을 보여 주며 엑셀·문서 작업을 물어보는 장면"
+    },
+    {
+      "id": "a-08",
+      "title": "ChatGPT 읽어주기 새 음성, 예전 모델은 1월 5일 종료",
+      "summary": "읽어주기(Read Aloud) 음성이 개선되어 순차 제공된다. 웹에서는 21일 동안 예전 모델로 되돌릴 수 있고 구형 모델은 2027년 1월 5일 종료된다.",
+      "type_guess": "주의할 점",
+      "tools": ["ChatGPT"],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source_name": "OpenAI 도움말 ChatGPT 릴리스 노트",
+      "source_type": "공식",
+      "published": "2026-12-15",
+      "original_source_url": null,
+      "claims": ["구형 읽어주기 모델은 2027-01-05에 종료된다"],
+      "work_use": "문서·메일을 소리로 듣는 업무 습관(우선도 낮음)"
+    },
+    {
+      "id": "a-09",
+      "title": "Claude 브라우저 작업, 로그인 저장과 보안 입력 폼(베타)",
+      "summary": "Claude의 클라우드 브라우저 작업에서 한 번 저장한 로그인을 다음 방문 때 재사용할 수 있다. PIN·API 키는 대화창이 아닌 보안 폼에 입력하고, Team 플랜에서는 승인 후 2단계 인증 코드를 찾아 채워 준다. 계정 정보를 AI에 맡기는 기능이라 신중히 볼 필요가 있다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog",
+      "source_name": "Claude 체인지로그 목록",
+      "source_type": "공식",
+      "published": "2026-12-18",
+      "original_source_url": null,
+      "claims": [
+        "저장된 로그인으로 클라우드 브라우저가 이후 방문에서 자동 로그인한다(베타)",
+        "Team 플랜에서 사용자 승인 후 인증 코드를 찾아 입력한다",
+        "개별 글 주소는 목록에 표시된 saved-logins-for-browser-tasks, secure-form-pins-and-api-keys, claude-finds-verification-codes (이 항목은 목록 화면만 열람, 개별 글 미열람)"
+      ],
+      "work_use": "사내 시스템·웹 업무를 AI에 맡길 때 계정 보안 기준"
+    },
+    {
+      "id": "a-10",
+      "title": "Google 챗 새 Agents 섹션, 외부 AI 에이전트 승인 이력·권한 철회",
+      "summary": "Workspace Studio에서 외부 AI 에이전트(MCP)가 받은 승인 이력을 읽기 전용으로 보고, 저장한 항상 허용 권한을 사용자가 직접 철회할 수 있게 됐다. 저장된 권한은 90일 뒤 자동 만료된다. Google 챗에도 AI 에이전트를 모아 보는 Agents 섹션이 추가됐다.",
+      "type_guess": "주의할 점",
+      "tools": ["Gemini"],
+      "url": "https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html",
+      "source_name": "Google Workspace Updates 블로그",
+      "source_type": "공식",
+      "published": "2026-12-18",
+      "original_source_url": null,
+      "claims": [
+        "모든 Workspace 고객과 개인 계정에 지금 제공된다",
+        "항상 허용 권한은 90일 뒤 자동 만료된다",
+        "Agents 섹션(챗 목록)은 목록 화면 설명만 확인, 개별 글 미열람"
+      ],
+      "work_use": "외부 AI 에이전트에 메일·챗 권한을 준 사람이 권한을 점검하는 장면"
+    }
+  ],
+  "skipped": [
+    {"url": "https://claude.com/changelog/claude-sheets-is-generally-available", "reason": "이미 제안한 링크(posted.json)와 같은 글"},
+    {"url": "https://claude.com/changelog/files-now-work-with-connectors", "reason": "11-25 제안(앱 파일 전송 베타)과 같은 주제의 정식 출시 전환. 중복 우려로 제외, 필요하면 notes 참고"},
+    {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes (Dec 15 dot 이메일, Dec 17 애플워치·iPhone 연동)", "reason": "dot 이메일은 12-10 제안분과 겹치고, 애플워치·iPhone 연동은 개인용 성격이 강해 제외"},
+    {"url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available", "reason": "열람은 목록만, 개별 글 미열람이라 항목화 보류(Whiteboards·Motion 정식 출시, 12-17)"},
+    {"url": "https://workspaceupdates.googleblog.com/ (Gemini Notebook, Antigravity, Vids 음성 등)", "reason": "직장인 일반 업무와 거리가 멀거나 개발자 대상이라 제외"},
+    {"url": "https://claude.com/changelog/personal-finance-privacy-mode", "reason": "개인 재무 기능으로 업무 관련 낮음"}
+  ],
+  "notes": "ChatGPT 릴리스 노트는 앞 10만 자만 읽음(12-14~12-18 항목 확인, 이후 구간 미확인). Claude 체인지로그 목록 화면에는 12-17·12-18 항목만 보이고 12-14~16, 19~20 항목은 보이지 않았음(더보기 미열람). Workspace Updates 목록 화면은 12-18 글만 보였으나 Gemini for business 글은 개별 글에서 12-16 작성으로 확인되어 목록 날짜가 정확하지 않을 수 있음. Claude Sheets 정식 출시일은 체인지로그 목록에서 12-17로 보이지만 posted.json에는 12-18로 기록. Claude 앱 파일 전송 기능(files-now-work-with-connectors)은 12-18 정식 출시(GA)로 표시. 구글 Gemini 월간 릴리스 노트 페이지는 열지 않음. 검색 도구는 쓰지 않고 공식 페이지를 직접 열었다."
+}

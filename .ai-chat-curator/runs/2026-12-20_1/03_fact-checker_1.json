@@ -1,0 +1,131 @@
+{
+  "period": {"from": "2026-12-14", "to": "2026-12-20"},
+  "results": [
+    {
+      "cid": "C01",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "source_type": "공식",
+          "published": "2026-12-14",
+          "what": "12-14 항목 'Chat and Work are now in one place': Chat·Work 탭 분리 제거, 복잡한 작업은 Instant에서 더 높은 추론으로 자동 전환, ChatGPT와 Codex가 하나의 사용량 한도 공유(한도 도달 후에도 Instant 텍스트 채팅은 무제한). Plus·Pro·Business에 같은 날부터 모바일·웹·데스크톱으로 순차 제공, Enterprise는 베타로 시작하고 관리자가 역할별 접근 결정. Codex는 데스크톱 앱에서 별도 경험 유지"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "Plus·Pro·Business만 순차 제공(Free·Go는 언급 없음). Enterprise는 베타·관리자가 역할별로 허용. 한도 도달 후에도 Instant 텍스트 채팅은 계속 무제한. 지역 제한 언급 없음",
+      "corrected_claim": null,
+      "note": "12-15·17·18 항목에 철회·수정 없음. 페이지 앞부분(최신 구간)만 열람. 9-14 항목(Plus·Pro의 Instant→Thinking 자동 전환 종료)은 별개 변경이므로 문안에서 '자동 전환'을 쓸 때 혼동 주의"
+    },
+    {
+      "cid": "C02",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+          "source_type": "공식",
+          "published": "2026-12-16",
+          "what": "Business Starter·Standard·Plus 대상. 신규 고객 2026-12-11부터 단계적, 기존 고객은 관리자 옵트인으로 12-16부터, 둘 다 2027년 1월까지 확대. 기존 직접(셀프서브) 구매 Business 고객은 1회 관리자 옵트인 전까지 꺼짐, 슈퍼 관리자로 admin.google.com 로그인 필요. Gmail 스레드·드라이브 파일로 보고서, 딥리서치, 재사용 스킬. 국가·언어 언급 없음, Data Regions는 출시 시 미적용"
+        },
+        {
+          "url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/about-gemini-for-business",
+          "source_type": "공식",
+          "published": "2026-12-17",
+          "what": "모든 Business 에디션에 범용 Gemini 에이전트, 프런티어 모델은 Standard·Plus만. 한국·한국어·지역 제한 언급 없음"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "한국 제공 여부·한국어 지원은 공식 글·도움말 어디에도 명시 없음(확인 안 됨). Starter는 사용량 한도가 낮고 프런티어 모델 미포함, 검색 요약상 Starter의 앱 내 에이전트 포함 여부가 불분명하므로 '세 요금제 모두 같은 기능'으로 쓰지 말 것. 기존 고객은 슈퍼 관리자가 켜야 함. 롤아웃 2027년 1월까지",
+      "corrected_claim": null,
+      "note": "글에 있는 주장(일정·옵트인)은 공식 확인. '부분 확인'은 한국 제공 여부 미확인과 Starter 범위 차이 때문"
+    },
+    {
+      "cid": "C04",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available",
+          "source_type": "공식",
+          "published": "2026-12-18",
+          "what": "MCP 서버가 도구와 함께 스킬을 제공하는 기능 정식 출시. Pro·Max·Ultra는 켜져 있고 설정 스위치 없음. Team·Enterprise는 현재 꺼짐(조직이 켤 수 있음), 2027-01-21부터 대상 멤버에게 기본 켜짐. 원치 않으면 그 전에 설정 두 가지를 바꿔 끈 상태 유지 가능(설정 이름은 MCP 문서 링크)"
+        },
+        {
+          "url": "https://claude.com/changelog/mcp-servers-now-deliver-skills",
+          "source_type": "공식",
+          "published": "2026-11-24",
+          "what": "검색 결과에서 11-24 베타 출시 항목 존재 확인(직접 열람 안 함, 배경 정보)"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "Team·Enterprise 관리자가 2027-01-21 전에 설정 두 가지를 바꿔야 꺼진 상태 유지. Pro·Max·Ultra 개인 요금제는 끌 스위치 없음. 신뢰하는 MCP 서버만 연결 권장(서버가 스킬을 바꿀 수 있음은 보도 내용)",
+      "corrected_claim": null,
+      "note": "연기·철회 검색 결과 없음"
+    },
+    {
+      "cid": "C05",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://claude.com/changelog/dictate-with-quick-write",
+          "source_type": "공식",
+          "published": "2026-12-17",
+          "what": "Quick write 베타 순차 제공. Free·Pro·Max·Ultra, macOS·Windows·Linux(X11). 설정 > Desktop app > Quick write에서 'Dictate anywhere' 켜기(macOS는 손쉬운 사용·마이크 권한 허용). 오른쪽 Command(macOS)·오른쪽 Ctrl(Windows·Linux)을 누른 채 말하면 커서 위치에 입력. 기본으로 말을 정리해 주며 'Clean up dictation'을 끄면 말한 그대로 입력. Claude 기기 정책이 있는 컴퓨터는 관리자가 켜기 전까지 꺼짐"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "베타·순차 제공이라 아직 안 보일 수 있음. 한국어 받아쓰기 지원 여부는 이 글에 없음(같은 날 '더 많은 언어' 항목도 언어 목록 미기재). 회사 관리 PC는 관리자가 켜야 함. 설정 이름 'Clean up dictation'(끄는 대상)을 문안에 정확히 쓸 것",
+      "corrected_claim": "요약의 '말 더듬이를 정리'는 원문 표현이 아님. 원문은 말한 내용을 기본으로 다듬어 주어 말하다 고쳐 말해도 된다는 뜻이며, 'Clean up dictation'을 끄면 말한 그대로 입력된다",
+      "note": ""
+    },
+    {
+      "cid": "C10",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+          "source_type": "공식",
+          "published": "2026-11-24",
+          "what": "2027-02-01부터 기술적 적용: AI 에이전트 등은 REST API 직접 호출 대신 Workspace MCP 서버 또는 Workspace CLI로 데이터 접근. 모든 Google Workspace 고객·개발자 대상, 지역 차이 언급 없음. ChatGPT·Claude 등 특정 업체 언급 없음"
+        },
+        {
+          "url": "https://workspace.google.com/terms/ai-tools/",
+          "source_type": "공식",
+          "published": "2026-11-24",
+          "what": "Workspace AI Tools Addendum(최종 수정 2026-11-24). 'Google Technical Information'(벡터 임베딩·메모리 색인·사용자 프로필·조직 그래프·도출 결과)을 30일 넘게 보관 금지, 연결 해제 후 사용자 데이터 보관 금지, 학습·파인튜닝 등 사용 금지, AI 에이전트 기반 도구는 Google MCP 사용 의무. 지역 제한 명시 없음, 특정 업체 언급 없음"
+        },
+        {
+          "url": "https://www.techradar.com/pro/google-is-tightening-the-rules-on-third-party-ai-agents-connecting-to-gmail-and-drive-heres-what-you-need-to-know",
+          "source_type": "언론",
+          "published": "2026-12-17",
+          "what": "2027-02-01부터 외부 AI 에이전트는 구글 MCP 서버·CLI로 접근, 일부 정보 30일 초과 보관 금지. 구글은 기존 ChatGPT·Claude 연동이 이미 규칙을 따르는지 확인하지 않음"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "규칙의 직접 대상은 AI 도구를 만드는 업체·개발자이며 사용자가 할 일이 정해진 것은 아님. ChatGPT·Claude 기존 연동 영향은 구글·OpenAI·Anthropic 모두 밝히지 않음. 한국 계정 적용은 '모든 Workspace 고객 대상·지역 제한 없음'에서 추정될 뿐 명시는 없음. 회사가 자체 내부 에이전트에 일반 API를 쓰는 것은 계속 가능하다는 보도 있음. 공식 원출처는 11-24라 기간 밖이지만 12-17 보도와 함께 지금도 유효",
+      "corrected_claim": "'한국 계정에도 같은 규칙 적용'은 공식 명시 없음 — 지역 제한이 적혀 있지 않다고만 쓸 것. 30일 제한 대상은 Workspace 데이터에서 도출한 기술 정보(임베딩·메모리 색인·프로필 등)이며, 원본 사용자 데이터는 연결 해제 시 삭제 의무",
+      "note": "2월 1일 날짜는 블로그, 30일·파생 정보 범위는 약관 부록에서 각각 공식 확인. 약관 부록 자체에는 시행일 기재 없음"
+    },
+    {
+      "cid": "C11",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://techradar.com/pro/meta-is-bringing-in-ai-token-budgets-for-its-employees-as-it-tries-to-rein-in-huge-costs",
+          "source_type": "언론",
+          "published": "2026-12-17",
+          "what": "The Information 보도 인용: 2027년 1월부터 월간 AI 토큰 한도, 5개 직군(엔지니어링·제품·디자인, 하드웨어, 데이터·리서치, 일반 비즈니스), 소진 시 사업부 공유 풀, 전월 개인 토큰 최대 50% 이월. 메타는 논평 거부. 2026년 10월 메타가 Claude 좌석을 절반으로 줄이겠다고 했다는 내용"
+        },
+        {
+          "url": "https://allwork.space/2026/12/meta-to-introduce-monthly-ai-token-budgets-for-employees-as-tech-firms-rein-in-spending/",
+          "source_type": "언론",
+          "published": "2026-12-17",
+          "what": "정규직(full-time) 대상, 5개 직군, The Information이 본 사내 메모가 출처, 메타는 Reuters 문의에 논평 거부"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "메타 공식 발표 없음(논평 거부) — 반드시 '보도됐다'로 표현. 이월 50%는 TechRadar 기재, Allwork는 미기재. Claude 좌석 절반 축소는 TechRadar 언급만 확인(원 기사 미열람)",
+      "corrected_claim": null,
+      "note": "공식 출처 없이 신뢰할 매체 보도만 있어 기준상 '부분 확인'이 상한"
+    }
+  ]
+}

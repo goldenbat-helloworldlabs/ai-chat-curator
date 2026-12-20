@@ -1,0 +1,124 @@
+{
+  "results": [
+    {
+      "cid": "C03",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
+          "source_type": "공식",
+          "published": "2026-12-18",
+          "what": "Gemini 앱(웹·모바일·데스크톱)은 바로 제공. Docs(공동 편집)·Sheets(시트 작성)·Slides(프레젠테이션 생성·편집)·Apps Script의 일부 Workspace 기능은 2026-12-18부터 확대 배포(extended rollout)이며 보이기까지 15일보다 오래 걸릴 수 있음. 무료 개인 계정은 자동 모델 선택이 프롬프트에 맞는 모델로 Helium을 고를 때 사용. Workspace 앱 기능은 'supported markets and languages'에서만 배포, 구체 언어 목록 없음"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "한국어·한국 제공 여부는 공식 글에 명시 없음('지원 시장·언어에서 배포'라고만 함). Docs·Sheets·Slides 적용은 해당 Gemini 앱 내 기능을 쓸 수 있는 Workspace·Google AI 구독자 대상이며 순차 배포라 아직 안 보일 수 있음. 관리자 콘솔의 Gemini 설정을 따름. 무료 개인 계정은 직접 고를 수 없고 자동 선택될 때만",
+      "corrected_claim": null,
+      "note": "claims 3개 모두 공식 글과 일치. 반대 근거(철회·연기) 검색에서 발견된 것 없음"
+    },
+    {
+      "cid": "C06",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://claude.com/changelog/claude-translates-face-to-face-conversations",
+          "source_type": "공식",
+          "published": "2026-12-17",
+          "what": "실시간 통역(베타), Pro·Max·Ultra, iPhone·Android Claude 앱, 음성 모드의 50개 언어 전부에서 동작"
+        },
+        {
+          "url": "https://support.claude.com/en/articles/19080023-use-live-translation",
+          "source_type": "공식",
+          "published": "unknown",
+          "what": "도움말 '이번 주 갱신'. 베타, Pro·Max·Ultra, iOS(iPhone만)·Android, 지원 언어는 음성 모드와 같다고 안내"
+        },
+        {
+          "url": "https://support.claude.com/en/articles/11101966-use-voice-mode",
+          "source_type": "공식",
+          "published": "unknown",
+          "what": "도움말 '이번 주 갱신'. 음성 모드 지원 언어 목록 50개에 한국어 포함. 영어 외 언어는 베타"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "유료(Pro·Max·Ultra)만, Free·Team·Enterprise 언급 없음. 모바일 앱 전용(iPad 등 태블릿 제외, iPhone만). 기능 자체가 베타이고 한국어를 포함한 영어 외 음성 언어도 베타. 지역 제한은 도움말에 언급 없음",
+      "corrected_claim": "한국어 포함 여부: 음성 모드 도움말의 50개 언어 목록에 한국어가 있어 통역에서도 한국어 사용 가능(영어 외 언어는 베타)",
+      "note": "도움말 두 건은 정확한 갱신일이 없고 '이번 주 갱신'으로만 표시됨(2026-12-20 열람)"
+    },
+    {
+      "cid": "C07",
+      "status": "확인됨",
+      "evidence": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "source_type": "공식",
+          "published": "2026-12-18",
+          "what": "'Live 1.2, video, and screen sharing in ChatGPT Voice' 항목. Plus·Pro는 Chat·Work에서 말하면서 카메라·화면 공유 가능, 공유는 iOS·Android ChatGPT 앱에서만. Free·Go 포함 대상 요금제에 새 음성 15종 추가. Free·Go는 음성 전용 대화(웹·데스크톱·iOS·Android). Plus·Pro·Business는 영상을 켜도 사용량이 더 빨리 줄지 않음"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "카메라·화면 공유는 Plus·Pro만, 모바일 앱(iOS·Android)만이며 웹·데스크톱 불가. Free·Go는 음성만. Business의 공유 가능 여부는 명시 안 됨(사용량 문장에만 등장). 한국 제공 여부 언급 없음. 12-11 항목에는 '영상·화면 공유는 아직 Advanced Voice 사용'이라고 되어 있었는데 12-18 항목이 이를 바꿨는지는 명시 없음",
+      "corrected_claim": null,
+      "note": "릴리스 노트 최신 항목이 12-18이며 이후 철회·정정 항목 없음(2026-12-20 열람). 페이지가 길어 앞부분 10만 자만 읽었으나 최신 항목은 앞부분에 있음"
+    },
+    {
+      "cid": "C08",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+          "source_type": "공식",
+          "published": "2026-12-18",
+          "what": "저장된 로그인(베타, 순차 배포). Pro·Max·Ultra, 미국만. 클라우드 브라우저(베타)의 웹·Mac·iOS에서 제공. 기본은 패스키로 잠겨 로그인마다 사용자 승인, 'Always allow'로 두면 대부분 묻지 않고 로그인하며 이 경우 Anthropic이 비밀번호를 복호화할 수 있음. 많은 은행·SSO 로그인은 저장 불가. Claude는 비밀번호 칸을 볼 수 없음"
+        },
+        {
+          "url": "https://claude.com/changelog/claude-finds-verification-codes",
+          "source_type": "공식",
+          "published": "2026-12-18",
+          "what": "Team 플랜 정식 제공(베타 아님). 브라우저 작업 중 2단계 인증 코드를 연결된 앱(예: 이메일)에서 찾아 사용자 OK 후 입력. Pro·Max·Ultra는 이미 제공, Enterprise는 2027-01-19 기본 켜짐. 기본 켜짐이며 관리자가 조직 설정에서 끌 수 있음. Cowork 내장 브라우저·Claude in Chrome·클라우드 브라우저에서 동작"
+        },
+        {
+          "url": "https://claude.com/changelog/secure-form-pins-and-api-keys",
+          "source_type": "공식",
+          "published": "2026-12-18",
+          "what": "브라우저 작업 중 PIN·API 키를 채팅 대신 보안 폼에 입력. Pro·Max·Ultra와 대상 Team·Enterprise에 순차 배포. 베타 표시 없음"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "저장된 로그인은 미국 한정이라 한국 사용자는 못 씀. 저장된 로그인은 클라우드 브라우저 기능인데 Team·Enterprise에는 클라우드 브라우저가 없음. 인증 코드 찾기는 Team에서 기본 켜짐이라 원치 않으면 관리자가 꺼야 함, Enterprise는 2027-01-19 기본 켜짐. 'Always allow' 저장 로그인은 Anthropic이 비밀번호를 복호화할 수 있다는 점을 공식 글이 밝힘",
+      "corrected_claim": "세 기능은 각각 별개 글이다. 저장된 로그인만 베타(미국, Pro·Max·Ultra, 클라우드 브라우저). 인증 코드 찾기는 Team 정식 제공(사용자 OK 후 입력, 기본 켜짐). 보안 입력 폼은 베타 표시 없이 순차 배포. 제목의 '(베타)'는 저장된 로그인에만 해당",
+      "note": "대표 링크가 목록 페이지였으므로 개별 글 3건을 직접 열어 확인함. 문안에는 개별 글 주소를 쓸 것"
+    },
+    {
+      "cid": "C09",
+      "status": "부분 확인",
+      "evidence": [
+        {
+          "url": "https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html",
+          "source_type": "공식",
+          "published": "2026-12-18",
+          "what": "Workspace Studio 승인 화면에서 과거 외부 MCP 도구 승인 이력을 읽기 전용으로 볼 수 있고, Studio 설정의 Permissions에서 외부 AI 에이전트의 'Always allow' 저장 권한을 언제든 철회 가능. 저장 권한은 90일 뒤 자동 만료. 모든 Google Workspace 고객과 개인 Google 계정에 제공(개인 계정은 왼쪽 메뉴 Approvals 아래 Settings). Rapid·Scheduled Release 모두 지금 제공. 글에 Google Chat의 'Agents' 섹션 언급은 없고, Chat 관련으로는 새 Chat MCP 도구·CLI 명령(반응 추가, 대화 생성, 멤버 관리)만 있음"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "관리자가 Workspace Studio를 끄거나 제한했거나 에디션에 Studio가 없으면 이력 조회·철회 불가(이 경우에도 90일 만료는 적용되고, Google 계정의 연결된 앱 설정에서 앱 접근 전체를 끊을 수 있음). 한국 제공 여부 명시 없음",
+      "corrected_claim": "승인 이력 확인과 권한 철회는 Google 챗의 Agents 섹션이 아니라 Workspace Studio(승인·설정 > Permissions)에서 한다. 제목의 'Google 챗 Agents 섹션'은 공식 글에 없는 내용",
+      "note": "claims 1·2는 공식 글과 일치. 챗 Agents 섹션은 별도 검색에서도 Gemini 기본 에이전트 관련 도움말만 나오고 외부 에이전트 승인 이력과 연결된 공식 글은 찾지 못함"
+    },
+    {
+      "cid": "C12",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50906074",
+          "source_type": "커뮤니티",
+          "published": "unknown",
+          "what": "'Ask HN: How do I stop getting dumber' 글이 실제로 있음을 직접 열어 확인(2026-12-20 기준 '4 days ago', 즉 약 2026-12-16 작성, 681점·댓글 470개). 주니어 개발자가 AI로 생산성은 올랐지만 에이전트의 '사람 프록시'가 되어 배우는 게 없다고 걱정하는 내용. 댓글 주제: 직접 해 봐야 배운다, 책·긴 글 공부, AI를 과외 선생(소크라테스식 질문 등)으로 쓰기, 한 층 아래까지 이해하기, AI 없이 개인 프로젝트 하기"
+        }
+      ],
+      "freshness_ok": true,
+      "caveats": "개인 한 명의 고민 글과 댓글 의견이며 사실 주장이 아님. 개발자 중심 맥락. 작성일은 상대 표기('4 days ago')만 있어 정확한 날짜 미확인",
+      "corrected_claim": null,
+      "note": "커뮤니티 출발 후보라 공식 출처가 있을 수 없어 규칙상 '확인됨'을 주지 않음. 확인할 사실 주장(claims)은 없고, 글의 존재·내용·대략 작성일(기간 안)은 직접 확인함. 질문거리로 쓸 때는 'HN에 올라온 한 사람의 고민'으로 표현할 것"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "perspective": "b",
+  "period": {"from": "2026-12-14", "to": "2026-12-20"},
+  "queries": [
+    "ChatGPT 업무 활용 기업 도입 12월 2026",
+    "Claude Anthropic 기업 직장인 AI 전자신문 OR ZDNet Korea OR AI타임스",
+    "Gemini Workspace new feature workers December 2026 TechCrunch OR Verge",
+    "AI 직장인 업무 사내 AI 사용 규정 보안 기업 금지 2026년 12월",
+    "OpenAI ChatGPT news this week workers enterprise",
+    "Anthropic Claude new feature announced this week",
+    "챗GPT 클로드 제미나이 업무 새 기능 출시 12월 3주",
+    "AI workplace news December 17 2026 Reuters OR \"Ars Technica\" OR TechCrunch ChatGPT Claude Gemini",
+    "Google Workspace third-party AI tools must use MCP servers February 1 Gmail Drive API",
+    "Meta employees monthly AI token budgets memo Bosworth",
+    "ChatGPT Chat and Work tabs combined one conversation December 14"
+  ],
+  "items": [
+    {
+      "id": "b-01",
+      "title": "구글, 외부 AI 도구의 Gmail·드라이브 접근 방식 2027년 2월부터 제한",
+      "summary": "구글이 Gmail·드라이브 같은 워크스페이스 데이터에 붙는 외부 AI 에이전트는 구글이 정한 MCP 서버나 CLI로만 접근하도록 하는 규칙을 2027년 2월 1일부터 적용한다고 보도됐다. 외부 AI가 파생 데이터(메모리 색인 등)를 30일 넘게 보관하지 못하게 하는 조건도 함께 소개됐다. 기사는 ChatGPT·Claude의 기존 연동이 영향받을지 구글이 확인해 주지 않았다고 전한다.",
+      "type_guess": "주의할 점",
+      "tools": ["공통"],
+      "url": "https://www.techradar.com/pro/google-is-tightening-the-rules-on-third-party-ai-agents-connecting-to-gmail-and-drive-heres-what-you-need-to-know",
+      "source_name": "TechRadar",
+      "source_type": "언론",
+      "published": "2026-12-17",
+      "original_source_url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+      "claims": [
+        "2027년 2월 1일부터 외부 AI 에이전트는 워크스페이스 데이터에 구글 MCP 서버 또는 워크스페이스 CLI로만 접근해야 한다",
+        "외부 AI 도구는 Gmail·드라이브에서 얻은 파생 정보(메모리 색인, 프로필, 임베딩)를 30일 넘게 보관할 수 없다",
+        "ChatGPT·Claude의 기존 구글 연동이 이 규칙에 맞는지는 구글이 밝히지 않았다",
+        "한국 사용자·한국 계정에도 같은 규칙이 적용된다"
+      ],
+      "work_use": "ChatGPT·Claude에 회사 구글 메일·드라이브를 연결해 쓰는 직장인이 2월 이후 연동 변화를 알아 둘 때"
+    },
+    {
+      "id": "b-02",
+      "title": "메타, 직원에게 월별 AI 토큰 한도 부여 예정 보도",
+      "summary": "메타가 2027년 1월부터 정규직에게 직군별로 같은 월간 AI 토큰 한도를 주고, 한도를 다 쓰면 소속 조직의 공용 한도를 쓰게 한다는 사내 메모가 보도됐다. 쓰는 만큼 늘던 사내 AI 비용을 관리하려는 목적으로 전해진다. 회사는 공식 입장을 내지 않았다.",
+      "type_guess": "질문거리",
+      "tools": ["공통"],
+      "url": "https://techradar.com/pro/meta-is-bringing-in-ai-token-budgets-for-its-employees-as-it-tries-to-rein-in-huge-costs",
+      "source_name": "TechRadar",
+      "source_type": "언론",
+      "published": "2026-12-17",
+      "original_source_url": null,
+      "claims": [
+        "메타가 2027년 1월부터 정규직에게 월간 AI 토큰 예산을 준다(The Information 보도, 메타 미확인)",
+        "직군 5개로 나눠 같은 직군은 같은 한도를 받고, 미사용분의 최대 절반은 이월된다",
+        "10월에 메타가 Claude 좌석을 절반으로 줄였다는 보도가 있다"
+      ],
+      "work_use": "회사가 직원 AI 사용량에 한도를 두는 흐름을 두고 우리 회사는 어떤지 이야기해 볼 때"
+    }
+  ],
+  "skipped": [
+    {"url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/", "reason": "작성일 2026-12-09, 기간 밖(Gemini agent 업무용 확대는 기간 밖 보도)"},
+    {"url": "https://www.digitaltrends.com/computing/openai-merges-chat-and-work-in-chatgpt/", "reason": "작성일 2026-11-02, 기간 밖"},
+    {"url": "https://cxotoday.com/ai/openai-follows-anthropic-example-merges-chatgpts-chat-and-work-tabs/", "reason": "작성일 2026-11-03, 기간 밖"},
+    {"url": "https://cryptobriefing.com/openai-merges-chat-work-chatgpt-pro/", "reason": "열리지 않음(HTTP 403), 작성일 확인 불가"},
+    {"url": "https://aiweekly.co/ai-news-today/edition/2026-12-17", "reason": "언론 기사가 아닌 요약 모음, 열어 보지 않음"},
+    {"url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/", "reason": "뉴스 요약 모음, 열어 보지 않음"},
+    {"url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html", "reason": "공식 발표(관점 a 영역), 작성일 2026-11-24 기간 밖. b-01의 원출처로만 사용"}
+  ],
+  "notes": "검색 결과 대부분이 요약 사이트·검색 스니펫이라 열어서 기간 안 작성일을 확인한 언론 기사는 2건뿐. 국내 매체(전자신문, ZDNet Korea, AI타임스 등)의 기간 내 기사는 검색에 잡히지 않았다. 검색 스니펫상 12월 14일 ChatGPT 채팅·Work 탭 통합(Pro 먼저, Plus·Business 순차)과 같은 날 Gemini 에이전트 개인 계정 무료 제공(한국 포함 여부 보도 엇갈림)이 있었다고 하나, 기간 안 언론 원문을 열지 못해 항목으로 넣지 않았다. 관점 a에서 공식 문서로 확인할 만하다. 업무용 Gemini agent 확대와 Claude·OpenAI 모델 선택은 12월 9일 보도로 기간 밖. 2월 1일 규칙은 구글 Workspace Updates(11월 24일)가 원출처. 추정 인용 주의: 국가·요금제별 적용은 미확인."
+}

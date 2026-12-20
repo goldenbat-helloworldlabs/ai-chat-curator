@@ -1,0 +1,31 @@
+{
+  "perspective": "d",
+  "period": {"from": "2026-11-21", "to": "2026-12-20"},
+  "queries": [
+    "ChatGPT 업무 활용 후기 보고서 메일 브런치 2026년 12월",
+    "Claude 회의록 엑셀 업무 자동화 경험 velog OR 티스토리 2026",
+    "Gemini 기획서 PPT 직장인 활용 팁 블로그 12월",
+    "brunch 클로드 업무 활용 후기 2026.12",
+    "ChatGPT 직장인 실무 프롬프트 사례 뉴스레터 maily stibee 12월 2026",
+    "velog 업무 AI 활용 회고 Claude Gemini ChatGPT 2026-12",
+    "workflow with ChatGPT Claude at work practical experience blog December 2026",
+    "제미나이 업무 활용 후기 직장인 브런치 OR 티스토리 OR 네이버블로그 2026년 12월",
+    "챗GPT 회의록 보고서 초안 실제로 써보니 후기 2026.12"
+  ],
+  "items": [],
+  "skipped": [
+    {"url": "https://brunch.co.kr/@ny0303/391", "reason": "작성일 2026-11-25로 기간 안이나, 글 말미에 유료 강의 소개·할인 쿠폰 안내가 있어 광고(판매 유도)로 제외"},
+    {"url": "https://brunch.co.kr/@baby/184", "reason": "기간 밖(2026-08-10), 유료 강의 링크도 있음"},
+    {"url": "https://brunch.co.kr/@seorann/7", "reason": "기간 밖(2026-06-24)"},
+    {"url": "https://brunch.co.kr/@skychang44/685", "reason": "기간 밖(2026-06-04)"},
+    {"url": "https://brunch.co.kr/@skychang44/693", "reason": "기간 밖(2026-06-14)"},
+    {"url": "https://brunch.co.kr/@antyoon/238", "reason": "기간 밖(2026-04-05)"},
+    {"url": "https://brunch.co.kr/@designermyo/210", "reason": "기간 밖(2026-08-07), 유료 멤버십 구간·레시피북 유도"},
+    {"url": "https://maily.so/halinote/posts/10z30qplzlw", "reason": "기간 밖(2026-02-28)"},
+    {"url": "https://newneek.co/@publy/article/38929", "reason": "기간 밖(2026-02-24)"},
+    {"url": "https://tilnote.io/en/pages/6adac845053520860ae1f5ca", "reason": "기간 밖(2026-10-23), 무료 상담·템플릿 리드 유도"},
+    {"url": "https://wikidocs.net/blog/@insightbridge/40167/", "reason": "열어 보지 않음. 실무자 경험담이 아니라 기능 안내 성격이고 제미나이 에이전트는 이미 제안한 소식과 겹침"},
+    {"url": "https://www.digitalmarketer.co.kr/class/chatgpt-astra-in-practice/chatgpt-for-reports", "reason": "열어 보지 않음. 강의(class) 페이지로 보여 광고 제외"}
+  ],
+  "notes": "관점 d 기간 안(11-21~12-20) 실무자 경험담 0건. 열어 본 글 중 기간 안은 1건(11-25)뿐이었고 강의 판매 유도로 제외. 검색 엔진이 12월 작성 글을 거의 돌려주지 않았음(색인 지연 가능). 기간 밖이지만 지금도 유효할 만한 팁: 브런치 회의록 자동화 글(2026-06-24, 클로바 노트 텍스트를 Claude 스킬로 유형별 템플릿 적용, 회의당 20분 이상에서 5분 검수로 단축 주장, 판매 유도 없음). 이 글은 재사용 시 Claude 스킬 기능 전제를 확인해야 함."
+}

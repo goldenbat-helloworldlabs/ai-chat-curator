@@ -1,0 +1,38 @@
+{
+  "perspective": "c",
+  "period": {"from": "2026-12-14", "to": "2026-12-20"},
+  "queries": [
+    "ChatGPT Claude Gemini 업무 활용 커뮤니티 2026년 12월",
+    "reddit r/ClaudeAI December 2026 usage limit work",
+    "클리앙 ChatGPT Claude Gemini 회사 업무 사용 후기 12월",
+    "news.hada.io Claude Gemini ChatGPT 업무 에이전트 사용량 제한",
+    "Hacker News Ask HN ChatGPT Claude Gemini at work December 2026",
+    "GeekNews 첫 페이지 (news.hada.io)"
+  ],
+  "items": [
+    {
+      "id": "c-01",
+      "title": "AI로 일하다 내 실력이 줄까 걱정된다는 Ask HN 글",
+      "summary": "주니어 개발자가 AI 도구 덕에 결과물은 빨라지지만 스스로 배우는 양은 줄어든다고 털어놓고 대처법을 묻는 글이다. 댓글에서는 직접 손으로 풀어 보기, AI를 소크라테스식 과외 선생처럼 쓰기, 회사가 속도만 재촉하는 현실이 주로 오갔다. 개발 직군 중심이지만 보고서·기획 업무에도 옮겨 볼 만한 논의다.",
+      "type_guess": "질문거리",
+      "tools": ["공통"],
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "unknown",
+      "original_source_url": null,
+      "claims": [],
+      "work_use": "AI에 초안을 맡길 때 내 판단력·학습을 어떻게 지킬지 팀에서 이야기할 거리"
+    }
+  ],
+  "skipped": [
+    {"url": "https://dpg.danawa.com/board/ai/6065721", "reason": "열람 시 403 응답, 내용·작성일 확인 불가"},
+    {"url": "https://www.clien.net/service/board/lecture/19114187", "reason": "작성일 2025-12-22로 기간 밖"},
+    {"url": "https://www.clien.net/service/board/park/19269865", "reason": "작성일 2026-09-26으로 기간 밖"},
+    {"url": "https://news.hada.io/topic?id=22231", "reason": "게시 시점 약 8개월 전, 기간 밖"},
+    {"url": "https://news.hada.io/topic?id=22260", "reason": "게시 시점 약 8개월 전, 기간 밖"},
+    {"url": "https://www.anthropic.com/news/expanding-safeguards-ai-research", "reason": "GeekNews 경유로 본 공식 발표(관점 a 영역), 직장인 업무와 거리 있음"},
+    {"url": "https://openai.com/index/human-oversight-of-ai-research/", "reason": "관점 a 영역, 직장인 업무와 거리 있음"}
+  ],
+  "notes": "기간 안 공개 커뮤니티 글을 거의 찾지 못했다. Reddit은 검색에서 2026-12 글이 잡히지 않아 열지 못했고, 클리앙 검색도 12월 글이 없었다. GeekNews는 절대 날짜 없이 상대 시간만 보여 기간 판정이 어려웠다. Hacker News Ask HN 글(c-01)은 가장 이른 댓글이 2026-12-15이고 GeekNews에는 '4일 전'으로 표시돼 12월 중순 글로 보이나, 글 자체의 작성일은 확인하지 못해 unknown으로 뒀다. 검색 결과 요약에 'Gemini 에이전트가 2026-12-14 한국에서 무료 출시'라는 이야기가 있었으나 글을 열어 보지 못했다(이미 제안한 Gemini 에이전트 항목과 겹침). 검색 도구 오류는 없었다."
+}
