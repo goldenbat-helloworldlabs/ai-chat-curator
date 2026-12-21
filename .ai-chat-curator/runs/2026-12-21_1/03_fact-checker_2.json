@@ -1,0 +1,72 @@
+{
+  "results": [
+    {
+      "cid": "C02",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "http://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html", "source_type": "공식", "published": "2026-12-18", "what": "Helium이 12-18부터 Gemini 앱(웹·모바일·데스크톱)과 Docs·Sheets·Slides·Apps Script 일부 기능에 제공됨. 앱은 바로, Workspace 기능은 12-18부터 15일 넘을 수 있는 확장 출시. 무료 개인 계정은 자동 모델 선택에서 프롬프트에 맞을 때만 Helium 사용"},
+        {"url": "https://www.aitimes.com/news/articleView.html?idxno=218629", "source_type": "언론", "published": "2026-12-19", "what": "구글 주장으로 Artificial Analysis Intelligence Index에서 Opus 5.5와 같은 55점, 작업당 평균 비용 $3.80(Opus 5.5 $11.99의 약 32%)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Workspace 기능은 순차 적용이라 사람마다 보이는 시점이 다르다. 지원 시장·언어 안에서 제공. 무료 개인 계정은 직접 고를 수 없고 자동 선택 때만 쓰인다.",
+      "corrected_claim": "성능 비교(Opus 5.5급 점수, 비용 약 3분의 1)는 구글 주장을 언론이 전한 것으로 구글 공식 글에서는 확인하지 못했고 Artificial Analysis 원문도 직접 열지 못했다. 문안에 쓰려면 '구글에 따르면'으로 한정하거나 빼는 편이 안전하다.",
+      "note": "claims 1·2는 공식 출처로 확인됨. claim 3만 매체 보도 수준이라 전체는 부분 확인."
+    },
+    {
+      "cid": "C04",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/", "source_type": "언론", "published": "2026-12-17", "what": "음성 모드로 발표자료·문서·스프레드시트 작업 시작(Pro·Max·Ultra·Team), 받아쓰기 Mac·Windows·Linux 60개 언어(Free·Pro·Max·Ultra), 실시간 통역 베타 iOS·Android(Pro·Max·Ultra), 화면 캡처 없음·음성 미저장·학습 미사용은 Anthropic 설명으로 보도"},
+        {"url": "https://9to5mac.com/2026/12/17/claude-dictation-mac-live-translation-iphone/", "source_type": "언론", "published": "2026-12-17", "what": "검색 결과 제목으로만 확인한 동일 발표 보도(직접 열람하지 않음)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Anthropic 공식 릴리스 노트·도움말은 찾지 못했다. 검색에서 매체마다 받아쓰기·빠른 작성(Quick Write)의 요금제 범위(Team·Enterprise 제외 여부)가 엇갈린다. 일부 비영어 언어와 통역·빠른 작성은 베타다. 개인정보 관련 문구는 회사 설명을 매체가 전한 것이다.",
+      "corrected_claim": null,
+      "note": "주요 IT 매체 보도만 있어 부분 확인. 공식 출처가 나오기 전에는 요금제 구분을 문안에 단정하지 말 것. 받아쓰기 요금제 문구는 TechCrunch 기준이며 다른 매체와 다를 수 있음."
+    },
+    {
+      "cid": "C05",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/resources/articles/explore-artifacts", "source_type": "공식", "published": "2026-12-09", "what": "Explore는 웹·데스크톱 베타. Team은 기본 켜짐, Enterprise는 소유자가 켜야 함. '직접 만들기'로 편집 가능한 사본 생성. 소유자·관리자 등이 도구를 추천(feature) 가능. 공개 페이지는 EU·영국에서 불가"}
+      ],
+      "freshness_ok": true,
+      "caveats": "공식 글의 발표일은 12-09로 기간(12-15~12-21) 밖이다. 현재 유효한 안내로 열람 확인. Enterprise는 아직 HIPAA 대응 조직에서 쓸 수 없다. 회사 도구 사본에는 원본의 파일·저장 데이터가 포함될 수 있다(복사하는 사람이 볼 수 있는 범위). 공개 Explore 페이지의 사본에는 저장 데이터가 없다. 공개 페이지·프로필은 EU·영국에서 불가, Team·Enterprise 프로필은 공개 불가. 추천은 만든 사람이 'Explore에 표시'를 껐으면 제외된다.",
+      "corrected_claim": null,
+      "note": "수집 b-03이 인용한 원출처를 직접 열어 확인. 대표 링크를 이 공식 글로 교체 가능. 단 발표가 12-09라 '이번 주 소식'으로 쓰기에는 시점이 맞지 않을 수 있음(큐레이터 판단)."
+    },
+    {
+      "cid": "C08",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://help.openai.com/articles/20001494", "source_type": "공식", "published": "2026-12-17", "what": "iPhone ChatGPT 앱 설정>플러그인에서 미리 알림·연락처·Home(조명·선풍기·온도조절기)·알람 사용. 알람은 시계 앱에 표시되지 않음. 페이지에는 달력 날짜 없이 '업데이트 2시간 전'만 표시(날짜 2026-12-17은 수집 단계 값이며 직접 확인하지 못함)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "도움말은 '사용 가능한 플러그인은 기기·계정·요금제·지역·워크스페이스에 따라 다르다'고만 하며 Plus·Pro 한정이라는 문구는 열람한 범위에서 확인하지 못했다. 일부 2차 보도는 Plus·Pro로 적지만 OpenAI 릴리스 노트로 확인하지 못했다. 반복·위치 기반 미리 알림은 Apple 미리 알림에서 직접 설정해야 하고 연락처 병합·메모 변경도 Apple 연락처에서 해야 한다. 연락처는 '제한된 접근'이면 고른 연락처만 쓴다. 권한은 기기별로 설정한다.",
+      "corrected_claim": "기능과 알람의 시계 앱 미표시는 확인됨. 'Plus·Pro 사용자' 한정이라는 조건과 정확한 게시일은 확인하지 못했으니 '요금제·지역에 따라 다를 수 있음'으로 쓰는 편이 안전하다.",
+      "note": "공식 출처가 기능 주장은 뒷받침하나 요금제 조건은 미확인이라 부분 확인."
+    },
+    {
+      "cid": "C09",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "source_type": "공식", "published": "2026-12-14", "what": "12-14 항목: ChatGPT와 Codex가 하나의 사용량 한도를 공유(설정>사용량에서 확인). Instant 텍스트 채팅은 한도에 도달해도 계속 무제한. 모바일·웹·데스크톱에서 출시 시작. 대상은 Plus·Pro·Business, Enterprise는 베타(관리자가 역할 선택). Free·Go·Edu는 언급 없음. 문서 앞 10만 자만 읽음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "릴리스 노트 항목 날짜는 12-14로 기간(12-15~12-21) 시작 하루 전이나 현재 유효. 요금제별로 Free·Go·Edu는 노트에 언급이 없다. 항목은 'Chat과 Work 통합' 맥락이며 Codex는 ChatGPT 데스크톱 앱에서 별도 경험으로 남는다. 11-23 제안 문안과 같은 페이지 주소이나 항목은 다르다.",
+      "corrected_claim": "'Chat·Work·Codex가 하나의 한도를 공유'는 노트 표현(ChatGPT와 Codex가 하나의 사용량 한도를 공유, Chat·Work 통합)에 맞춰 써야 한다. '단계적 적용' 주장은 열람한 노트 항목에서 확인하지 못했다(해커뉴스 쪽 이야기). 코딩을 많이 하면 일반 채팅 한도가 줄어든다는 불만은 커뮤니티 의견이다.",
+      "note": "커뮤니티 출발 후보지만 공식 릴리스 노트를 직접 열어 핵심은 확인. 일부 표현이 달라 부분 확인. 이전 문서 이후 항목을 놓쳤을 수 있어 노트 나머지 20만 자는 읽지 않음."
+    },
+    {
+      "cid": "C12",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {"url": "https://paul.koeck.dev/writeups/gemini-chat-titles", "source_type": "커뮤니티", "published": "2026-12-19", "what": "연구자 본인 글: Gemini의 내부 구독 서비스(Punctual)가 접근 검사 없이 다른 사용자의 대화 제목·대화 ID·익명 식별자를 로그아웃 상태에서도 내보냄. 본문·답변은 열지 않았다고 주장. 일정: 9-07 제보, 9-10 접수, 11-19 구글이 수정 완료 표시, 11-28 연구자 재시험에서 이벤트 안 옴, 12-03 포상 $31,337 확정. 구글 공식 성명 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "구글 공식 글이나 신뢰할 매체 보도를 찾지 못했다(검색에서 관련 결과 없음). 수정·포상 일정은 모두 연구자 개인 글의 진술이며, 수정 완료 여부는 연구자의 재시험으로만 뒷받침된다. 노출 범위(제목·ID뿐인지)도 연구자 주장이다. 글은 Hacker News를 거친 개인 블로그다.",
+      "corrected_claim": null,
+      "note": "커뮤니티 출발 후보라 공식 출처 없이 확인됨 불가. 사용하려면 구글 확인이나 매체 보도 확인 후에. 원본 날짜 중 문안의 '11-19 수정 완료'는 '연구자에 따르면'으로 한정해야 함."
+    }
+  ]
+}

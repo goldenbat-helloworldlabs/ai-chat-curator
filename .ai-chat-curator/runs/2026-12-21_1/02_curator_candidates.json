@@ -1,0 +1,435 @@
+{
+ "run_id": "2026-12-21_1",
+ "feedback_applied": "반응 기록 없음 — 기본 비중 적용. 추천 6건(유형 소식·주의할 점·질문거리·업무 팁 4가지)",
+ "candidates": [
+  {
+   "cid": "C01",
+   "title": "Workspace Business 요금제에 Gemini 에이전트·관리자 통제 포함",
+   "type": "소식",
+   "tools": [
+    "Gemini"
+   ],
+   "primary": {
+    "url": "http://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+    "source_type": "공식",
+    "name": "Google Workspace Updates",
+    "published": "2026-12-18"
+   },
+   "secondary": [],
+   "summary": "구글이 Business Starter·Standard·Plus에 비즈니스용 Gemini를 포함시켰다. Standard·Plus에서는 Gmail·Docs·Drive·Calendar 등에서 Gemini 에이전트가 메일 묶음을 보고서로 만들거나 Deep Research를 돌린다. 기존 고객은 관리자가 12월 16일부터 켜야 하고 새 고객은 기본으로 켜진다.",
+   "claims": [
+    "Business Starter·Standard·Plus에 비즈니스용 Gemini가 포함된다",
+    "Standard·Plus에서 Gemini 에이전트를 Gmail·Docs·Drive·Calendar 등에서 쓴다",
+    "기존 고객은 12월 16일부터 관리자 opt-in 방식으로 순차 적용된다",
+    "Workspace 콘텐츠는 허락 없이 학습에 쓰이지 않는다",
+    "출시 시점에 Vault·데이터 리전은 적용되지 않는다"
+   ],
+   "community_origin": false,
+   "needs_verification": true,
+   "relevance": "상",
+   "relevance_reason": "구글 워크스페이스를 쓰는 회사 직원과 관리자 모두에게 메일·문서 업무가 바뀐다",
+   "recommend": true,
+   "recommend_reason": "공식 발표, 영향 범위 넓음, 기존 고객은 관리자가 켜야 한다는 점이 실용적",
+   "from_items": [
+    "a-02"
+   ]
+  },
+  {
+   "cid": "C02",
+   "title": "Gemini Helium 공개: Gemini 앱과 Workspace 문서·시트·슬라이드에 적용",
+   "type": "소식",
+   "tools": [
+    "Gemini"
+   ],
+   "primary": {
+    "url": "http://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
+    "source_type": "공식",
+    "name": "Google Workspace Updates",
+    "published": "2026-12-18"
+   },
+   "secondary": [
+    {
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218629",
+     "source_type": "언론",
+     "name": "AI타임스",
+     "published": "2026-12-19"
+    }
+   ],
+   "summary": "구글이 최신 모델 Gemini Helium을 Gemini 앱과 일부 Docs·Sheets·Slides·Apps Script 기능에 내놓았다. Gemini 앱은 바로 쓸 수 있고 Workspace 기능은 12월 18일부터 15일 넘게 걸쳐 순차 적용된다. 무료 개인 계정은 자동 모델 선택에서 프롬프트에 맞을 때만 쓰인다.",
+   "claims": [
+    "Gemini Helium이 2026-12-18부터 Gemini 앱과 Docs·Sheets·Slides·Apps Script 일부 기능에 제공된다",
+    "무료 개인 계정은 자동 모델 선택으로만 Helium을 쓴다",
+    "Helium이 외부 평가 지수에서 Opus 5.5급 점수를 받았고 비용은 약 3분의 1이라는 언론 주장(b-04)"
+   ],
+   "community_origin": false,
+   "needs_verification": true,
+   "relevance": "중",
+   "relevance_reason": "구글 문서·시트·슬라이드 사용자에게 순차 적용. 무료 개인 계정은 자동 선택 때만",
+   "recommend": false,
+   "recommend_reason": "C01과 같은 Gemini 소식이라 이번엔 추천 보류",
+   "from_items": [
+    "a-01",
+    "b-04"
+   ]
+  },
+  {
+   "cid": "C03",
+   "title": "ChatGPT 음성에 영상·화면 공유 추가 (Live 1.2)",
+   "type": "소식",
+   "tools": [
+    "ChatGPT"
+   ],
+   "primary": {
+    "url": "https://help.openai.com/en/articles/20001274",
+    "source_type": "공식",
+    "name": "OpenAI Help Center",
+    "published": "2026-12-18"
+   },
+   "secondary": [],
+   "summary": "ChatGPT 음성 대화에 Live 1.2가 전 요금제로 풀리고, Plus·Pro는 iOS·안드로이드 앱에서 카메라나 화면을 공유할 수 있다. 새 음성 15개가 추가됐고 영상을 켜도 사용량 한도가 더 빨리 줄지 않는다고 한다.",
+   "claims": [
+    "Live 1.2가 음성 대화에 전 요금제로 적용된다",
+    "Plus·Pro는 모바일 앱에서 카메라·화면 공유가 된다",
+    "영상을 켜도 Plus·Pro·Business 사용량이 더 빨리 줄지 않는다"
+   ],
+   "community_origin": false,
+   "needs_verification": true,
+   "relevance": "중",
+   "relevance_reason": "모바일에서 화면·카메라를 보여 주며 질문하는 업무에 닿지만 Plus·Pro 한정",
+   "recommend": true,
+   "recommend_reason": "ChatGPT 소식 대표, 공식 출처. 음성은 전 요금제, 영상·화면 공유는 Plus·Pro 구분 필요",
+   "from_items": [
+    "a-03"
+   ]
+  },
+  {
+   "cid": "C04",
+   "title": "클로드 음성 모드로 작업 지시, 데스크톱 받아쓰기 추가",
+   "type": "소식",
+   "tools": [
+    "Claude"
+   ],
+   "primary": {
+    "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+    "source_type": "언론",
+    "name": "TechCrunch",
+    "published": "2026-12-17"
+   },
+   "secondary": [],
+   "summary": "앤트로픽이 클로드 음성 모드에서 발표자료 만들기, 문서 작성, 스프레드시트 수정 같은 작업을 말로 시키고 그동안 계속 대화할 수 있게 했다. 데스크톱 앱에는 받아쓰기와 메시지를 다듬어 주는 빠른 작성(베타), 모바일에는 두 사람 사이 실시간 통역(베타)이 들어갔다. 화면 캡처 없이 동작하고 음성을 저장하거나 학습에 쓰지 않는다고 회사가 밝혔다고 보도됐다.",
+   "claims": [
+    "클로드 음성 모드에서 발표자료·문서·스프레드시트 작업을 시작하고 계속 대화할 수 있다(Pro·Max·Ultra·Team)",
+    "받아쓰기는 Free·Pro·Max·Ultra에서 Mac·Windows·Linux 데스크톱 앱으로 쓸 수 있고 60개 언어를 지원한다",
+    "실시간 통역(베타)은 iOS·Android의 Pro·Max·Ultra에서 쓸 수 있다",
+    "음성 기능은 화면을 캡처하지 않고 음성을 저장·학습에 쓰지 않는다"
+   ],
+   "community_origin": false,
+   "needs_verification": true,
+   "relevance": "중",
+   "relevance_reason": "말로 문서·발표자료·시트 작업을 시키는 방식. 언론 단독 보도라 공식 확인 필요",
+   "recommend": false,
+   "recommend_reason": "공식 확인 전이라 추천 보류",
+   "from_items": [
+    "b-02"
+   ]
+  },
+  {
+   "cid": "C05",
+   "title": "클로드 Explore: 팀이 만든 도구를 공유·복사해 쓰는 페이지",
+   "type": "소식",
+   "tools": [
+    "Claude"
+   ],
+   "primary": {
+    "url": "https://claude.com/resources/articles/explore-artifacts",
+    "source_type": "공식",
+    "name": "Claude 도움말(원출처, 수집자 미열람)",
+    "published": "2026-12-15"
+   },
+   "secondary": [],
+   "summary": "앤트로픽이 클로드로 만든 대시보드·계산기·작업 추적기 같은 도구를 모아 다시 쓰는 Explore 페이지를 냈다. Team·Enterprise는 회사 전용 페이지에서 동료 도구를 그대로 쓰거나 복사해 고칠 수 있고 관리자가 추천 도구를 올릴 수 있다. 베타이며 공개 Explore 페이지는 EU·영국에서 쓸 수 없다.",
+   "claims": [
+    "Team 요금제는 Explore가 기본 켜져 있고 Enterprise는 소유자가 직접 켜야 한다",
+    "회사 전용 Explore 페이지에서 동료가 만든 도구를 쓰거나 편집 가능한 사본을 만들 수 있다",
+    "관리자가 유용한 도구를 상단에 추천할 수 있다",
+    "웹·데스크톱에서 베타로 제공된다"
+   ],
+   "community_origin": false,
+   "needs_verification": true,
+   "relevance": "중",
+   "relevance_reason": "Team·Enterprise 팀이 만든 대시보드·계산기를 재사용",
+   "recommend": false,
+   "recommend_reason": "원출처가 claude.com 공식 글이라 확인 후 대표 링크 교체 가능",
+   "from_items": [
+    "b-03"
+   ]
+  },
+  {
+   "cid": "C06",
+   "title": "Claude for Word, 상대방 수정에 대한 편집을 추적 변경으로 모아 보기",
+   "type": "소식",
+   "tools": [
+    "Claude"
+   ],
+   "primary": {
+    "url": "https://claude.com/changelog/claude-for-word-redlining",
+    "source_type": "공식",
+    "name": "Claude Changelog",
+    "published": "2026-12-16"
+   },
+   "secondary": [],
+   "summary": "상대방이 고친 문서에 Claude가 손본 내용이 한곳에 추적 변경으로 모여 보인다. 각 변경은 수락하거나 거절할 수 있다.",
+   "claims": [
+    "Claude for Word가 상대방 마크업에 대한 편집을 추적 변경으로 모아 보여 준다"
+   ],
+   "community_origin": false,
+   "needs_verification": true,
+   "relevance": "상",
+   "relevance_reason": "계약서·보고서 수정 주고받기가 잦은 직장인에게 바로 쓸모",
+   "recommend": true,
+   "recommend_reason": "실무 장면이 분명한 Claude 소식. 같은 날 PowerPoint 병렬 슬라이드(a-05)는 보조로 언급 가능",
+   "from_items": [
+    "a-06",
+    "a-05"
+   ]
+  },
+  {
+   "cid": "C07",
+   "title": "Enterprise 조직의 Claude 웹 검색, 2027-01-15 기본 켜짐",
+   "type": "주의할 점",
+   "tools": [
+    "Claude"
+   ],
+   "primary": {
+    "url": "https://claude.com/changelog/web-search-on-by-default",
+    "source_type": "공식",
+    "name": "Claude Changelog",
+    "published": "2026-12-16"
+   },
+   "secondary": [],
+   "summary": "2027년 1월 15일에 설정을 저장하지 않은 기존 Enterprise 조직은 웹 검색이 기본으로 켜진다. 끄고 싶은 관리자는 그 전에 설정해야 한다.",
+   "claims": [
+    "2027-01-15에 설정 미저장 기존 Enterprise 조직의 웹 검색이 기본 켜짐으로 바뀐다"
+   ],
+   "community_origin": false,
+   "needs_verification": true,
+   "relevance": "중",
+   "relevance_reason": "Enterprise 관리자와 보안 담당이 1월 15일 전에 설정을 정해야 함",
+   "recommend": true,
+   "recommend_reason": "기한이 있는 공식 안내, 관리자·보안 담당에게 행동 요령이 분명",
+   "from_items": [
+    "a-08"
+   ]
+  },
+  {
+   "cid": "C08",
+   "title": "ChatGPT iPhone에서 미리 알림·연락처·스마트홈·알람 사용",
+   "type": "소식",
+   "tools": [
+    "ChatGPT"
+   ],
+   "primary": {
+    "url": "https://help.openai.com/articles/20001494",
+    "source_type": "공식",
+    "name": "OpenAI Help Center",
+    "published": "2026-12-17"
+   },
+   "secondary": [],
+   "summary": "iPhone의 Plus·Pro 사용자는 ChatGPT에게 연락처 검색, 미리 알림 생성, 스마트홈 제어, 알람 설정을 시킬 수 있다. ChatGPT로 맞춘 알람은 시계 앱에 나타나지 않고 알람 플러그인 설정에서 관리한다.",
+   "claims": [
+    "iPhone Plus·Pro 사용자가 ChatGPT로 미리 알림·연락처·스마트홈·알람을 쓸 수 있다",
+    "ChatGPT로 설정한 알람은 시계 앱에 표시되지 않는다"
+   ],
+   "community_origin": false,
+   "needs_verification": true,
+   "relevance": "중",
+   "relevance_reason": "iPhone Plus·Pro 사용자의 일정·알림 관리",
+   "recommend": false,
+   "recommend_reason": "범위가 Plus·Pro iPhone으로 좁아 보류",
+   "from_items": [
+    "a-10"
+   ]
+  },
+  {
+   "cid": "C09",
+   "title": "ChatGPT Chat·Work·Codex가 사용량 한도를 함께 쓴다는 릴리스 노트",
+   "type": "주의할 점",
+   "tools": [
+    "ChatGPT"
+   ],
+   "primary": {
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source_type": "공식",
+    "name": "OpenAI 릴리스 노트(원출처)",
+    "published": "2026-12-15"
+   },
+   "secondary": [
+    {
+     "url": "https://news.ycombinator.com/item?id=50906936",
+     "source_type": "커뮤니티",
+     "name": "Hacker News",
+     "published": "2026-12-15"
+    }
+   ],
+   "summary": "OpenAI 릴리스 노트에 ChatGPT의 Chat, Work, Codex가 하나의 사용량 한도를 공유한다는 내용이 올라왔고 해커뉴스에서 토론이 크게 일었다. 단계적으로 적용 중이라 아직 따로 보이는 사용자도 있다. 코딩 작업을 많이 하면 일반 채팅 한도가 줄 수 있다는 불만이 많았고, 한도를 넘어도 Instant 텍스트 채팅은 계속 쓸 수 있다는 설명이 있다. (대표 링크는 해커뉴스 글이 인용한 공식 릴리스 노트. 이 주소는 11-23 음성 받아쓰기 제안에 쓴 같은 페이지이나 내용은 다름)",
+   "claims": [
+    "ChatGPT의 Chat, Work, Codex가 하나의 사용량 한도를 공유하도록 바뀌고 있다",
+    "한도에 도달한 뒤에도 Instant 모델 텍스트 채팅은 계속 쓸 수 있다",
+    "적용은 단계적이라 일부 사용자는 아직 별도 한도로 보인다"
+   ],
+   "community_origin": true,
+   "needs_verification": true,
+   "relevance": "중",
+   "relevance_reason": "한 기능을 많이 쓰면 다른 기능 한도가 줄 수 있어 요금제·사용량 관리에 영향",
+   "recommend": false,
+   "recommend_reason": "이미 제안한 Chat·Work 통합(12-20) 후속이라 추천 보류. 요금제별 적용 범위 확인 필요",
+   "from_items": [
+    "c-01"
+   ]
+  },
+  {
+   "cid": "C10",
+   "title": "동료에게 검토 안 한 AI 답변을 그대로 보내도 될까요?",
+   "type": "질문거리",
+   "tools": [
+    "공통"
+   ],
+   "primary": {
+    "url": "https://news.ycombinator.com/item?id=50927814",
+    "source_type": "커뮤니티",
+    "name": "Hacker News",
+    "published": "2026-12-16"
+   },
+   "secondary": [],
+   "summary": "해커뉴스 Ask HN 글에서, 질문에 '클로드에게 물어봐'라고 답하거나 AI가 쓴 긴 글을 그대로 붙여 넣는 동료가 부담스럽다는 이야기가 이어졌다. 보내는 쪽은 몇 초면 되지만 받는 쪽은 읽고 검증하는 비용을 치른다는 지적이다. 보내기 전에 직접 검토하고, 설명할 수 없으면 공유하지 않으며, AI를 썼다면 밝히자는 규칙이 제안됐다.",
+   "claims": [],
+   "community_origin": true,
+   "needs_verification": true,
+   "relevance": "상",
+   "relevance_reason": "모든 직장인의 메일·메신저 협업 예절. 반론(비원어민, 예절 변화)도 있어 균형 필요",
+   "recommend": true,
+   "recommend_reason": "질문거리 1건 확보, 방 참여를 끌어내기 좋음. 커뮤니티 글이라 사실 주장은 없고 의견 토론",
+   "from_items": [
+    "c-03"
+   ]
+  },
+  {
+   "cid": "C11",
+   "title": "AI 비서·에이전트에 업무를 맡길 때 권한·계정 주의점",
+   "type": "업무 팁",
+   "tools": [
+    "공통"
+   ],
+   "primary": {
+    "url": "https://yellowit.co.kr/%EA%B2%80%EC%83%89%EC%97%94%EC%A7%84-%EC%B5%9C%EC%A0%81%ED%99%94/ai-%EB%B9%84%EC%84%9C-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-9%EC%A2%85-%EB%B9%84%EA%B5%90%EF%BD%9Cchatgpt-work%C2%B7gemini%C2%B7claude%C2%B7openclaw-%EC%97%85%EB%AC%B4-%EC%9E%90%EB%8F%99%ED%99%94/",
+    "source_type": "실무자 글",
+    "name": "노랗IT월드",
+    "published": "2026-12-07"
+   },
+   "secondary": [],
+   "summary": "ChatGPT Work, Gemini, Claude Cowork 등 AI 비서 9종을 공개 공식 문서 기준으로 비교한 글이다. 메일·일정·파일에 연결할 때는 필요한 최소 권한만 주고 안 쓰는 연결 앱은 해제하라고 권한다. 사용량 제한과 계정 정지는 다른 문제이므로 구분해 대응하라고 안내한다. 직접 테스트한 벤치마크는 아니다.",
+   "claims": [
+    "ChatGPT Work, Gemini, Claude Cowork 등의 에이전트 기능은 요금제·국가·계정 유형·관리자 정책에 따라 사용 범위가 다르다",
+    "클라우드 작업은 PC를 꺼도 되지만 로컬 작업은 PC가 켜져 있어야 한다",
+    "사용량 제한, 요청 속도 제한, 로그인 제한, 계정 정지는 서로 다른 문제다"
+   ],
+   "community_origin": false,
+   "needs_verification": true,
+   "relevance": "중",
+   "relevance_reason": "메일·일정·파일에 AI를 연결하는 모든 직장인. 실무자 글이 공식 문서 비교 기반",
+   "recommend": true,
+   "recommend_reason": "업무 팁 확보. 공식 문서 기준 비교라 기능 주장은 확인 필요. 광고성 여부는 작성 단계에서 재확인",
+   "from_items": [
+    "d-01"
+   ]
+  },
+  {
+   "cid": "C12",
+   "title": "Gemini 채팅 제목이 다른 사용자에게 노출되던 취약점 공개",
+   "type": "팩트체크",
+   "tools": [
+    "Gemini"
+   ],
+   "primary": {
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "source_type": "커뮤니티",
+    "name": "Hacker News (연구자 개인 블로그 글)",
+    "published": "2026-12-19"
+   },
+   "secondary": [],
+   "summary": "한 보안 연구자가 Gemini의 내부 업데이트 구독 기능이 사용자 범위를 거르지 않아 다른 사람들의 대화 제목이 로그인 없이 흘러나왔다고 공개했다. 대화 본문과 답변은 포함되지 않았다고 한다. 글에 따르면 구글은 11월 중순 수정 완료로 처리했고 12월 초 포상을 확정했다.",
+   "claims": [
+    "Gemini의 내부 업데이트 구독 기능이 사용자 범위 필터 없이 다른 사용자의 대화 제목을 내보냈다",
+    "노출된 것은 대화 제목과 익명 식별자이며 프롬프트 본문과 답변은 아니다",
+    "구글이 2026-11-19에 수정 완료로 표시했고 12-03에 포상을 확정했다"
+   ],
+   "community_origin": true,
+   "needs_verification": true,
+   "relevance": "중",
+   "relevance_reason": "AI 대화에 민감 정보를 넣는 습관과 연결. 대화 본문 노출 여부 등 공식 확인이 먼저",
+   "recommend": false,
+   "recommend_reason": "구글 공식 확인·수정 여부 전에는 추천하지 않음",
+   "from_items": [
+    "c-02"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "title": "구글, 개인용 제미나이 에이전트 무료 출시(한국 포함)",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218445",
+   "reason": "posted.md 중복 (2026-12-17 'Gemini 에이전트 한국 포함 제공' 제안, 같은 발표)"
+  },
+  {
+   "title": "Claude, 커넥터로 파일 주고받기 정식 출시",
+   "url": "https://claude.com/changelog/files-now-work-with-connectors",
+   "reason": "유사 소식 이미 제안(2026-11-25 베타). 베타 종료 정도의 변경이라 업무 관련도 중하, 12개 한도로 제외. 필요하면 교체 후보"
+  },
+  {
+   "title": "Claude for PowerPoint 슬라이드 병렬 생성",
+   "url": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides",
+   "reason": "업무 관련도 하(속도 개선). C06 보조로 언급"
+  },
+  {
+   "title": "Claude Whiteboards 정식 출시",
+   "url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available",
+   "reason": "업무 관련도 하(설명 정보 부족, 주장 1건)"
+  },
+  {
+   "title": "ChatGPT 읽어 주기 예전 음성 2027-01-05 종료",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "reason": "업무 관련도 하, 같은 음성 종료 주제를 12-15에 이미 제안"
+  },
+  {
+   "title": "Opus 5.5가 생명과학·보안 인접 작업을 거부한다는 보고",
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "reason": "개발자·연구 중심 커뮤니티 일화, 공식 답변 없음, 일반 직장인 업무 관련도 하"
+  },
+  {
+   "title": "구글이 Gemini 약관 위반 의심으로 회사 GCP 프로젝트 정지",
+   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "reason": "업무 무관(개발자 인프라), 한 스타트업의 단독 주장"
+  },
+  {
+   "title": "Claude API 비용이 경쟁사보다 크다는 블로그 글",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "reason": "업무 무관(개발자 API 비용, 개인 블로그 주장)"
+  }
+ ],
+ "distribution": {
+  "type": {
+   "소식": 7,
+   "주의할 점": 2,
+   "질문거리": 1,
+   "업무 팁": 1,
+   "팩트체크": 1
+  },
+  "tools": {
+   "Gemini": 3,
+   "ChatGPT": 3,
+   "Claude": 4,
+   "공통": 2
+  }
+ },
+ "notes": "관점 d는 30일 기간에서도 실무자 글 1건뿐(C11). 기간 밖 유효 팁(tilnote 2026-11-19 엑셀 분석 5단계)은 기간 밖이라 후보에서 제외. 수집 a의 notes에 Claude 실시간 통역(12-17), Gemini Notebook 몰입형 오디오 개요(12-18)가 미수집 후보로 남음. C05·C09의 대표 링크는 수집자가 직접 열지 않은 원출처 URL이라 교차 확인에서 열람 확인 필요. 추천이 6건인 것은 검증 탈락 대비(옵션 3~5)."
+}

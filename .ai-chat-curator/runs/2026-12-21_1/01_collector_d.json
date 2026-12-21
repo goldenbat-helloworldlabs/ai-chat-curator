@@ -1,0 +1,44 @@
+{
+  "perspective": "d",
+  "period": {"from": "2026-11-22", "to": "2026-12-21"},
+  "queries": [
+    "ChatGPT Claude 업무 활용 후기 보고서 엑셀 브런치 2026년 12월",
+    "how I use Claude at work newsletter workflow December 2026",
+    "Gemini 업무 활용 팁 회의록 메일 후기 블로그 2026.12",
+    "brunch.co.kr 클로드 업무 자동화 실무 경험 회의록 보고서",
+    "velog tistory ChatGPT 업무 활용 팁 직장인 후기 12월",
+    "\"2026.12\" 직장인 AI 활용 후기 Claude OR ChatGPT OR Gemini 업무 실제 써봤더니",
+    "stibee OR maily 뉴스레터 AI 업무 활용 팁 ChatGPT Work Claude Cowork 써보니 12월"
+  ],
+  "items": [
+    {
+      "id": "d-01",
+      "title": "AI 비서·에이전트 도구에 업무를 맡길 때 권한과 계정 주의점",
+      "summary": "ChatGPT Work, Gemini, Claude Cowork 등 AI 비서 9종을 공개 공식 문서 기준으로 비교한 글이다. 메일·일정·파일에 연결할 때는 필요한 최소 권한만 주고 안 쓰는 연결 앱은 해제하라고 권한다. 사용량 제한과 계정 정지는 다른 문제이므로 구분해 대응하라고 안내한다. 직접 테스트한 벤치마크는 아니다.",
+      "type_guess": "업무 팁",
+      "tools": ["ChatGPT", "Claude", "Gemini"],
+      "url": "https://yellowit.co.kr/%EA%B2%80%EC%83%89%EC%97%94%EC%A7%84-%EC%B5%9C%EC%A0%81%ED%99%94/ai-%EB%B9%84%EC%84%9C-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-9%EC%A2%85-%EB%B9%84%EA%B5%90%EF%BD%9Cchatgpt-work%C2%B7gemini%C2%B7claude%C2%B7openclaw-%EC%97%85%EB%AC%B4-%EC%9E%90%EB%8F%99%ED%99%94/",
+      "source_name": "노랗IT월드",
+      "source_type": "실무자 글",
+      "published": "2026-12-07",
+      "original_source_url": null,
+      "claims": [
+        "ChatGPT Work, Gemini, Claude Cowork 등의 에이전트 기능은 요금제·국가·계정 유형·관리자 정책에 따라 사용 범위가 다르다",
+        "클라우드 작업은 PC를 꺼도 되지만 로컬 작업은 PC가 켜져 있어야 한다",
+        "사용량 제한, 요청 속도 제한, 로그인 제한, 계정 정지는 서로 다른 문제다"
+      ],
+      "work_use": "메일·캘린더·드라이브를 AI 비서에 연결하기 전 권한 범위를 점검하는 장면. 주의: 페이지에 광고·제휴 문의 메뉴가 있고 본문 고지는 없음, 공식 문서 기준 비교라 후보로는 약함"
+    }
+  ],
+  "skipped": [
+    {"url": "https://tilnote.io/pages/6aff806b4986c7ba0374ae11", "reason": "작성일 2026-11-19(기간 밖, d 기간 시작 11-22 이전). 단 내용은 유효: 엑셀은 붙여넣지 말고 파일 업로드, 첫 요청은 시트·열·빈 칸만 확인, SUM 수식으로 받기, 합계 하나 직접 검산"},
+    {"url": "https://brunch.co.kr/@rhdwhtjdwkd4mbd/43", "reason": "작성일 2025-12-23(기간 밖), AI 교육·컨설팅 문의 유도"},
+    {"url": "https://brunch.co.kr/@erkim427/34", "reason": "작성일 2026-04-27(기간 밖), 밋업 판매 페이지 링크"},
+    {"url": "https://brunch.co.kr/@bellrings/166", "reason": "작성일 2026-09-02(기간 밖), 유료 워크숍 홍보 성격"},
+    {"url": "https://brunch.co.kr/@f1f75b7743d443a/85", "reason": "작성일 2026-05-26(기간 밖)"},
+    {"url": "https://maily.so/nogadahunter/posts/w6ovp84yok5", "reason": "작성일 2026-04-10(기간 밖), 유료 강의 링크 포함"},
+    {"url": "https://brainremember.com/entry/ChatGPT-%EC%9B%8C%ED%81%AC-%EC%99%84%EC%A0%84-%EB%B6%84%EC%84%9D-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%97%85%EB%AC%B4%EC%9E%90%EB%8F%99%ED%99%94-%EC%A7%81%EC%9E%A5%EC%9D%B8%EA%BF%80%ED%8C%81", "reason": "작성일 2026-08-21(기간 밖)"},
+    {"url": "https://www.clien.net/service/board/use/19165111", "reason": "커뮤니티(관점 c 담당), 작성일 미확인"}
+  ],
+  "notes": "d 기간(30일) 안의 실무자 글은 1건뿐이고 그마저 공식 문서 비교형이라 팁 후보로는 약함. 검색이 12월 작성 브런치·블로그 경험담을 거의 못 찾음. 기간 밖이지만 유효한 팁: tilnote(2026-11-19) 엑셀 분석 5단계(파일 업로드, 구조만 먼저 확인, 계산 조건 명시, SUM 수식, 직접 검산). 전제: Claude 파일 30MB 한도 등 2026-11 기준."
+}

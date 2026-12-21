@@ -1,0 +1,103 @@
+{
+  "perspective": "b",
+  "period": {"from": "2026-12-15", "to": "2026-12-21"},
+  "queries": [
+    "ChatGPT 업무 직장인 AI 2026년 12월 뉴스",
+    "Claude Anthropic enterprise workplace news December 2026",
+    "Gemini Google Workspace 업무 AI 기업 도입 12월 2026",
+    "생성형 AI 사내 사용 규정 개인정보 규제 2026 12월",
+    "챗GPT 클로드 제미나이 기업 직원 AI 도입 기사 이번주",
+    "OpenAI ChatGPT new feature workers The Verge TechCrunch this week",
+    "Anthropic Claude launches new feature December 17 2026",
+    "구글 워크스페이스 제미나이 에이전트 비즈니스 요금제 기본 포함 기사",
+    "AI타임스 최신 기사 목록(직접 열람)",
+    "ZDNet Korea AI 최신 기사 목록(직접 열람)"
+  ],
+  "items": [
+    {
+      "id": "b-01",
+      "title": "구글, 개인용 제미나이 에이전트 무료 출시(한국 포함)",
+      "summary": "구글이 메일·캘린더·드라이브를 연결해 아침마다 우선순위를 정리하고 답장 초안과 일정 등록 같은 일을 대신하는 개인용 제미나이 에이전트를 무료로 내놓았다. 미국·캐나다·호주·한국에서 먼저 제공하며 18세 이상 개인 구글 계정이 대상이다. 메시지 전송이나 결제는 사용자 승인을 거친다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218445",
+      "source_name": "AI타임스",
+      "source_type": "언론",
+      "published": "2026-12-15",
+      "original_source_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "claims": [
+        "구글이 2026-12-14(현지) 개인용 제미나이 에이전트를 미국·캐나다·호주·한국에서 먼저 무료 출시했다",
+        "한국어로 제공되며 18세 이상 개인 구글 계정 사용자가 대상이고 사용량 한도가 있다",
+        "메시지 전송·결제 전에는 사용자 승인이 필요하다",
+        "며칠에 걸쳐 순차 제공되며 내년 초 더 많은 국가로 확대된다"
+      ],
+      "work_use": "아침 메일·일정 점검, 답장 초안, 마감 일정 등록 같은 개인 업무 관리(개인 계정 기준이라 회사 데이터 연결 주의)"
+    },
+    {
+      "id": "b-02",
+      "title": "클로드 음성 모드로 작업 지시, 받아쓰기·빠른 작성 추가",
+      "summary": "앤트로픽이 클로드 음성 모드에서 발표자료 만들기, 문서 작성, 스프레드시트 수정 같은 작업을 말로 시키고 그동안 계속 대화할 수 있게 했다. 데스크톱 앱에는 받아쓰기와 메시지를 다듬어 주는 빠른 작성(베타), 모바일에는 두 사람 사이 실시간 통역(베타)이 들어갔다. 화면 캡처 없이 동작하고 음성을 저장하거나 학습에 쓰지 않는다고 회사가 밝혔다고 보도됐다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source_name": "TechCrunch",
+      "source_type": "언론",
+      "published": "2026-12-17",
+      "original_source_url": null,
+      "claims": [
+        "클로드 음성 모드에서 발표자료·문서·스프레드시트 작업을 시작하고 계속 대화할 수 있다(Pro·Max·Ultra·Team)",
+        "받아쓰기는 Free·Pro·Max·Ultra에서 Mac·Windows·Linux 데스크톱 앱으로 쓸 수 있고 60개 언어를 지원한다",
+        "실시간 통역(베타)은 iOS·Android의 Pro·Max·Ultra에서 쓸 수 있다",
+        "음성 기능은 화면을 캡처하지 않고 음성을 저장·학습에 쓰지 않는다"
+      ],
+      "work_use": "이동 중·회의 후 말로 메일 초안과 문서·시트 작업 지시, 외국어 응대"
+    },
+    {
+      "id": "b-03",
+      "title": "클로드 Explore: 팀이 만든 도구를 공유·복사해 쓰는 페이지",
+      "summary": "앤트로픽이 클로드로 만든 대시보드·계산기·작업 추적기 같은 도구를 모아 다시 쓰는 Explore 페이지를 냈다. Team·Enterprise는 회사 전용 페이지에서 동료 도구를 그대로 쓰거나 복사해 고칠 수 있고 관리자가 추천 도구를 올릴 수 있다. 베타이며 공개 Explore 페이지는 EU·영국에서 쓸 수 없다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://9to5mac.com/2026/12/15/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
+      "source_name": "9to5Mac",
+      "source_type": "언론",
+      "published": "2026-12-15",
+      "original_source_url": "https://claude.com/resources/articles/explore-artifacts",
+      "claims": [
+        "Team 요금제는 Explore가 기본 켜져 있고 Enterprise는 소유자가 직접 켜야 한다",
+        "회사 전용 Explore 페이지에서 동료가 만든 도구를 쓰거나 편집 가능한 사본을 만들 수 있다",
+        "관리자가 유용한 도구를 상단에 추천할 수 있다",
+        "웹·데스크톱에서 베타로 제공된다"
+      ],
+      "work_use": "팀에서 한 번 만든 업무 도구(집계표·계산기)를 동료가 다시 만들지 않고 가져다 쓰기"
+    },
+    {
+      "id": "b-04",
+      "title": "구글 제미나이 헬륨 공개: 오퍼스 5.5급 성능, 비용 약 3분의 1",
+      "summary": "구글이 여러 에이전트를 동시에 돌리는 대규모 작업용 중간급 모델 제미나이 헬륨을 내놓았다. 외부 평가 지수에서 앤트로픽 오퍼스 5.5와 비슷한 점수를 받았고 작업당 비용은 약 3분의 1이라고 한다. 다만 환각률은 이전 모델보다 높아졌고 수치 대부분은 구글과 평가 업체 자료다.",
+      "type_guess": "소식",
+      "tools": ["Gemini", "Claude"],
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218629",
+      "source_name": "AI타임스",
+      "source_type": "언론",
+      "published": "2026-12-19",
+      "original_source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "claims": [
+        "구글이 2026-12-18경 제미나이 헬륨을 출시했고 무료 제미나이 에이전트의 기본 모델이다",
+        "Artificial Analysis 지수에서 오퍼스 5.5와 같은 55점이며 작업당 평균 비용이 약 32%다",
+        "API 가격은 입력 100만 토큰 1.5달러, 출력 7.5달러이고 컨텍스트 100만 토큰이다",
+        "환각률이 이전 모델 8%에서 18%로 올랐다"
+      ],
+      "work_use": "에이전트 기반 업무 자동화 모델 선택 시 비용·정확도 비교(보고서·데이터 분석은 검수 필요)"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.aitimes.com/news/articleView.html?idxno=218460", "reason": "ChatGPT 채팅·워크 통합 기사. 원출처(help.openai.com 20001733)가 이미 제안·게시한 링크라 제외. 언론 보도에는 Plus·Pro·Business가 ChatGPT와 Codex 한도를 공유한다는 내용이 추가로 있음"},
+    {"url": "https://finance.yahoo.com/technology/ai/articles/openai-let-users-control-computers-190009743.html", "reason": "Skydive(음성 컴퓨터 제어) Bloomberg 기사, 작성일 2026-12-14로 기간 밖"},
+    {"url": "https://www.aitimes.com/news/articleView.html?idxno=218649", "reason": "앤트로픽의 외부용 클로드 LLM 개발 능력 제한 보도. 일반 직장인 업무와 연결이 약해 제외"},
+    {"url": "https://www.aitimes.com/news/articleView.html?idxno=218657", "reason": "OpenAI 인텔리전트 UI 기술 설명. 개발자 대상이라 직장인 업무 연결 약함"},
+    {"url": "https://www.aitimes.com/news/articleView.html?idxno=218666", "reason": "클로드 급여·계좌 논의(FT 익명 소식통 기반). 업무 연결 없음"},
+    {"url": "https://cryptobriefing.com/openai-gpt-live-video-chat-chatgpt", "reason": "열람 불가(403)"}
+  ],
+  "notes": "검색 도구가 최신 기사를 잘 못 찾아 AI타임스·ZDNet Korea 목록을 직접 열어 보강했다. ZDNet Korea 목록에는 도구 이름이 들어간 12/19~20 기사가 없었다. 미수집 후보: GPT Live 1.2(12/18, 음성+영상, Plus·Pro·Business·Enterprise 기본 음성 모델) 언론 원문 미확인, 구글 Workspace Business 요금제 제미나이 에이전트 기본 포함(공식 workspaceupdates 2026-12-16, 신규 12/11부터 순차·기존 고객은 관리자가 켜야 함)은 공식 글과 helentech·gpters 정리만 확인해 언론 수집 항목으로 넣지 않았다. 12/18 클로드 브라우저 작업 저장 로그인 업데이트도 언론 미확인."
+}
