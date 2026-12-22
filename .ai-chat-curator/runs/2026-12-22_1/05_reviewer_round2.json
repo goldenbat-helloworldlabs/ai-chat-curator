@@ -1,0 +1,7 @@
+{"round":2,"drafts":[
+{"no":1,"verdict":"반려","failed":["사실 확인"],"reasons":"둘째 줄에 엔터프라이즈 기본 꺼짐(소유자가 켜야 함) 조건 누락.","fix_hint":"둘째 줄을 '유료 요금제는 두 모델 모두, 무료는 Sonnet 5.6을 쓸 수 있어요. 단, 엔터프라이즈는 조직 소유자가 켜야 해요.'로. 링크는 그대로 가능(변경 내역에서 확인됨)."},
+{"no":2,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":3,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":4,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":5,"verdict":"통과","failed":[],"reasons":"","fix_hint":""}
+],"run_level":{"fairness":"통과","candidates_doc":"통과"}}

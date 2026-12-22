@@ -1,0 +1,242 @@
+[
+  {
+    "날짜": "2026-11-23",
+    "제목": "ChatGPT Space, Plus에도 순차 제공 — 공유받는 쪽 요금제 확인",
+    "유형": "소식",
+    "관련 도구": "ChatGPT",
+    "링크": "https://help.openai.com/en/articles/20001549-getting-started-with-space-in-chatgpt",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-11-23",
+    "제목": "과거 피드백 메일로 '나 대신 답하는 Claude' 만들어 검토 기준표 고치기",
+    "유형": "업무 팁",
+    "관련 도구": "Claude",
+    "링크": "https://www.gpters.org/ax-lab/post/gyoan-geomto-gyoanman-boji-anhgo-gogaeg-nijeuwa-bigyohaesseoyo",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-11-23",
+    "제목": "Gemini Tasks, 한국 포함 무료 제공 — 부가 기능은 미국 한정",
+    "유형": "소식",
+    "관련 도구": "Gemini",
+    "링크": "https://gemini.google/release-notes/",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-11-23",
+    "제목": "AI가 건 예약 전화, 받는 쪽이라면?",
+    "유형": "질문거리",
+    "관련 도구": "Gemini",
+    "링크": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-11-23",
+    "제목": "\"Claude 글에 보이지 않는 워터마크가 들어간다\"는 이야기",
+    "유형": "팩트체크",
+    "관련 도구": "Claude, ChatGPT",
+    "링크": "https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-11-23",
+    "제목": "Claude Platform 연결 결제(베타): 외부 도구에 연결하면 내 조직 보안 설정이 안 따라가요",
+    "유형": "주의할 점",
+    "관련 도구": "Claude",
+    "링크": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-11-23",
+    "제목": "ChatGPT 음성 받아쓰기, 10분 제한 해제",
+    "유형": "소식",
+    "관련 도구": "ChatGPT",
+    "링크": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-11-24",
+    "제목": "Claude 컴퓨터 사용(베타), 켜기 전 알아 둘 점",
+    "유형": "주의할 점",
+    "관련 도구": "Claude",
+    "링크": "https://support.claude.com/en/articles/18483812-set-up-computer-use-for-team-and-enterprise-plans",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-11-25",
+    "제목": "Claude, 연결한 앱으로 파일 보내고 앱의 파일 저장(베타)",
+    "유형": "소식",
+    "관련 도구": "Claude",
+    "링크": "https://support.claude.com/en/articles/12138966-release-notes",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-11-27",
+    "제목": "구글 챗, 앱·에이전트가 보내는 메시지에 표·제목 서식 지원",
+    "유형": "소식",
+    "관련 도구": "Gemini",
+    "링크": "https://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-12-01",
+    "제목": "Claude Team 플랜, 12월 9일부터 '프로젝트' 기본으로 켜져요",
+    "유형": "소식",
+    "관련 도구": "Claude",
+    "링크": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-12-02",
+    "제목": "Claude, 애플워치에서 음성으로 쓸 수 있어요",
+    "유형": "소식",
+    "관련 도구": "Claude",
+    "링크": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-12-04",
+    "제목": "Meet 놓친 회의, AI 영상 요약으로 따라잡기",
+    "유형": "소식",
+    "관련 도구": "Gemini",
+    "링크": "http://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-12-05",
+    "제목": "Meet 실시간 음성 번역이 더 빨라졌어요",
+    "유형": "소식",
+    "관련 도구": "Gemini",
+    "링크": "https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-12-06",
+    "제목": "ChatGPT 닷츠 Plus 확대",
+    "유형": "소식",
+    "관련 도구": "ChatGPT",
+    "링크": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-12-07",
+    "제목": "Claude Design 별도 사이트 12월 14일 종료",
+    "유형": "주의할 점",
+    "관련 도구": "Claude",
+    "링크": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-12-08",
+    "제목": "Gemini 시트 캔버스, 한국어로도 써요",
+    "유형": "소식",
+    "관련 도구": "Gemini",
+    "링크": "http://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-12-09",
+    "제목": "Claude Tag, 슬랙에서 정식 출시",
+    "유형": "소식",
+    "관련 도구": "Claude",
+    "링크": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-12-10",
+    "제목": "ChatGPT dot, 전용 이메일 주소로 일 맡기기",
+    "유형": "소식",
+    "관련 도구": "ChatGPT",
+    "링크": "https://help.openai.com/articles/20001732",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-12-11",
+    "제목": "Claude Duet, 대기자 명단 없이 유료 요금제에 열림",
+    "유형": "소식",
+    "관련 도구": "Claude",
+    "링크": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-12-12",
+    "제목": "ChatGPT 새 모델 GPT-6.3 Astra, 유료 요금제에 순차 적용",
+    "유형": "소식",
+    "관련 도구": "ChatGPT",
+    "링크": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-12-13",
+    "제목": "Gemini 앱 플러그인 — @로 불러 쓰는 아침 브리핑·메일 정리",
+    "유형": "소식",
+    "관련 도구": "Gemini",
+    "링크": "http://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-12-14",
+    "제목": "ChatGPT에 회의 녹화 영상 올려 요약 맡기기",
+    "유형": "업무 팁",
+    "관련 도구": "ChatGPT",
+    "링크": "https://help.openai.com/articles/20001708",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-12-15",
+    "제목": "ChatGPT 음성, 예전 음성 종료 후 달라진 점",
+    "유형": "주의할 점",
+    "관련 도구": "ChatGPT",
+    "링크": "https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-12-16",
+    "제목": "Claude에서 엑셀·워드·PPT 원본 파일 통째로 불러와 작업하기",
+    "유형": "업무 팁",
+    "관련 도구": "Claude",
+    "링크": "https://claude.com/changelog/request-full-microsoft-365-files",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-12-17",
+    "제목": "Gemini 에이전트 한국 포함 제공",
+    "유형": "소식",
+    "관련 도구": "Gemini",
+    "링크": "https://gemini.google/kr/release-notes/",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-12-18",
+    "제목": "Claude Sheets, 무료 포함 전 요금제 정식 출시",
+    "유형": "소식",
+    "관련 도구": "Claude",
+    "링크": "https://claude.com/changelog/claude-sheets-is-generally-available",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-12-19",
+    "제목": "Claude에 구글 계정 여러 개 연결해 메일·일정 한 번에 찾기",
+    "유형": "업무 팁",
+    "관련 도구": "Claude",
+    "링크": "https://claude.com/changelog/connect-multiple-google-accounts",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-12-20",
+    "제목": "ChatGPT, Chat·Work 탭이 한 대화창으로 합쳐졌어요",
+    "유형": "소식",
+    "관련 도구": "ChatGPT",
+    "링크": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt",
+    "상태": "제안"
+  },
+  {
+    "날짜": "2026-12-21",
+    "제목": "Workspace Business 요금제에 Gemini 포함",
+    "유형": "소식",
+    "관련 도구": "Gemini",
+    "링크": "http://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+    "상태": "제안"
+  }
+]

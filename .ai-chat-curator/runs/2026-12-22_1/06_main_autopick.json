@@ -1,0 +1,41 @@
+{
+  "pick": null,
+  "drafts": [
+    {
+      "no": 1,
+      "title": "Claude 새 모델 Opus 5.6·Sonnet 5.6",
+      "type": "소식",
+      "eligible": false,
+      "reason": "검증 중 사실 확인으로 반려된 이력 있음"
+    },
+    {
+      "no": 2,
+      "title": "Gemini 새 모델 Helium",
+      "type": "소식",
+      "eligible": false,
+      "reason": "소식인데 교차 확인이 '확인됨'이 아님(부분 확인)"
+    },
+    {
+      "no": 3,
+      "title": "인텔 맥 ChatGPT 앱 지원 종료",
+      "type": "주의할 점",
+      "eligible": false,
+      "reason": "검증 중 사실 확인으로 반려된 이력 있음"
+    },
+    {
+      "no": 4,
+      "title": "ChatGPT 음성에서 카메라·화면 공유",
+      "type": "소식",
+      "eligible": false,
+      "reason": "소식인데 교차 확인이 '확인됨'이 아님(부분 확인)"
+    },
+    {
+      "no": 5,
+      "title": "AI 결과 검수에 쓰는 시간",
+      "type": "질문거리",
+      "eligible": false,
+      "reason": "검증 중 사실 확인으로 반려된 이력 있음"
+    }
+  ],
+  "rounds": 3
+}

@@ -1,0 +1,66 @@
+{
+  "results": [
+    {
+      "cid": "C02",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans", "source_type": "공식", "published": "2026-12-21", "what": "Duet 설정에서 모델·노력 수준 선택, 이후 시작하는 대화·작업에 적용. Pro·Max·Ultra 제공, Team은 조직 설정이 허용할 때만. 보이는 모델은 요금제·조직 설정에 따라 다름"},
+        {"url": "https://claude.com/changelog", "source_type": "공식", "published": "2026-12-21", "what": "변경 내역 목록에서 같은 내용 확인. 보이는 범위에 철회·연기·정정 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Pro·Max·Ultra와 조직이 허용한 Team만 해당. 공지에 무료·Enterprise 제공 언급 없음. Duet은 지원 국가에서만 제공되며 한국 적용 여부는 이번에 확인하지 못함. 웹·앱 구분은 공지에 없음",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C03",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available", "source_type": "공식", "published": "2026-12-18", "what": "정식 출시. Pro·Max·Ultra는 기본 켜짐, Team·Enterprise는 현재 기본 꺼짐이며 2027-01-21에 대상 구성원에게 기본 켜짐으로 변경"},
+        {"url": "https://claude.com/changelog", "source_type": "공식", "published": "2026-12-18", "what": "정식 출시와 개인 유료 요금제 기본 켜짐 확인. 보이는 범위에 철회·연기·정정 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "2027-01-21 변경은 '대상이 되는(eligible)' Team·Enterprise 구성원 기준. 계속 꺼 두려면 관리자가 그 전에 설정 두 가지를 바꿔야 함. 관련 제품은 Claude와 Claude Code. 공지에 무료 요금제 언급 없음. 한국 별도 제한은 확인한 페이지에서 언급 없음",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C04",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/files-now-work-with-connectors", "source_type": "공식", "published": "2026-12-18", "what": "정식 제공. 무료는 채팅에서만 되고 순차 적용 중, Pro·Max·Ultra는 사용 가능, Team·Enterprise는 소유자가 켤 때까지 꺼짐. 앱마다 첫 파일 전송 전 확인"},
+        {"url": "https://claude.com/changelog", "source_type": "공식", "published": "2026-12-18", "what": "정식 제공 항목 확인. 보이는 범위에 철회·연기·정정 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "개발사가 파일 지원을 추가한 디렉터리 커넥터만 됨. 웹·데스크톱·iOS·Android·Claude Code에서 되지만 웹용 Claude Code는 제외. 무료는 아직 안 보일 수 있음. 한국 별도 제한은 확인한 페이지에서 언급 없음",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C06",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html", "source_type": "공식", "published": "2026-12-18", "what": "이 기능의 관리자 제어 없음, 기본 켜짐. 챗에 에이전트가 하나 이상 있으면 제공. 빠른 출시·예정 출시 도메인 모두 지금 사용 가능"},
+        {"url": "https://workspaceupdates.googleblog.com/2026/12/", "source_type": "공식", "published": "2026-12-18", "what": "12월 글 목록에서 'Available now' 확인. 읽은 범위에 연기·중단·정정 없음(페이지 끝 일부는 읽지 못함)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "챗의 Ask Gemini나 새 Gemini 에이전트를 쓸 수 있는 고객에게도 섹션이 제공됨. 모든 Workspace 고객·Workspace Individual·개인 구글 계정은 에이전트가 하나 이상이면 해당. 섹션 자체는 끌 수 없지만 어떤 에이전트를 쓸 수 있는지는 기존 Gemini·에이전트 설치 설정이 정함. 'Ask Gemini'가 'Gemini'로 바뀌는 것은 새 에이전트 권한을 받는 순서대로. 모바일은 최신 챗·Gmail 앱 필요. 한국·한국어 지원은 확인한 내용에 없음",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C11",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://www.hankyung.com/article/2026122139407", "source_type": "언론", "published": "2026-12-21", "what": "커뮤니티 글 논란 보도. 반복 전화·신고가 실제로 있었는지, 통화가 5시간이었는지는 확인되지 않았다고 명시. 일부 금융기관·통신 3사·네이버의 AI 대리 상담 제한과 노조 요구 언급"},
+        {"url": "https://biz.heraldcorp.com/article/10971511", "source_type": "언론", "published": "2026-12-16", "what": "공무원 노조(영문 표기 Korean Government Employees' Union)가 AI 비서 민원 표준 대응 매뉴얼과 반복·대량 민원 보호 장치를 요구한 성명 보도"},
+        {"url": "https://www.hankyung.com/article/2026112349581", "source_type": "언론", "published": "2026-11-23", "what": "네이버와 LG유플러스는 AI 전화 상담에 응대하지 않는 방침, SK텔레콤은 가입자에게 다시 전화, KT는 본인확인이 필요하면 가입자가 직접 연락하도록 안내. 업계 전언이며 회사 공식 입장은 없음"},
+        {"url": "https://www.heraldk.com/article/2026120918510322901", "source_type": "언론", "published": "2026-12-09", "what": "KB국민은행은 AI 비서로 확인되면 상담 제한을 안내하고 통화 종료 가능, 하나은행은 고객 본인이 직접 연락하도록 안내. 은행 관계자 직접 발언은 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "언론 보도만 있고 회사·노조의 공식 원문은 열어 보지 못함. 제한 방식은 회사마다 다르고 전면 거부가 아닌 곳도 있음. 커뮤니티 글의 반복 전화·신고와 통화 시간은 사실로 쓰면 안 됨",
+      "corrected_claim": "커뮤니티 글 작성자의 반복 전화·신고는 실제 있었는지 확인되지 않은 주장이다. 네이버·통신 3사·일부 은행이 AI 대리 상담을 제한한다는 내용과 공무원 노조가 대응 매뉴얼·보호 대책을 요구했다는 내용은 언론 보도로 확인되며, 제한 방식은 회사마다 다르다.",
+      "note": "주장별: 1번(커뮤니티 글 내용) 아직 공식 확인 안 됨, 2번·3번은 복수 언론 보도로 부분 확인"
+    }
+  ]
+}

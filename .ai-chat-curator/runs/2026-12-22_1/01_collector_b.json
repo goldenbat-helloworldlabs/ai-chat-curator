@@ -1,0 +1,103 @@
+{
+  "perspective": "b",
+  "period": {"from": "2026-12-16", "to": "2026-12-22"},
+  "queries": [
+    "ChatGPT 업무 활용 기업 도입 보도 2026년 12월",
+    "Claude Anthropic enterprise news December 2026",
+    "Gemini 직장인 보고서 회의록 AI 기사 2026.12",
+    "생성형 AI 기업 사내 규정 업무 도입 ChatGPT Claude Gemini (국내 매체 도메인 한정)",
+    "ChatGPT Claude Gemini workplace new feature (techcrunch.com 한정)",
+    "AI 챗봇 직장인 업무 보도 12월 18일 ChatGPT 클로드 제미나이 (국내 매체+techcrunch 한정, extended)",
+    "Anthropic Economic Index Undercurrents report",
+    "OpenAI Google Anthropic 개인정보 저작권 AI 규제 판결 12월 2026 (국내 매체 한정)"
+  ],
+  "items": [
+    {
+      "id": "b-01",
+      "title": "AI 쓰는 미국 직장인들, 오류 고치느라 주 6.5시간",
+      "summary": "AI에 익숙한 미국 직장인 2천 명을 대상으로 한 조사를 소개한 기사다. 응답자들은 업무 시간의 상당 부분을 AI에 의존하면서도 일주일에 여러 건의 오류를 발견해 수정에 시간을 쓰고, 잘못된 결과물의 책임은 본인에게 있다고 느낀다고 답했다. 직접 하던 일의 처리 방법을 잊었다는 응답도 절반 가까이 나왔다.",
+      "type_guess": "주의할 점",
+      "tools": ["공통"],
+      "url": "https://zdnet.co.kr/view/?no=20261222091244",
+      "source_name": "ZDNet Korea",
+      "source_type": "언론",
+      "published": "2026-12-22",
+      "original_source_url": null,
+      "claims": [
+        "조사 대상은 AI 사용에 익숙한 미국 직장인 2,000명이며 Talker Research 결과를 Talker News가 보도했다(기사에 원문 링크 없음)",
+        "응답자는 주당 평균 9건의 AI 오류를 발견하고 수정·재작성에 주당 평균 6.5시간을 쓴다",
+        "응답자의 46%가 AI에 의존한 뒤 예전에 직접 하던 일부 업무의 처리 방법을 잊었다고 답했다",
+        "응답자의 67%가 AI가 만든 잘못된 결과물을 바로잡을 책임이 본인에게 있다고 답했다"
+      ],
+      "work_use": "보고서·메일 초안을 AI에 맡긴 뒤 검수에 드는 시간과 책임을 점검하는 장면"
+    },
+    {
+      "id": "b-02",
+      "title": "Claude 대화 분석: 영업직도 컴퓨팅 업무에 쓴다",
+      "summary": "앤트로픽이 12월 15일 낸 경제지수 보고서(Undercurrents)를 전한 기사다. 클로드 사용 대화를 분석해 보니 근로자들이 본래 직무 밖의 업무, 특히 컴퓨팅 관련 일에도 AI를 쓰는 경향이 보였다. AI가 혼자 할 수 있다고 보는 업무 비중이 설문에서 늘었고, 실업률·임금에는 아직 뚜렷한 변화가 없다는 내용도 함께 나온다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://www.etnews.com/20261217000482",
+      "source_name": "전자신문",
+      "source_type": "언론",
+      "published": "2026-12-17",
+      "original_source_url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "claims": [
+        "앤트로픽이 2026-12-15(현지시간) 경제지수 보고서 'Undercurrents'를 공개했다",
+        "영업직 대화의 34%가 컴퓨팅 관련 업무였고 영업 업무는 6%였다",
+        "Claude 사용자 설문에서 AI가 독립적으로 할 수 있다고 본 업무 비중이 36.3%에서 44.2%로 늘었다",
+        "AI 노출도 상위 25% 산업의 연간 노동 생산성 상승 폭이 다른 산업보다 6%포인트 컸다(AI타임스 기사는 수치 표현이 달라 원문 대조 필요)",
+        "AI 노출도에 따른 실업률·임금 격차에는 뚜렷한 변화가 없었다"
+      ],
+      "work_use": "직무 밖 업무(데이터 정리, 간단한 스크립트 등)에 AI를 쓰는 실무자의 활용 범위",
+      "note": "원출처 URL은 AI타임스 기사 본문에서 가져왔고 원문 페이지는 직접 열어 보지 않았다. 전자신문 기사 본문에는 링크가 없다."
+    },
+    {
+      "id": "b-03",
+      "title": "실업률 뒤에 가려진 AI 시대 노동시장 변화(뉴스 브리핑)",
+      "summary": "앤트로픽 보고서와 OECD 조사를 엮어, 전체 고용 통계에는 AI 영향이 뚜렷하지 않아도 신입·초기 경력층의 채용 축소 등 변화가 있다고 정리한 브리핑이다. 직원은 기업주보다 AI로 소득이 늘 거라는 기대가 낮았다는 설문 결과도 있다. 기사 스스로 경기·금리 등 다른 요인 때문일 수 있다는 한계를 덧붙인다.",
+      "type_guess": "질문거리",
+      "tools": ["Claude"],
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218540",
+      "source_name": "AI타임스",
+      "source_type": "언론",
+      "published": "2026-12-18",
+      "original_source_url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "claims": [
+        "Claude 사용자 설문에서 AI로 소득이 늘 것이라 본 비율은 기업주 78%, 자영업자 69%, 일반 직원 49%다",
+        "OECD 조사에서 AI 관련 인력 감축 기업 중 채용 동결을 택한 곳(38%)이 해고를 택한 곳(28%)보다 많았다",
+        "AI 노출도 높은 산업은 2022년 말 이후 노동 생산성이 20% 이상 올랐고 낮은 산업은 3%였다(b-02의 6%포인트 수치와 기준이 달라 대조 필요)"
+      ],
+      "work_use": "AI 도입이 팀 채용·신입 업무 배분에 주는 영향을 방 사람들과 이야기할 때",
+      "note": "b-02와 같은 보고서 기반이라 정리 단계에서 묶는 것이 좋다. 업무 직접 활용도는 낮은 편. 페이지에 'AI 학습 및 활용 금지' 문구가 있어 요약 재료로만 쓰고 문장 인용은 하지 않았다."
+    },
+    {
+      "id": "b-04",
+      "title": "AI 에이전트가 대신 거는 민원 전화, 공공·콜센터가 몸살",
+      "summary": "한 커뮤니티 글에서 시작된 논란을 다룬 기사다. AI에 담당 공무원 전화를 반복시키고 신고까지 맡겼다는 주장이 비판받았고, 은행 콜센터 등에서도 AI 대리 전화 때문에 곤란을 겪는다고 전한다. 일부 금융사·통신사·네이버는 AI 대리 상담을 제한 중이며 공무원 노조는 대응 매뉴얼을 요구했다.",
+      "type_guess": "주의할 점",
+      "tools": ["공통"],
+      "url": "https://www.hankyung.com/article/2026122139407",
+      "source_name": "한국경제",
+      "source_type": "언론",
+      "published": "2026-12-21",
+      "original_source_url": null,
+      "claims": [
+        "커뮤니티 글 작성자가 AI 에이전트로 공무원에게 반복 전화·신고했다는 주장이 있으나 실제 통화 횟수·시간(5시간)은 기사에서도 확인되지 않았다",
+        "일부 금융기관·이동통신사·네이버가 AI 대리 상담을 제한하고 있다",
+        "전국공무원노동조합이 정부에 반복 민원 대응 매뉴얼과 보호 대책을 요구했다"
+      ],
+      "work_use": "AI 에이전트로 전화·문의를 대신 맡길 때 받는 쪽 입장과 업무 방해 위험을 생각하는 장면(고객응대 담당자에게도 해당)",
+      "note": "기존 게시 목록의 'AI가 건 예약 전화, 받는 쪽이라면?'(2026-11-23)과 주제가 비슷하나 링크는 다름. 정리 단계에서 중복 여부 판단 필요."
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.ddaily.co.kr/page/view/2026121410582062626", "reason": "기간 밖(작성일 2026-12-14). 직장인 69%가 AI 에이전트 동료 선호(표본 595명, 파트너사 임직원 한정) 내용"},
+    {"url": "https://www.hankyung.com/article/2026122012221", "reason": "업무 활용 직접성 낮음(AI 교육 수강 통계, 교육 상품 홍보 성격)"},
+    {"url": "https://zdnet.co.kr/view/?no=20261217102834", "reason": "열어 보지 않음. 미국 주 법무장관의 AI 기업 소송으로 직장인 업무 연결이 약함"},
+    {"url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/", "reason": "기간 밖(2026-12-09 추정, 열어 보지 않음)"},
+    {"url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/", "reason": "기간 밖(2026-12-09 추정, 열어 보지 않음)"},
+    {"url": "https://www.hankyung.com/article/2026122139407 외 mk.co.kr, biz.chosun.com, theverge.com, reuters.com, arstechnica.com", "reason": "mk.co.kr·biz.chosun.com·theverge.com·reuters.com·arstechnica.com은 검색 도구가 접근 불가로 응답해 검색하지 못함"}
+  ],
+  "notes": "기간 내 한국 매체 기사는 비교적 나왔으나 ChatGPT·Gemini 중심 보도는 검색에서 찾지 못해 도구 편중(Claude 2·공통 2)이 있다. 해외 매체는 TechCrunch만 검색됐고 기간 내 글이 없었다. 매일경제·조선비즈·The Verge·Reuters·Ars Technica는 검색 도구가 접근 불가로 응답해 이번 수집에서 빠졌다. 이번 기간 직접 검색한 2026-12 기업 도입 사례(ChatGPT·Gemini 대상)는 나오지 않았다. 일부 기사에 원출처 링크가 없어 original_source_url은 null이다."
+}

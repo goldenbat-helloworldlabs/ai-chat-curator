@@ -1,0 +1,7 @@
+{"round":1,"drafts":[
+{"no":1,"verdict":"반려","failed":["사실 확인"],"reasons":"넷째 줄 안전장치 문장이 corrected_claim 미반영(완전 거절이 아니라 이전 모델로 전환). 원문 링크에 없는 내용. 셋째 줄 1월 5일 변경에 조건(현재 설정 기준, 소유자가 미리 거부 가능) 누락.","fix_hint":"넷째 줄 삭제 또는 '일부 분야는 무관한 요청도 안전장치에 걸려 이전 모델로 넘어갈 수 있다고 회사가 밝혔어요'로 바꾸고 링크를 https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6 로. 셋째 줄에 조건 추가."},
+{"no":2,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":3,"verdict":"반려","failed":["사실 확인","표현"],"reasons":"Codex CLI·IDE 확장이 종료되는 것처럼 읽힘(인텔 맥 공식 지원만 종료). 개발 용어 풀이 없음.","fix_hint":"'개발용 도구 Codex(명령줄 프로그램·코드 편집기 확장)도 인텔 맥 지원이 같은 날 끝나요'로."},
+{"no":4,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":5,"verdict":"반려","failed":["사실 확인"],"reasons":"'오류 수정에 주당 6.5시간'은 기사와 다름(수정·편집·다시 쓰기 전체 시간).","fix_hint":"'AI 결과물을 고치고 다듬거나 다시 쓰는 데 주당 평균 6.5시간'으로. 선택지 '5시간 넘게'."}
+],"run_level":{"fairness":"통과","candidates_doc":"통과"}}
