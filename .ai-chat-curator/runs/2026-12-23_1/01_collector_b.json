@@ -1,0 +1,19 @@
+{
+  "perspective": "b",
+  "period": {"from": "2026-12-17", "to": "2026-12-23"},
+  "queries": [
+    "ChatGPT 기업 도입 직장인 업무 2026년 12월",
+    "Claude Anthropic 업무 AI 에이전트 12월 2026 전자신문 OR AI타임스",
+    "Gemini Workspace new feature December 2026 TechCrunch OR Verge",
+    "OpenAI ChatGPT news this week (도메인 제한 오류로 실패)",
+    "생성형 AI 기업 사내 규정 도입 보도 (도메인 제한 오류로 실패)"
+  ],
+  "items": [],
+  "skipped": [
+    {"url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/", "reason": "검색 결과 요약으로만 접했고 열어 보지 않음. 보도일이 12-09로 기간 밖"},
+    {"url": "https://claude.com/changelog/claude-duet-out-of-research-preview", "reason": "이미 제안·게시한 링크 목록에 있음 (또한 공식 출처로 a 관점 영역)"},
+    {"url": "https://www.cio.com/article/4117152/", "reason": "Cowork 관련 기사. 열어 보지 않았고 작성일 확인 못 함(unknown)"},
+    {"url": "https://news.bloomberglaw.com/private-equity/anthropic-links-ai-agent-with-tools-for-investment-banking-hr", "reason": "열어 보지 않았고 작성일 확인 못 함(unknown)"}
+  ],
+  "notes": "웹 검색 3건은 성공했으나 언론 기사 중 기간(12-17~12-23) 안임을 열어서 확인한 글이 없어 수집 0건. 이어 시도한 검색 2건이 API 400 오류(해외: arstechnica.com, reuters.com, theverge.com / 국내: biz.chosun.com, mk.co.kr 도메인이 이 환경의 사용자 에이전트로 접근 불가)로 실패해 규칙대로 재시도하지 않고 종료함. 국내 언론(전자신문, ZDNet Korea, AI타임스 등)과 TechCrunch는 첫 검색에서 결과에 나오지 않았음. sources.md 목록 중 위 5개 도메인은 이 환경에서 검색 필터로 쓸 수 없음. 필요하면 다른 실행에서 도메인 필터 없이 제품명(예: Gemini agent, Claude Duet 등 구체 이름) 검색을 보완하는 것이 좋음."
+}

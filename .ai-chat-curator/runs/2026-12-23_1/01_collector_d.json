@@ -1,0 +1,49 @@
+{
+  "perspective": "d",
+  "period": {"from": "2026-11-24", "to": "2026-12-23"},
+  "queries": [
+    "ChatGPT 업무 활용 후기 보고서 회의록 brunch 2026년 12월",
+    "Claude 엑셀 메일 업무 자동화 경험 velog 티스토리",
+    "Gemini 기획서 PPT 직장인 활용 팁 블로그 2026.12",
+    "직장인 AI 활용 후기 2026년 12월 ChatGPT 연말 업무 정리 브런치",
+    "Claude Cowork 업무 사용 후기 팀 실무 경험 2026-12",
+    "how I use ChatGPT Claude Gemini at work December 2026 workflow newsletter",
+    "프롬프트 공유 팀 업무 제미나이 클로드 챗GPT 실전 후기 tistory 2026.12",
+    "velog Claude Code 비개발자 업무 자동화 회고 2026년 12월",
+    "stibee 뉴스레터 AI 업무 활용 이번 주 ChatGPT Claude Gemini 12월"
+  ],
+  "items": [
+    {
+      "id": "d-01",
+      "title": "AI로 개인은 빨라졌는데 팀은 왜 흩어졌나 (반년 회고)",
+      "summary": "필자는 최근 연구·조사 자료를 모아, AI로 개인의 업무 속도는 올랐지만 팀 단위 성과로는 잘 이어지지 않았다고 정리한다. 혼자 AI와 일하면 동료에게 묻는 일이 줄고 코드 검토 같은 후속 단계가 병목이 된다고 본다. 성과가 좋은 팀은 쓸 만한 프롬프트를 나누고 동료가 볼 수 있는 곳에서 AI를 쓴다는 점을 사례로 든다.",
+      "type_guess": "질문거리",
+      "tools": ["공통"],
+      "url": "https://brunch.co.kr/@youngwungkim/380",
+      "source_name": "브런치",
+      "source_type": "실무자",
+      "published": "2026-12-18",
+      "original_source_url": null,
+      "claims": [
+        "일에 생성형 AI를 쓰는 국내 취업자가 3명 중 2명 꼴이라는 한국은행 자료가 있다",
+        "AI 에이전트 도입 후 개발팀의 코드 검토 대기 시간이 56.1% 늘었다는 연구가 있다",
+        "Amazon이 AI 사용량 순위표를 도입했다가 내렸다"
+      ],
+      "work_use": "팀에서 프롬프트를 공유하고 AI 활용을 동료와 함께 하는 방식을 점검할 때"
+    }
+  ],
+  "skipped": [
+    {"url": "https://maily.so/halinote/posts/10z30qplzlw", "reason": "작성일 2026-02-28, 기간 밖"},
+    {"url": "https://brunch.co.kr/@skychang44/685", "reason": "작성일 2026-06-04, 기간 밖"},
+    {"url": "https://brunch.co.kr/@sobioh/147", "reason": "작성일 2026-06-30, 기간 밖"},
+    {"url": "https://brunch.co.kr/@mobiinside/7405", "reason": "작성일 2026-05-28, 기간 밖"},
+    {"url": "https://brunch.co.kr/@baby/184", "reason": "작성일 2026-08-10 기간 밖, 말미에 유료 강의 링크"},
+    {"url": "https://maily.so/insightlog/posts/3jrk3168z51", "reason": "작성일 2026-03-10, 기간 밖"},
+    {"url": "https://maily.so/nogadahunter/posts/w6ovp84yok5", "reason": "작성일 2026-04-10 기간 밖, 유료 강의·구독 유도"},
+    {"url": "https://brunch.co.kr/@junyoung/150", "reason": "작성일 2025-04-21, 기간 밖"},
+    {"url": "https://www.gpters.org/newsletter/post/챗gpt-클로드-제미나이에게-똑같은-일을-시켜-본-결과는-mxcsg98x", "reason": "기간 안(2026-12-07)이나 기업교육 문의·AX 시작하기 등 행동 유도 버튼이 있고, 과제가 게임 제작이라 직장인 업무와 거리가 있음"},
+    {"url": "https://www.androidauthority.com/my-claude-gemini-and-chatgpt-setup-3721781/", "reason": "작성일 2026-10-21 기간 밖, 제휴 링크 포함"},
+    {"url": "https://wikidocs.net/blog/@infoplant/14253/", "reason": "열리지 않음(HTTP 403)"}
+  ],
+  "notes": "기간 안 실무자 글은 1건뿐이었다. 검색 도구가 날짜 필터를 지원하지 않아 검색 결과 대부분이 기간 밖이거나 공식 가이드였다. 기간 밖이지만 지금도 유효한 팁(열어 본 글 기준): 제미나이로 엑셀·워드 문서를 만들 때 바로 요청하지 말고 구성부터 의논하기(브런치, 2026-06-04), Claude Cowork로 PPT를 만들 때 슬라이드별 목적·핵심 메시지를 먼저 설계한 뒤 마지막에 제작 요청하기(브런치 재게재, 2026-05-28). 두 글 모두 당시 기능 전제가 지금과 다를 수 있다."
+}

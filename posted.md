@@ -36,3 +36,4 @@
 | 2026-12-19 | Claude에 구글 계정 여러 개 연결해 메일·일정 한 번에 찾기 | 업무 팁 | Claude | https://claude.com/changelog/connect-multiple-google-accounts | 제안 |
 | 2026-12-20 | ChatGPT, Chat·Work 탭이 한 대화창으로 합쳐졌어요 | 소식 | ChatGPT | https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt | 제안 |
 | 2026-12-21 | Workspace Business 요금제에 Gemini 포함 | 소식 | Gemini | http://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html | 제안 |
+| 2026-12-23 | Claude 새 모델 Opus 5.6·Sonnet 5.6 | 소식 | Claude | https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6 | 제안 |

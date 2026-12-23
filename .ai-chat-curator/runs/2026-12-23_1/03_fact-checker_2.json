@@ -1,0 +1,79 @@
+{
+  "results": [
+    {
+      "cid": "C07",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://help.openai.com/articles/20001756", "source_type": "공식", "published": "unknown", "what": "인텔 맥의 ChatGPT 데스크톱 앱·Codex CLI·Codex IDE 확장 공식 지원이 2027-01-15에 끝나며, 기존 설치본을 비활성화할 계획은 없다고 안내. 페이지에는 '3일 전 갱신'이라는 상대 표기만 있음"},
+        {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "source_type": "공식", "published": "2026-12-18", "what": "12월 18일 항목에서 같은 종료일과 기존 설치본 유지 확인"},
+        {"url": "https://help.openai.com/en/articles/9275200-using-the-chatgpt-desktop-app-for-macos", "source_type": "공식", "published": "unknown", "what": "1월 15일부터 지원 버전에는 애플 실리콘 맥이 필요함. 애플 실리콘 맥에서 인텔용 빌드를 쓰고 있으면 다시 설치하면 됨. 이전 앱 ChatGPT Classic은 2027-01-30 종료 예정"}
+      ],
+      "freshness_ok": true,
+      "caveats": "인텔 맥의 데스크톱 앱·Codex CLI·Codex IDE 확장에만 해당. '앱이 멈춘다'가 아니라 '공식 지원이 끝난다'로 써야 함. 이전 앱 ChatGPT Classic의 종료(1월 30일 예정)는 별개 일정",
+      "corrected_claim": null,
+      "note": "연기·철회 여부를 검색했으나 찾지 못함"
+    },
+    {
+      "cid": "C08",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html", "source_type": "공식", "published": "2026-12-18", "what": "Gemini 앱(웹·모바일·데스크톱)은 바로 제공. Docs·Sheets·Slides·Apps Script는 12월 18일부터 점진 출시로 15일 넘게 걸릴 수 있음. '지원되는 시장과 언어'라고만 하고 목록은 없음"},
+        {"url": "https://blog.google/intl/ko-kr/company-news/technology/introducing-gemini-helium-kr/", "source_type": "공식", "published": "2026-12-18", "what": "구글 한국 블로그가 전 세계 순차 출시, 모든 이용자가 Gemini 앱에서 사용 가능하다고 안내. 한국을 따로 명시하지는 않음"},
+        {"url": "https://knowledge.workspace.google.com/admin/gemini/google-workspace-with-gemini-language-support?hl=ko", "source_type": "공식", "published": "2026-12-19", "what": "Gemini 앱과 Docs·Sheets·Slides 측면 패널의 한국어 지원 확인. Helium 모델 자체에 관한 표는 아님"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Gemini 앱은 전 세계 모든 이용자 대상으로 안내됨. 무료 개인 계정은 직접 고르는 방식이 아니라 자동 모델 선택으로 상황에 따라 적용됨. Docs·Sheets·Slides는 해당 기능을 쓸 수 있는 Workspace·Google AI 유료 구독자 대상 점진 출시이며, 한국 적용 여부는 명시되지 않음",
+      "corrected_claim": null,
+      "note": "출시일과 점진 출시는 공식 확인. 문서 도구의 한국 적용은 확인하지 못해 부분 확인"
+    },
+    {
+      "cid": "C09",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {"url": "https://paul.koeck.dev/writeups/gemini-chat-titles", "source_type": "실무자", "published": "2026-12-19", "what": "연구자 본인 글. 로그인 없이 진행 중인 작업의 대화 제목·대화 ID·가명 식별자를 실시간으로 받을 수 있었고 프롬프트·답변 전문은 포함되지 않았다고 함. 9월 7일 신고, 11월 19일 Google이 수정 처리, 11월 28일 본인 재확인, 12월 3일 포상 확정, 포상금 31,337달러라고 밝힘"},
+        {"url": "https://techbytes.app/posts/i-got-a-live-feed-of-everyones-gemini-chat-titles/", "source_type": "언론", "published": "2026-12-20", "what": "연구자 글을 옮긴 기사. Google 입장이나 독립 검증 없음"},
+        {"url": "https://news.ycombinator.com/item?id=50980867", "source_type": "커뮤니티", "published": "2026-12-20", "what": "약 70일 노출이라는 댓글 확인. 읽은 범위에서 Google 관계자 발언은 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "모든 내용이 연구자 한 사람의 글에 근거함. 대화 전문이 아니라 제목과 식별자가 노출됐다는 주장이며, 연구자에 따르면 이미 수정됨. 실제 악용 여부는 확인되지 않음",
+      "corrected_claim": "원글 작성일은 2026-12-20이 아니라 2026-12-19. 수정 시점(11월 19일)과 포상금은 댓글만이 아니라 연구자 원글에도 나옴",
+      "note": "Google 공식 발표나 입장을 찾지 못함"
+    },
+    {
+      "cid": "C10",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://brunch.co.kr/@youngwungkim/380", "source_type": "실무자", "published": "2026-12-18", "what": "원글과 인용 서지 확인"},
+        {"url": "https://zdnet.co.kr/view?no=20261117102535", "source_type": "언론", "published": "2026-11-17", "what": "한국은행 BOK이슈노트 'AI 확산과 생산성 효과'의 업무용 생성형 AI 활용률 66.5%(전년 51.8%) 보도. '3명 중 2명'과 맞음"},
+        {"url": "https://fion.ac/jellyfish.pdf", "source_type": "공식", "published": "2026-12-16", "what": "하버드대 Chen·Stratton 논문 5쪽 확인. AI 에이전트 도입 후 코드 검토 제출부터 병합까지의 평균 시간이 56.1% 증가. 검토 전 대기 시간 증가는 59.9%로 따로 제시"},
+        {"url": "https://www.404media.co/amazon-shuts-down-internal-ai-leaderboard-after-employees-cheated/", "source_type": "언론", "published": "2026-06-01", "what": "Amazon이 사내 AI 사용량 순위표를 종료했다는 보도. 회사 설명은 목적 달성이며, 점수 부풀리기 때문이라는 것은 직원들의 추측으로 전함"}
+      ],
+      "freshness_ok": true,
+      "caveats": "한국은행 수치와 Amazon 사례는 언론 보도로만 확인. 논문은 소프트웨어 개발 조직 대상의 구직용 논문(job market paper)이라 일반 사무직에 그대로 적용하기 어려움. Amazon 종료 이유는 단정하지 말 것",
+      "corrected_claim": "56.1%는 '검토 대기 시간'이 아니라 '검토 제출부터 병합까지 걸린 평균 시간'의 증가율이다. 대기 시간 증가율은 59.9%",
+      "note": "한국은행 자료를 실은 KDI 페이지는 응답이 없어 확인 시도 실패. 수치를 빼고 질문 중심으로 쓰면 위 제한의 영향이 작음"
+    },
+    {
+      "cid": "C11",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html", "source_type": "공식", "published": "2026-12-17", "what": "값별 필터에서 항목에 마우스를 올려 Only를 누르면 그 값만 표시. 웹 브라우저 시트에서만 제공, 모든 Workspace 고객과 개인 계정 대상, 기본 켜짐. 신속 출시 도메인은 12월 14일부터, 예정 출시 도메인은 2027년 1월 11일부터 각각 최대 15일에 걸쳐 점진 적용"}
+      ],
+      "freshness_ok": true,
+      "caveats": "점진 출시라 아직 안 보일 수 있음. 회사 계정이 예정 출시(Scheduled Release) 도메인이면 2027년 1월 11일부터 순차 적용. 웹 브라우저 시트 전용. 한국 제외 언급은 없으나 한국을 따로 명시하지도 않음. AI 기능 아님",
+      "corrected_claim": null,
+      "note": "적힌 주장 두 가지는 공식 글과 일치. 순차 적용이라 판정 기준에 따라 부분 확인"
+    },
+    {
+      "cid": "C12",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {"url": "https://news.ycombinator.com/item?id=51004152", "source_type": "커뮤니티", "published": "2026-12-22", "what": "작성자가 SAT 솔버에 코드를 통합해 달라는 요청을 Astra가 거부했다고 적음. 대화 기록·거부 문구·외부 링크 없음, OpenAI 관계자 답변 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "개인 한 명의 경험담이며 재현 근거가 없음. 모델 전반의 특성으로 일반화할 수 없음",
+      "corrected_claim": null,
+      "note": "본문은 ChatGPT와 Astra를 언급하지만 OpenAI라는 회사명은 쓰지 않음. 검색에서 이 주장에 대한 OpenAI 공식 입장을 찾지 못함"
+    }
+  ]
+}

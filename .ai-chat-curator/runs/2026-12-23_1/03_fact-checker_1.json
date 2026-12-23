@@ -1,0 +1,78 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6", "source_type": "공식", "published": "2026-12-21", "what": "두 모델 출시, 유료 플랜은 둘 다·무료 플랜은 Sonnet 5.6, 엔터프라이즈 기본 꺼짐과 1월 5일 갱신, 토큰 가격이 5.5 모델과 같음"},
+        {"url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6", "source_type": "공식", "published": "2026-12-21", "what": "출시일, 모든 유료 플랜 제공, 무료는 Sonnet 5.6 기본, 가격(100만 토큰당 입력/출력: Opus 5.6 $4/$20, Sonnet 5.6 $2/$10)이 이전 모델과 같음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "무료 플랜은 Sonnet 5.6만 안내됨. 엔터프라이즈는 기본 꺼짐이며 소유자가 Organization settings > Models에서 켠다. 1월 5일 갱신은 소유자가 미리 거부(opt out)하면 적용되지 않는다. 토큰 단가는 같지만 Claude Code에서 Sonnet 5.6은 기본 설정 기준 5.5보다 비용이 약 10% 더 든다고 공식 글이 밝혔다. 국가 제한 언급은 없고 한국을 따로 적은 문구도 없다.",
+      "corrected_claim": null,
+      "note": "철회·연기 검색에서 반대 근거를 찾지 못함. '무료에서 Opus 5.6 불가'는 공식 글이 직접 부정한 문장이 아니라 유료 플랜에만 Opus 5.6을 적은 데서 확인한 내용."
+    },
+    {
+      "cid": "C02",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/claude-opus-5-6-data-retention", "source_type": "공식", "published": "2026-12-21", "what": "셀프서브 Claude Platform 고객 데이터 30일 보관 후 삭제(제한적 예외), 엔터프라이즈 ZDR 가능, Free·Pro·Max·Ultra(Claude Code 포함) 변화 없음, 12월 22일 대상 명확화 수정 표기"},
+        {"url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models", "source_type": "공식", "published": "unknown", "what": "Opus 5.6이 대상 모델로 명시됨. 예외는 자동 안전 시스템이 표시한 데이터와 법적 보관 의무. 개인 플랜은 영향 없음(페이지 표기: Updated yesterday)"},
+        {"url": "https://news.ycombinator.com/item?id=51009951", "source_type": "커뮤니티", "published": "2026-12-22", "what": "표현이 혼란스럽다는 반응과, 일반 API는 원래 30일 보관이라 달라진 것이 없다는 반응 확인(앞부분만 읽음, 게시일은 후보 파일 기준)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "'변화 없음'은 개인 플랜 데이터가 보관되지 않는다는 뜻이 아니다. 개인 플랜은 원래 입력·출력이 보관되고 있어 바뀐 것이 없다는 뜻이다. ZDR은 자격이 되는 기업만 쓸 수 있고, 담당 영업팀이 없으면 신청해야 한다. Team 플랜은 두 공식 글이 따로 언급하지 않으므로 문안에서 단정하지 말 것. Claude Code '변화 없음'은 개인 플랜에서 쓰는 경우이며, 기업 ZDR·API로 쓰는 Claude Code는 별도 조건이 있다.",
+      "corrected_claim": null,
+      "note": "커뮤니티 출발이지만 주장 4건 모두 공식 출처로 확인됨."
+    },
+    {
+      "cid": "C03",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {"url": "https://news.ycombinator.com/item?id=51010756", "source_type": "커뮤니티", "published": "2026-12-22", "what": "데이터 불신 등을 이유로 회사가 Claude를 해지했다는 댓글과 제약·ML 업무에서 거부가 잦다는 댓글이 있음. 모두 개인 증언(앞부분만 읽음, 게시일은 후보 파일 기준)"},
+        {"url": "https://www.anthropic.com/news/expanding-safeguards-ai-research", "source_type": "공식", "published": "2026-12-18", "what": "다음 Opus 모델부터 LLM 사전학습 연구를 차단하며, 의도하지 않은 정상 작업이 막힐 수 있다고 인정함. 일상 업무 거부가 늘었다는 내용은 없음"},
+        {"url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6", "source_type": "공식", "published": "2026-12-21", "what": "Opus 5.6의 LLM 사전학습 연구 차단과 생물학 등 일부 분야 요청의 이전 모델 전환을 확인. 일반 코딩 등은 차단 의도가 아니라고 밝힘"}
+      ],
+      "freshness_ok": true,
+      "caveats": "회사가 사용을 중단했다는 이야기는 개인 증언이라 검증할 수 없다. 공식으로 확인되는 것은 특정 연구 분야의 차단과 오탐 가능성뿐이며, 일반 사무 업무의 거부가 늘었다는 근거는 없다.",
+      "corrected_claim": null,
+      "note": "질문거리로 쓰려면 증언을 사실처럼 적지 말고 도구 선택 기준을 묻는 질문만 남길 것."
+    },
+    {
+      "cid": "C04",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://claude.com/changelog/files-now-work-with-connectors", "source_type": "공식", "published": "2026-12-18", "what": "정식 제공, Pro·Max·Ultra 켜짐, Team·Enterprise는 소유자가 켜기 전까지 꺼짐, 파일 지원을 추가한 디렉터리 커넥터에서만 작동, 웹 Claude Code는 정식 제공 범위에서 제외"},
+        {"url": "https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them", "source_type": "공식", "published": "unknown", "what": "웹 Claude Code는 파일 저장(가져오기)을 베타로 지원. 직접 추가한 커넥터·MCP 서버는 미지원. 앱마다 첫 파일 전 승인(페이지 표기: Updated this week)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "무료 플랜은 채팅에서만 되고 아직 순차 적용 중이다. Team·Enterprise는 소유자가 켜야 한다. 커넥터 디렉터리에 있고 개발사가 파일 지원을 추가한 앱만 된다. 새 버전 프로젝트에서는 작동하지 않는다. 국가 제한 언급은 없다.",
+      "corrected_claim": "웹 Claude Code는 완전 미지원이 아니라 정식 제공에서 빠져 있으며, 앱에서 파일을 저장하는 기능만 베타로 지원한다.",
+      "note": "정식 제공과 Team·Enterprise 기본 꺼짐은 확인됨. 웹 Claude Code 미지원 주장만 일부 틀림."
+    },
+    {
+      "cid": "C05",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/saved-logins-for-browser-tasks", "source_type": "공식", "published": "2026-12-18", "what": "미국 Pro·Max·Ultra 베타 점진 제공, 항상 허용 로그인은 Anthropic이 키를 보관하며 비밀번호를 열 수 있음, 많은 은행·SSO는 저장 불가"},
+        {"url": "https://support.claude.com/en/articles/19073289", "source_type": "공식", "published": "unknown", "what": "미국에 있을 때만 사용 가능, 매번 묻기는 Anthropic이 키를 갖지 않음, 항상 허용은 Anthropic이 키 보관(페이지 표기: Updated yesterday)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "미국에서만 되는 베타라 한국에서는 쓸 수 없다. Pro·Max·Ultra만 안내됨. Android 앱·Windows 앱·Chrome 확장은 미지원. 기본값(패스키로 잠그고 매번 승인)에서는 Anthropic이 키를 갖지 않으며, 항상 허용을 고른 로그인만 해당한다.",
+      "corrected_claim": null,
+      "note": "은행·SSO 제한은 체인지로그에서만 확인됨."
+    },
+    {
+      "cid": "C06",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "source_type": "공식", "published": "2026-12-22", "what": "macOS 데스크톱 앱에서 적격 Business·Enterprise 사용자에게 전 세계 순차 제공, Enterprise는 관리자가 먼저 켜야 함, 노트·액션 아이템은 ChatGPT Space에 저장"},
+        {"url": "https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt", "source_type": "공식", "published": "unknown", "what": "dot 회의 노트는 베타로 Business·Enterprise에 순차 제공, Enterprise 관리자 활성화 필요, Space의 My Meetings에 저장되며 기본은 본인만 열람(페이지 표기: Updated 5 hours ago)"}
+      ],
+      "freshness_ok": true,
+      "caveats": "베타이며 순차 적용이라 아직 안 보일 수 있다. macOS 앱의 적격 Business·Enterprise만 해당하고 Enterprise는 관리자가 먼저 켜야 한다. 릴리스 노트는 전 세계 제공이라고 하지만 한국이나 한국어 전사 지원을 따로 적은 문구는 찾지 못했다. 참가자 모두의 동의를 사용자가 직접 받아야 하며, 앱이 다른 참가자에게 알리거나 동의를 받아 주지 않는다.",
+      "corrected_claim": null,
+      "note": "도움말의 베타 안내에는 Enterprise가 알파 프로그램 워크스페이스로 한정된다는 문구도 있어 Enterprise 범위 설명이 서로 다르다. 문안에는 '적격 사용자, 관리자 활성화 필요'로 적을 것. 철회·연기 검색에서 반대 근거는 없었으나 12월 자료가 검색되지 않음."
+    }
+  ]
+}
