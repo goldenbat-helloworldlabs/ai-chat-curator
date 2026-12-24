@@ -1,0 +1,74 @@
+{
+ "results": [
+  {
+   "cid": "C01",
+   "status": "확인됨",
+   "evidence": [
+    {"url": "https://support.claude.com/en/articles/19096155", "source_type": "공식", "published": "2026-12-21", "what": "Claude 고객지원 문서(페이지에는 'Updated this week'만 표기, 게시일은 후보 수집 기준). 2x 기간 12/21 11am PT~1/3 4pm PT, 대상 Pro·Max·Ultra·Team·좌석형 Enterprise, 개인 계정은 12/21 10am PT 이전 생성, 수동 리셋은 12/24 11:59pm PT까지, 무료·API·Bedrock/Google Cloud/Foundry 제외, Fable 절반 계산은 Max·Ultra·프리미엄 좌석만 확인"},
+    {"url": "https://www.notebookcheck.net/Anthropic-plays-Santa-with-2x-Claude-usage-and-a-limit-reset-but-there-is-a-catch.1485445.0.html", "source_type": "언론", "published": "2026-12-21", "what": "검색 결과 요약으로만 확인(직접 열지 않음). 보조 근거로 쓰지 않음"}
+   ],
+   "freshness_ok": true,
+   "caveats": "'사용량 2배'는 정확히는 5시간·주간 한도에 사용량이 절반으로 계산되는 방식. 이미 쓴 사용량은 자동 리셋되지 않음. 수동 리셋은 12/21 10am PT 이전에 시작한 플랜·추가된 좌석만 가능, Settings > Usage에서 사용, 쓰지 않으면 소멸, 사용량 크레딧을 켜 두면 제공되지 않을 수 있음. 마감 12/24 11:59pm PT는 한국시간 12/25 오후 4:59. 제외: 무료, 사용량 기반 Enterprise, HIPAA Enterprise, 정부·공립학교·공립대 Enterprise. Team·Enterprise는 조직이 12/21 10am PT 이전에 만들어져야 함. 한국 적용 여부는 문서에 별도 제한이 없음",
+   "corrected_claim": null,
+   "note": "공식 문서를 직접 열어 4개 주장 모두 확인. 후보의 'Team·Enterprise 계정 생성 시점'은 개인 계정은 계정, 팀·기업은 조직 기준이다. 반대 근거(철회·조기 종료) 검색에서 발견 못함. 단 공식 문서에 '조기 종료될 수 있음' 문구가 있음"
+  },
+  {
+   "cid": "C02",
+   "status": "확인됨",
+   "evidence": [
+    {"url": "https://claude.com/changelog/claude-opus-5-6-data-retention", "source_type": "공식", "published": "2026-12-22", "what": "페이지 12/21 게시, 12/22 갱신. Free·Pro·Max·Ultra는 데이터 보관 변경 없음, 셀프서비스 Claude Platform은 30일 보관 후 삭제, 기업 고객은 ZDR로 Opus 5.6 이용 가능 확인"},
+    {"url": "https://news.ycombinator.com/item?id=51009951", "source_type": "커뮤니티", "published": "2026-12-22", "what": "제목은 'Claude Opus 5.6 requires data retention by default'. 후보가 말한 '모든 요금제 의무화'라는 문구는 제목에 없음. 댓글도 혼란스러운 문구가 원인이라고 설명(정확한 게시일은 페이지에 'N일 전'으로만 표기)"}
+   ],
+   "freshness_ok": true,
+   "caveats": "개인 요금제(Free·Pro·Max·Ultra, Claude Code 포함)는 변경 없음. 보관 이야기는 Opus 5.6을 API(셀프서비스 Claude Platform)로 쓸 때 해당. ZDR 기업은 별도 조건으로 이용 가능. 회사가 API를 직접 쓴다면 30일 보관 대상일 수 있음. 일반 API 사용자도 원래 30일 보관이었다는 댓글이 있으나 이는 공식 확인하지 않음",
+   "corrected_claim": "넷째 주장 수정: HN 제목이 '모든 요금제 의무화'라고 한 것은 아니다. 제목은 'Opus 5.6은 기본적으로 데이터 보관이 필요하다'이고, 공식 문구('셀프서비스 Platform 고객은 보관 상태로 제공')가 혼란을 준 것. 문안에서 'HN 제목이 틀렸다'가 아니라 '공식 문서 기준 개인 요금제는 변경 없음'으로 쓸 것",
+   "note": "공식 근거가 있어 커뮤니티 발단 후보도 확인됨. 문안에서 HN을 거짓 주장으로 낙인찍지 않도록 주의"
+  },
+  {
+   "cid": "C03",
+   "status": "확인됨",
+   "evidence": [
+    {"url": "https://help.openai.com/en/articles/20001274", "source_type": "공식", "published": "2026-12-18", "what": "페이지에는 'Updated: yesterday'만 표기(12/18은 후보 수집 기준, 확인 불가). Live 1.2가 Plus·Pro 음성에 적용, Business 일부 배포 중, Free·Go는 Live 1.2 Quip 음성 전용, 카메라·화면 공유는 Plus·Pro의 iOS·Android 앱(1.2026.314 이상)에서만 가능, 웹·데스크톱·Codex에서는 불가 확인"}
+   ],
+   "freshness_ok": true,
+   "caveats": "Free·Go는 'Live 1.2 Quip'으로 음성만, 한도 있음. 카메라·화면 공유는 모바일 앱 전용(웹·데스크톱 불가). 최신 앱 버전 필요. Business는 일부 워크스페이스 배포 중, Enterprise는 관리자 설정에 따라 공유 컨트롤이 보이지 않을 수 있음. Advanced·Standard Voice는 12/11 종료돼 Live로 이동됨. 한국 한정 제한은 문서에 없음",
+   "corrected_claim": "요약의 '새 목소리 15개가 추가됐다'는 틀림. 문서는 '15개 목소리가 여러 언어로 곧 추가될 예정(지역·계정별 상이)'이라고 한다. 한국어 목소리 Haetsal·Hanul은 이미 목록에 있음",
+   "note": "두 개 claims는 공식 문서로 확인됨. 문안에서 '목소리 15개 추가' 문구 빼거나 '추가 예정'으로 쓸 것. 문서 작성일 불명확"
+  },
+  {
+   "cid": "C07",
+   "status": "부분 확인",
+   "evidence": [
+    {"url": "https://news.ycombinator.com/item?id=50945257", "source_type": "커뮤니티", "published": "unknown", "what": "HN 글 제목 'We Still Need to Memorise', 348점·댓글 126개. 암기가 이해에서 나온다는 주장과 LLM 학습 도구 논쟁. 게시일은 페이지에서 확인 안 됨(후보 수집 기준 12/18)"},
+    {"url": "https://www.dcaulfield.com/memorisation-chatgpt", "source_type": "실무자", "published": "unknown", "what": "제목 'Memorisation Still Matters in the Age of ChatGPT', 저자 David Caulfield. 날짜 없음. 도구 의존이 사고를 약화시킨다는 의견 글"}
+   ],
+   "freshness_ok": false,
+   "caveats": "의견 글이라 사실 주장이 없고 'claims'가 비어 있음. HN 제목('We Still Need to Memorise')과 블로그 제목이 달라 HN이 연결한 원문이 이 블로그 글과 같은지 확인하지 못함. 블로그 게시일 불명. 문안에서는 'HN에서 화제가 된 글'로만 쓰고 점수·날짜 단정은 피할 것",
+   "corrected_claim": null,
+   "note": "커뮤니티 발단이고 공식 출처가 해당 없어 확인됨은 주지 않음. 질문거리로 쓰는 데는 사실 오류 위험이 낮지만, 원문 링크로 블로그를 쓰려면 HN 링크가 가리키는 글이 같은지 사람이 한 번 확인 필요"
+  },
+  {
+   "cid": "C08",
+   "status": "확인됨",
+   "evidence": [
+    {"url": "http://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html", "source_type": "공식", "published": "2026-12-18", "what": "Google Workspace Updates 게시일 12/18. Gemini 앱에서 웹·모바일·데스크톱 즉시 제공, Docs 공동 편집·Sheets 스프레드시트 작성·Slides 생성·편집·Apps Script 코딩에 12/18부터 확장 배포 시작, 노출까지 15일 넘을 수 있음 확인"}
+   ],
+   "freshness_ok": true,
+   "caveats": "Workspace 기능은 확장 배포라 15일 이상 걸릴 수 있어 아직 안 보일 수 있음. 지원 시장·언어 한정, 관리자가 Admin 콘솔 Gemini 설정으로 접근 제어. 무료 개인 계정은 자동 모델 선택에서 프롬프트에 맞을 때만 Helium 적용. 일부 기업·교육 에디션별 제공 범위 있음. 한국 적용 여부는 문서에 명시 안 됨",
+   "corrected_claim": null,
+   "note": "문서 URL은 http로 수집됐으며 열림. '모델 이름 Helium이 속도·효율 초점'이라는 후보 요약 부분은 확인하지 않음(문안에 쓰지 말 것)"
+  },
+  {
+   "cid": "C09",
+   "status": "부분 확인",
+   "evidence": [
+    {"url": "https://paul.koeck.dev/writeups/gemini-chat-titles", "source_type": "실무자", "published": "2026-12-19", "what": "연구자 글(12/19). 로그아웃 상태에서 Gemini task 업데이트 구독이 다른 사용자의 대화 제목·대화 ID·상태·익명 사용자 식별자를 전달, 프롬프트·답변 본문은 없었다고 서술, Google이 11/19 수정으로 표시, 11/28 재시험에서 이벤트 안 옴, 12/3 포상금 $31,337 확인"},
+    {"url": "https://www.androidauthority.com/gemini-privacy-flaw-3748893/", "source_type": "언론", "published": "unknown", "what": "검색 결과 목록에서만 확인(직접 열지 않음). 여러 매체가 같은 내용을 보도한 것으로 검색 요약에 나옴"}
+   ],
+   "freshness_ok": true,
+   "caveats": "Google 공식 공지·보안 게시물은 찾지 못함. 수정·포상금은 연구자 서술과 매체 요약에만 근거. 연구자도 재시험에서 알림이 원래 수신자에게 제대로 가는지는 판단 못 했다고 함(일부 매체는 완전 해결이 아닐 수 있다고 전함). 노출 내용은 제목 등 메타데이터이며 본문 아님(연구자 주장). 수정일(11/19)은 연구자 글이 근거",
+   "corrected_claim": "원 주장 중 'Google이 수정 완료로 표시'는 연구자 글에 근거한 서술임. 문안에서는 '연구자 글에 따르면 11/19 수정됐다'로 출처를 밝히고, '노출은 제목 수준이었다'도 연구자 주장임을 밝힐 것. 포상금 금액은 문안에 필요 없음",
+   "note": "신고 접수일은 연구자 글 9/10(접수)·9/7(제출), 매체는 둘이 섞여 있음. 문안에 쓰지 말 것. 커뮤니티 후보지만 연구자 1차 글로 상당 부분 확인돼 부분 확인으로 판정"
+  }
+ ]
+}

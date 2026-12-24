@@ -1,0 +1,107 @@
+{
+  "perspective": "c",
+  "period": {"from": "2026-12-18", "to": "2026-12-24"},
+  "queries": [
+    "GeekNews ChatGPT Claude Gemini 업무 활용 2026년 12월",
+    "reddit r/ClaudeAI workflow tips work December 2026",
+    "Hacker News ChatGPT Gemini Claude Excel report meeting notes December 2026",
+    "클리앙 ChatGPT 제미나이 클로드 회사 업무 보고서 사용량 제한",
+    "news.hada.io 메인 (직접 열람)",
+    "Hacker News Algolia: Claude / ChatGPT / Gemini 12-18~12-22 (직접 열람)"
+  ],
+  "items": [
+    {
+      "id": "c-01",
+      "title": "Opus 5.6 데이터 보관 의무화, 개인 요금제도 바뀌나? 커뮤니티 오해",
+      "summary": "Hacker News에서 'Anthropic이 모든 Claude 요금제에서 데이터 보관을 의무화했다'는 제목의 글이 높은 반응을 얻었다. 그러나 공식 changelog는 Free·Pro·Max·Ultra(Claude Code 포함) 개인 요금제는 변경이 없고, Opus 5.6의 보관 조건은 API(Claude Platform)와 기업 고객에 해당한다고 설명한다. 제목과 원문이 다르게 도는 전형적인 사례다.",
+      "type_guess": "팩트체크",
+      "tools": ["Claude"],
+      "url": "https://news.ycombinator.com/item?id=51009951",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-12-22",
+      "original_source_url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "claims": [
+        "Claude Free·Pro·Max·Ultra 개인 요금제(Claude Code 포함)의 데이터 보관 정책은 Opus 5.6 출시로 바뀌지 않았다",
+        "Opus 5.6 이용 시 Claude Platform(API) 셀프서비스 고객의 데이터는 30일간 보관된 뒤 삭제된다",
+        "기업 고객은 Zero Data Retention으로 Opus 5.6을 쓸 수 있다",
+        "Hacker News의 '모든 Claude 요금제에서 데이터 보관 의무화'라는 제목은 사실과 다르다"
+      ],
+      "work_use": "회사에서 Claude API·기업 계정을 쓰는 직장인이 사내 보안·개인정보 기준을 확인할 때"
+    },
+    {
+      "id": "c-02",
+      "title": "회사 업무에 Claude를 계속 쓸 것인가 논쟁",
+      "summary": "Hacker News 'Ask HN'에서 업무에 Claude를 계속 쓸지 묻는 글에 500개가 넘는 댓글이 달렸다. 일부는 Gemini 등 다른 서비스로 옮긴다고 했고, 회사가 쓰는 도구를 직원이 고르지 못하거나 데이터 보관 조건이 업무 사용의 걸림돌이 된다는 의견이 있었다. 반면 영향이 없다며 계속 쓰겠다는 의견도 많았다.",
+      "type_guess": "질문거리",
+      "tools": ["Claude", "Gemini"],
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-12-22",
+      "original_source_url": null,
+      "claims": [
+        "Opus 5.6 정책 변경(데이터 보관, 일부 요청 제한)을 계기로 일부 사용자가 다른 AI 서비스로 옮기고 있다"
+      ],
+      "work_use": "팀에서 어떤 AI 도구를 표준으로 쓸지, 데이터 보관 조건을 어떻게 볼지 토론할 때"
+    },
+    {
+      "id": "c-03",
+      "title": "Gemini 대화 제목이 로그인 없이 노출됐던 취약점",
+      "summary": "보안 연구자가 Gemini 웹 클라이언트의 실시간 구독 기능이 소유자 확인을 하지 않아, 다른 사용자의 대화 제목과 익명 사용자 ID를 볼 수 있었다고 공개했다. 대화 본문과 답변은 노출되지 않았고, 글에 따르면 Google은 11월 19일 수정을 마치고 포상금을 지급했다. Hacker News에서 큰 반응을 얻었다.",
+      "type_guess": "주의할 점",
+      "tools": ["Gemini"],
+      "url": "https://news.ycombinator.com/item?id=50980867",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-12-20",
+      "original_source_url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "claims": [
+        "Gemini 웹의 task 구독 기능이 소유자 확인 없이 다른 사용자의 대화 제목과 익명 ID 이벤트를 전달했다",
+        "노출된 것은 대화 제목이며 프롬프트와 답변 본문은 포함되지 않았다",
+        "Google이 2026-11-19에 이 문제를 수정 완료로 표시했다",
+        "Google이 연구자에게 포상금(31,337달러)을 지급했다"
+      ],
+      "work_use": "대화 제목에도 업무 정보(고객사·프로젝트명)를 넣지 않는 습관을 점검할 때"
+    },
+    {
+      "id": "c-04",
+      "title": "GPT-6.3 Astra가 코드 작성을 거부한다는 개발자 글",
+      "summary": "한 개발자가 직접 만든 SAT 솔버 프로젝트에 Astra 모델이 코드 통합을 거부했다고 올려 많은 댓글이 달렸다. 댓글에는 컴파일러·SQL 최적화 등 다른 영역에서도 거부를 겪었다는 경험과, 문제가 없었다는 경험이 섞여 있다. 맥락에 따라 거부가 달라지는 듯하다는 추측이 나왔지만 OpenAI의 공식 설명은 글에 없다.",
+      "type_guess": "팩트체크",
+      "tools": ["ChatGPT"],
+      "url": "https://news.ycombinator.com/item?id=51004152",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-12-22",
+      "original_source_url": null,
+      "claims": [
+        "ChatGPT의 Astra 모델이 정상적인 코드 작업 요청을 거부하는 사례가 보고되고 있다",
+        "Astra는 신뢰 접근 프로그램(Daybreak)을 통해서는 제한이 다르게 적용될 수 있다는 댓글 주장이 있다"
+      ],
+      "work_use": "AI가 업무 요청을 거부할 때 질문 맥락을 바꾸거나 다른 모델로 비교하는 방법을 논의할 때"
+    },
+    {
+      "id": "c-05",
+      "title": "AI가 편해질수록 기억·학습이 필요하다는 에세이",
+      "summary": "ChatGPT로 정보를 바로 찾을 수 있어도 지식을 직접 머릿속에 쌓아야 사고가 빨라진다는 주장의 에세이다. Hacker News에서 300개 넘는 추천과 100여 개 댓글이 달렸다. 사실 주장보다 의견 성격이 강해 업무 대화의 질문거리로 적합하다.",
+      "type_guess": "질문거리",
+      "tools": ["ChatGPT"],
+      "url": "https://news.ycombinator.com/item?id=50945257",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-12-18",
+      "original_source_url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "claims": [],
+      "work_use": "AI에 맡기는 업무와 직접 알아야 할 업무의 경계를 이야기할 때"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.reddit.com/r/ClaudeAI/", "reason": "WebFetch가 Reddit 수집을 막음(접근 불가)"},
+    {"url": "https://www.clien.net/", "reason": "검색된 클리앙 글은 작성일이 2026년 3~11월로 기간 밖"},
+    {"url": "https://simonwillison.net/2026/Dec/21/claude-5-6/", "reason": "개인 블로그(관점 d 영역)이며 Claude 5.6 소식은 이미 제안·게시한 공식 링크와 중복"},
+    {"url": "https://antigravity.google/blog/antigravity-mobile/", "reason": "코딩 도구 중심이라 직장인 일반 업무와 거리 있음"},
+    {"url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models", "reason": "API 개발자 대상, 직장인 업무와 거리 있음"}
+  ],
+  "notes": "GeekNews 메인에서는 정확한 작성일이 확인되는 글이 거의 없어 HN 중심으로 모음. c-01은 HN 제목과 공식 changelog 내용이 달라 팩트체크 재료. c-02는 c-01과 같은 맥락이라 후보 단계에서 묶을 수 있음. Gemini Helium(12-18, HN 829점)은 공식 발표라 관점 a 담당으로 넘김."
+}

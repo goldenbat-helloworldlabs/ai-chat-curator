@@ -1,0 +1,94 @@
+{
+  "perspective": "b",
+  "period": {"from": "2026-12-18", "to": "2026-12-24"},
+  "queries": [
+    "ChatGPT 직장인 업무 AI 도입 기업 2026년 12월",
+    "Claude Anthropic 기업 업무 출시 AI타임스 12월",
+    "Gemini Google Workspace new feature December 2026 TechCrunch OR Verge",
+    "OpenAI ChatGPT announcement this week enterprise workers news",
+    "AI타임스 챗GPT 클로드 제미나이 업무 직장인",
+    "GPT-6.3 Astra OpenAI launch news",
+    "Claude Opus 5.6 Sonnet 5.6 release coverage",
+    "생성형 AI 사내 규정 개인정보 저작권 규제 기업 12월 2026 AI 기본법",
+    "OpenAI ChatGPT news December 22 2026",
+    "Gemini news December 2026 Google announces Gemini 4 update Workspace Gmail",
+    "Anthropic Claude holiday usage limits doubled December 2026",
+    "ChatGPT Plus shared usage allowance Codex backlash $20 subscription change",
+    "한국경제 OR 전자신문 OR ZDNet Korea 클로드 오푸스 5.6 소네트 5.6 출시",
+    "AI chatbot workplace policy employees ban OR lawsuit OR ruling December 2026 Reuters"
+  ],
+  "items": [
+    {
+      "id": "b-01",
+      "title": "Claude Opus 5.6·Sonnet 5.6 출시, 가격 동결",
+      "summary": "Anthropic이 Opus 5.6과 Sonnet 5.6을 내놓았다. 지난 9월 5.5 이후 약 3개월 만의 업데이트이고 가격은 그대로다. 코딩·법률 같은 업무 과제 성능이 올랐다고 회사가 밝혔고, 대화형 3D 모델을 만드는 '3D Build' 아티팩트도 더해졌다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source_name": "TechCrunch",
+      "source_type": "언론",
+      "published": "2026-12-21",
+      "original_source_url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+      "claims": [
+        "Anthropic이 2026-12-21 Claude Opus 5.6과 Sonnet 5.6을 출시했다",
+        "두 모델의 가격은 이전 5.5 버전과 같다",
+        "Claude에 3D 모델을 만들고 CAD용으로 내보낼 수 있는 '3D Build' 아티팩트가 추가됐다",
+        "Sonnet 5.6이 무료 플랜의 기본 모델이 됐다(타 매체 보도, TechCrunch 기사에는 없음)",
+        "Opus 5.6은 사이버보안·생물학·암호학 연구·LLM 사전학습 관련 지원에 더 강한 제한을 둔다"
+      ],
+      "work_use": "Claude로 보고서·계약 검토·코딩 업무를 하는 사람이 모델 교체 시점과 비용 동결 여부를 알 수 있다"
+    },
+    {
+      "id": "b-02",
+      "title": "Claude 연말 사용량 2배 프로모션(1/3까지), 한도 리셋은 오늘 마감",
+      "summary": "Anthropic이 12월 21일부터 1월 3일까지 유료 플랜의 사용량을 2배로 쳐 준다. 신청은 필요 없고 사용량 막대가 절반 속도로 찬다. 한 번 쓸 수 있는 수동 한도 리셋은 12월 24일 밤에 끝난다. 무료 플랜과 API는 대상이 아니고, 계정 생성 시점 조건과 일부 모델 예외가 있다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://www.notebookcheck.net/Anthropic-plays-Santa-with-2x-Claude-usage-and-a-limit-reset-but-there-is-a-catch.1485445.0.html",
+      "source_name": "Notebookcheck",
+      "source_type": "언론",
+      "published": "2026-12-21",
+      "original_source_url": "https://support.claude.com/en/articles/19096155",
+      "claims": [
+        "프로모션은 2026-12-21 11am PT부터 2027-01-03 4pm PT까지다",
+        "대상은 Pro·Max·Ultra·Team·좌석형 Enterprise 플랜이다",
+        "계정이 2026-12-21 10am PT 이전에 만들어져 있어야 한다",
+        "일회성 수동 한도 리셋은 12-24 11:59pm PT에 끝난다",
+        "무료 플랜, API, 사용량 크레딧, Bedrock·Google Cloud 등 서드파티 클라우드는 제외다",
+        "Fable 모델의 2배 혜택은 Max·Ultra·프리미엄 좌석에만 적용되고 Pro·일반 좌석은 제외다"
+      ],
+      "work_use": "연말 보고서·자료 정리 등 Claude를 몰아 쓰는 사람이 한도 걱정 없이 쓸 수 있는 시기와 조건을 알 수 있다"
+    },
+    {
+      "id": "b-03",
+      "title": "Opus 5.6 국내 보도: 일부 연구 작업 제한을 둘러싼 논란",
+      "summary": "국내 매체가 Opus 5.6·Sonnet 5.6 출시를 전하며 가격 동결과 함께 안전 목적의 사용 제한을 소개했다. Opus 5.6은 다른 AI의 사전학습 지원, 일부 암호학·수학 연구를 도와주지 않으며, 일부 연구자와 업계 인사는 경쟁사 견제라고 비판했다. 일반 업무 사용에는 영향이 작아 보이나 제한 범위는 확인이 필요하다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude"],
+      "url": "https://www.blockmedia.co.kr/archives/1182036",
+      "source_name": "블록미디어",
+      "source_type": "언론",
+      "published": "2026-12-22",
+      "original_source_url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+      "claims": [
+        "Opus 5.6은 외부 이용자의 AI 사전학습·모델 실행 최적화 등 일부 작업을 지원하지 않는다",
+        "암호학·수학 연구 상당 부분이 이용 제한 대상에 포함됐다",
+        "Anthropic은 안전을 이유로 들었고 일부 연구자·경영진은 경쟁사 견제라고 비판했다"
+      ],
+      "work_use": "Claude를 업무에 쓰는 일반 직장인이 새 모델의 거절 범위가 어디까지인지 가늠할 수 있다(개발·연구직에 더 해당)"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.neowin.net/news/anthropic-launches-claude-opus-56-and-sonnet-56-raises-holiday-usage-limits/", "reason": "수집 요청이 403으로 막힘"},
+    {"url": "https://thenewstack.io/openai-chatgpt-codex-shared-limits/", "reason": "403으로 열리지 않아 작성일·내용 확인 불가"},
+    {"url": "https://www.techradar.com/uk/ai-platforms-assistants/worst-decision-ever-by-openai-chatgpts-new-usage-limits-may-test-subscribers-patience", "reason": "본문이 열리지 않아 작성일이 기간 안인지 확인 불가"},
+    {"url": "https://www.techrepublic.com/pt/article/news-chatgpt-codex-shared-usage-limits/", "reason": "403으로 열리지 않음"},
+    {"url": "https://thestreet.com/investing/chatgpt-faces-backlash-over-a-change-to-its-20-subscription", "reason": "403으로 열리지 않음"},
+    {"url": "https://www.aitimes.com/news/articleView.html?idxno=218273", "reason": "작성일 2026-12-10으로 기간 밖(Gemini 에이전트·Minis)"},
+    {"url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/", "reason": "작성일 2026-12-09로 기간 밖"},
+    {"url": "https://openai.com/index/chatgpt-financial-services-updates/", "reason": "공식 발표(관점 a 소관)이며 금융기관 대상이라 일반 직장인 관련도 낮음"},
+    {"url": "https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more", "reason": "작성일 2026-12-03으로 기간 밖, 공식 발표"},
+    {"url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/", "reason": "b-01과 같은 소식의 중복 보도(열어 보지 않음)"}
+  ],
+  "notes": "검색 엔진이 12/18~24 기간 기사를 잘 못 잡아 실제 기간 내 언론 글감은 Claude 관련 3건에 그침. 세 도구 공정성 면에서 ChatGPT·Gemini 쪽은 기간 안 언론 기사를 확인하지 못함. 참고(기간 밖, 지금도 유효): ChatGPT Plus·Pro·Business에서 ChatGPT와 Codex가 사용량을 공유하는 12월 변경에 대한 반발 보도(TechRadar·TechRepublic·The New Stack, 작성일 미확인·본문 403), Gemini 에이전트·Minis Workspace 출시(12/9~10, 기존 고객 확대는 12/16부터 보도). 공식 확인은 help.openai.com 릴리스 노트로 필요. 해외 매체 위주로 잡혔고 국내 매체는 블록미디어만 열림. 목록 수정 필요 사항 없음."
+}

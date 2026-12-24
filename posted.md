@@ -37,3 +37,4 @@
 | 2026-12-20 | ChatGPT, Chat·Work 탭이 한 대화창으로 합쳐졌어요 | 소식 | ChatGPT | https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt | 제안 |
 | 2026-12-21 | Workspace Business 요금제에 Gemini 포함 | 소식 | Gemini | http://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html | 제안 |
 | 2026-12-23 | Claude 새 모델 Opus 5.6·Sonnet 5.6 | 소식 | Claude | https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6 | 제안 |
+| 2026-12-24 | Claude 사용량 2배, 오늘이 수동 리셋 마감 직전 | 소식 | Claude | https://support.claude.com/en/articles/19096155 | 제안 |
