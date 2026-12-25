@@ -1,0 +1,27 @@
+{
+  "pick": 1,
+  "drafts": [
+    {
+      "no": 1,
+      "title": "Claude 프로젝트끼리 메시지 주고받기(베타)",
+      "type": "소식",
+      "eligible": true,
+      "reason": "공식 출처로 확인됨 + 검증 통과"
+    },
+    {
+      "no": 2,
+      "title": "회의를 AI가 받아 적는다면, 동의는 어떻게 받으세요?",
+      "type": "질문거리",
+      "eligible": false,
+      "reason": "마지막 검증 미통과"
+    },
+    {
+      "no": 3,
+      "title": "ChatGPT에서 효과음·음악·음성 만들기",
+      "type": "소식",
+      "eligible": true,
+      "reason": "공식 출처로 확인됨 + 검증 통과"
+    }
+  ],
+  "rounds": 1
+}

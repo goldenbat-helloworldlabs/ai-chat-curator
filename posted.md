@@ -38,3 +38,4 @@
 | 2026-12-21 | Workspace Business 요금제에 Gemini 포함 | 소식 | Gemini | http://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html | 제안 |
 | 2026-12-23 | Claude 새 모델 Opus 5.6·Sonnet 5.6 | 소식 | Claude | https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6 | 제안 |
 | 2026-12-24 | Claude 사용량 2배, 오늘이 수동 리셋 마감 직전 | 소식 | Claude | https://support.claude.com/en/articles/19096155 | 제안 |
+| 2026-12-25 | Claude 프로젝트끼리 메시지 주고받기(베타) | 소식 | Claude | https://claude.com/changelog/projects-can-message-each-other | 제안 |

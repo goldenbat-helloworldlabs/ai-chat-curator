@@ -1,0 +1,43 @@
+{
+  "perspective": "b",
+  "period": {"from": "2026-12-19", "to": "2026-12-25"},
+  "queries": [
+    "ChatGPT 직장인 업무 활용 기업 도입 2026년 12월",
+    "Claude Anthropic 기업 도입 보도 12월 2026",
+    "Gemini Google Workspace enterprise news December 2026",
+    "OpenAI ChatGPT news this week December 22 2026",
+    "앤트로픽 클로드 파트너 네트워크 리셀러 한국 파트너 12월 15일",
+    "생성형 AI 직장인 업무 챗GPT 클로드 제미나이 뉴스 12월 23일",
+    "OpenAI Anthropic Google AI announcement December 22 OR December 23 OR December 24 2026 workplace",
+    "ChatGPT Claude Gemini 업무 새 기능 출시 12월 22일 2026 기자"
+  ],
+  "items": [
+    {
+      "id": "b-01",
+      "title": "ChatGPT 금융 서비스용 기업 스크리너·이메일 전달 추가",
+      "summary": "OpenAI가 금융 업무용 ChatGPT에 업종·매출 성장률·영업이익률 등으로 기업을 걸러 내는 스크리너를 넣었다. 메시지와 첨부파일을 메일로 ChatGPT에 보내 답을 메일로 받는 기능과, 공시·콘퍼런스콜 기록까지 담은 검색 색인 갱신도 함께 나왔다. 금융 직군 한정 기능이라 일반 직장인 관련도는 낮다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://momenticmarketing.com/ai-updates/chatgpt-financial-services-tools-2026-12",
+      "source_name": "Momentic Marketing AI Updates (업데이트 추적 사이트, 언론 아님)",
+      "source_type": "언론",
+      "published": "2026-12-22",
+      "original_source_url": "https://openai.com/products/release-notes#CL-20261222-CHAT-687",
+      "claims": [
+        "OpenAI가 2026-12-22 ChatGPT for Financial Services에 Company Screeners를 추가했다",
+        "ChatGPT로 메시지·첨부파일을 이메일로 전달해 답변을 메일로 받는 Email with ChatGPT 기능이 추가됐다",
+        "금융 검색 인덱스가 규제 제출 서류·콘퍼런스콜 기록·투자자 자료를 각주 수준까지 포함하도록 갱신됐다"
+      ],
+      "work_use": "재무·투자·기획 직군의 기업 후보 선별과 메일 기반 문서 비교"
+    }
+  ],
+  "skipped": [
+    {"url": "https://letsdatascience.com/news/google-adds-gemini-agent-to-workspace-business-plans-8c6c4143", "reason": "작성일 2026-12-16으로 기간 밖(원출처 workspaceupdates 글은 이미 제안 링크)"},
+    {"url": "https://www.khan.co.kr/en/article/202612031657017", "reason": "작성일 2026-12-03, 기간 밖"},
+    {"url": "https://newsis.com/view/NISX20261214_0003908513", "reason": "작성일 2026-12-14, 기간 밖(Claude 리셀러 프로그램 보도)"},
+    {"url": "https://news.mtn.co.kr/article/2026121510075562952", "reason": "작성일 2026-12-15, 기간 밖"},
+    {"url": "https://opendatascience.com/last-week-in-ai-december-7-to-13-2026/", "reason": "기간 밖(12-07~13 주간 요약)"},
+    {"url": "https://www.biztribune.co.kr/news/articleView.html?idxno=354664", "reason": "삼성전자 AI 도입 기사, 2026-06 작성으로 기간 밖"}
+  ],
+  "notes": "검색 도구 색인이 12월 16일 무렵까지만 촘촘하고 12-19~25일 언론 기사는 거의 잡히지 않음. 기간 안 항목은 b-01 1건뿐이며 언론이 아니라 업데이트 추적 사이트. 기간 밖이지만 참고: (1) 2026-12-15 앤트로픽 클로드 파트너 네트워크 리셀러 프로그램, 한국은 삼성SDS·LG CNS·SK AX·메가존클라우드 4곳 참여(국내 언론 다수 보도, 원화 계약 가능). (2) 2026-12-16 Google Workspace Business 요금제에 Gemini 에이전트 확대, 기존 고객은 관리자 옵트인, Vault·데이터 리전 미지원(원출처는 이미 제안 링크). 도구 편중: 기간 안 항목이 ChatGPT뿐이라 공정성은 다른 관점에서 보완 필요."
+}

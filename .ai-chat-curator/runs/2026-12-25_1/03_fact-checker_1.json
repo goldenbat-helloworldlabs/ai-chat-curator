@@ -1,0 +1,51 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "확인됨",
+      "evidence": [{"url": "https://claude.com/changelog/projects-can-message-each-other", "source_type": "공식", "published": "2026-12-22", "what": "프로젝트가 다른 프로젝트에 메시지 전송, Pro·Max·Ultra 베타, 첫 시도 때 허용 한 번/항상 허용 선택, 프로젝트 설정에서 끌 수 있음을 직접 확인. 철회·롤백 보도는 검색에서 나오지 않음"}],
+      "freshness_ok": true,
+      "caveats": "베타이며 변경될 수 있다고 공식 페이지에 명시. Claude 앱 대상. 한국 제한 언급은 없음. 무료·Team·Enterprise 제외로 읽히나 공식 페이지는 Pro·Max·Ultra만 적음",
+      "corrected_claim": null,
+      "note": ""
+    },
+    {
+      "cid": "C02",
+      "status": "확인됨",
+      "evidence": [{"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "source_type": "공식", "published": "2026-12-22", "what": "12월 22일 항목: 모두의 허락이 있을 때만 컴퓨터 오디오로 회의 기록, 회의 참가자로 들어가지 않음, 녹음 종료 시 회의록·액션 아이템을 ChatGPT Space에 저장, Business·Enterprise macOS 데스크톱 앱 전 세계 순차 제공, Enterprise는 관리자가 먼저 활성화"}],
+      "freshness_ok": true,
+      "caveats": "대상은 Business·Enterprise의 macOS 데스크톱 앱뿐(Plus·Windows·웹 아님). Enterprise는 관리자 활성화 필요. 질문거리로 쓸 때도 이 조건을 넣어야 오해가 없음. 같은 릴리스 노트 URL이 posted.md에 있으므로 항목이 다름을 문안에서 구분할 것",
+      "corrected_claim": null,
+      "note": "릴리스 노트 페이지는 매우 길어(약 30만 자) 앞 10만 자만 읽었으나 12월 22일·23일 항목이 거기 있었음"
+    },
+    {
+      "cid": "C03",
+      "status": "확인됨",
+      "evidence": [{"url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex", "source_type": "공식", "published": "2026-12-23", "what": "텍스트 지시로 효과음·배경음·음악·음성 생성, 모든 유료 플랜 웹·데스크톱 전 세계 제공, 기본 켜짐, Work 모드에서 높은 추론 필요, Instant 미지원, API 미제공, 관리형 워크스페이스는 관리자 확인"},
+                   {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "source_type": "공식", "published": "2026-12-23", "what": "릴리스 노트 12월 23일 항목이 같은 내용을 뒷받침"}],
+      "freshness_ok": true,
+      "caveats": "사용량 한도가 있음. 관리형 워크스페이스는 관리자가 접근을 정함. 도움말 페이지에는 달력 날짜 없이 상대 시각만 보여 작성일은 릴리스 노트(12-23) 기준",
+      "corrected_claim": null,
+      "note": "관련도는 중, 영상·홍보물 직무 한정"
+    },
+    {
+      "cid": "C04",
+      "status": "확인됨",
+      "evidence": [{"url": "https://openai.com/index/chatgpt-financial-services-updates/", "source_type": "공식", "published": "2026-12-22", "what": "Company Screeners, 이메일로 보낸 조건서 비교를 받은편지함으로 회신, 엑셀·워드·PPT 애드인의 기록·스킬·플러그인·메모리·추천 프롬프트 공유, 금융기관 대상이며 기존 Enterprise 고객은 계정팀에 요청, 신규는 영업팀 문의"}],
+      "freshness_ok": true,
+      "caveats": "금융기관(은행·자산운용·투자사) 대상. 일반 요금제에서 쓰는 기능이 아님. 공식 글은 이메일 전달·회신을 'Email with ChatGPT'로 설명하며 '메시지·첨부를 메일로 보내 메일로 답을 받음'이라는 일반 표현은 금융 맥락의 조건서 비교 예시로만 확인됨. 검색 색인 갱신 주장(공시·콘퍼런스콜)은 이번 확인에서 별도로 읽지 못함",
+      "corrected_claim": null,
+      "note": "핵심 주장 3건은 공식 확인, 네 번째(이메일 송수신)는 금융용 기능으로 확인. 색인 갱신은 문안에 쓰려면 재확인 필요"
+    },
+    {
+      "cid": "C05",
+      "status": "부분 확인",
+      "evidence": [{"url": "https://openai.com/ko-KR/index/voyager/", "source_type": "공식", "published": "2026-12-21", "what": "Voyager 프로그램과 첫 모델 GPT-Ada 존재 확인. 기업·연구기관 대상 조기 접근, 소수 파트너로 시작, 관심 기관은 문의 제출, 이용은 Codex·API·파트너 플랫폼 경유. 페이지 자체에는 게시 날짜·'초대 전용'·'프리뷰' 표현·일반 ChatGPT 요금제 제외·가격이 적혀 있지 않음"},
+                   {"url": "https://www.androidheadlines.com/2026/12/openai-launches-voyager-program-with-gpt-ada-ai-model-but-regular-chatgpt-users-cannot-touch-it.html", "source_type": "언론", "published": "2026-12", "what": "검색 결과 제목·요약에서 일반 ChatGPT 사용자는 쓸 수 없다고 보도. 직접 열어 본 페이지는 아님(검색 요약만 확인)"}],
+      "freshness_ok": true,
+      "caveats": "공식 페이지가 직접 뒷받침하는 것은 프로그램·모델 공개와 제한된 파트너 시작까지. '초대 전용 제한 프리뷰', '일반 ChatGPT 요금제 불가'는 공식 페이지에 명시되지 않았고 검색된 매체 요약(시스템 카드를 인용했다는 보도 포함)만 있음. 가격은 공식에 없고 한 매체는 브록먼이 유료화 계획을 말했다고 전해 완전 미공개로 단정하기 어려움. 날짜 12월 21일은 공식 페이지에 없고 매체·AWS 발표(12-21)로 간접 확인",
+      "corrected_claim": "OpenAI가 12월 21일경 Voyager(기업·연구기관 조기 접근 프로그램)와 첫 모델 GPT-Ada를 소수 파트너 대상으로 공개했다. 일반 ChatGPT 요금제 제공 여부와 가격은 공식 페이지에 언급이 없다",
+      "note": "관련도 하, 비추천 후보. 커뮤니티 출발이나 공식 출처가 있어 상태를 부분 확인으로 둠"
+    }
+  ]
+}
