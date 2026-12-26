@@ -1,0 +1,100 @@
+{
+  "perspective": "c",
+  "period": {"from": "2026-12-20", "to": "2026-12-26"},
+  "queries": [
+    "GeekNews ChatGPT Claude Gemini 업무 2026년 12월",
+    "reddit ClaudeAI workflow work tips December 2026",
+    "Hacker News ChatGPT Gemini Claude limits pricing change December 2026",
+    "클리앙 ChatGPT Claude Gemini 업무 보고서 활용 후기",
+    "Claude 연말 혜택 5시간 주간 한도 절반 차감 2027년 1월 4일",
+    "GeekNews AI 업무 자동화 회의록 엑셀 보고서 에이전트 Show GN 12월",
+    "Gemini Ultra usage quota drop December 1 reset users complain"
+  ],
+  "items": [
+    {
+      "id": "c-01",
+      "title": "EY 조사: 직원 58%, AI 결과물 검토가 직접 일하기보다 더 든다",
+      "summary": "EY가 70여 개국 직장인 2만 1,500명을 조사한 결과, AI 사용은 크게 늘었지만 업무 절차를 AI에 맞게 재설계한 직원은 35%에 그쳤다. AI 에이전트 결과물을 검토하는 데 직접 처리보다 더 많은 노력이 든다는 응답이 과반이었다. GeekNews에서 요약 글로 공유됐다.",
+      "type_guess": "질문거리",
+      "tools": ["공통"],
+      "url": "https://news.hada.io/topic?id=39412",
+      "source_name": "GeekNews",
+      "source_type": "커뮤니티",
+      "published": "2026-12-21",
+      "original_source_url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "claims": [
+        "EY 조사에서 업무에 AI를 쓰는 직원이 2024년 75%에서 2026년 95%로 늘었다",
+        "매일 AI를 쓰는 직원이 23%에서 68%로 늘었다",
+        "AI 에이전트 결과물 검토에 직접 처리보다 더 많은 노력이 든다고 본 직원이 58%다",
+        "업무 절차가 AI 도입에 맞춰 재설계됐다고 답한 직원은 35%다",
+        "조사는 70여 개국 21,500명 대상으로 2026년 8~9월에 실시됐다"
+      ],
+      "work_use": "AI 결과물 검토 부담과 업무 방식 재설계를 팀에서 어떻게 다루는지 묻는 토론 소재"
+    },
+    {
+      "id": "c-02",
+      "title": "Ferry: ChatGPT·Claude·Gemini가 기억과 스킬을 공유하게 하는 MCP 서비스",
+      "summary": "AI 앱을 바꿀 때마다 배경을 다시 설명하는 불편을 줄이려고, MCP 연결 주소 하나로 여러 AI가 같은 기억 파일과 스킬을 쓰게 하는 서비스가 GeekNews에 소개됐다. PC와 폰을 AI가 조작하는 기능도 있고 읽기 전용 연결, 중지 버튼, 활동 기록을 제공한다고 한다. 작성자가 초기 버전이며 스테이징 서버에서 운영 중이라고 밝혔다.",
+      "type_guess": "업무 팁",
+      "tools": ["ChatGPT", "Claude", "Gemini"],
+      "url": "https://news.hada.io/topic?id=39546",
+      "source_name": "GeekNews",
+      "source_type": "커뮤니티",
+      "published": "2026-12-23",
+      "original_source_url": null,
+      "claims": [
+        "Ferry는 ChatGPT·Claude·Gemini 등 MCP 클라이언트가 하나의 기억 저장소와 스킬을 공유하게 한다",
+        "연결 시 읽기 전용과 제어 권한을 고를 수 있고 중지 버튼을 누르면 이후 조작 요청이 거부된다",
+        "서버는 현재 스테이징 환경에서 운영 중인 초기 버전이다"
+      ],
+      "work_use": "도구를 오가며 일할 때 매번 배경 설명을 반복하는 문제와 개인 데이터를 외부 서비스에 맡기는 위험을 함께 다룸"
+    },
+    {
+      "id": "c-03",
+      "title": "실록(SILLOG): Mac 작업 기록을 AI에 맥락으로 연결하는 오픈소스 앱",
+      "summary": "Mac에서 쓴 앱, 웹페이지, 화면 글자를 5분 단위 업무 묶음으로 기록해 MCP로 ChatGPT·Claude 데스크톱에 연결하는 오픈소스 앱이 공유됐다. 민감 앱 제외와 개인정보 가림 기능을 내세우지만 소개글 기준이며 검증된 내용은 아니다. Apple Silicon Mac과 화면 기록 권한이 필요하다.",
+      "type_guess": "업무 팁",
+      "tools": ["ChatGPT", "Claude"],
+      "url": "https://news.hada.io/topic?id=39633",
+      "source_name": "GeekNews",
+      "source_type": "커뮤니티",
+      "published": "2026-12-24",
+      "original_source_url": "https://sillog.app",
+      "claims": [
+        "SILLOG는 MCP로 ChatGPT 데스크톱과 Claude 데스크톱에 작업 기록을 연결한다",
+        "외부 전송 전에 전화번호·이메일·주민등록번호 등 개인정보를 가린다",
+        "macOS 14 이상 Apple Silicon에서만 동작하며 화면 기록 권한이 필요하다"
+      ],
+      "work_use": "AI에게 일을 시킬 때 작업 맥락을 일일이 설명하는 수고를 줄이는 방법과 화면 기록의 보안 문제"
+    },
+    {
+      "id": "c-04",
+      "title": "GunEx: 한글(HWPX) 보고서까지 만드는 Windows AI 업무 에이전트",
+      "summary": "엑셀·Word·PowerPoint·PDF를 분석하고 한글(HWPX) 문서로 보고서를 쓰는 Windows용 AI 에이전트가 Show GN으로 공개됐다. 엑셀의 월별 실적을 비교해 한글 보고서를 만드는 예시를 든다. Windows x64만 지원하고 GitHub 릴리스로 배포되는 초기 버전이다.",
+      "type_guess": "업무 팁",
+      "tools": ["공통"],
+      "url": "https://news.hada.io/topic?id=39395",
+      "source_name": "GeekNews",
+      "source_type": "커뮤니티",
+      "published": "2026-12-21",
+      "original_source_url": null,
+      "claims": [
+        "GunEx는 한글이 설치되어 있지 않아도 HWPX 문서를 처리한다",
+        "Excel·Word·PowerPoint·PDF 분석을 지원한다",
+        "Windows x64만 지원하며 GitHub Releases v0.2.138로 배포된다"
+      ],
+      "work_use": "한글 보고서와 엑셀 실적 취합 같은 국내 사무 업무 자동화. 특정 AI 도구가 아닌 제3자 앱이라 도구 공정성 판단 필요"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.gpters.org/news/post/클로드-사용량-2배-1월-4일까지-적용되는-요금제와-무료-초기화-방법-mxxxcn7w", "reason": "공식 도움말(support.claude.com/19096155, 이미 제안 목록에 있음)을 풀어 쓴 글이고, 페이지에 기업교육 문의·AX 시작하기 유도가 있어 광고성 요소 포함"},
+    {"url": "https://news.hada.io/topic?id=39096", "reason": "작성일 2026-12-16으로 기간 밖(사용량 한도 불투명 논쟁 글)"},
+    {"url": "https://news.ycombinator.com/item?id=50869666", "reason": "Claude Ultra 10x 표기 글, 약 13일 전 게시로 기간 밖"},
+    {"url": "https://news.hada.io/topic?id=39328", "reason": "Claude 구독 해지 캠페인 글(12/20 추정), 본문이 열리지 않아(JS·쿠키 확인 페이지) 수집 불가"},
+    {"url": "https://www.reddit.com/", "reason": "Reddit은 검색 도구가 접근을 막아 수집 불가"},
+    {"url": "https://www.clien.net/service/board/use/19165111", "reason": "클리앙 후기 글들은 2025년 중반~2026년 3월 작성으로 기간 밖"},
+    {"url": "https://discuss.ai.google.dev/t/bug-google-ai-ultra-5x-weekly-gemini-quota-halved-after-dec-1-reset-requesting-quota-audit-reset/209473", "reason": "Gemini Ultra 12/1 리셋 후 한도 감소 글, 12월 초중순 작성으로 기간 밖(개발자 포럼 글이며 Ultra 개발 사용 중심)"},
+    {"url": "https://news.hada.io/topic?id=39073", "reason": "ChatGPT Chat·Work 통합 소식, 공식 링크(help.openai.com/20001733)가 이미 제안 목록에 있어 중복"}
+  ],
+  "notes": "이번 주 커뮤니티 소재는 사용량 한도 불투명 논쟁(GeekNews 12/16, Gemini Ultra 12/1 이후 감소 보도)이 가장 활발했으나 모두 기간 밖이라 제외. 기간 안 유효 이슈는 Claude 연말 사용량 프로모션(공식 링크 이미 제안됨, 절반 차감 방식은 2차 자료 설명이며 공식 문서 표현은 확인 필요)과 Claude Opus/Sonnet 5.6. Reddit 접근 불가, GeekNews 일부 글은 JS 확인 페이지로 열리지 않음. 이번 주 수집 항목은 도구 편중 없이 공통 3·ChatGPT/Claude 병기 위주이며 Gemini 단독 커뮤니티 글은 기간 안에서 찾지 못함."
+}

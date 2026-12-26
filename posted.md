@@ -39,3 +39,4 @@
 | 2026-12-23 | Claude 새 모델 Opus 5.6·Sonnet 5.6 | 소식 | Claude | https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6 | 제안 |
 | 2026-12-24 | Claude 사용량 2배, 오늘이 수동 리셋 마감 직전 | 소식 | Claude | https://support.claude.com/en/articles/19096155 | 제안 |
 | 2026-12-25 | Claude 프로젝트끼리 메시지 주고받기(베타) | 소식 | Claude | https://claude.com/changelog/projects-can-message-each-other | 제안 |
+| 2026-12-26 | ChatGPT dot이 회의를 따라가며 회의록 정리 | 소식 | ChatGPT | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 제안 |

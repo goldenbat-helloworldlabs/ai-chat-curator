@@ -1,0 +1,45 @@
+{
+  "perspective": "d",
+  "period": {"from": "2026-11-28", "to": "2026-12-26"},
+  "queries": [
+    "ChatGPT 업무 활용 후기 보고서 메일 브런치 2026년 12월",
+    "Claude 직장인 업무 활용 회의록 엑셀 사용기 블로그 2026",
+    "Gemini 업무 활용 팁 PPT 기획 실무자 후기 2026 12월",
+    "브런치 클로드 업무 자동화 후기 연말 2026년 12월",
+    "ChatGPT 직장인 실무 활용기 2026.12 보고서 작성 노하우 velog OR brunch OR tistory OR medium",
+    "practitioner workflow Claude ChatGPT Gemini at work lessons learned December 2026 newsletter substack",
+    "\"2026년 12월\" 챗GPT OR 제미나이 OR 클로드 직장인 활용 후기 팁 회의 요약 메일 정리",
+    "GPT-6.3 Astra OR \"Opus 5.6\" OR \"Gemini 4\" 써봤더니 업무 후기 실무자"
+  ],
+  "items": [
+    {
+      "id": "d-01",
+      "title": "비개발자가 클로드 코드에 PC·폰 업무를 맡기고 검토만 하는 방식",
+      "summary": "스마트홈 시공·자동화 일을 하는 작성자가 통화녹음·문자·메신저 기록을 학습 자료로 계속 넣어 가며 컴퓨터와 스마트폰 작업 대부분을 클로드 코드에 맡긴다고 쓴 사용기다. 사람은 결과 검토와 예외 상황 처리만 하고, 예외를 처리한 과정을 다시 학습시켜 다음엔 AI가 대비하게 한다. 구체 절차보다 운영 방식의 소개에 가깝다.",
+      "type_guess": "업무 팁",
+      "tools": ["Claude"],
+      "url": "https://www.clien.net/service/board/use/19308146",
+      "source_name": "클리앙",
+      "source_type": "커뮤니티",
+      "published": "2026-12-14",
+      "original_source_url": null,
+      "claims": [
+        "작성자는 스마트폰과 컴퓨터로 하는 일 대부분을 클로드 코드에 맡기고 검토와 피드백만 한다",
+        "개인·회사 정보를 위키 방식으로 학습시켜 업무에 쓴다"
+      ],
+      "work_use": "반복 업무를 AI에 위임하고 사람은 검토·예외 처리만 하는 운영 방식 참고(주의: 통화·메신저 기록 투입은 개인정보 위험, 직장인 일반 업무와 거리 있음)"
+    }
+  ],
+  "skipped": [
+    {"url": "https://brunch.co.kr/@baby/184", "reason": "작성일 2026-08-10로 기간 밖이고 유료 강의(탈잉)·강의 홍보 링크 포함"},
+    {"url": "https://brunch.co.kr/@skychang44/685", "reason": "작성일 2026-06-04 기간 밖"},
+    {"url": "https://brunch.co.kr/@sobioh/147", "reason": "작성일 2026-06-30 기간 밖"},
+    {"url": "https://newneek.co/@growthmaker/article/36200", "reason": "작성일 2025-10 기간 밖, 광고 블록 포함"},
+    {"url": "https://techtaek77.github.io/claude-work-system/", "reason": "발행일 불명(본문 최신 날짜 11-02), 기간 확인 불가"},
+    {"url": "https://dev.to/aiprofessions/what-1500-graded-ai-runs-taught-us-about-using-chatgpt-claude-and-gemini-at-work-1b55", "reason": "작성일 2026-10-28 기간 밖, 프롬프트·가이드 판매 목적"},
+    {"url": "https://www.gpters.org/nocode/post/nondeveloper-office-worker-shared", "reason": "작성일 2026-11-12 기간 밖(30일 확장 기간 밖), 기업교육 홍보 요소 포함"},
+    {"url": "https://flaviocopes.com/gpt-6-3-astra-vs-gemini-4-neon/", "reason": "벤치마크 비교 중심으로 직장인 업무 팁과 거리 있고 스폰서·강의 홍보 다수, 원 발행일 불명"},
+    {"url": "https://www.sisain.co.kr/news/articleView.html?idxno=55526", "reason": "2025년 테스트 기준으로 기간 밖"}
+  ],
+  "notes": "관점 d 유효 항목 1건뿐. 기간(11-28~12-26) 안에 날짜가 확인되는 공개 실무자 글이 검색에 거의 잡히지 않음. 기간 밖이지만 유효한 팁: 회의록 요약 시 '결정 사항/논의 중 구분 + 담당자·할 일·기한 표 + 불명확하면 협의 필요 표기 + 원문에 없는 내용 만들지 않기'(gpters 2026-11-12, 모델 전제 Claude, 홍보 요소 있어 제외). 자동화 운영 교훈: 읽는 사람이 없는 자동 보고서는 폐기, 지시서는 짧게(techtaek77 github.io, 발행일 불명)."
+}

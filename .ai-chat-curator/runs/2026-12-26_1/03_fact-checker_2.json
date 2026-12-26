@@ -1,0 +1,55 @@
+{
+  "results": [
+    {
+      "cid": "C06",
+      "status": "확인됨",
+      "evidence": [{"url": "https://openai.com/index/chatgpt-financial-services-updates/", "source_type": "공식", "published": "2026-12-22", "what": "ChatGPT for Financial Services의 GPT-6.3 Astra 업그레이드, 엑셀·워드·PPT 애드인의 기록·스킬·플러그인·메모리 공유, 관리자 승인 템플릿 게시, 금융기관 대상 제공과 기존 Enterprise 고객의 담당 팀 요청 모두 확인"}],
+      "freshness_ok": true,
+      "caveats": "은행·자산운용·투자사 등 금융기관 대상 제품. 애드인 공유 기능은 원문이 '업데이트 중(updating)'으로 표현해 전면 적용 완료 여부는 불분명. 한국 제공 여부는 원문에 없음",
+      "corrected_claim": null,
+      "note": "일반 직장인 대상 아님. 문안에 쓰면 '금융기관용' 한정을 맨 앞에 밝힐 것"
+    },
+    {
+      "cid": "C07",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {"url": "https://news.hada.io/topic?id=39633", "source_type": "커뮤니티", "published": "2026-12-24", "what": "개발자 소개글: MCP로 ChatGPT 데스크톱 Work/Codex·Claude 데스크톱 연결, 전송 전 전화번호·이메일·주민등록번호·얼굴 사진 가림, macOS 14+ Apple Silicon, 손쉬운 사용·화면 기록 권한 필요, 오픈소스라고 서술"},
+        {"url": "https://sillog.app", "source_type": "커뮤니티", "published": "2026-12-24", "what": "앱 소개 페이지: macOS 14+ Apple Silicon과 '전화번호·이메일·카드번호·ID번호·API 키 가림'은 확인, MCP·ChatGPT/Claude 데스크톱 연결, 화면 기록 권한, 오픈소스 여부는 이 페이지에 명시 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "개발자 본인 서술뿐이며 OpenAI·Anthropic 공식 출처나 제3자 매체·검증 없음. 개인정보 가림의 실제 작동은 검증 불가. 공식 페이지는 가림 대상에 주민등록번호를 명시하지 않고 GeekNews 글만 명시. ChatGPT 구독 또는 OpenAI 호환 API 연결이 필요하다고 함. Mac 한정 제3자 앱",
+      "corrected_claim": null,
+      "note": "커뮤니티 출발이라 확인됨 불가. 문안에 쓴다면 앱 보증이 아니라 '개발자 설명 기준, 검증 전'으로 표시하고 일반 주의사항 중심으로"
+    },
+    {
+      "cid": "C08",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {"url": "https://news.hada.io/topic?id=39395", "source_type": "커뮤니티", "published": "2026-12-21", "what": "개발자 소개글: 한글 미설치에서도 HWPX 처리, Word·Excel·PowerPoint·PDF 분석, Windows x64 지원, v0.2.138 배포 링크 서술"},
+        {"url": "https://github.com/ebsoft-kr/gunex/releases/tag/v0.2.138", "source_type": "커뮤니티", "published": "2026-12-14", "what": "GitHub 릴리스 v0.2.138 존재와 Windows 10/11 x64 요구 사양 확인. 자산 파일명은 확인 못 함"}
+      ],
+      "freshness_ok": true,
+      "caveats": "개발자 주장만 있고 동작은 독립 검증 없음. 오피스·PDF는 '분석'만 서술, 쓰기·수정은 HWPX에 한해 서술. 릴리스 v0.2.138은 12-14 게시로 소개글(12-21)보다 앞서며 이후 버전이 있을 수 있음. 초기 버전, Windows x64 한정, 제3자 앱이라 3대 도구(ChatGPT·Claude·Gemini)와 직접 관련 없음",
+      "corrected_claim": null,
+      "note": "공식·매체 확인 없음. 사용 시 '개발자 소개 기준' 표시 필요"
+    },
+    {
+      "cid": "C09",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [{"url": "https://news.hada.io/topic?id=39546", "source_type": "커뮤니티", "published": "2026-12-23", "what": "개발자 소개글: ChatGPT·Claude·Gemini 등이 같은 저장소의 기억·스킬을 읽음, 연결 시 읽기 전용/제어 권한 선택, 데스크톱 중지 버튼 누르면 이후 조작 요청 거부, 서버는 스테이징 환경(ferry-staging)에서 운영 중인 초기 버전"}],
+      "freshness_ok": true,
+      "caveats": "개발자 서술뿐이며 공식·매체 확인과 독립 검증 없음. 중지 버튼은 Mac·Windows·Android Personal에 있고 Linux는 아직. 스테이징 서버 운영이라 개인 데이터 위탁에 부적합할 수 있음. 각 AI 쪽에서 실제 연결 가능한지는 OpenAI·Anthropic·Google 공식 문서로 확인하지 못함",
+      "corrected_claim": null,
+      "note": "소개글이 스스로 초기·스테이징이라고 밝히므로 문안에 쓴다면 '개인 데이터를 외부 서비스에 맡기기 전 확인할 점' 일반론으로만"
+    },
+    {
+      "cid": "C10",
+      "status": "확인됨",
+      "evidence": [{"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "source_type": "공식", "published": "2026-12-23", "what": "릴리스 노트 항목: 사운드 생성이 모든 유료 ChatGPT 요금제의 웹·데스크톱에 전 세계 순차 제공, API는 현재 미제공, ChatGPT에서는 높은 추론 수준 필요. 페이지 앞 100,000자만 읽음"}],
+      "freshness_ok": true,
+      "caveats": "무료 요금제 제외, 웹·데스크톱만(모바일 언급 없음), 순차 제공이라 계정별 적용 시점 차이, API 미제공, ChatGPT에서는 높은 추론 수준 선택 필요. 한국 제공 여부는 '전 세계'로만 표기. 릴리스 노트 URL은 이미 제안된 페이지라 항목 날짜로 구분",
+      "corrected_claim": null,
+      "note": "Work·Codex 명칭과 효과음·배경음·음악·음성 생성 범위는 읽은 부분에서 확인했으나 항목 원문 전체 인용은 하지 않음. 관련도는 하(비추천)"
+    }
+  ]
+}

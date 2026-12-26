@@ -1,0 +1,62 @@
+{
+ "results": [
+  {
+   "cid": "C01",
+   "status": "확인됨",
+   "evidence": [
+    {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "source_type": "공식", "published": "2026-12-22", "what": "12월 22일 항목 'Your dot can follow along in meetings': 모든 참석자 허락 하에 컴퓨터 오디오로 따라가며 회의에 참가자로 들어가지 않음, 종료 시 회의록·액션아이템을 ChatGPT Space에 저장, macOS 데스크톱 앱의 해당 Business·Enterprise 사용자에게 순차 제공, Enterprise는 관리자가 먼저 활성화"}
+   ],
+   "freshness_ok": true,
+   "caveats": "macOS 데스크톱 앱 한정, 해당(eligible) Business·Enterprise 사용자 대상 순차 제공이라 모두에게 바로 보이지는 않을 수 있음. Enterprise는 워크스페이스 관리자가 먼저 켜야 함. 참석자 모두의 허락이 전제. 릴리스 노트에 한국 제외 언급은 없음(globally).",
+   "corrected_claim": null,
+   "note": "릴리스 노트 페이지 후반부(100000자 이후)는 읽지 못했으나 해당 항목은 앞부분에서 확인. 철회 공지는 이 페이지에서 보이지 않음."
+  },
+  {
+   "cid": "C02",
+   "status": "확인됨",
+   "evidence": [
+    {"url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned", "source_type": "공식", "published": "2026-12-09", "what": "EY 보도자료 원문에서 5개 주장 모두 확인: 95%(2024년 75%), 매일 사용 23%에서 68%, 58%가 AI 에이전트 결과물 확인이 직접 하는 것보다 더 많은 노력이 들 것이라 믿음, 업무 절차 재설계를 본 직원 35%, 70여 개국·19개 업종 21,500명 대상 2026년 8~9월 조사"}
+   ],
+   "freshness_ok": true,
+   "caveats": "58%는 측정된 결과가 아니라 '더 많은 노력이 들 것이라고 믿는다'는 인식 응답이다. 문안에 '든다'고 단정하지 말고 '든다고 본다'로 써야 정확. 조사는 EY가 자체 실시한 설문이며 대상 21,500명, 70여 개국(over 70). 35%는 '업무 절차가 AI와 함께 재설계된 것을 본' 직원 비율. 원문은 12월 9일 발표라 기간(12/20~26) 밖이나 GeekNews 소개가 12/21이고 내용은 유효.",
+   "corrected_claim": "AI 에이전트 결과물 확인이 직접 하는 것보다 더 많은 노력이 들 것이라고 '믿는' 직원이 58%(미래 예상 인식 응답). 후보의 '든다'는 단정 표현은 '든다고 본다'로 바로잡을 것.",
+   "note": "community_origin이지만 EY 공식 원문으로 확인했으므로 확인됨. published는 후보 파일의 '2026-12'가 아니라 12월 9일. 기간 밖이나 지금도 유효해 freshness_ok 참."
+  },
+  {
+   "cid": "C03",
+   "status": "확인됨",
+   "evidence": [
+    {"url": "https://claude.com/changelog/claude-opus-5-6-data-retention", "source_type": "공식", "published": "2026-12-21", "what": "12월 21일 게시, 12월 22일 갱신. 셀프서비스 Claude Platform의 Opus 5.6은 'Data is stored for 30 days' 후 삭제(제한적 예외 있음), Enterprise Claude Platform 고객은 Zero Data Retention 가능, Free·Pro·Max·Ultra(Claude Code 포함) 보관 정책 변경 없음"}
+   ],
+   "freshness_ok": true,
+   "caveats": "30일 보관은 Anthropic 또는 클라우드 제공사가 보관하며 '제한적 경우'는 예외로 삭제 안 될 수 있음. 계정 담당 팀이 없는 회사도 검증 포털(Verification Portal)로 ZDR 신청 가능. 후보 summary의 'Enterprise는 ZDR 가능'은 Claude Platform의 enterprise 고객 기준. 대상은 Opus 5.6 모델이며 다른 모델의 보관 정책 변경이 아님.",
+   "corrected_claim": null,
+   "note": "게시일은 후보 파일의 12-22가 아니라 12-21(12-22 갱신). 기간 안."
+  },
+  {
+   "cid": "C04",
+   "status": "부분 확인",
+   "evidence": [
+    {"url": "https://www.anthropic.com/news/claude-opus-5-6", "source_type": "공식", "published": "2026-12-21", "what": "표에 Opus 5.6 Terminal-Bench 73.0%(최고 노력 설정 기준) 기재. 앱에서는 자동, API에서는 개발자가 켜는 방식으로 차단 요청 이관, 사전학습 분류기 작동은 세션의 0.1% 미만으로 추정. 단 73.0%에 안전장치·폴백이 켜져 있었는지는 이 글에 명시 없음"},
+    {"url": "https://www.techtimes.com/articles/332844/20261222/claude-opus-56-posts-730-coding-score-older-claude-models-answered-152-test-requests.htm", "source_type": "언론", "published": "2026-12-22", "what": "73.0%는 시스템 카드 기준 안전장치 적용 제품 수치이고 시험에서 폴백이 13.5%를 처리, Sonnet 5.6 67.9% 대 Sonnet 5.5 68.8%로 표준오차(1.8점) 안이라 사실상 같다고 보도"}
+   ],
+   "freshness_ok": true,
+   "caveats": "'73.0%가 폴백 켜진 상태 수치'라는 핵심 주장은 TechTimes(시스템 카드 인용)만 근거이고 공식 발표 글에서는 직접 확인하지 못함. 0.1% 미만 추정은 새 Opus 사전학습 분류기에 한정된 수치이지 안전장치 전체가 아님. 앱 자동 이관·API 직접 활성화는 공식 확인. Sonnet 5.6 '오차범위 내 동일'도 TechTimes 분석이며 공식 표현 아님.",
+   "corrected_claim": "문안에서는 '점수가 폴백(차단 요청을 이전 모델로 넘김) 적용 상태 수치라고 TechTimes가 시스템 카드를 근거로 보도'로 출처를 밝히거나, 공식 확인된 '앱은 자동 이관·API는 개발자가 켬' 사실과 '내 자료로 직접 비교' 팁 위주로 쓰고 점수·13.5% 같은 수치는 빼는 것이 안전.",
+   "note": "시스템 카드 원문은 열어 보지 못함. 후보 추천 사유대로 코딩 벤치 수치를 문안에서 빼면 공식 확인 범위 안에서 작성 가능."
+  },
+  {
+   "cid": "C05",
+   "status": "부분 확인",
+   "evidence": [
+    {"url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available", "source_type": "공식", "published": "2026-12-17", "what": "Whiteboards가 11월 베타를 끝내고 정식 출시, Free·Pro·Max·Ultra·Team·Enterprise에 제공. Free 플랜은 링크·초대 공유 불가. Team은 기본 켜짐, Enterprise는 1월 6일 자격 조직에 기본 켜짐"},
+    {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "source_type": "공식", "published": "2026-12-18", "what": "12월 18일 항목 'Live 1.2, video, and screen sharing in ChatGPT Voice': Live 1.2를 ChatGPT Voice에 순차 제공. Free·Go는 음성(오디오) 대화, Plus·Pro는 Work에서도 오디오, 영상·화면 공유는 iOS·Android 앱의 Plus·Pro. Live 1.2가 Business·Enterprise 기본 음성 모델이라는 언급은 확인되지 않음"},
+    {"url": "https://tribune.net.ph/2026/12/22/openai-anthropic-escalate-ai-arms-race", "source_type": "언론", "published": "2026-12-23", "what": "GPT-Live-1.2가 Plus·Pro·Business·Enterprise 기본 음성 모델, Whiteboards 전 등급 정식 공개, Claude Motion Team·Enterprise 확대를 보도(2차 매체)"}
+   ],
+   "freshness_ok": true,
+   "caveats": "Whiteboards: 무료 플랜은 열 수는 있으나 공유 불가, Enterprise는 관리자 설정(1월 6일 기본 켜짐). GPT-Live-1.2: 공식 릴리스 노트는 Free·Go·Plus·Pro를 언급하고 Business·Enterprise '기본 음성 모델'은 확인 못 함. 후보 claim과 달리 Free·Go도 오디오로 쓸 수 있음. 영상·화면 공유는 모바일 앱 Plus·Pro 한정. Claude Motion(Team·Enterprise)은 공식 출처에서 확인 못 함(claude.com/changelog 목록에 없음).",
+   "corrected_claim": "Claude Whiteboards는 12월 17일 정식 출시되어 무료 포함 전 등급에서 쓸 수 있다(무료는 공유 불가). ChatGPT Voice는 12월 18일 Live 1.2를 순차 제공(Free·Go 오디오, Plus·Pro는 Work 오디오와 모바일 영상·화면 공유). 'Plus·Pro·Business·Enterprise 기본 음성 모델'은 공식 미확인.",
+   "note": "Claude Motion 주장은 아직 공식 확인 안 됨. 두 건을 한 문안으로 묶기보다 Whiteboards(확인됨) 단독이 안전. 다만 Whiteboards 단독은 11월 베타 후 GA라 방에 이미 알려졌을 수 있으니 posted.md 대조 권장(Sheets와 같은 날 GA)."
+  }
+ ]
+}
