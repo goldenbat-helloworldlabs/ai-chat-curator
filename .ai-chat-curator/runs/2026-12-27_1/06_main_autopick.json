@@ -1,0 +1,41 @@
+{
+  "pick": 1,
+  "drafts": [
+    {
+      "no": 1,
+      "title": "ChatGPT에 글로 설명해 배경음·효과음 만들기",
+      "type": "업무 팁",
+      "eligible": true,
+      "reason": "업무 팁, 검증 1회차부터 반려 없이 통과"
+    },
+    {
+      "no": 2,
+      "title": "Gemini 에이전트에 메일 속 일정 정리 맡기기",
+      "type": "업무 팁",
+      "eligible": true,
+      "reason": "업무 팁, 검증 1회차부터 반려 없이 통과"
+    },
+    {
+      "no": 3,
+      "title": "\"Opus 5.6이 멀쩡한 요청도 거부한다\"는 이야기",
+      "type": "팩트체크",
+      "eligible": false,
+      "reason": "검증 중 사실 확인으로 반려된 이력 있음"
+    },
+    {
+      "no": 4,
+      "title": "Claude 사용량 2배 기간, 한도 체감은?",
+      "type": "질문거리",
+      "eligible": false,
+      "reason": "검증 중 사실 확인으로 반려된 이력 있음"
+    },
+    {
+      "no": 5,
+      "title": "ChatGPT Skydive, Plus도 주 1시간 무료 체험 중",
+      "type": "소식",
+      "eligible": false,
+      "reason": "소식인데 교차 확인이 '확인됨'이 아님(부분 확인)"
+    }
+  ],
+  "rounds": 2
+}

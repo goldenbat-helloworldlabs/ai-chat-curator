@@ -1,0 +1,7 @@
+{"round":1,"drafts":[
+{"no":1,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":2,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},
+{"no":3,"verdict":"반려","failed":["사실 확인"],"reasons":"둘째 줄이 모든 경우 이전 모델로 넘기는 것처럼 읽힌다. 원문은 '대부분의 경우'.","fix_hint":"'대부분'을 넣을 것"},
+{"no":4,"verdict":"반려","failed":["사실 확인"],"reasons":"문서 6개 '수십 번' 검증을 '여러 번'으로 줄였고, 유료 요금제 전체가 대상인 것처럼 읽힌다(일부 요금제·12월 21일 이후 생성 계정 제외).","fix_hint":"수십 번으로 고치고 대상·제외를 밝힐 것. 마지막 줄은 질문"},
+{"no":5,"verdict":"통과","failed":[],"reasons":"","fix_hint":""}],
+"run_level":{"fairness":"통과","candidates_doc":"통과"}}

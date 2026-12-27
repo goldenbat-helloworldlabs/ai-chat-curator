@@ -1,0 +1,98 @@
+{
+  "perspective": "a",
+  "period": {"from": "2026-12-21", "to": "2026-12-27"},
+  "queries": [
+    "ChatGPT Release Notes (help.openai.com) 12월 21~27일 항목 확인",
+    "Claude changelog (claude.com/changelog) 12월 21~27일 항목 확인",
+    "Gemini 릴리스 노트 (gemini.google/kr/release-notes) 기간 내 항목 확인",
+    "workspaceupdates.googleblog.com 최신 글 확인",
+    "Google Gemini Workspace announcement December 2026"
+  ],
+  "items": [
+    {
+      "id": "a-01",
+      "title": "Claude Duet, 모델과 노력 수준 직접 고르기",
+      "summary": "Claude Duet 설정에서 모델과 노력(effort) 수준을 고를 수 있게 됐다. Pro·Max·Ultra 개인 요금제는 바로 쓸 수 있고, Team 요금제는 조직 설정이 허용할 때만 가능하다. 고른 값은 이후 시작하는 대화와 작업에 적용된다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
+      "source_name": "Claude 변경 기록",
+      "source_type": "공식",
+      "published": "2026-12-21",
+      "original_source_url": null,
+      "claims": [
+        "Pro·Max·Ultra 개인 요금제 사용자는 Claude Duet 설정에서 모델과 노력 수준을 고를 수 있다",
+        "Team 요금제는 조직 설정이 허용할 때만 모델·노력 수준을 고를 수 있다"
+      ],
+      "work_use": "긴 작업은 높은 노력 수준, 간단한 문의는 가볍게 골라 속도와 사용량을 조절하는 장면"
+    },
+    {
+      "id": "a-02",
+      "title": "ChatGPT에서 글로 설명해 효과음·배경음·음악·내레이션 만들기",
+      "summary": "유료 ChatGPT 요금제의 웹·데스크톱에서 장면 설명만 써서 효과음, 배경음, 연주곡, 합성 음성을 만들 수 있다. Work 모드에서 높은 추론을 켜야 하고 Instant 모드와 API는 지원하지 않는다. 가수·곡 스타일 흉내, 목소리 복제, 올린 오디오 편집은 안 된다.",
+      "type_guess": "업무 팁",
+      "tools": ["ChatGPT"],
+      "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "source_name": "OpenAI 도움말",
+      "source_type": "공식",
+      "published": "2026-12-23",
+      "original_source_url": null,
+      "claims": [
+        "모든 유료 ChatGPT 요금제 웹·데스크톱에서 소리 생성을 쓸 수 있다",
+        "Work 모드에서 높은 추론을 켜야 하며 Instant 모드에서는 쓸 수 없다",
+        "API로는 제공되지 않으며 사용량 제한이 있다",
+        "특정 아티스트 스타일 음악, 목소리 복제, 업로드한 오디오 편집은 지원하지 않는다"
+      ],
+      "work_use": "발표 영상·교육 자료·홍보 영상에 넣을 배경음과 효과음을 따로 구하지 않고 만드는 장면"
+    },
+    {
+      "id": "a-03",
+      "title": "Claude Opus 5.6 데이터 보관 — 개인 요금제는 변화 없음",
+      "summary": "Opus 5.6의 데이터 보관 방식을 설명한 공지다. Free·Pro·Max·Ultra 개인 요금제는 보관 정책이 그대로다. 셀프서비스 Claude Platform(API)은 30일 보관 뒤 삭제하고, 엔터프라이즈는 제로 데이터 보관(ZDR) 선택지가 있다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude"],
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "source_name": "Claude 변경 기록",
+      "source_type": "공식",
+      "published": "2026-12-21",
+      "original_source_url": null,
+      "claims": [
+        "Free·Pro·Max·Ultra 요금제는 Opus 5.6에서도 데이터 보관 변화가 없다",
+        "셀프서비스 Claude Platform 고객은 Opus 5.6에서 데이터를 30일 보관한 뒤 삭제한다",
+        "엔터프라이즈는 Opus 5.6을 ZDR로 쓸 수 있고, 계정 담당자가 없는 회사는 인증 포털에서 ZDR을 신청할 수 있다",
+        "12월 22일에 영향 대상과 세부 내용이 보완됐다"
+      ],
+      "work_use": "회사에서 API·사내 도구로 Claude를 연동해 쓸 때 데이터 보관 조건을 확인하는 장면"
+    },
+    {
+      "id": "a-04",
+      "title": "ChatGPT dot이 회의를 따라가며 회의록 정리 (12/22 릴리스 노트)",
+      "summary": "참석자 동의가 있으면 dot이 컴퓨터 소리로 회의를 받아 적고 할 일을 정리한다. 회의에 참가자로 들어가지 않는다. 회의록과 할 일은 ChatGPT Space에 저장되며 macOS 데스크톱 앱의 Business·Enterprise 사용자에게 순차 제공된다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source_name": "OpenAI 도움말",
+      "source_type": "공식",
+      "published": "2026-12-22",
+      "original_source_url": null,
+      "claims": [
+        "dot이 참석자 동의하에 컴퓨터 오디오로 회의를 받아 적고 할 일을 추적한다",
+        "macOS 데스크톱 앱의 Business·Enterprise 사용자에게 순차 제공된다"
+      ],
+      "work_use": "회의록 작성 (참고: posted.md 12-26 항목과 같은 링크·내용이라 중복 가능성이 높다)"
+    }
+  ],
+  "skipped": [
+    {"url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6", "reason": "posted.md에 이미 있는 글"},
+    {"url": "https://claude.com/changelog/projects-can-message-each-other", "reason": "posted.md에 이미 있는 글"},
+    {"url": "https://claude.com/changelog/design-3d-parts-in-claude", "reason": "Claude 3D Builds는 개인 계정 베타이고 직장인 업무와 연결이 약함"},
+    {"url": "https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on", "reason": "API 개발자 대상 변경이라 카톡방 직장인 일반 업무와 거리가 멈"},
+    {"url": "https://claude.com/changelog/structured-outputs-v2", "reason": "API 개발자 대상 변경"},
+    {"url": "https://claude.com/changelog/thinking-summaries-no-longer-stream", "reason": "API 개발자 대상 변경"},
+    {"url": "https://claude.com/changelog/better-time-estimates", "reason": "모델 내부 개선 설명이 짧고 업무 활용 연결이 약함"},
+    {"url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api", "reason": "엔터프라이즈 관리자 전용"},
+    {"url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default", "reason": "Claude Code 개발자 대상"},
+    {"url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html", "reason": "작성일 12-18로 기간 밖"}
+  ],
+  "notes": "Gemini 공식 릴리스 노트(마지막 항목 12-15)와 Workspace Updates 블로그(마지막 글 12-18)에는 기간 안 새 글이 없어 Gemini 항목이 0건이다. ChatGPT 릴리스 노트는 페이지가 길어 앞 10만 자만 읽었다(기간 항목 2건 확인). a-04는 posted.md 12-26 항목과 같은 릴리스 노트 링크라 중복 판단은 정리 단계에 맡긴다. 리소스 참고: support.claude.com 릴리스 노트 주소는 claude.com/changelog로 이동한다."
+}

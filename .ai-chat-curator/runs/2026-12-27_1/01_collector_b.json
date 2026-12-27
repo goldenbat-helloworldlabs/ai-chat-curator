@@ -1,0 +1,129 @@
+{
+  "perspective": "b",
+  "period": {"from": "2026-12-21", "to": "2026-12-27"},
+  "queries": [
+    "ChatGPT Claude Gemini 직장인 업무 AI 2026년 12월",
+    "Claude Opus 5.6 Sonnet 5.6 enterprise news",
+    "Gemini Workspace AI agents companies adopt December 2026",
+    "OpenAI ChatGPT news this week December 2026 workers",
+    "AI타임스 챗GPT 클로드 제미나이 기업 업무 12월 넷째주",
+    "AI regulation workplace AI policy company ban employees privacy December 2026",
+    "ChatGPT Skydive screen control Windows app news"
+  ],
+  "items": [
+    {
+      "id": "b-01",
+      "title": "Claude Enterprise, 새 모델은 기본 꺼짐 — 1월 5일 설정 자동 갱신",
+      "summary": "Opus 5.6·Sonnet 5.6이 나왔지만 Claude Enterprise에서는 두 모델이 기본으로 꺼져 있고, 조직 소유자가 모델 설정에서 켜야 한다. 1월 5일에는 모델 접근 권한과 기본값이 현재 설정 기준으로 갱신되며, 소유자가 미리 거부하지 않으면 적용된다고 매체가 전한다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude"],
+      "url": "https://uctoday.com/claude-opus-5-6-sonnet-5-6-enterprise-clouds",
+      "source_name": "UC Today",
+      "source_type": "언론",
+      "published": "2026-12-24",
+      "original_source_url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+      "claims": [
+        "Claude Enterprise에서 Opus 5.6·Sonnet 5.6은 기본으로 꺼져 있고 조직 소유자가 켜야 한다",
+        "1월 5일에 Enterprise의 모델 접근 권한과 기본값이 현재 설정 기준으로 갱신되며, 소유자가 먼저 거부하지 않으면 적용된다"
+      ],
+      "work_use": "회사 Claude Enterprise 관리자는 1월 5일 전에 모델 설정을 점검해야 한다"
+    },
+    {
+      "id": "b-02",
+      "title": "Opus 5.6·Sonnet 5.6, 쓰기 전 알아 둘 점(안전장치 오차단·폴백·사용량 2배)",
+      "summary": "새 모델은 보안 분류기가 요청을 차단하면 이전 모델로 넘겨 답하고, 정당한 업무도 가끔 막힐 수 있다고 회사가 인정했다. 무료 플랜 기본 모델은 Sonnet 5.6이 되었고, 대상 유료 플랜은 1월 3일까지 사용량 한도가 최대 2배다. 벤치마크 수치는 회사 자체 발표이다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude"],
+      "url": "https://www.vktr.com/ai-platforms/claude-opus-56-and-sonnet-56-arrive-with-same-pricing/",
+      "source_name": "VKTR",
+      "source_type": "언론",
+      "published": "2026-12-21",
+      "original_source_url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+      "claims": [
+        "Sonnet 5.6이 Claude 무료 플랜의 새 기본 모델이다",
+        "보안 분류기가 차단한 요청은 이전 모델로 전환되어 응답한다",
+        "대상 유료 플랜의 사용량 한도가 12월 21일부터 1월 3일까지 최대 2배다",
+        "API 가격은 이전 세대와 같다(Opus $4/$20, Sonnet $2/$10)"
+      ],
+      "work_use": "Claude로 보고서·분석을 돌릴 때 답이 막히거나 다른 모델이 답하는 상황을 이해하는 데 쓴다"
+    },
+    {
+      "id": "b-03",
+      "title": "Sonnet 5.6, 독립 평가에선 5.5보다 낮다는 분석도",
+      "summary": "회사 발표 벤치마크는 크게 올랐지만, 한 분석 매체는 특정 리더보드에서 Sonnet 5.6 점수가 5.5보다 낮고 한 테스트 통과율도 44%에서 39%로 떨어졌다고 보도했다. 회사 수치와 독립 결과가 엇갈린다는 점을 알려 주는 재료다.",
+      "type_guess": "질문거리",
+      "tools": ["Claude"],
+      "url": "https://tech-insider.org/?p=65409",
+      "source_name": "Tech Insider",
+      "source_type": "언론",
+      "published": "unknown",
+      "original_source_url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+      "claims": [
+        "특정 리더보드에서 Sonnet 5.6 Elo가 Sonnet 5.5보다 낮다",
+        "한 테스트의 전체 통과율이 44%에서 39%로 떨어졌다"
+      ],
+      "work_use": "새 모델이 항상 낫다고 믿고 갈아타기 전에 내 업무로 비교해 보자는 이야기거리"
+    },
+    {
+      "id": "b-04",
+      "title": "ChatGPT Skydive, Windows 지원과 Plus 연말 체험",
+      "summary": "ChatGPT가 화면을 보고 클릭·입력까지 대신하는 Skydive가 12월 18일 Windows로 확대됐다. 일부 매체는 Plus 등에 연말 한시로 주 1시간 무료 체험을 연다고 전하지만 매체마다 대상 요금제 설명이 다르다. 화면·음성 권한을 줘야 한다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://digitaltrends.com/computing/chatgpt-skydive-has-landed-on-windows-and-chatgpt-plus-users-are-also-getting-a-brief-taste-for-free",
+      "source_name": "Digital Trends",
+      "source_type": "언론",
+      "published": "unknown",
+      "original_source_url": "https://openai.com/ja-JP/index/meet-skydive/",
+      "claims": [
+        "Skydive Windows 버전이 12월 18일 제공됐다",
+        "Plus·Business Standard 사용자에게 2027년 1월 3일(JST)까지 주 1시간 무료 체험을 준다",
+        "정규 대상은 Pro와 Business Premium이다"
+      ],
+      "work_use": "반복 클릭·입력 업무를 ChatGPT에 맡기는 시도. 화면 권한 부여 주의"
+    },
+    {
+      "id": "b-05",
+      "title": "ChatGPT Skydive Windows 지원 (일본 매체 보도)",
+      "summary": "ITmedia가 12월 21일 Skydive Windows 버전 제공 시작을 보도했다. 음성·텍스트로 PC를 조작하고 진행 중인 작업을 보며 방향을 바꿀 수 있다. 기사에는 Pro와 Business Premium만 언급되고 Plus 무료 체험은 나오지 않는다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://www.itmedia.co.jp/pcuser/amp/2612/21/news074.html",
+      "source_name": "ITmedia PC USER",
+      "source_type": "언론",
+      "published": "2026-12-21",
+      "original_source_url": "https://openai.com/ja-JP/index/meet-skydive/",
+      "claims": [
+        "Skydive가 Windows에서 음성·텍스트 명령으로 PC를 조작한다",
+        "이용 대상은 Pro(주 5~25시간)와 Business Premium(주 5시간)이다"
+      ],
+      "work_use": "윈도우 PC 업무 자동화 후보. b-04와 같은 원출처로 묶을 것"
+    },
+    {
+      "id": "b-06",
+      "title": "Google, Workspace에 Gemini 에이전트와 '미니' 확대, 관리자 콘솔 신설",
+      "summary": "Google이 12월 9일 Workspace 앱에 Gemini 에이전트와 역할·프로젝트별 '미니' 에이전트를 넣고 Business 요금제까지 확대한다고 밝혔다. 팀 미니는 자기 계정·이메일을 갖고 처음엔 개인 데이터 접근이 없다. 섀도 AI를 막으려는 통합 관리자 콘솔도 함께 나온다. 대부분 구글 발표 기반이라 도입 사례 수치는 확인되지 않았다.",
+      "type_guess": "소식",
+      "tools": ["Gemini"],
+      "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+      "source_name": "VentureBeat",
+      "source_type": "언론",
+      "published": "unknown",
+      "original_source_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "claims": [
+        "Gemini 에이전트가 Workspace Business 요금제로 확대됐다",
+        "팀 미니는 별도 Workspace 계정과 이메일을 받고 처음엔 개인 데이터 접근 권한이 없다",
+        "IT·보안팀용 통합 관리자 콘솔이 제공된다"
+      ],
+      "work_use": "구글 워크스페이스 쓰는 팀이 에이전트 도입과 관리 기준을 고민할 때. 발표일(12/9)이 기간 밖일 수 있어 기사 작성일 확인 필요, 이미 제안된 12/21 Business 글과 겹칠 수 있음"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.constellationr.com/insights/news/anthropic-launches-claude-opus-56-claude-sonnet-56", "reason": "Opus 5.6·Sonnet 5.6 출시 자체는 posted.md 12-23 항목(claude.com changelog)과 같은 내용. b-01·b-02는 언론 고유의 관리자·주의 관점만 남김"},
+    {"url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6", "reason": "posted.md 중복(12-23)"},
+    {"url": "https://clickup.com/ko/blog/63248/chatgpt-alternatives", "reason": "도구 비교 홍보 성격의 글, 언론 기사 아님"},
+    {"url": "https://yellowit.co.kr/검색엔진-최적화/ai-비서-프로그램-9종-비교｜chatgpt-work·gemini·claude·openclaw-업무-자동화/", "reason": "12월 7일 기준 비교 글로 기간 밖, 마케팅 성격"},
+    {"url": "https://www.khan.co.kr/article/202512091621001/", "reason": "2025년 12월 기사로 기간 밖"}
+  ],
+  "notes": "검색 도구가 한국 매체(AI타임스·전자신문 등) 기사를 거의 내주지 않아 해외 매체 위주로 모였다. 12/21~27 사이 ChatGPT·Gemini 관련 언론 기사는 적었고 Claude 5.6 관련이 많았다. 규제 쪽은 EU AI Act의 AI 생성물 표시 의무가 2026-12-02 시행이라는 검색 요약이 있으나 기간 밖이고 1차 기사를 열어 확인하지 못해 항목에서 뺐다. b-03·b-04·b-06은 기사 작성일을 열어 확인하지 못해 published를 unknown으로 둠(b-06은 발표일 12/9). 정리 단계에서 b-04·b-05는 같은 원출처로 묶을 것."
+}

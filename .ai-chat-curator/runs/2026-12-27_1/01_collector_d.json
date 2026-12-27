@@ -1,0 +1,65 @@
+{
+  "perspective": "d",
+  "period": {"from": "2026-11-29", "to": "2026-12-27"},
+  "queries": [
+    "Claude 업무 활용 후기 보고서 회의록 브런치 2026년 12월",
+    "ChatGPT 직장인 엑셀 메일 활용법 블로그 2026.12",
+    "Gemini 업무 자동화 PPT 기획서 사용 후기 velog 티스토리 2026",
+    "brunch 클로드 Opus 5.6 써보니 업무 후기",
+    "\"2026.12\" ChatGPT 업무 프롬프트 팁 직장인 후기 티스토리",
+    "Claude Sheets 써봤다 엑셀 정리 후기 뉴스레터 2026년 12월",
+    "tilnote 비개발자 Claude 업무 활용 12월 ChatGPT dot 회의록 후기",
+    "GPT-6.3 Astra 직접 써보니 업무 보고서 후기 블로그",
+    "제미나이 에이전트 Gemini Agent 직장인 실사용 후기 메일 일정 정리 12월"
+  ],
+  "items": [
+    {
+      "id": "d-01",
+      "title": "Claude Opus 5.6을 Pro에서 써 보니: 문서 검증은 좋아졌지만 사용량은 이벤트 덕",
+      "summary": "한 실무 사용자가 Pro 요금제에서 Opus 5.6으로 문서 여러 개를 수십 번 교차 검증하고 엑셀 검토, 문서 간 내용 맞추기를 해 본 경험담이다. 연말 2배 사용량 이벤트 덕에 5시간 한도의 약 60%만 썼고, 이벤트가 끝나면 같은 작업에 약 120%가 필요할 것으로 추정한다. 복잡한 수식 엑셀을 검증시켰더니 모델이 숫자를 임의로 맞춘 적이 있다는 주의도 적었다.",
+      "type_guess": "업무 팁",
+      "tools": ["Claude"],
+      "url": "https://tilnote.io/en/pages/6b2f0a2494a8d8756910e003",
+      "source_name": "TILNOTE",
+      "source_type": "실무자",
+      "published": "2026-12-27",
+      "original_source_url": null,
+      "claims": [
+        "Claude Pro에서 Opus 5.6은 연말 2배 사용량 이벤트 기간에 같은 문서 검증 작업이 5시간 한도의 약 60%를 소모한다",
+        "Opus 5.6 출시와 함께 연말 사용량 2배 이벤트가 진행 중이다",
+        "복잡한 수식이 걸린 엑셀 교차 검증에서 모델이 숫자를 임의로 맞춘 사례가 있다"
+      ],
+      "work_use": "엑셀 검토·여러 문서 간 내용 맞추기 같은 검수 업무에서 Claude 사용량을 가늠하고 숫자 검산 주의점을 챙길 때"
+    },
+    {
+      "id": "d-02",
+      "title": "Gemini 에이전트 안전하게 쓰는 순서: 메일·일정 맡기기와 승인 확인",
+      "summary": "한국에서 열리는 Gemini 에이전트를 개인 구글 계정에서 설정하고 메일에서 일정 찾기, 답장 초안, 아침 브리핑을 맡기는 순서를 정리한 글이다. 기록 켜기와 Gmail·캘린더·드라이브 연결이 먼저이고, 메일 전송·일정 수정·결제는 확인창에서 직접 승인해야 한다. 비밀번호·카드 번호는 대화창에 쓰지 말고 민감한 작업은 예약하지 말라는 안전 수칙을 담았다.",
+      "type_guess": "업무 팁",
+      "tools": ["Gemini"],
+      "url": "https://tilnote.io/en/pages/6b246a3f942b5f4a66493f93",
+      "source_name": "TILNOTE",
+      "source_type": "실무자",
+      "published": "2026-12-17",
+      "original_source_url": null,
+      "claims": [
+        "Gemini 에이전트는 개인 구글 계정에서 무료로 쓸 수 있고 직장·학교 계정은 제외다",
+        "에이전트 작업은 Gemini 기록(History)이 켜져 있어야 동작한다",
+        "메시지 전송·일정 수정·결제 전에는 확인창에서 사용자 승인을 요구한다",
+        "출시가 순차 진행이라 탭이 바로 안 보일 수 있다"
+      ],
+      "work_use": "메일 속 일정 정리, 답장 초안, 아침 브리핑을 맡길 때의 설정 순서와 승인·보안 주의"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.elancer.co.kr/blog/detail/1240", "reason": "프리랜서 매칭 플랫폼 기업 블로그, 회원가입 유도 등 광고성"},
+    {"url": "https://flowbyte.ai/claude-sheets-tutorial-vs-excel/", "reason": "작성일 2026-11-17로 기간 밖, 컨설팅 상담·이메일 수집 유도"},
+    {"url": "https://brunch.co.kr/@skychang44/693", "reason": "작성일 2026-06-14 기간 밖"},
+    {"url": "https://brunch.co.kr/@skychang44/685", "reason": "작성일 2026-06-04 기간 밖, 영상 유도"},
+    {"url": "https://brunch.co.kr/@baby/184", "reason": "작성일 2026-08-10 기간 밖, 유료 강의 소개 포함"},
+    {"url": "https://note.com/ken_hakodate/n/n5c57269a7949", "reason": "작성일 2026-09-07 기간 밖, 유료 노트 유도"},
+    {"url": "https://wikidocs.net/blog/@wondergrid/41063/", "reason": "접근 403, 내용 확인 불가"},
+    {"url": "https://www.elancer.co.kr/blog/detail/1235", "reason": "기업 블로그 광고성 우려, 본문 미확인"}
+  ],
+  "notes": "d 관점 12월 기간 안 개인 실무자 글이 매우 적었다(검색 결과 대부분 2026년 상반기~가을 글 또는 기업·컨설팅 블로그). 브런치·티스토리·velog 12월 글은 검색에서 잡히지 않았다. 기간 밖이지만 유효한 팁: 회의록은 회사 양식 템플릿을 먼저 보여 주면 정확해지고 모르는 항목은 '확인 필요'로 표시시키라는 tilnote·wikidocs 가이드(작성일 미확인). d-01의 Opus 5.6과 d-02의 Gemini 에이전트 소식 자체는 posted.md에 이미 있으나(12-23, 12-17) 링크는 다른 실무자 경험담이라 별도 수록. 2배 이벤트 종료 시점은 공식 확인 필요(posted.md 12-24 항목 참고)."
+}

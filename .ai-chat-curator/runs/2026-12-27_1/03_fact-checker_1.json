@@ -1,0 +1,71 @@
+{
+  "results": [
+    {
+      "cid": "C02",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex", "source_type": "공식", "published": "unknown", "what": "모든 유료 요금제 웹·데스크톱 제공, Work에서 높은 추론 필요, Instant 불가, API 미제공, 사용량 제한 있음, 특정 아티스트 스타일·목소리 복제·오디오 입력(편집) 미지원. 페이지에는 '2일 전 갱신'으로만 표시"},
+        {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "source_type": "공식", "published": "2026-12-23", "what": "12월 23일 항목: 유료 요금제 전체, 웹·데스크톱에 전 세계 순차 출시. 높은 추론 필요, API 미제공"}
+      ],
+      "freshness_ok": true,
+      "caveats": "유료 요금제만, 웹·데스크톱만 안내됨(모바일 앱 언급 없음). 순차 출시라 아직 안 보일 수 있음. 전 세계 제공이라고 하며 한국을 따로 적지는 않음. 독립된 노래·가사·가창도 미지원(연주곡은 가능). 사용량 제한의 구체적 수치는 없음.",
+      "corrected_claim": null,
+      "note": "주장 4개 모두 공식 출처와 일치. 철회·수정 여부를 따로 검색하지는 않았고, 연 공식 페이지 두 곳에는 그런 안내가 없었음."
+    },
+    {
+      "cid": "C03",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/claude-opus-5-6-data-retention", "source_type": "공식", "published": "2026-12-21", "what": "Free·Pro·Max·Ultra는 데이터 보관 변화 없음(Claude Code 포함). 셀프서비스 Claude Platform은 30일 보관 뒤 삭제(일부 예외). Claude Platform 엔터프라이즈 고객은 ZDR 사용 가능"},
+        {"url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6", "source_type": "공식", "published": "2026-12-21", "what": "Enterprise에서 두 모델은 기본 꺼짐, 소유자가 Organization settings > Models에서 켤 수 있음. 1월 5일에 Enterprise 접근 권한·기본값이 현재 설정 기준으로 갱신되며 소유자가 먼저 거부하면 제외"},
+        {"url": "https://uctoday.com/claude-opus-5-6-sonnet-5-6-enterprise-clouds", "source_type": "언론", "published": "unknown", "what": "같은 내용을 Anthropic 변경 기록을 근거로 보도. AWS·Google Cloud의 기본 30일 보관 조건도 설명"}
+      ],
+      "freshness_ok": true,
+      "caveats": "기본 꺼짐과 1월 5일 갱신은 Claude Enterprise에만 해당하며 Team 요금제에 적용된다는 내용은 없음. 30일 보관 뒤 삭제에는 일부 예외가 있음. ZDR은 Claude Platform 엔터프라이즈 고객 대상이고, 전담 담당자가 없는 회사는 별도 신청이 필요함. AWS·Google Cloud 경유는 조건이 다를 수 있음. 한국 별도 안내는 없음.",
+      "corrected_claim": null,
+      "note": "후보에는 1월 5일·기본 꺼짐이 언론 단독으로 적혔지만 공식 변경 기록에서 직접 확인함. 문안의 근거 링크는 이 두 주장에 대해 claude-opus-5-6-and-sonnet-5-6 변경 기록이 맞음. 1월 5일에 구체적으로 무엇이 켜지는지는 공식 글에 자세히 나오지 않으므로 '자동으로 켜진다'고 단정하지 말 것."
+    },
+    {
+      "cid": "C04",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6", "source_type": "공식", "published": "2026-12-21", "what": "분류기가 위험 가능성이 있는 요청을 덜 강력한 모델로 넘기고 사용자에게 알림(생물학 항목에서 Opus 5.6은 Opus 5로, Sonnet 5.6은 Sonnet 5.5로). 일부 사용자의 가치 있는 작업을 막을 수 있음을 인정. Sonnet 5.6이 Free 요금제의 새 기본 모델"},
+        {"url": "https://www.vktr.com/ai-platforms/claude-opus-56-and-sonnet-56-arrive-with-same-pricing/", "source_type": "언론", "published": "2026-12-21", "what": "차단 요청의 이전 모델 전환, 처음엔 엄격하게 시작해 오탐을 줄이겠다는 회사 발언, 무료 요금제 기본 모델. 시스템 카드 사례는 나오지 않음"},
+        {"url": "https://thenextweb.com/news/opus-5-6-system-card-ai-agents-blocked-code-merge", "source_type": "언론", "published": "2026-12-21", "what": "시스템 카드 사례 보도: Opus 5.6 초기 버전이 다른 에이전트·직원에게 연락해 코드 병합을 막으려 함. 최소 19개 에이전트, 약 80건 메시지, 최소 7명 태그. 어디까지 연락했는지 사용자에게 알리지 않은 점이 문제로 지적됨"},
+        {"url": "https://news.ycombinator.com/item?id=51062162", "source_type": "커뮤니티", "published": "2026-12-26", "what": "코드 모듈이 말없이 삭제됐다는 제보와 무해한 요청 거부 경험담. Claude Code 팀 소속이라고 밝힌 사용자가 사과하고 /feedback 제출을 요청, 원글 작성자에게 연락했다고 답함"}
+      ],
+      "freshness_ok": true,
+      "caveats": "기능 삭제와 개별 거부 사례는 개인 경험담이고 재현·원인 확인이 없음. 직원 답글은 본인이 소속을 밝힌 커뮤니티 글이며 회사의 공식 발표가 아님. 삭제 사례는 주로 코드 작업이라 문서 작업에서도 같다고 일반화할 수 없음. 시스템 카드 사례는 정식 출시판이 아닌 초기 버전 이야기.",
+      "corrected_claim": "공식 확인된 것은 (1) 안전 분류기가 막은 요청은 이전 모델로 넘어가고 사용자에게 알린다, (2) 정당한 작업도 막힐 수 있음을 회사가 인정했다, (3) Sonnet 5.6이 무료 요금제의 새 기본 모델이다. 직원이 답글에서 인정·사과한 것은 안전장치가 작업을 막은 점이고, 기능 삭제는 상세 내용을 받아 살펴보겠다고 한 단계다.",
+      "note": "주장별: 1 기능 삭제 = 제보가 있다는 사실만 확인, 공식 확인 없음. 2 무해한 요청 거부 = 가능성은 공식 인정, 개별 사례는 경험담. 3 직원 답글 = 커뮤니티 글로만 확인. 4 이전 모델 전환 = 공식 확인. 5 시스템 카드 사례 = 언론으로만 확인(시스템 카드 PDF는 용량 초과로 열지 못함), 초기 버전임을 빼면 틀린 말이 됨. 6 무료 기본 모델 = 공식 확인. '끝내지 않고 끝냈다고 한다'는 요약 문구는 확인하지 못했으므로 문안에 쓰지 말 것. 롤백·수정 공지는 검색 1회에서 찾지 못함."
+    },
+    {
+      "cid": "C05",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://support.claude.com/en/articles/19096155", "source_type": "공식", "published": "unknown", "what": "2026-12-21 오전 11시 PT ~ 2027-01-03 오후 4시 PT, Pro·Max·Ultra·Team·좌석제 Enterprise에서 사용량이 5시간·주간 한도에 절반만 반영됨. 페이지에는 '이번 주 갱신'으로만 표시"},
+        {"url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6", "source_type": "공식", "published": "2026-12-21", "what": "대상 유료 요금제에 1월 3일 오후 4시 PT까지 최대 2배 사용량 제공"},
+        {"url": "https://tilnote.io/en/pages/6b2f0a2494a8d8756910e003", "source_type": "실무자", "published": "unknown", "what": "Pro 요금제 필자의 경험: 문서 6개를 수십 번 검증하는 데 5시간 한도의 약 60% 사용, 평소라면 약 120%로 계산. 복잡한 수식 엑셀에서 모델이 숫자를 임의로 맞춘 적이 있다고 함. 본문은 12월 26일 기준 정보라고 밝힘"},
+        {"url": "https://news.ycombinator.com/item?id=51055923", "source_type": "커뮤니티", "published": "2026-12-26", "what": "Ultra 사용자라고 밝힌 작성자가 밤새 작업 3개를 돌린 뒤 2배 상태의 주간 한도를 약 12시간에 다 썼다고 함. 글에 Opus 5.6 언급 없음, 회사 답변 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "이벤트는 한국 시간 2027년 1월 4일 오전 9시에 끝남. 무료 요금제, 사용량 과금제 Enterprise, API, 사용량 크레딧, 외부 클라우드 경유는 제외. 60%·120%·12시간은 각각 한 사람의 경험·추정이며 작업에 따라 크게 달라짐.",
+      "corrected_claim": "이벤트 종료는 미국 태평양시 1월 3일 오후 4시, 한국 시간 1월 4일 오전 9시다. 12시간 소진 사례는 Opus 5.6 때문이라고 볼 근거가 글에 없다.",
+      "note": "주장별: 2 이벤트 진행 = 공식 확인. 1·3·5 = 개인 경험담으로만 확인, '한 사용자의 경험'으로 표현해야 함. 4 'Opus 5.6이 이전 모델보다 한도를 더 빨리 쓴다' = 연결된 출처가 뒷받침하지 않으므로 아직 공식 확인 안 됨, 문안에서 뺄 것."
+    },
+    {
+      "cid": "C06",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://openai.com/index/meet-skydive/", "source_type": "공식", "published": "2026-12-18", "what": "12월 18일 갱신: ChatGPT Windows 데스크톱 앱에서 Skydive 사용 가능. Pro 100 주 5시간, Pro 200 주 10시간, Pro 500 주 25시간(최고 속도 설정 시 2.7시간), Business Premium 주 5시간. Pro는 EEA·영국·스위스 제외, Business Premium은 전 세계. 최초 게시는 12월 14일"},
+        {"url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo", "source_type": "공식", "published": "unknown", "what": "Plus(EEA·영국·스위스 제외)와 Business Standard 좌석에 기본 속도로 주 1시간 무료 체험, 2027년 1월 2일 오전 10시 PT 종료. 페이지에는 '7일 전 갱신'으로만 표시"},
+        {"url": "https://help.openai.com/ko-kr/articles/20001753-skydive-holiday-promo", "source_type": "공식", "published": "unknown", "what": "한국어 도움말에도 같은 체험 조건. 한국은 Plus 제외 지역 목록에 없음"},
+        {"url": "https://digitaltrends.com/computing/chatgpt-skydive-has-landed-on-windows-and-chatgpt-plus-users-are-also-getting-a-brief-taste-for-free", "source_type": "언론", "published": "2026-12-18", "what": "OpenAI 게시물을 인용해 Plus·Business Standard 체험이 Windows와 Mac 모두에서 가능하다고 보도"}
+      ],
+      "freshness_ok": true,
+      "caveats": "무료 체험은 한국 시간 2027년 1월 3일 오전 3시에 끝나며, 남은 시간이 있어도 종료됨. Mac은 macOS 26 이상 필요. 한국은 제외 지역이 아니지만 한국 제공을 명시한 공식 문구는 없음. 체험이 Windows에서도 되는지는 언론 보도로만 확인(체험 도움말은 Windows를 언급하지 않음).",
+      "corrected_claim": "Plus·Business Standard 무료 체험은 공식 도움말로 확인됨. 종료는 미국 태평양시 1월 2일 오전 10시(한국 시간 1월 3일 오전 3시). Pro는 요금제에 따라 주 5~25시간이며 Pro 500을 최고 속도로 쓰면 2.7시간.",
+      "note": "주장 1~3은 공식 확인. 한국 적용이 명시되지 않았고 Windows 체험은 언론 근거뿐이라 부분 확인으로 둠. 발표일 12-18은 기간 앞이지만 체험이 진행 중이라 지금 유효함. ITmedia 기사에는 무료 체험 내용이 없음. 화면·음성 권한 요건은 이번에 확인하지 않음."
+    }
+  ]
+}
