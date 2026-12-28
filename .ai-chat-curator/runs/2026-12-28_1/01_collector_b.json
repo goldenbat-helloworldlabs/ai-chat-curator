@@ -1,0 +1,68 @@
+{
+  "perspective": "b",
+  "period": {"from": "2026-12-22", "to": "2026-12-28"},
+  "queries": [
+    "ChatGPT 직장인 업무 AI 도입 2026년 12월",
+    "Claude Anthropic enterprise news December 2026",
+    "Gemini 구글 업무 기능 출시 보도 12월",
+    "Anthropic unveils AI models after Claude limits spark criticism",
+    "전자신문 OR AI타임스 생성형 AI 기업 사내 규정 보안 챗GPT 클로드 제미나이",
+    "TechCrunch OR The Verge OpenAI ChatGPT new feature this week",
+    "OpenAI ChatGPT announcement December 24 2026 OR December 26 2026 OR December 23 2026",
+    "Google Gemini news December 2026 Reuters OR Verge OR TechCrunch Gemini app update",
+    "생성형 AI 직장인 설문 연말 2026 챗GPT 클로드 제미나이 사용 현황 보도",
+    "클로드 오푸스 5.6 소넷 5.6 출시 앤트로픽 사용량 한도 2배",
+    "Anthropic Expanding our safeguards on AI research"
+  ],
+  "items": [
+    {
+      "id": "b-01",
+      "title": "Claude Opus 5.6 공개: 가격 동결, 일부 연구 요청은 이전 모델로 넘어감",
+      "summary": "앤트로픽이 12월 21일 Opus 5.6과 Sonnet 5.6을 내놓았고 가격은 이전 세대와 같다고 로이터·블룸버그 보도를 옮긴 기사가 전한다. 12월 18일부터 새 Opus는 AI 모델 사전학습 최적화 같은 일부 작업과 암호학 연구를 돕지 않으며, 연구자 사이에서 반발이 나왔다. 일반 업무(문서·코딩)에는 영향이 크지 않다는 취지다.",
+      "type_guess": "소식",
+      "tools": ["Claude"],
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/23/anthropic-unveils-ai-models-after-claude-restrictions-spark-criticism",
+      "source_name": "The Star (로이터·블룸버그 전재)",
+      "source_type": "언론",
+      "published": "2026-12-23",
+      "original_source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "claims": [
+        "Anthropic이 2026-12-21 Claude Opus 5.6과 Sonnet 5.6을 공개했다",
+        "두 모델 가격은 이전 버전과 같다",
+        "새 Opus는 사전학습 연구 등 일부 요청을 처리하지 않는다(12-18 발표)",
+        "일반 코딩·글쓰기 업무는 제한 대상이 아니다"
+      ],
+      "work_use": "Claude를 업무에 쓰는 사람이 새 모델 출시와 제한 범위를 알아 두는 장면"
+    },
+    {
+      "id": "b-02",
+      "title": "Claude 유료 구독 사용 한도 2배 프로모션(1월 4일까지)과 Sonnet 5.6 API 주의점",
+      "summary": "Opus 5.6 출시와 함께 유료 구독자의 사용 한도가 한국 시간 12월 22일부터 1월 4일 오전 9시까지 2배로 집계된다는 정리 기사다. API·클라우드 경유·무료 요금제는 제외라고 하며, 무료 요금제 기본 모델이 Sonnet 5.6으로 바뀌었다고 한다. Sonnet 5.6은 thinking을 끌 수 없어 기존 설정을 그대로 보내면 오류가 난다는 주의도 있다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude"],
+      "url": "https://steamdb.com/ko/ai/claude-opus-5-6-hando-2bae",
+      "source_name": "SteamDB AI 코너(2차 정리 매체)",
+      "source_type": "언론",
+      "published": "2026-12-25",
+      "original_source_url": null,
+      "claims": [
+        "유료 구독자 사용 한도가 한국 시간 2026-12-22 오전 4시부터 2027-01-04 오전 9시까지 2배로 집계된다",
+        "API·클라우드 경유·무료 요금제는 프로모션 대상이 아니다",
+        "무료 요금제 기본 모델이 Sonnet 5.6으로 바뀌었다",
+        "Sonnet 5.6은 thinking을 끌 수 없다"
+      ],
+      "work_use": "연말 업무 몰아서 Claude 쓸 때 한도 계산, API 연동 담당자의 설정 점검"
+    }
+  ],
+  "skipped": [
+    {"url": "https://digitaltrends.com/computing/chatgpt-is-combining-chat-and-work-so-you-wont-need-to-switch-tabs-anymore", "reason": "작성일 12-14로 기간 밖, 원출처(help.openai.com/20001733)는 이미 제안·게시됨"},
+    {"url": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/", "reason": "작성일 12-14로 기간 밖"},
+    {"url": "https://9to5google.com/2026/12/15/googles-gemini-agent-will-win-because-its-already-everywhere/", "reason": "작성일 12-15로 기간 밖"},
+    {"url": "https://freemalaysiatoday.com/category/business/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research", "reason": "작성일 12-19로 기간 밖"},
+    {"url": "https://newsweek.com/declaude-boycott-explained-as-anthropic-launches-new-models-12852121", "reason": "본문에 작성일이 없어 기간 안인지 확인 불가. 업무 팁과 거리 있는 논쟁 기사"},
+    {"url": "https://news.bgov.com/legal-ops-and-tech/anthropic-unveils-ai-models-after-claude-limits-spark-criticism", "reason": "블룸버그 정부 구독 사이트, 유료/로그인 가능성(본문 미확인). 같은 내용은 b-01로 수집"},
+    {"url": "https://www.neowin.net/news/anthropic-launches-claude-opus-56-and-sonnet-56-raises-holiday-usage-limits/", "reason": "접근 거부(403)"},
+    {"url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6", "reason": "이미 제안·게시한 링크"}
+  ],
+  "notes": "기간(12-22~28) 안의 언론 보도는 Claude Opus 5.6 관련 외에 거의 잡히지 않았다. 국내 매체(전자신문·AI타임스 등) 12월 4주차 기사는 검색에서 직접 나오지 않았다. ChatGPT·Gemini 쪽은 12월 중순(Chat+Work 통합 12-14, Gemini agent 12-14) 보도뿐이라 기간 밖이다. OpenAI 12-22 릴리스 노트 항목(macOS 데스크톱 앱 회의 'dot', Business/Enterprise)은 공식 출처(관점 a 영역)이고 언론 보도는 못 찾았다. 기간 밖이나 유효한 참고: 엠브레인 직장인 조사(2026-07, 주 사용 AI 챗GPT 82.3%·제미나이 72.7%·클로드 23.1%)는 오래돼 제외. b-02의 한도·리셋 기한은 매체마다 표기가 달라 공식 확인이 필요하다."
+}

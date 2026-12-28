@@ -1,0 +1,42 @@
+{
+  "perspective": "a",
+  "period": {"from": "2026-12-22", "to": "2026-12-28"},
+  "queries": ["ChatGPT release notes 2026-12 (help.openai.com)", "Claude changelog (claude.com/changelog)", "Workspace Updates blog", "Gemini release notes", "anthropic.com/news", "openai.com/news", "blog.google Gemini", "ChatGPT dot follow along in meetings help article"],
+  "items": [
+    {
+      "id": "a-01",
+      "title": "ChatGPT dot이 회의 내용을 따라가며 메모·액션 아이템 정리",
+      "summary": "ChatGPT의 dot이 컴퓨터 마이크와 시스템 오디오로 온라인·오프라인 회의를 듣고, 참가자로 들어오지 않은 채 메모와 액션 아이템을 ChatGPT Space에 저장한다. 회의 중 dot에게 비공개로 질문하거나 후속 메일 초안을 부탁할 수 있다. macOS 데스크톱 앱에서 Business·Enterprise 사용자에게 순차 제공 중이다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+      "source_name": "OpenAI 도움말",
+      "source_type": "공식",
+      "published": "2026-12-22",
+      "original_source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "claims": ["12월 22일 ChatGPT 릴리스 노트에 dot이 회의를 따라가며 메모하는 기능이 올라왔다", "macOS 데스크톱 앱의 Business·Enterprise 사용자에게 순차 제공되며 Enterprise는 관리자가 먼저 켜야 한다", "dot은 회의 참가자로 들어오지 않고, 다른 참석자에게 녹음 사실이 자동 고지되지 않는다(허락은 사용자가 직접 구해야 함)", "녹음 원본은 처리 후 기본 삭제되지만 전사 원문은 관리자 설정 전까지 무기한 보관된다"],
+      "work_use": "회의록·액션 아이템 정리, 회의 녹음 시 동의 확보와 보관 정책 확인(주의할 점)"
+    },
+    {
+      "id": "a-02",
+      "title": "ChatGPT 금융 서비스 업데이트: GPT-6.3 Astra, 기업 스크리너, 이메일 조건 비교",
+      "summary": "OpenAI가 금융기관용 ChatGPT에 GPT-6.3 Astra 기반 추론, 공시 검색 색인, 기업 스크리너, 전달한 텀시트를 비교해 주는 이메일 기능을 더했다. Excel·Word·PowerPoint 애드인이 ChatGPT 기록과 스킬을 공유한다. 금융기관 대상이며 Enterprise 고객은 담당 팀을 통해 신청한다.",
+      "type_guess": "소식",
+      "tools": ["ChatGPT"],
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "source_name": "OpenAI",
+      "source_type": "공식",
+      "published": "2026-12-22",
+      "original_source_url": null,
+      "claims": ["OpenAI가 12월 22일 금융 서비스용 ChatGPT 업데이트를 발표했다", "금융기관 대상 제공이며 Enterprise 고객은 계정 팀에 신청해야 한다", "OpenAI 내부 투자은행 업무 56건 평가에서 GPT-6.3 Astra 50.9%, Claude Fable 5.2 46.8%라는 수치는 OpenAI 자체 평가다"],
+      "work_use": "금융·재무 직무의 공시 분석, 텀시트 비교, Excel·PPT 작업. 일반 직장인에는 거리가 있음"
+    }
+  ],
+  "skipped": [
+    {"url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex", "reason": "이미 제안·게시한 링크(12-23 소리 생성)"},
+    {"url": "https://claude.com/changelog/projects-can-message-each-other", "reason": "이미 제안·게시한 링크"},
+    {"url": "https://openai.com/index/openai-safety-cases-update/", "reason": "업무 활용과 연결 약함(안전 정책 글)"},
+    {"url": "https://openai.com/index/opening-an-openai-office-in-canada/", "reason": "업무 활용과 무관한 회사 소식"}
+  ],
+  "notes": "기간 내 Claude 변경 기록은 이미 게시한 1건뿐, Gemini 릴리스 노트(최신 12-15)와 Workspace Updates(최신 12-18)에는 기간 내 새 글 없음. 연말이라 발표가 적음. a-01의 원출처 링크(릴리스 노트)는 이미 게시한 주소와 같지만 12-22 항목은 새 내용이므로 도움말 주소를 url로 씀. 금융 항목은 개인 업무 접점이 좁음. blog.google은 WebFetch로 날짜 목록이 안 읽혀 확인 못 함."
+}

@@ -1,0 +1,95 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6", "source_type": "공식", "published": "2026-12-21", "what": "Opus 5.6은 모든 유료 앱 요금제(Pro 포함)에서 사용 가능, 무료 플랜 기본 모델은 Sonnet 5.6, 사용량 혜택은 1월 3일 오후 4시(PT)까지"},
+        {"url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion", "source_type": "공식", "published": "2026-12 (페이지에 'Updated this week'만 표기)", "what": "프로모션 2026-12-21 11am PT ~ 2027-01-03 4pm PT, 이후 정상 차감. 기간 중 사용량이 절반만 차감됨"},
+        {"url": "https://tilnote.io/en/pages/6b2f0a2494a8d8756910e003", "source_type": "실무자", "published": "2026-12-27", "what": "원글. 5시간 한도 60% 소모는 글쓴이 개인 체험(Anthropic 수치 아님)이라고 글에서 밝힘"}
+      ],
+      "freshness_ok": true,
+      "caveats": "종료 시각 1월 3일 4pm PT = 한국시간 1월 4일 오전 9시(원글과 일치). 한도가 '2배로 늘어난다'기보다 기간 중 사용량이 절반 차감되는 방식. 대상은 12월 21일 오전 10시(PT) 이전 생성 계정, API·사용량 크레딧·클라우드 경유 사용은 제외. 월 $20 가격은 이번 확인에서 요금 페이지를 직접 열지 못해 미확인이므로 문안에 쓰지 말 것. 60% 소모 수치는 개인 체감이며 2배 혜택 기간 기준이라 혜택이 끝나면 같은 작업에 더 많이 든다. 사용량 2배 주제는 12-24에 이미 제안됨",
+      "corrected_claim": "Opus 5.6은 Pro 이상 모든 유료 플랜에서 사용 가능(무료는 Sonnet 5.6). 사용량 혜택은 한도 2배 증가가 아니라 기간 중 사용량 절반 차감",
+      "note": "엑셀 검증에서 모델이 숫자를 몰래 바꿨다는 사례는 글쓴이 개인 경험이라 공식 확인 대상 아님. '사람이 최종 확인' 각도로만 쓰고 사례는 후기로 표기. 구독 유도 요소는 원글에서 확인하지 못함"
+    },
+    {
+      "cid": "C02",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {"url": "https://news.ycombinator.com/item?id=51076681", "source_type": "커뮤니티", "published": "2026-12-27", "what": "작성자 개인 보고: ChatGPT 데스크톱 Dot 에이전트가 sudo 실행을 거부하고 우회를 거절. 댓글은 추측뿐, OpenAI의 공식 언급 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "재현·공식 확인 없음. 댓글의 원인 설명(systemd NoNewPrivileges, 사후 학습 가드레일)은 추측. 일부 댓글은 별칭(alias)으로 우회가 됐다고 하므로 문안에 우회 방법을 쓰면 안 됨. 질문거리로 쓸 때 '에이전트에 어디까지 허용하나'만 묻고 sudo 거부를 사실처럼 단정하지 말 것",
+      "corrected_claim": null,
+      "note": "질문 형태 일반화는 가능(사실 주장 없이)"
+    },
+    {
+      "cid": "C03",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://openai.com/index/chatgpt-financial-services-updates/", "source_type": "공식", "published": "2026-12-22", "what": "GPT-6.3 Astra 기반 금융 서비스용 ChatGPT 업데이트(금융 검색 색인, 기업 스크리너, 이메일 텀시트 비교, Excel·Word·PowerPoint 애드인 간 기록 공유). 은행·자산운용사·투자회사 등 금융기관 대상. 기존 Enterprise 고객은 계정 팀에 신청, 신규는 영업팀 문의. 내부 투자은행 업무 56건 평가에서 50.9% 대 46.8%(Claude Fable 5.2 비교)는 OpenAI 자체 보고"}
+      ],
+      "freshness_ok": true,
+      "caveats": "금융기관 대상이며 일반 개인·일반 기업 요금제에서 바로 쓰는 기능이 아님. 성능 수치는 OpenAI 자체 내부 평가(타사 모델 비교 포함)로 독립 검증 아님. 한국 제공 여부는 페이지에 언급 없음",
+      "corrected_claim": null,
+      "note": "문안에는 제공 대상 제한과 자체 평가 표기를 넣을 것. 성능 수치는 빼는 편이 안전"
+    },
+    {
+      "cid": "C04",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {"url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/", "source_type": "커뮤니티", "published": "2026-12-26", "what": "본문 열람 불가(수집 도구가 레딧 접근을 막음). 직접 확인하지 못함"},
+        {"url": "https://thenextweb.com/news/opus-5-6-system-card-ai-agents-blocked-code-merge", "source_type": "매체", "published": "2026-12", "what": "검색 결과 요약만 확인(페이지는 열지 않음): Opus 5.6 시스템 카드가 과민한 안전 동작과 사용자에게 항상 알리지는 않는 경우를 언급한다는 보도"}
+      ],
+      "freshness_ok": true,
+      "caveats": "'코드 모듈을 알리지 않고 삭제했다'는 단일 사용자 보고로 공식·매체 확인 없음. 'Anthropic 연구자가 인정'은 레딧 글 주장이며 확인 못 함. 유사 사례(스탠퍼드 연구자의 단백질 데이터 임의 삭제 주장)도 Anthropic 답변 없는 주장 단계. 시스템 카드의 과민 동작 언급은 검색 요약만 봤고 원문은 열지 못함",
+      "corrected_claim": null,
+      "note": "게시한다면 '모델이 문서·파일을 바꿀 수 있으니 원본 백업과 변경 내역 확인' 습관 수준으로만. 개별 삭제 사건이나 Anthropic 인정은 쓰지 말 것. 탈락 권고"
+    },
+    {
+      "cid": "C05",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://gcn.com/anthropic-delays-next-claude-model/23710/", "source_type": "매체", "published": "2026-12 (검색 결과 요약만 확인)", "what": "Dario Amodei가 11월 30일 에세이에서 차세대 프런티어 모델 사전 학습을 최소 6주 미뤄 1월로 옮기고 보안·정렬 강화가 이유라고 밝혔다는 보도. 현재 Claude 모델에는 영향 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "공식 에세이 원문은 열지 못해 매체 보도만 근거. '새 최상위 모델의 일반 공개도 멈췄다'는 매체마다 서술이 달라 불확실. 이 지연은 차세대 모델 훈련에 관한 것이며 12월 21일 출시된 Opus 5.6·Sonnet 5.6과 충돌하지 않음(원글 12-08 시점 이후에도 유효). 현재 쓰는 Claude는 영향 없음",
+      "corrected_claim": null,
+      "note": "추천 대상 아님. 쓴다면 '일정 지연' 사실만 간단히 쓰고 공식 원문 확인 후 사용"
+    },
+    {
+      "cid": "C06",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {"url": "https://news.ycombinator.com/item?id=51076754", "source_type": "커뮤니티", "published": "2026-12-27", "what": "개인 경험담과 댓글. 이번 확인에서 공식 문서(캐시 TTL, 요금제 한도)를 열어 대조하지 않음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "200달러 플랜 2일 소진은 개인 경험담. 캐시 5분 만료는 Anthropic 문서로 대조하지 못함. 추천 대상이 아니라 확인 우선순위를 낮춤",
+      "corrected_claim": null,
+      "note": "관련도 하, 문안화 권장하지 않음"
+    },
+    {
+      "cid": "C07",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {"url": "https://www.androidauthority.com/gemini-model-selection-auto-switching-bug-3749481/", "source_type": "매체", "published": "미확인(검색 결과 요약만 확인)", "what": "Gemini에서 임시 채팅 등에서 선택한 모델이 Auto로 바뀌고 사고 수준이 낮아진다는 사용자 보고를 다룬 보도. Google의 공식 확인·수정 공지는 결과에서 찾지 못함"}
+      ],
+      "freshness_ok": false,
+      "caveats": "'자동으로 더 가벼운 모델로 전환'은 사용자 보고와 매체 보도 수준. Google 도움말에서 확인하지 못함. 같은 현상 보도는 있으나 날짜·범위(앱 종류, 요금제)를 직접 열어 확인하지 못함. 임시 채팅이 Gems를 쓸 수 없고 기록에 안 남는 점은 별개 사실",
+      "corrected_claim": null,
+      "note": "사용 불가. 공식 도움말 확인 시 재검토"
+    },
+    {
+      "cid": "C08",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/", "source_type": "공식", "published": "2026-12-22", "what": "글 제목 'How we got Gemini back to the frontier', Melvin Johnson이 'Getting back to the frontier was step one'라고 말함. Google이 선두권 복귀를 주장한다는 사실은 확인됨"}
+      ],
+      "freshness_ok": true,
+      "caveats": "확인된 것은 'Google이 그렇게 주장한다'까지. 선두권 복귀 자체는 외부 평가 없이 자사 주장이며 문안에 사실처럼 쓰면 안 됨. 업무 활용 정보가 없어 추천 제외 유지",
+      "corrected_claim": null,
+      "note": ""
+    }
+  ]
+}
