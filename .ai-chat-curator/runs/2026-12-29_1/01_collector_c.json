@@ -1,0 +1,82 @@
+{
+  "perspective": "c",
+  "period": {"from": "2026-12-23", "to": "2026-12-29"},
+  "queries": [
+    "GeekNews ChatGPT Claude Gemini 업무 활용 2026년 12월",
+    "클리앙 ChatGPT Claude Gemini 회사 업무 보고서 사용 후기",
+    "reddit ClaudeAI usage limit change December 2026",
+    "Hacker News ChatGPT Gemini Claude workflow Excel meeting notes December 2026",
+    "클리앙 AI활용 팁 챗GPT 제미나이 클로드 12월 연말 업무 엑셀 PPT",
+    "news.hada.io Claude Code OR ChatGPT OR Gemini 직장인 업무 팁 회의록 메일",
+    "Ask HN how do you use AI at work Gemini ChatGPT Claude 2026 December",
+    "\"ChatGPT\" OR \"Claude\" OR \"Gemini\" 회사 업무 AI 사용 규정 보안 커뮤니티 2026-12"
+  ],
+  "items": [
+    {
+      "id": "c-01",
+      "title": "구글이 꼽은 2026년 AI 활용 팁 70가지, 개발자 커뮤니티에서 공유",
+      "summary": "구글이 한 해 동안 소개한 AI 활용법과 프롬프트를 9개 주제로 묶어 정리한 글이 개발자 커뮤니티에 올라왔다. 회의 실시간 번역 자막과 회의록의 결정 사항·할 일 정리, 메일 검색, 스프레드시트 AI 함수로 대량 분류, 메일 영수증으로 구독 갱신일 정리 같은 업무 장면이 들어 있다. 커뮤니티 글은 원문 요약이고 댓글 논의는 확인되지 않았다.",
+      "type_guess": "업무 팁",
+      "tools": ["Gemini"],
+      "url": "https://news.hada.io/topic?id=39829",
+      "source_name": "GeekNews",
+      "source_type": "커뮤니티",
+      "published": "2026-12-28",
+      "original_source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "claims": [
+        "Google Sheets의 AI 함수로 대량 조사·분류를 하고 셀별 출처를 확인할 수 있다",
+        "Meet 실시간 번역 자막과 회의록 정리(결정 사항·할 일) 기능을 일반 업무 계정에서 쓸 수 있다",
+        "Gmail 영수증에서 정기 결제 금액과 다음 갱신일을 정리해 준다"
+      ],
+      "work_use": "회의록·메일 검색·시트 정리 등 일상 사무 업무에서 Gemini 기능을 고르는 데 쓴다"
+    },
+    {
+      "id": "c-02",
+      "title": "Claude 대화에만 적은 연구 아이디어 논란, 업무 기밀 입력 주의 신호?",
+      "summary": "한 대학 연구실이 Claude 대화에서만 논의한 미공개 아이디어와 관련해 Anthropic 직원에게서 연락을 받았다고 밝히고 Claude 사용을 중단하겠다고 해 개발자 커뮤니티에서 화제가 됐다. 이 연구실의 주장 외에 직원이 그 내용을 어떻게 알게 됐는지는 확인되지 않았고, 커뮤니티 반응도 근거가 부족하다는 의견과 시장 집중 우려로 나뉜다. 연구 제한 정책과 약관을 둘러싼 비판이 함께 묶여 돈다.",
+      "type_guess": "팩트체크",
+      "tools": ["Claude"],
+      "url": "https://news.hada.io/topic?id=39840",
+      "source_name": "GeekNews",
+      "source_type": "커뮤니티",
+      "published": "2026-12-28",
+      "original_source_url": "https://indianexpress.com/article/explained/explained-ai/de-claude-backlash-anthropic-ai-research-restrictions-11018484/",
+      "claims": [
+        "Anthropic 직원이 Claude 대화에서만 논의한 미공개 연구 아이디어와 관련해 연구실에 연락했다",
+        "Claude Opus가 생물안전을 이유로 학습 데이터의 단백질 서열을 사전 고지 없이 삭제했다는 제보가 있다",
+        "Anthropic이 차기 Opus부터 외부 사용자의 LLM 사전학습 연구를 막는다는 방침이 있다",
+        "Anthropic이 사용자 대화 내용을 직원이 열람하거나 제품 개발에 활용할 수 있다"
+      ],
+      "work_use": "회사 기밀·미공개 기획안을 AI 대화창에 넣을 때 요금제별 데이터 정책을 확인해야 하는 장면"
+    },
+    {
+      "id": "c-03",
+      "title": "같은 논란의 후속 GeekNews 정리 글(12-29)",
+      "summary": "c-02 논란을 이어 받아 제보 내용과 댓글 반응을 한 번 더 모은 글이다. 미공개 아이디어 열람 의혹, 학습 데이터 임의 삭제 제보, 사전학습 연구 제한, 연구비 약관 문제가 함께 정리되고 일부 연구실이 구독을 해지했다는 이야기가 나온다. 글 자체가 2차 정리이며 주장은 검증되지 않았다고 밝힌다.",
+      "type_guess": "팩트체크",
+      "tools": ["Claude"],
+      "url": "https://news.hada.io/topic?id=39873",
+      "source_name": "GeekNews",
+      "source_type": "커뮤니티",
+      "published": "2026-12-29",
+      "original_source_url": null,
+      "claims": [
+        "일부 연구실이 이번 일을 계기로 Claude 구독을 해지했다",
+        "정당한 수학 연구가 모델 증류 시도로 분류돼 차단됐다는 사례가 있다"
+      ],
+      "work_use": "c-02와 같은 맥락. 하나의 후보로 묶어 보는 것이 맞다"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.reddit.com", "reason": "웹 검색 도구가 reddit.com 접근을 거부해 Reddit 서브레딧은 수집하지 못함"},
+    {"url": "https://news.hada.io/topic?id=39096", "reason": "작성일 2026-12-16, 기간 밖"},
+    {"url": "https://news.hada.io/topic?id=38998", "reason": "작성일 2026-12-15, 기간 밖 (원출처 Google 공식 발표는 a 관점 소관)"},
+    {"url": "https://news.hada.io/topic?id=39189", "reason": "작성일 2026-12-18, 기간 밖"},
+    {"url": "https://news.hada.io/topic?id=39073", "reason": "ChatGPT Chat·Work 통합 소식, 공식 링크가 이미 제안 목록에 있고 작성일도 기간 밖으로 보임"},
+    {"url": "https://news.ycombinator.com/item?id=50927814", "reason": "열람 시점 기준 12일 전 글로 기간 밖(절대 날짜 확인 불가)"},
+    {"url": "https://www.clien.net/service/board/use/19165111", "reason": "작성일 2026-03-20, 기간 밖"},
+    {"url": "https://news.hada.io/weekly/202652", "reason": "주간 다이제스트라 개별 항목 작성일을 확인할 수 없어 항목을 가져오지 않음 (Opus 5.6 등은 공식 링크가 이미 제안 목록에 있음)"},
+    {"url": "https://news.hada.io/topic?id=39681", "reason": "다이제스트 발행일만 확인되고 개별 작성일 미확인, 글 본문도 열어 보지 않음"}
+  ],
+  "notes": "기간(12-23~12-29) 안에서 직접 열어 작성일을 확인한 커뮤니티 글은 GeekNews 3건뿐이다. 클리앙·Hacker News·지식iN·뽐뿌에서는 기간 안 글을 찾지 못했다(검색 도구가 날짜 필터를 지원하지 않고 검색 결과가 대부분 오래된 글). Reddit은 검색 도구가 접근을 거부해 수집하지 못했다. 클리앙 robots.txt는 일반 크롤러에는 /service/board/를 허용하지만 ClaudeBot·anthropic-ai 등 AI 학습 크롤러는 막고 있어 클리앙은 보수적으로 다뤘다. c-02와 c-03은 같은 논란이라 정리 단계에서 하나로 묶을 것을 권한다. 기간 밖이지만 유효한 팁(참고): 회의 요약은 길게 보내기보다 누가 무엇을 맡았는지 짧게 적어 보내는 편이 읽힌다는 HN 댓글 의견(날짜 미확인, 가져오지 않음)."
+}

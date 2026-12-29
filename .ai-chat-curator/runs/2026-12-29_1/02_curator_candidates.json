@@ -1,0 +1,157 @@
+{
+  "run_id": "2026-12-29_1",
+  "feedback_applied": "반응 기록 없음 — 기본 비중 적용(한 유형이 추천의 절반을 넘지 않게만 조정)",
+  "candidates": [
+    {
+      "cid": "C01",
+      "title": "Claude 대화 내용 열람 논란과 학습 데이터 임의 삭제 제보, 확인된 것과 아닌 것",
+      "type": "팩트체크",
+      "tools": ["Claude"],
+      "primary": {"url": "https://www.aitimes.com/news/articleView.html?idxno=218931", "source_type": "언론", "name": "AI타임스", "published": "2026-12-28"},
+      "secondary": [
+        {"url": "https://indianexpress.com/article/explained/explained-ai/de-claude-backlash-anthropic-ai-research-restrictions-11018484/", "source_type": "언론", "name": "Indian Express", "published": "unknown"},
+        {"url": "https://news.hada.io/topic?id=39840", "source_type": "커뮤니티", "name": "GeekNews", "published": "2026-12-28"},
+        {"url": "https://news.hada.io/topic?id=39873", "source_type": "커뮤니티", "name": "GeekNews", "published": "2026-12-29"},
+        {"url": "https://x.com/WUFang40615703/status/2136311263143874671", "source_type": "커뮤니티", "name": "X (최초 제보)", "published": "unknown"}
+      ],
+      "summary": "한 연구실이 Claude 대화에서만 논의한 미공개 아이디어와 관련해 Anthropic 직원에게 연락받았다고 주장하고, 스탠퍼드 연구자는 Claude Opus가 학습 데이터의 단백질 서열을 알리지 않고 지웠다고 제보했다. 모두 제보자 주장 단계이며 Anthropic의 공식 입장·원인은 수집 결과에 없다. 커뮤니티에서 퍼진 이야기라 회사 기밀을 AI 대화창에 넣을 때 요금제별 데이터 정책을 확인하라는 방향으로 다룰 수 있다.",
+      "claims": [
+        "Anthropic 직원이 Claude 대화에서만 논의한 미공개 연구 아이디어와 관련해 연구실에 연락했다",
+        "Claude Opus가 사전 고지 없이 학습 데이터의 단백질 서열을 삭제했다",
+        "Anthropic이 차기 Opus부터 외부 사용자의 LLM 사전학습 연구를 막는다",
+        "Anthropic이 사용자 대화 내용을 직원이 열람하거나 제품 개발에 활용할 수 있다(요금제별 정책 확인 필요)",
+        "일부 연구실이 이번 일로 Claude 구독을 해지했다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "회사 기밀·미공개 기획을 AI 대화창에 넣는 모든 직장인에게 닿는 데이터 정책 문제. 다만 단백질 서열·사전학습 연구 제한은 연구 직군 한정",
+      "recommend": true,
+      "recommend_reason": "방 분위기에 맞는 팩트체크 소재. 단정하지 말고 '확인된 것/아직 아닌 것'을 가르는 문안 가능. 제보자 주장이라 교차 확인 필수",
+      "from_items": ["b-02", "c-02", "c-03"]
+    },
+    {
+      "cid": "C02",
+      "title": "구글이 꼽은 2026년 Gemini 활용 팁 70가지 중 업무에 바로 쓸 것",
+      "type": "업무 팁",
+      "tools": ["Gemini"],
+      "primary": {"url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/", "source_type": "공식", "name": "Google 블로그", "published": "unknown"},
+      "secondary": [
+        {"url": "https://news.hada.io/topic?id=39829", "source_type": "커뮤니티", "name": "GeekNews", "published": "2026-12-28"}
+      ],
+      "summary": "구글이 한 해 동안 소개한 AI 활용법을 9개 주제로 묶은 글. 회의 실시간 번역 자막과 회의록의 결정 사항·할 일 정리, 메일 검색, 스프레드시트 AI 함수로 대량 분류, 메일 영수증으로 구독 갱신일 정리 등 사무 장면이 들어 있다.",
+      "claims": [
+        "Google Sheets의 AI 함수로 대량 조사·분류를 하고 셀별 출처를 확인할 수 있다",
+        "Meet 실시간 번역 자막과 회의록 정리(결정 사항·할 일) 기능을 일반 업무 계정에서 쓸 수 있다",
+        "Gmail 영수증에서 정기 결제 금액과 다음 갱신일을 정리해 준다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "회의록·메일·시트 등 일상 사무 업무에 바로 쓸 수 있음. 요금제·계정 조건 확인 필요",
+      "recommend": true,
+      "recommend_reason": "수집된 유일한 Gemini 팁 소재이며 바로 써먹을 수 있다. 커뮤니티 경유라 community_origin 유지, 요금제·지역 조건 교차 확인 필요(Meet 번역·영상 요약 등 일부는 이미 개별 소식으로 제안한 적 있어 겹치지 않게 팁 한두 개로 좁힐 것)",
+      "from_items": ["c-01"]
+    },
+    {
+      "cid": "C03",
+      "title": "Meet 회의 요약이 Chat 대화에 자동으로 올라온다, 회의 전 점검 순서",
+      "type": "주의할 점",
+      "tools": ["Gemini"],
+      "primary": {"url": "https://brunch.co.kr/@ainote/395", "source_type": "실무자", "name": "브런치", "published": "2026-12-10"},
+      "secondary": [
+        {"url": "http://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html", "source_type": "공식", "name": "Google Workspace Updates (영상 요약 부분, 이미 제안·게시한 링크)", "published": "2026-12-04"}
+      ],
+      "summary": "Gemini 'Take notes for me'를 쓴 Meet 회의가 끝나면 요약 카드가 연결된 Chat 대화에 자동으로 올라온다는 변화를 정리한 실무자 글. 녹화·기록·노트 표시가 웹 Meet의 배지 하나로 합쳐졌고, 대화 구성원 확인·배지 확인·영상 요약 끄기·Drive 문서 확인 순의 점검을 제안한다. 요약 카드의 Chat 자동 게시 자체는 공식 문서 링크가 수집되지 않았다.",
+      "claims": [
+        "Take notes for me를 쓴 회의 요약 카드가 연결된 Chat 대화에 자동으로 올라온다(대상 요금제·배포 범위는 글에 없음)",
+        "녹화·노트·Vids가 켜진 회의의 영상 요약은 출시 시점에 영어 회의만 대상이고 관리자 설정은 2027년 초에 나온다",
+        "웹 Meet의 Capturing 배지는 Rapid Release 도메인 12월 2일, Scheduled Release 도메인 12월 10일부터 배포된다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "회의록이 의도치 않은 사람에게 공유될 수 있어 Meet를 쓰는 직장인에게 바로 닿는다",
+      "recommend": true,
+      "recommend_reason": "실무 위험을 알리는 주의 문안. 대표 링크가 실무자 글이라 공식 근거 확인이 필요하다. 영상 요약 부분은 12-04 제안분과 겹치므로 Chat 자동 게시 쪽에 초점을 둘 것",
+      "from_items": ["d-03"]
+    },
+    {
+      "cid": "C04",
+      "title": "AI 에이전트에 업무 권한을 맡기기 전에 정할 것들",
+      "type": "주의할 점",
+      "tools": ["공통"],
+      "primary": {"url": "https://www.ddaily.co.kr/page/view/2026122316550799595", "source_type": "언론", "name": "디지털데일리", "published": "2026-12-24"},
+      "secondary": [],
+      "summary": "AI 행사 패널 토론을 전한 기사. AI 에이전트가 회사 업무 흐름으로 들어오는 추세에서 권한 범위, 사고 시 책임, 보안을 먼저 정하고 단계적으로 도입하라는 조언을 전한다. 패널 개인 견해이며 기사 속 수치(99% 실패 등)는 근거가 없다.",
+      "claims": [
+        "2026-12-23 서울 양재에서 열린 AI 행사 패널 토크가 근거이며 발언은 패널 개인 견해다",
+        "도입 자체가 목적이면 대부분 실패한다는 수치(99%)는 근거 자료가 없다",
+        "6개월 뒤 AI 에이전트가 기업 워크플로에 들어온다는 전망은 출처가 없다"
+      ],
+      "community_origin": false,
+      "needs_verification": false,
+      "relevance": "중",
+      "relevance_reason": "에이전트 기능을 업무에 쓰기 시작한 사용자와 팀 단위 도입 담당자에게 해당",
+      "recommend": false,
+      "recommend_reason": "패널 발언 중심이라 새 사실이 약하고 수치에 근거가 없다. 문안으로 쓰려면 수치를 빼야 한다. 주의할 점은 C03이 이미 있어 후순위",
+      "from_items": ["b-01"]
+    },
+    {
+      "cid": "C05",
+      "title": "AI가 '했다'고 보고해도 믿지 말고 화면으로 다시 확인시키기",
+      "type": "업무 팁",
+      "tools": ["공통"],
+      "primary": {"url": "https://www.gpters.org/newsletter/post/챗gpt-클로드-제미나이에게-똑같은-일을-시켜-본-결과는-mxcsg98x", "source_type": "실무자", "name": "GPTers 뉴스레터(공개 열람)", "published": "2026-12-07"},
+      "secondary": [],
+      "summary": "회사 행정 업무를 맡긴 AI 에이전트의 슬랙 보고에 같은 지적이 반복되자 지적 468건을 분석해 점검 기준을 만든 사례. 처음엔 막지 않고 기록만 하고, 사업비 신청 같은 일은 끝난 뒤 화면을 다시 읽어 상태와 금액을 확인하게 했다.",
+      "claims": [
+        "점검 기준을 다듬어 걸리는 메시지가 93개에서 61개로 줄었다",
+        "신청 완료 후 화면을 다시 읽어 확인하는 단계를 넣었다"
+      ],
+      "community_origin": false,
+      "needs_verification": false,
+      "relevance": "중",
+      "relevance_reason": "AI에 제출·신청 같은 행정 업무를 맡기는 사용자에게 해당. '완료 보고를 한 번 더 확인한다'는 원칙은 일반 사용자도 적용 가능",
+      "recommend": true,
+      "recommend_reason": "도구 무관 업무 팁으로 유형 구성에 필요. 사례의 수치는 쓰지 않고 원칙만 쓰면 확인 부담이 적다. 같은 글에서 나온 C06과 대표 링크가 같으니 두 문안이 서로 겹치지 않게 할 것",
+      "from_items": ["d-02"]
+    },
+    {
+      "cid": "C06",
+      "title": "같은 일을 ChatGPT·Claude·Gemini에 시켜 보니, 속도와 규칙 준수 중 무엇을 보세요?",
+      "type": "질문거리",
+      "tools": ["공통"],
+      "primary": {"url": "https://www.gpters.org/newsletter/post/챗gpt-클로드-제미나이에게-똑같은-일을-시켜-본-결과는-mxcsg98x", "source_type": "실무자", "name": "GPTers 뉴스레터(공개 열람)", "published": "2026-12-07"},
+      "secondary": [],
+      "summary": "한 커뮤니티 뉴스레터가 같은 과제를 세 도구 최신 모델에 똑같이 주고 비교했다. 세 모델 모두 기본 조건은 충족했지만 완료 시간이 달랐고, 게시 사이트 규칙까지 챙긴 모델은 하나뿐이었다. 실험 이후 모델이 바뀌어 결과는 달라졌을 수 있어 결과보다 '무엇을 기준으로 고르나'를 묻는 쪽으로 쓰는 편이 안전하다.",
+      "claims": [
+        "12월 3일 실험에서 완료 시간이 GPT-6.2 Sol 16분 8초, Gemini Neon 23분 1초, Claude Opus 5.5 35분 46초였다",
+        "사이트 규칙까지 챙긴 모델은 이름이 가려진 하나뿐이었다",
+        "실험 모델이 이후 새 모델(GPT-6.3 Astra, Claude 5.6)로 바뀌어 결과가 달라졌을 수 있다"
+      ],
+      "community_origin": false,
+      "needs_verification": false,
+      "relevance": "중",
+      "relevance_reason": "AI에 규칙이 많은 업무를 맡길 때 도구를 고르는 기준에 대한 이야기. 특정 직무 한정은 아님",
+      "recommend": true,
+      "recommend_reason": "수집 결과에서 유일하게 세 도구를 함께 다루고 질문거리 유형 요건을 채운다. 수치나 우열 서술은 문안에 쓰지 않고 질문만 던질 것",
+      "from_items": ["d-01"]
+    }
+  ],
+  "dropped": [
+    {"title": "Claude 5.6 직접 돌려 본 소규모 속도 비교", "url": "https://brunch.co.kr/@kk2daddy/379", "reason": "업무 무관(Claude Code 개발 과제 중심, 표본 작음) + 중복(Opus/Sonnet 5.6 공식 소식 2026-12-23, 사용량 2배 2026-12-24가 posted.md에 이미 있음)"},
+    {"title": "ChatGPT 소리 생성(배경음·효과음) 팁", "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex", "reason": "posted.md 중복 (2026-12-27 제안)"},
+    {"title": "Claude 프로젝트끼리 메시지 주고받기", "url": "https://claude.com/changelog/projects-can-message-each-other", "reason": "posted.md 중복 (2026-12-25 제안)"},
+    {"title": "ChatGPT Business dot 회의 따라가기", "url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes", "reason": "posted.md 중복 (2026-12-26 제안, ChatGPT dot 회의록 정리) + 기간 밖(12-22)"},
+    {"title": "ChatGPT 아스트라 실전 활용 강의", "url": "https://www.digitalmarketer.co.kr/class/chatgpt-astra-in-practice", "reason": "광고(강의 판매 페이지), 같은 내용의 다른 출처 없음"},
+    {"title": "GPT-6.3 Astra 구독 판매 글", "url": "https://www.gamsgo.com/ko/blog/gpt-6-3-astra", "reason": "광고(구독 판매 페이지), 공식 글은 posted.md에 이미 있음(2026-12-12)"},
+    {"title": "Claude Duet 실전 유료 강의", "url": "https://www.inflearn.com/en/course/claude-duet-in-pract?cid=346173", "reason": "광고(유료 강의), 공식 글은 posted.md에 이미 있음(2026-12-11)"},
+    {"title": "Claude 금지 라이선스·방송인 게임 모방 논란·AI 음악 신탁 등록·OpenAI 차세대 모델 소문 등 수집자 b가 뺀 기사", "url": "https://www.aitimes.com/news/articleView.html?idxno=218909", "reason": "업무 무관(수집자 판단 유지). 차세대 모델 소문은 미확인 소문"}
+  ],
+  "distribution": {
+    "type": {"소식": 0, "업무 팁": 2, "질문거리": 1, "팩트체크": 1, "주의할 점": 2},
+    "tools": {"ChatGPT": 0, "Claude": 1, "Gemini": 2, "공통": 3}
+  },
+  "notes": "후보가 6건으로 10건에 못 미친다. 억지로 채우지 않았다. 수집 a(공식 발표)는 items 0건이다. 기간(12-23~12-29) 안 공식 발표가 연휴로 거의 없었고, 12-22 이전 항목은 기간 밖이거나 posted.md에 있다. 수집 b 2건, c 3건(논란 1건으로 병합), d 4건이다. 소식 유형은 0건이다. ChatGPT 후보가 0건이라 도구별 최소 2건 기준을 채우지 못했다. 한 도구가 절반을 넘지는 않는다(Gemini 2/6). 보충하려면 기간 연장이나 ChatGPT 소재 재수집이 필요하다. C05와 C06은 대표 링크가 같은 뉴스레터 글(내용은 다름)이다. 두 문안을 같이 올리면 중복으로 보일 수 있어 하나만 고르는 것도 방법이다. C01은 b-02와 c-02·c-03이 같은 논란이라 합쳤다. 대표 링크는 AI타임스(날짜 확인됨)로 했고 Indian Express가 더 먼저인지는 확인하지 못했다. 이 부분은 교차 확인에서 다룬다. 수집 c·b에서 Reddit·클리앙·Reuters 등은 접근하지 못했다. 추천은 5건(C01, C02, C03, C05, C06). 관련도 하는 추천하지 않았다."
+}

@@ -1,0 +1,54 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {"url": "https://www.aitimes.com/news/articleView.html?idxno=218931", "source_type": "언론", "published": "2026-12-28", "what": "주장 2: 스탠퍼드 박사과정 팡 우가 X(12-25)에 올린 제보를 전한 기사. Opus 버전과 원인은 확인되지 않았다고 적음. Anthropic 연구원 숄토 더글러스가 X에서 내부에서도 알리지 않고 학습 데이터를 바꾼 비슷한 사례가 있었다고 말했다고 전함(회사 공식 입장 아님, X 원문은 직접 열지 않음)"},
+        {"url": "https://casrai.org/news/seoul-biologist-claude-anthropic-emails-unpublished-ideas-2026", "source_type": "언론", "published": "2026-12-27", "what": "주장 1·5: 서울대 슈타이네거 교수의 링크드인 글(12-20)과 연합뉴스 보도 인용. 본인이 '연관성을 입증할 수 없다'고 밝힘. Claude 사용 중단은 계획 발표 단계이며 완료 여부는 확인 안 됨. 이 건에 대한 Anthropic 답변 없음"},
+        {"url": "https://www.howtogeek.com/claude-is-accused-of-copying-research-and-banning-the-people-behind-it/", "source_type": "언론", "published": "2026-12-28", "what": "주장 1: 교수의 '연관성을 입증할 수 없다'는 발언 확인. Anthropic 직원(Matt Durrant)의 부인은 다른 연구자(West-Roberts) 건에 대한 답변임"},
+        {"url": "https://www.anthropic.com/news/expanding-safeguards-ai-research", "source_type": "공식", "published": "2026-12-18", "what": "주장 3: 다음 Opus부터 LLM 사전학습 연구(데이터·토크나이저·구조·최적화·스케일링)를 막는다고 발표. 내부 연구용 모델은 제외"},
+        {"url": "https://www.anthropic.com/news/claude-opus-5-6", "source_type": "공식", "published": "2026-12-21", "what": "주장 3: Opus 5.6에 해당 차단이 이미 적용됨. 막힌 요청은 Opus 5.5로 넘어가고 사용자에게 알림. Sonnet 5.6에는 없음"},
+        {"url": "https://support.claude.com/en/articles/8325621-i-would-like-to-input-sensitive-data-into-free-claude-ai-or-claude-pro-who-can-view-my-conversations", "source_type": "공식", "published": "2026-10-30", "what": "주장 4: 개인 요금제(Free·Pro·Max·Ultra). 모델 개선을 허용한 대화는 모델 학습 담당 소수 인원이 볼 수 있고, 검토 전 사용자 ID와 분리함. 안전 분류기에 걸린 대화는 별도로 쓰일 수 있음. 기밀 업무 문서 입력은 주의하라고 안내(날짜는 갱신일)"},
+        {"url": "https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training", "source_type": "공식", "published": "2026-03-16", "what": "주장 4: 개인 요금제는 개인정보 설정의 모델 개선 항목에서 끌 수 있음. 시크릿 대화는 개선에 쓰지 않음(날짜는 갱신일)"},
+        {"url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training", "source_type": "공식", "published": "2026-08-18", "what": "주장 4: 상용 제품(Claude for Work·API)은 기본적으로 학습에 쓰지 않음. 좋아요·싫어요 의견을 보내거나 직접 허용한 경우는 예외(날짜는 갱신일)"},
+        {"url": "https://www.thecooldown.com/green-tech/claude-users-cancel-anthropic-training-restrictions/", "source_type": "언론", "published": "2026-12-25", "what": "주장 5: 카네기멜런대 Chenyan Xiong 교수가 X에서 연구 그룹의 Claude 구독을 모두 해지했다고 밝힘. 보도된 배경은 사전학습 연구 제한임"}
+      ],
+      "freshness_ok": true,
+      "caveats": "주장별 판정: 1(직원 연락)·2(서열 삭제)는 제보자 주장이며 회사 공식 확인 없음. 3(사전학습 연구 제한)은 공식 확인. 4(열람·활용)는 조건부로만 공식 확인. 5(구독 해지)는 언론 보도만 있음. 데이터 정책은 개인 요금제와 상용 제품(Claude for Work·API)이 다름. '직원이 대화를 본 뒤 연락했다'고 쓰면 안 됨.",
+      "corrected_claim": "3: '차기 Opus부터'가 아니라 12-21 출시된 Opus 5.6에 이미 적용됨. 4: 개인 요금제는 모델 개선을 허용했거나 안전 검토에 걸린 경우 등에 대화가 쓰일 수 있고, 상용 제품은 기본적으로 학습에 쓰지 않음. 5: 구독 해지가 보도된 곳은 카네기멜런대 연구 그룹이고 보도된 배경은 연구 제한임. 서울대 연구실은 사용 중단 계획을 밝힌 단계.",
+      "note": "제목의 핵심인 1·2가 확인되지 않아 후보 전체를 '아직 공식 확인 안 됨'으로 판정함. 3·4만 떼어 '대화창에 기밀을 넣기 전 데이터 설정 확인' 문안으로 쓰면 공식 근거가 있음. Indian Express·연합뉴스는 페이지를 열지 못했고, X 최초 제보는 열어 보지 않음."
+    },
+    {
+      "cid": "C02",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/", "source_type": "공식", "published": "2026-12-21", "what": "주장 1·2·3: 시트 AI 함수와 셀별 출처, Meet 음성 번역·자막, 회의록의 결정 사항·다음 할 일, Gmail 정기 결제 정리 팁이 모두 실려 있음"},
+        {"url": "https://workspaceupdates.googleblog.com/2026/10/fill-with-gemini-now-provides-cell-level-citations-for-web-sources-and-supports-larger-requests.html", "source_type": "공식", "published": "2026-10-28", "what": "주장 1: 요청당 최대 3,000셀, 웹 출처를 셀별로 표시(웹 버전 시트). Business·Enterprise Standard/Plus, Google AI Pro·Ultra 등 대상"},
+        {"url": "https://support.google.com/docs/answer/14925782?hl=en", "source_type": "공식", "published": "unknown", "what": "주장 1·3: 시트 AI 함수와 Gmail 측면 패널의 지원 언어에 한국어 포함"},
+        {"url": "https://support.google.com/meet/answer/16221730", "source_type": "공식", "published": "unknown", "what": "주장 2: Meet 음성 번역 지원 언어에 한국어 포함. Business·Enterprise Standard/Plus, Frontline Plus, AI Pro 등은 회의당 90분, AI Ultra·AI Expanded Access는 8시간"},
+        {"url": "https://workspaceupdates.googleblog.com/2026/09/quick-notes-in-take-notes-for-me.html", "source_type": "공식", "published": "2026-09-22", "what": "주장 2: 주요 할 일·결과를 한 쪽으로 정리하는 Quick notes. Business·Enterprise Standard/Plus, Frontline Plus, Google AI Pro·Ultra 등 대상"},
+        {"url": "https://support.google.com/meet/answer/14754931", "source_type": "공식", "published": "unknown", "what": "주장 2: Take notes for me가 한국어를 지원하고 대상 요금제가 필요함"},
+        {"url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-budget-planning-tips/", "source_type": "공식", "published": "2026-02-02", "what": "주장 3: Gmail 측면 패널에서 최근 6개월 정기 결제 영수증을 찾아 서비스·월 비용·다음 갱신일을 정리하게 하는 예시 프롬프트"}
+      ],
+      "freshness_ok": true,
+      "caveats": "시트 AI 함수와 Meet 기능은 대상 유료 요금제에서만 씀. Business Starter는 확인한 발표의 대상 목록에 없음. 회사 계정은 관리자 설정에 따라 다를 수 있음. 셀별 출처는 웹 버전 시트 기준. Gmail 측면 패널의 요금제 조건은 확인하지 못함.",
+      "corrected_claim": "2: '일반 업무 계정'이 아니라 대상 유료 요금제 계정에서 쓸 수 있음. 3: 자동으로 정리해 주는 기능이 아니라 Gemini에 직접 요청하는 예시 프롬프트이며, 갱신일을 항상 찾아 준다는 보장은 없음.",
+      "note": "대표 글 작성일은 2026-12-21로 기간 시작(12-23) 전이지만 지금도 유효한 내용임. 철회·연기 공지는 검색에서 찾지 못함."
+    },
+    {
+      "cid": "C03",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://workspaceupdates.googleblog.com/2026/10/follow-through-on-your-meeting-tasks-with-meeting-recaps-in-Google-Chat.html", "source_type": "공식", "published": "2026-10-19", "what": "주장 1: Take notes for me를 쓴 회의가 끝나면 요약 카드가 연결된 Chat 대화에 올라옴. 기본 켜짐, 안 읽음 표시 없이 조용히 게시. 배포는 Rapid 10-16, Scheduled 10-27부터 최대 15일"},
+        {"url": "https://support.google.com/chat/answer/17140251", "source_type": "공식", "published": "unknown", "what": "주장 1: 스마트 기능이 켜져 있고 회의 대화에 채팅 메시지가 있어야 함. '노트 받는 사람'이 호스트·공동 호스트만이면 게시 안 됨. 누구나 카드를 지울 수 있고 Drive 문서는 남음"},
+        {"url": "http://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html", "source_type": "공식", "published": "2026-12-03", "what": "주장 2: 출시 시점에는 영어 회의만 지원, 관리자 설정은 2027년 초 예정"},
+        {"url": "https://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html", "source_type": "공식", "published": "2026-12-02", "what": "주장 3: Capturing 배지 배포일(Rapid 12-02, Scheduled 12-10) 일치. 웹 Meet 대상, 관리자·사용자 설정 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Chat 요약 카드는 Business Standard/Plus, Enterprise Standard/Plus, Frontline Plus 대상(유료 업무용 요금제). 회의 대화에 채팅 메시지가 없거나 '노트 받는 사람'이 호스트·공동 호스트만이면 올라오지 않음. Chat 요약의 지원 언어는 공식 글에 없음(Take notes for me 자체는 한국어 지원). 영상 요약은 영어 회의만. Capturing 배지는 웹만.",
+      "corrected_claim": null,
+      "note": "Chat 자동 게시는 12월 새 소식이 아니라 10월 발표 기능이므로 '이번에 새로 나왔다'고 쓰지 말 것. 막는 방법은 Meet의 '노트 받는 사람(Send notes to)'을 '호스트와 공동 호스트만'으로 바꾸는 것. 문안 원문 링크는 10-19 공식 글을 권함. 철회·연기 공지는 검색에서 찾지 못함."
+    }
+  ]
+}

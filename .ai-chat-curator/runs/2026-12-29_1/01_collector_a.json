@@ -1,0 +1,22 @@
+{
+  "perspective": "a",
+  "period": {"from": "2026-12-23", "to": "2026-12-29"},
+  "queries": [
+    "ChatGPT new feature announcement December 2026 workplace",
+    "Gemini Workspace update December 24 2026 OR December 29 2026",
+    "Claude 새 기능 업데이트 12월 공식 발표 보고서 엑셀",
+    "(직접 열람) ChatGPT Release Notes, ChatGPT Business release notes, openai.com/news, anthropic.com/news, claude.com/changelog, workspaceupdates.googleblog.com, gemini.google/release-notes, blog.google/products/gemini"
+  ],
+  "items": [],
+  "skipped": [
+    {"url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex", "reason": "이미 제안·게시한 링크 (2026-12-23 작성)"},
+    {"url": "https://openai.com/index/animating-worlds/", "reason": "작성일 12-23 표시되나 애니메이션 제작 연구 글로 직장인 업무와 무관"},
+    {"url": "https://openai.com/index/surprising-agent-behavior-in-eim1/", "reason": "열어 보지 않음. 목록상 안전성 글이며 내용 미확인, 업무 연결 불명"},
+    {"url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes", "reason": "가장 최근 항목(회의 중 dot 따라가기)이 12-22로 기간 밖"},
+    {"url": "https://claude.com/changelog/projects-can-message-each-other", "reason": "12-22 작성으로 기간 밖, 이미 제안·게시한 링크"},
+    {"url": "https://www.anthropic.com/news", "reason": "가장 최근 글이 12-21로 기간 밖(Opus 5.6/Sonnet 5.6 등)"},
+    {"url": "https://workspaceupdates.googleblog.com/", "reason": "가장 최근 글이 12-18로 기간 밖"},
+    {"url": "https://gemini.google/release-notes/", "reason": "가장 최근 항목이 12-15로 기간 밖, 이미 제안·게시한 링크"}
+  ],
+  "notes": "기간(12-23~12-29) 안의 공식 발표 중 직장인 업무와 닿으면서 새로운 것은 찾지 못함. 연말 연휴로 공식 채널 업데이트가 적은 것으로 보임. blog.google Gemini 페이지는 목록이 로드되지 않아 확인 못 함(Gemini 소식은 workspaceupdates와 gemini 릴리스 노트로 대체 확인). openai.com/news는 Load more 이후 항목 미확인. 기간 밖 참고: 12-22 ChatGPT Business 'dot 회의 따라가기'(macOS, Business·Enterprise, Enterprise는 관리자 활성화 필요)는 업무 관련도가 높으나 기간 밖이라 제외."
+}

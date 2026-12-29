@@ -1,0 +1,111 @@
+{
+  "perspective": "d",
+  "period": {"from": "2026-11-30", "to": "2026-12-29"},
+  "queries": [
+    "ChatGPT 업무 활용 후기 보고서 메일 브런치 2026년 12월",
+    "Claude 회의록 엑셀 정리 직장인 활용 경험 velog 티스토리",
+    "Gemini 기획서 PPT 업무 자동화 후기 블로그 2026",
+    "how I use Claude ChatGPT Gemini at work workflow newsletter December 2026",
+    "브런치 AI 업무 활용 \"2026.12\" 클로드 챗GPT 제미나이 직장인 후기",
+    "연말 보고서 작성 AI 프롬프트 직장인 12월 velog",
+    "스티비 뉴스레터 AI 업무 팁 2026년 12월 챗GPT 클로드",
+    "Claude Opus 5.6 Sonnet 5.6 써보니 업무 후기",
+    "클로드 듀엣 써봤습니다 업무 후기",
+    "챗GPT 아스트라 GPT-6.3 업무 활용 팁 직접 써보니",
+    "제미나이 구글 미트 요약 회의 후기 직장인 12월 브런치 OR 티스토리 OR 네이버블로그",
+    "maily.so AI 업무 자동화 실전 팁 클로드 엑셀 메일 정리 12월",
+    "brunch 직장인 ChatGPT Claude 프롬프트 팁 업무 효율 사례 2026년 12월",
+    "tistory 클로드 코워크 OR 클로드 스킬 직장인 업무 자동화 해보니 12월"
+  ],
+  "items": [
+    {
+      "id": "d-01",
+      "title": "같은 일을 세 AI에 시켜 보니: 속도보다 규칙 준수",
+      "summary": "한 AI 커뮤니티 뉴스레터가 같은 과제(게임 제작, 홍보 글 작성, 사이트 게시)를 ChatGPT·Claude·Gemini 계열 최신 모델에 똑같이 주고 비교했다. 세 모델 모두 기본 조건은 충족했지만 완료 시간이 달랐고, 게시 사이트의 규칙까지 챙긴 모델은 하나뿐이었다고 한다. 업무를 맡길 때 속도보다 지시한 규칙을 끝까지 지키는지 봐야 한다는 시사점을 준다.",
+      "type_guess": "질문거리",
+      "tools": ["공통"],
+      "url": "https://www.gpters.org/newsletter/post/챗gpt-클로드-제미나이에게-똑같은-일을-시켜-본-결과는-mxcsg98x",
+      "source_name": "GPTers 뉴스레터(공개 열람)",
+      "source_type": "실무자",
+      "published": "2026-12-07",
+      "original_source_url": null,
+      "claims": [
+        "12월 3일 실험에서 완료 시간이 GPT-6.2 Sol 16분 8초, Gemini Neon 23분 1초, Claude Opus 5.5 35분 46초였다",
+        "사이트 규칙까지 챙긴 모델은 이름이 가려진 하나뿐이었다",
+        "실험에 쓴 모델 버전이 이후 새 모델(GPT-6.3 Astra, Claude 5.6)로 바뀌어 결과가 달라졌을 수 있다"
+      ],
+      "work_use": "AI에게 규칙이 많은 업무를 맡길 때 모델을 고르는 기준(속도 대 규칙 준수)"
+    },
+    {
+      "id": "d-02",
+      "title": "AI가 일했다는 보고를 믿지 말고 화면으로 다시 확인시키기",
+      "summary": "같은 뉴스레터의 두 번째 사례. 회사 행정 업무를 맡긴 AI 에이전트가 슬랙으로 보고할 때 같은 지적이 반복되자, 지적 사례 468건을 분석해 점검 기준을 만들었다. 처음엔 막지 않고 기록만 하고, 사업비 신청 같은 일은 끝난 뒤 화면을 다시 읽어 상태와 금액을 확인하게 했다.",
+      "type_guess": "업무 팁",
+      "tools": ["공통"],
+      "url": "https://www.gpters.org/newsletter/post/챗gpt-클로드-제미나이에게-똑같은-일을-시켜-본-결과는-mxcsg98x",
+      "source_name": "GPTers 뉴스레터(공개 열람)",
+      "source_type": "실무자",
+      "published": "2026-12-07",
+      "original_source_url": null,
+      "claims": [
+        "점검 기준을 다듬어 걸리는 메시지가 93개에서 61개로 줄었다",
+        "신청 완료 후 화면을 다시 읽어 확인하는 단계를 넣었다"
+      ],
+      "work_use": "AI에게 제출·신청 같은 행정 업무를 맡길 때 완료 보고를 검증하는 단계 설계"
+    },
+    {
+      "id": "d-03",
+      "title": "Meet 회의 요약이 Chat에 자동으로 올라온다: 쓰기 전 점검 순서",
+      "summary": "Meet에서 Gemini의 'Take notes for me'를 쓴 회의가 끝나면 요약 카드가 연결된 Chat 대화에 자동으로 올라온다는 변화를 실무자 관점에서 정리한 글. 녹화·기록·노트 표시가 웹 Meet 오른쪽 위 배지 하나로 합쳐졌다. 글쓴이는 대화 구성원 확인, 배지 확인, 영상 요약 끄기, Drive 문서 확인 순의 회의 전 점검을 제안한다.",
+      "type_guess": "주의할 점",
+      "tools": ["Gemini"],
+      "url": "https://brunch.co.kr/@ainote/395",
+      "source_name": "브런치",
+      "source_type": "실무자",
+      "published": "2026-12-10",
+      "original_source_url": "http://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html",
+      "claims": [
+        "Take notes for me를 쓴 회의 요약 카드가 연결된 Chat 대화에 자동으로 올라온다(대상 요금제·배포 범위는 글에 없음)",
+        "녹화·노트·Vids가 켜진 회의의 영상 요약은 출시 시점에 영어 회의만 대상이고 관리자 설정은 2027년 초에 나온다",
+        "웹 Meet의 Capturing 배지는 Rapid Release 도메인 12월 2일, Scheduled Release 도메인 12월 10일부터 배포된다"
+      ],
+      "work_use": "Meet 회의록이 의도치 않은 Chat 구성원에게 공유되지 않게 회의 전 확인"
+    },
+    {
+      "id": "d-04",
+      "title": "Claude 5.6 직접 돌려 본 소규모 속도 비교",
+      "summary": "한 실무자가 같은 파이썬 과제를 Claude Code 비대화 모드로 모델 4종에 여러 번 돌려 속도와 생각 토큰을 비교했다. Opus 5.6이 5.5보다 빨랐고 Sonnet은 차이가 작았으며, 표본이 작아 참고용이라고 밝힌다. 가격은 그대로지만 생각 기능이 항상 켜지고 effort 설정이 비용·속도를 좌우하게 됐다고 정리한다.",
+      "type_guess": "질문거리",
+      "tools": ["Claude"],
+      "url": "https://brunch.co.kr/@kk2daddy/379",
+      "source_name": "브런치",
+      "source_type": "실무자",
+      "published": "2026-12-23",
+      "original_source_url": null,
+      "claims": [
+        "Opus 5.6은 입력 4달러·출력 20달러, Sonnet 5.6은 2달러·10달러(100만 토큰당)로 5.5와 가격이 같다",
+        "5.6 두 모델 모두 생각 기능을 끌 수 없는 적응형이다",
+        "Claude Code 기본 설정에서 Sonnet 5.6의 작업 비용이 약 10% 늘 수 있다",
+        "Claude Code 기본 모델이 5.6으로 바뀌었다",
+        "연말 사용량 2배 혜택이 한국 시간 1월 4일 오전 9시까지이며 대상 계정이 제한적이다"
+      ],
+      "work_use": "Claude Code를 업무 자동화에 쓰는 직장인의 모델 선택과 비용 판단(개발 색채가 강해 업무 관련도는 중간 이하)"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.eopla.net/magazines/50227", "reason": "가입해야 전문이 보이는 글(미리보기만 공개)"},
+    {"url": "https://wikidocs.net/519086", "reason": "열람 시 403 응답, 내용 확인 못 함"},
+    {"url": "https://www.elancer.co.kr/blog/detail/1235", "reason": "작성일을 '13일 전'으로만 표기해 기간 확인 불가, 프리랜서 플랫폼 가입 유도 중심 사이트, 벤치마크 수치 서술이 서로 어긋남"},
+    {"url": "https://brunch.co.kr/@ny0303/391", "reason": "작성일 2026-11-25(기간 밖), 글 끝에 유료 강의 링크와 할인 쿠폰"},
+    {"url": "https://brunch.co.kr/@daramhee/49", "reason": "작성일 2026-11-20(기간 밖)"},
+    {"url": "https://brunch.co.kr/@baby/184", "reason": "작성일 2026-08-10(기간 밖), 글쓴이 강의 링크 있음"},
+    {"url": "https://brunch.co.kr/@seorann/7", "reason": "작성일 2026-06-24(기간 밖)"},
+    {"url": "https://brunch.co.kr/@skychang44/685", "reason": "작성일 2026-06-04(기간 밖)"},
+    {"url": "https://www.gpters.org/nocode/post/what-used-23-hours-YYUUVMuTErJy7QQ", "reason": "작성일 2026-08-03(기간 밖)"},
+    {"url": "https://brunch.co.kr/@kk2daddy/277", "reason": "작성일 2026-09-26(기간 밖)"},
+    {"url": "https://www.digitalmarketer.co.kr/class/chatgpt-astra-in-practice", "reason": "강의 판매 페이지"},
+    {"url": "https://www.gamsgo.com/ko/blog/gpt-6-3-astra", "reason": "구독 판매 페이지"},
+    {"url": "https://www.inflearn.com/en/course/claude-duet-in-pract?cid=346173", "reason": "유료 강의 페이지"}
+  ],
+  "notes": "기간 안(11-30~12-29)에 열어 확인한 실무자 글은 소수였다. 12월 글은 검색에 잘 잡히지 않았고 대부분 6~11월 작성이었다. 기간 밖이지만 유효한 팁: 연말 성과 리뷰를 AI로 정리하는 4단계(역할, 기여, 숫자, 메시지) 글(브런치, 2026-11-20, https://brunch.co.kr/@daramhee/49)은 연말 시즌 팁으로 쓸 만하나 기간 밖이라 제외했다(광고 없음). 회의록 자동화 후기(브런치 2026-06-24, Claude 스킬+클로바노트)도 기간 밖. d-04는 직접 열어 본 12-23 글이나 개발 과제 중심이라 정리 단계에서 업무 관련도를 낮게 볼 여지가 있다. 모델명(GPT-6.2 Sol, Claude Opus 5.5 등)은 글에 적힌 대로 옮겼으며 확인하지 않았다. 일반 웹 검색 14회, 이미 제안·게시한 링크 목록과 겹치는 글은 없었다."
+}
