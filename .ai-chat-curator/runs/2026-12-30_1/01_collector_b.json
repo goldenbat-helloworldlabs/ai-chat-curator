@@ -1,0 +1,73 @@
+{
+  "perspective": "b",
+  "period": {"from": "2026-12-24", "to": "2026-12-30"},
+  "queries": [
+    "ChatGPT 기업 업무 도입 AI 뉴스 2026년 12월",
+    "Claude Anthropic 직장인 업무 보도 2026년 12월",
+    "Gemini Google Workspace 업무 AI 전자신문 12월",
+    "AI 사내 사용 규정 개인정보 생성형 AI 규제 2026년 12월 말",
+    "ChatGPT Claude Gemini workplace news December 2026 TechCrunch The Verge",
+    "AI news December 29 2026 ChatGPT OpenAI",
+    "Anthropic Claude news December 2026 week December 28",
+    "구글 제미나이 새해 업무 AI 에이전트 ZDNet Korea AI타임스 12월 29일",
+    "Big 5 AI Vendor Roundup Week of December 28, 2026",
+    "생성형 AI 직장인 업무 활용 기업 도입 보도 2026.12.28",
+    "AI 에이전트 기업 보안 사고 정보 유출 챗GPT 클로드 직원 12월",
+    "클로드 오퍼스 5.6 소네트 5.6 출시 사용 한도 2배 연말",
+    "etnews 챗GPT 제미나이 클로드 직장인 업무 2026-12-29",
+    "OpenAI ChatGPT new feature announced this week workers December 2026 Reuters",
+    "\"December 28, 2026\" AI chatbot enterprise",
+    "\"December 29, 2026\" OpenAI OR Anthropic OR Gemini",
+    "AI 일자리 직장인 생성형 AI 2027년 전망 새해 업무 변화 기사"
+  ],
+  "items": [
+    {
+      "id": "b-01",
+      "title": "AI 일자리 영향, 총량은 늘어도 개인 전환은 별개라는 연말 종합 보도",
+      "summary": "WEF와 OECD의 12월 보고서, 한국은행·산업연구원 분석을 묶어 AI가 일자리에 미치는 영향을 정리한 통신 기사다. 전체 고용은 늘 수 있어도 신입·경력 초기 층은 해고보다 채용 축소로 먼저 영향을 받을 수 있고, 고임금 사무직에서 변화가 먼저 나타난다고 전한다. 정부가 2027년 재직자 약 20만 명 규모의 AI 직업훈련을 지원할 계획도 언급한다.",
+      "type_guess": "질문거리",
+      "tools": ["공통"],
+      "url": "https://www.newsis.com/view/NISX20261226_0003924432",
+      "source_name": "뉴시스",
+      "source_type": "언론",
+      "published": "2026-12-27",
+      "original_source_url": null,
+      "claims": [
+        "WEF 2027 일자리의 미래 보고서는 2032년까지 AI로 약 1,800만 개 일자리가 사라지고 약 1,900만 개가 생긴다고 전망했다",
+        "OECD 경제전망은 AI 도입 기업 중 고용을 늘린 곳이 39%, 줄인 곳이 11%라고 밝혔다",
+        "한국은행에 따르면 2022년 6월~2026년 6월 15~29세 취업자가 28만 5천 명 줄었고 그중 94%가 AI 노출도 높은 산업에서 나왔다",
+        "고용노동부가 2027년 재직자 약 20만 명 대상 AI 직업훈련을 지원한다"
+      ],
+      "work_use": "내 직무 변화와 AI 활용 역량·사내외 AI 교육 참여를 점검하는 대화거리. 특정 도구 기능 소식은 아님"
+    },
+    {
+      "id": "b-02",
+      "title": "2026년 AI 3사 모델 발표 회고, 선택 기준이 성능에서 연동성으로 이동",
+      "summary": "일본 매체 ITmedia가 OpenAI·Anthropic·Google이 올해 낸 주요 모델 발표를 돌아본 연말 기사다. 최신 모델이 일부 조직에 먼저 제공된 뒤 일반 공개되는 방식이 자리 잡았고, 기사는 앞으로 모델 선택 기준이 성능 점수보다 기존 업무 도구와의 연동성과 지속 사용 가능성으로 옮겨갈 것으로 본다.",
+      "type_guess": "질문거리",
+      "tools": ["공통"],
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
+      "source_name": "ITmedia AI＋",
+      "source_type": "언론",
+      "published": "2026-12-28",
+      "original_source_url": null,
+      "claims": [
+        "OpenAI·Anthropic·Google 3사가 2026년에 주요 모델을 총 40회 발표했다(OpenAI 15, Anthropic 14, Google 11, 12월 23일 집계 기준이라는 설명)",
+        "Anthropic의 Claude Mythos는 보안 위험을 이유로 일반 공개 없이 파트너사에만 제공되었다",
+        "10월 Gemini 4 Carbon이 Artificial Analysis 지수에서 GPT-6 Astra를 앞섰다"
+      ],
+      "work_use": "사내에 어떤 AI를 도입·구독할지 정할 때 비교 기준을 바꿔 보게 하는 논점(일본어 기사, 한국어 요약 필요)"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.fnnews.com/news/202612270703221125", "reason": "b-01과 같은 뉴시스 기사를 옮긴 것, 중복"},
+    {"url": "https://www.microcenter.com/site/mc-news/article/this-week-in-ai-dec-25-2026.aspx", "reason": "열리지 않음(403), 내용 확인 못 함"},
+    {"url": "https://www.neowin.net/news/anthropic-launches-claude-opus-56-and-sonnet-56-raises-holiday-usage-limits/", "reason": "열리지 않음(403), 내용 확인 못 함"},
+    {"url": "https://www.vktr.com/ai-platforms/claude-opus-56-and-sonnet-56-arrive-with-same-pricing/", "reason": "작성일 2026-12-21로 기간 밖. 같은 소식의 공식 링크(claude.com changelog, support.claude.com 프로모션)는 이미 제안한 목록에 있음"},
+    {"url": "https://steamdb.com/ko/ai/claude-opus-5-6-hando-2bae", "reason": "작성일 2026-12-21(12-25 업데이트), 기간 밖이며 이미 제안한 Opus 5.6·연말 한도 프로모션과 같은 소식"},
+    {"url": "https://news.bgov.com/legal-ops-and-tech/anthropic-unveils-ai-models-after-claude-limits-spark-criticism", "reason": "유료 구독 기사, 열지 않음. 작성일도 12-21 전후로 기간 밖"},
+    {"url": "https://v.daum.net/v/3OeB5lAill", "reason": "작성일 2026-02-16, 기간 밖"},
+    {"url": "https://etnews.com/20261218000322", "reason": "작성일 12-18, 기간 밖"}
+  ],
+  "notes": "기간(12/24~12/30) 안의 언론 보도는 검색으로 많이 잡히지 않았다. 12월 하반기 주요 소식(Opus/Sonnet 5.6 출시 12-21, 연말 한도 2배 프로모션, Gemini 에이전트 Workspace 확대 12-09, ChatGPT Chat·Work 통합 12-14)은 모두 기간 밖이거나 공식 링크가 이미 제안된 건이다. 연말 한도 2배 프로모션은 한국 시간 2027-01-04 오전 9시 종료 예정이라는 보도가 있어 마감 임박 소식으로 쓸 여지가 있으나 공식 안내(support.claude.com/en/articles/19096155)는 이미 제안 목록에 있다. 검색 도구가 날짜 지정 검색을 지원하지 않아 12-29~30일 기사는 확인하지 못했다."
+}

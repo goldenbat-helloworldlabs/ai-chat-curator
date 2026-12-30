@@ -1,0 +1,64 @@
+{
+  "perspective": "c",
+  "period": {"from": "2026-12-24", "to": "2026-12-30"},
+  "queries": [
+    "GeekNews ChatGPT Claude Gemini 업무 활용 2026년 12월",
+    "reddit r/ClaudeAI work report email tips December 2026",
+    "클리앙 ChatGPT 보고서 회의록 사용량 제한 변경",
+    "Hacker News(Algolia) 기간 필터: ChatGPT",
+    "Hacker News(Algolia) 기간 필터: Claude Desktop",
+    "Hacker News(Algolia) 기간 필터: Gemini",
+    "Anthropic Claude Desktop device information collection module controversy test ended",
+    "news.hada.io 메인 목록 열람"
+  ],
+  "items": [
+    {
+      "id": "c-01",
+      "title": "Claude Desktop 숨은 기기 점검 모듈 논란, 앱 계정 영향 여부",
+      "summary": "Hacker News에서 12월 말 가장 크게 오른 화제로, Claude Desktop에 암호화된 기기·환경 점검 모듈이 들어 있었다는 분석이 퍼졌다. 점검 범위가 넓고 옵트아웃이 없었다는 점에서 논쟁이 컸고, 회사 측 직원은 계정 농장·접근권 재판매를 잡기 위한 테스트였다고 설명한 것으로 전해진다. 이후 Decrypt 보도는 회사가 테스트를 중단했고 모바일 앱에도 같은 점검이 있었음을 인정했다고 전한다. 커뮤니티 글의 '키로거' 주장은 합의되지 않은 상태다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude"],
+      "url": "https://news.ycombinator.com/item?id=51093851",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-12-28",
+      "original_source_url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+      "claims": [
+        "Claude Desktop에 계정 일부 대상으로 기기·보안 설정·관리형 PC 여부 등을 모으는 점검 코드가 12월 15~27일 사이 실행되었다",
+        "Anthropic은 개인 계정(무료·Pro·Max·Ultra) 중 10% 미만에서 테스트했고 Team·Enterprise는 제외했다고 밝혔다",
+        "같은 점검이 iOS·Android 앱에도 있었고 Anthropic이 중단·삭제 중이라고 밝혔다",
+        "Anthropic은 대화·문서·입력 내용은 읽지 않았다고 주장하며, 커뮤니티가 제기한 키보드·마우스 활동 집계는 회사 데이터 목록에 없다",
+        "데스크톱 20.3155.2 이후 버전에서 비활성 코드가 제거된다"
+      ],
+      "work_use": "회사 PC에 Claude Desktop을 설치해 쓰는 직장인이 사내 보안 정책·개인정보 관점에서 알아 둘 점"
+    },
+    {
+      "id": "c-02",
+      "title": "에이전트 작업에서 구독 한도가 이틀 만에 소진될 때 줄이는 법",
+      "summary": "개발자 한 명이 AI 에이전트 여러 개로 작업하다 Claude 주간 한도와 Codex 플랜을 며칠 만에 소진했다며 토큰 절약 방법을 물었다. 답글에는 모든 에이전트가 읽는 긴 지침 파일 줄이기, 5분 뒤 캐시가 만료되어 컨텍스트를 다시 쌓는 비용 주의, 장황한 도구 출력 줄이기, 로그를 점검하는 감독 에이전트 두기 등이 나왔다.",
+      "type_guess": "업무 팁",
+      "tools": ["Claude", "ChatGPT"],
+      "url": "https://news.ycombinator.com/item?id=51076754",
+      "source_name": "Hacker News",
+      "source_type": "커뮤니티",
+      "published": "2026-12-27",
+      "original_source_url": null,
+      "claims": [
+        "서브에이전트의 프롬프트 캐시가 약 5분 뒤 만료되어 긴 대기 후 전체 컨텍스트를 다시 읽는다",
+        "지침 파일이 길면 에이전트가 시작할 때마다 한도를 소모한다"
+      ],
+      "work_use": "AI 에이전트·코딩 도구를 업무에 쓰며 사용량 한도가 빨리 닳는 사람에게 해당. 사무 직군에는 관련도가 낮음"
+    }
+  ],
+  "skipped": [
+    {"url": "https://www.clien.net/service/board/park/", "reason": "robots.txt가 AI 수집 크롤러를 사이트 전체에서 막음. 검색에 잡힌 클리앙 글도 열지 않았고 날짜도 2026년 9~10월이라 기간 밖"},
+    {"url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/", "reason": "GeekNews에 소개되었으나 원문 작성일이 2026-12-21로 기간 밖. 공식 글이라 관점 a 영역. 직장인용 Gemini 팁(Gmail·Sheets·Meet)이 있어 기간 밖이지만 유효한 소재"},
+    {"url": "https://neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/", "reason": "403 응답으로 열리지 않음 (언론 기사라 관점 b 영역)"},
+    {"url": "https://news.ycombinator.com/item?id=51076681", "reason": "ChatGPT 기반 에이전트(Dot)가 sudo 실행을 거부한 개발자 사례. 일반 직장인 업무와 연결이 약함"},
+    {"url": "https://news.ycombinator.com/item?id=51093240", "reason": "계정 사용자명이 성능에 영향을 주는지 묻는 글로 업무 연결 없음"},
+    {"url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29", "reason": "Hacker News 목록 제목만 확인했고 열지 않음. 언론 기사라 관점 b 영역"},
+    {"url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/", "reason": "열지 않음. 공식 글이라 관점 a 영역이며 직장인 업무와 거리가 있음"},
+    {"url": "https://www.reddit.com/r/ClaudeAI/", "reason": "검색에서 기간 안 Reddit 글이 나오지 않았고 직접 열람은 하지 않음"}
+  ],
+  "notes": "검색엔진은 커뮤니티 글을 거의 못 잡아 Hacker News Algolia API와 GeekNews 메인을 직접 열었다. GeekNews는 상대 날짜(2일전 등)만 보여 항목화하지 않았다. 주의: GeekNews 메인에 'Anthropic, Claude Desktop 기기 정보 수집 모듈 논란에 테스트 종료' 글이 있어 c-01 이슈가 국내 커뮤니티에도 돌고 있다. 업무 활용 팁 성격의 커뮤니티 글은 기간 안에서 찾지 못했다. Reddit·디시·뽐뿌·지식iN은 검색에서 기간 안 글이 확인되지 않았다. 관점 a·b에서 Claude Desktop 건의 Anthropic 공식 입장문을 찾으면 c-01의 원출처로 교체할 만하다. HN 쿼리는 처음 연도를 잘못 넣어 2025년 결과가 나왔다가 2026년 범위로 다시 조회했고, 앞의 2025년 결과는 쓰지 않았다."
+}

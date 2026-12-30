@@ -1,0 +1,58 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude", "source_type": "공식", "published": "2026-12-29", "what": "Anthropic 도움말. 12월 15~27일 Claude Desktop 테스트, Free·Pro·Max·Ultra 계정 10% 미만, Team·Enterprise·API 제외. 수집 항목(기기 식별자, 하드웨어, 디스크 암호화·백신 상태, VPN·프록시 여부, 지역 설정, 원격 접속·회사/학교 관리 여부, 특정 도구 유무), 대화·문서·입력 내용 미수집, 테스트 종료와 데이터 삭제, 모바일 앱의 유사 코드, 채널별 수정 버전을 확인. 페이지에는 'Updated yesterday'로만 나와 갱신일은 Decrypt 보도(화요일 갱신)로 추정"},
+        {"url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too", "source_type": "언론", "published": "2026-12-29", "what": "위 공식 문서를 인용한 보도. 키 입력·마우스 횟수 집계 기능은 연구자가 오프라인 시험에서 보였다고 하나 Anthropic 데이터 목록에는 없다고 전함"}
+      ],
+      "freshness_ok": true,
+      "caveats": "테스트는 이미 전체 사용자에게 꺼졌다. Team·Enterprise는 제외됐지만 회사 PC에서 개인 요금제로 로그인했다면 포함됐을 수 있다. 모바일은 테스트가 꺼졌고 코드 삭제는 앞으로 나올 앱 업데이트에서 이뤄지며, 대상 규모·기간은 공개되지 않았다. 법적으로 보관해야 하는 데이터는 삭제에서 제외된다. 한국 사용자 포함 여부는 밝혀지지 않았다. 'Umber Finch' 파일이 있다고 데이터가 수집됐다는 뜻은 아니다.",
+      "corrected_claim": "비활성 코드가 제거되는 데스크톱 버전은 채널마다 다르다: 기본(stable) 20.3155.2, latest 20.9373.0 이상, staggered 19.39161.8 이상.",
+      "note": "주장 1~3은 공식 문서로 확인. 주장 4는 미수집 설명은 공식 확인이고, 키보드·마우스 집계는 공식 문서에 언급 자체가 없다(부인한 것도 아님). Anthropic은 코드가 테스트에 필요한 것보다 범위가 넓었고 수집하지 않은 데이터에 접근할 수 있었다고 인정했다. 주장 5는 기본 채널에만 맞아 '부분 확인'으로 판정. 대표 링크는 공식 도움말로 교체 권장. Decrypt 작성일은 페이지 기준 12-29로 후보 파일의 12-28과 다름. HN 스레드는 앞부분만 읽음."
+    },
+    {
+      "cid": "C02",
+      "status": "확인됨",
+      "evidence": [
+        {"url": "https://claude.com/changelog/claude-sheets-is-generally-available", "source_type": "공식", "published": "2026-12-17", "what": "Claude Sheets 정식 출시, 무료 포함 모든 요금제에 순차 적용, 설정을 고르지 않은 대상 Enterprise 조직은 1월 6일 기본 활성화"},
+        {"url": "https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets", "source_type": "공식", "published": "unknown", "what": "Team 기본 활성화, Enterprise 대부분 2027-01-06 기본 활성화, 고객 관리 암호화 키·조직 전체 ZDR 조직은 기본 꺼짐, 매크로·VBA·파워 쿼리·DAX·인쇄 레이아웃 미지원, PDF 내보내기는 아직 불가, 요금제 사용량에 포함, Claude Code 사용 불가, .xlsx·CSV 내보내기 가능"},
+        {"url": "https://brunch.co.kr/@kk2daddy/376", "source_type": "실무자", "published": "2026-12-26", "what": "후보 원문. 요금제·제한 설명이 공식 도움말과 일치"}
+      ],
+      "freshness_ok": true,
+      "caveats": "순차 적용 중이라 계정에 따라 아직 메뉴가 안 보일 수 있다. Enterprise는 소유자가 설정을 이미 저장했거나 꺼 두면 1월 6일에도 켜지지 않는다. HIPAA 대응 설정 조직은 사용 불가. PDF 내보내기는 '아직' 안 되는 기능이다. 한국 적용 여부를 따로 적은 공식 문구는 확인하지 못했다.",
+      "corrected_claim": null,
+      "note": "정식 출시일은 공식 changelog 기준 2026-12-17. 도움말은 'Updated over a week ago'로만 표시돼 날짜를 특정하지 못함. 출시 철회·연기 소식은 검색에서 찾지 못함. '뼈대는 Claude 시트, 마무리는 엑셀' 분업과 단순 정렬을 직접 해 사용량을 아끼는 요령은 글쓴이의 권장이지 공식 안내가 아님. 보조 링크 tilnote는 열어 보지 않음."
+    },
+    {
+      "cid": "C03",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://www.newsis.com/view/NISX20261226_0003924432", "source_type": "언론", "published": "2026-12-27", "what": "네 주장의 수치가 모두 기사에 있음"},
+        {"url": "https://digitalstrategy-ai.com/wef-future-of-jobs-report-2027/", "source_type": "언론", "published": "2026-12-13", "what": "WEF 보고서 해설. 생성형·에이전틱 AI로 2032년까지 약 1,900만 개 창출, 약 1,800만 개 대체. 예측이 아니라 고용주 기대치라고 설명"},
+        {"url": "https://news.outsourceaccelerator.com/oecd-ai-adopters-add-staff/", "source_type": "언론", "published": "2026-12-10", "what": "39%·11% 수치 확인. 출처는 OECD 정책 브리프 'The employment impact of AI'(12월 1일)와 2026 AI 고용주·근로자 조사"},
+        {"url": "https://etoday.co.kr/news/view/2615429", "source_type": "언론", "published": "2026-08-18", "what": "한국은행 이슈노트의 15~29세 취업자 28만 5천 명 감소, 94%(26만 8천 명) 고노출 업종 수치 확인. 한은은 AI를 단독 원인으로 보지 않음"},
+        {"url": "https://biz.heraldcorp.com/article/10976584", "source_type": "언론", "published": "2026-12-22", "what": "한국산업인력공단 2027년 사업계획의 AI 기초훈련 13만 명, 중소기업 실무 훈련 7만 2천 명. 합계 20만 명이라는 표현은 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "WEF 수치는 고용주 설문에 바탕한 기대치다. OECD 39%·11%는 지난 1년 고용 증감을 물은 설문 응답이며 AI가 원인이라는 뜻이 아니다. 한국은행의 94%는 감소분이 AI 노출도 높은 업종에 몰린 비중이지 AI 때문에 줄었다는 뜻이 아니다.",
+      "corrected_claim": "OECD 39%·11%의 출처는 확인된 해설 보도 기준으로 '경제전망'이 아니라 정책 브리프 'The employment impact of AI'(2026-12-01)다. 2027년 훈련 약 20만 명은 AI 기초훈련 13만 명과 중소기업 실무 훈련 7만 2천 명을 합한 수치다.",
+      "note": "WEF·OECD 공식 페이지는 403으로 열리지 않아 원문을 직접 확인하지 못했고, 한국은행·고용노동부 원문도 열지 못해 언론 보도 수준의 확인이다. OECD 경제전망에도 같은 수치가 인용됐을 가능성은 배제하지 못함."
+    },
+    {
+      "cid": "C04",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/", "source_type": "언론", "published": "2026-12-28", "what": "12월 23일 기준 OpenAI 15, Anthropic 14, Google 11, 합계 40회. 동시 발표는 1회로 세고 클라우드로 제공하는 주요 모델만 집계"},
+        {"url": "https://www.anthropic.com/news/claude-fable-5-mythos-5", "source_type": "공식", "published": "2026-06-09", "what": "Mythos 5는 Glasswing 파트너로 제한. 안전장치를 뺀 모델이 악용될 수 있다는 이유. 같은 기반 모델인 Fable 5는 일반 공개"},
+        {"url": "https://artificialanalysis.ai/articles/gemini-4-carbon-new-number-1", "source_type": "공식", "published": "2026-10-28", "what": "Artificial Analysis 발표. Gemini 4 Carbon이 Intelligence Index v5에서 59점으로 1위"},
+        {"url": "https://www.gizmodo.jp/article/2610-artificial-analysis-intelligence-index-v5/", "source_type": "언론", "published": "2026-10-29", "what": "같은 지수에서 Gemini 4 Carbon 59, Claude Opus 5.5 58, GPT-6 Astra 57"}
+      ],
+      "freshness_ok": true,
+      "caveats": "발표 횟수는 매체 자체 집계다. 지수 순위는 10월 말 발표 시점 기준이며 지금 순위로 쓰면 안 된다.",
+      "corrected_claim": "Claude Mythos는 파트너 한정이지만, 같은 기반 모델에 안전장치를 둔 Claude Fable 5는 2026년 6월 9일 일반 공개됐다(6월 12일 중단 후 7월 1일 재개).",
+      "note": "주장 1은 ITmedia 집계만 있어 공식 확인 불가. 주장 2·3은 해당 기관 자료로 확인."
+    }
+  ]
+}

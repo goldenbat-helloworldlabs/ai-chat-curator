@@ -1,0 +1,19 @@
+{
+  "perspective": "a",
+  "period": {"from": "2026-12-24", "to": "2026-12-30"},
+  "queries": [
+    "ChatGPT Claude Gemini new feature announcement December 2026",
+    "Google Workspace Updates Gemini December 29 2026"
+  ],
+  "items": [],
+  "skipped": [
+    {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "reason": "최신 항목이 2026-12-23(기간 밖). 12-24~30 항목 없음"},
+    {"url": "https://claude.com/changelog", "reason": "최신 항목이 2026-12-22(기간 밖)"},
+    {"url": "https://www.anthropic.com/news", "reason": "최신 글이 2026-12-21(기간 밖)"},
+    {"url": "https://openai.com/news/", "reason": "최신 글이 2026-12-23(기간 밖)"},
+    {"url": "https://workspaceupdates.googleblog.com/", "reason": "최신 글이 2026-12-18(기간 밖)"},
+    {"url": "https://gemini.google/release-notes/", "reason": "최신 항목이 2026-12-15(기간 밖). 페이지 뒷부분 일부는 읽지 않음"},
+    {"url": "https://blog.google/products/gemini/", "reason": "목록에 날짜·제목이 보이지 않아 기간 내 글 확인 불가"}
+  ],
+  "notes": "연말 휴지기로 보이며 세 회사 공식 페이지 모두 12-24~30 새 글 없음(확인 시점 2026-12-30). 검색은 2회만 했고 결과는 비공식 집계 사이트 위주라 가져오지 않음. 기간 밖 직전 소식(예: OpenAI 12-23 ChatGPT·Codex 소리 생성)은 posted_links에 이미 있음."
+}

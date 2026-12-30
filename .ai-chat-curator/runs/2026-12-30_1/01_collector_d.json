@@ -1,0 +1,76 @@
+{
+  "perspective": "d",
+  "period": {"from": "2026-12-01", "to": "2026-12-30"},
+  "queries": [
+    "브런치 ChatGPT 업무 활용 보고서 메일 후기 2026년 12월",
+    "Claude 엑셀 회의록 업무 자동화 경험 블로그 velog",
+    "Gemini 기획서 PPT 직장인 활용 팁 티스토리 2026",
+    "AI 뉴스레터 스티비 직장인 ChatGPT Claude 프롬프트 사례 12월",
+    "\"2026년 12월\" 클로드 업무 활용 후기 직장인 brunch.co.kr",
+    "연말 결산 올해 AI로 업무 바뀐 점 직장인 ChatGPT Claude Gemini 회고 2026",
+    "velog Claude Code 비개발자 직장인 업무 자동화 2026-12",
+    "Gemini 4 업무 활용 후기 구글 시트 회의 요약 직장인 블로그 12월",
+    "Claude Opus 5.6 써보니 업무 후기 보고서",
+    "GPT-6.3 Astra 써본 후기 직장인 업무 엑셀",
+    "Claude Sheets 클로드 시트 사용 후기 팀 주간보고 12월",
+    "Google Meet Gemini 영상 요약 회의 놓쳤을 때 써본 후기 팀장",
+    "brunch 클로드 코워크 팀 업무 적용 후기 연말 보고 자동화",
+    "ChatGPT Work 써보니 팀 업무 위임 후기 프롬프트 팁 브런치",
+    "Gemini 에이전트 Workspace 메일 정리 일정 업무 후기 직장인 12월 2026"
+  ],
+  "items": [
+    {
+      "id": "d-01",
+      "title": "클로드 시트로 표 뼈대·수식 잡고 마무리는 엑셀에서",
+      "summary": "채팅이나 아티팩트 탭에서 가계부·일정표·예산표 같은 시트를 만들고 xlsx/CSV로 내려받는 방법을 정리한 글이다. 사람과 Claude가 같은 시트를 고치며, Claude가 바꾼 칸은 표시되고 되돌리기·버전 기록이 된다. 매크로·VBA·파워 쿼리·인쇄 레이아웃은 안 되니 뼈대와 수식은 Claude 시트에서, 마무리는 엑셀에서 하는 분업을 현실적인 방법으로 제안한다.",
+      "type_guess": "업무 팁",
+      "tools": ["Claude"],
+      "url": "https://brunch.co.kr/@kk2daddy/376",
+      "source_name": "브런치",
+      "source_type": "실무자",
+      "published": "2026-12-26",
+      "original_source_url": null,
+      "claims": [
+        "Claude 스프레드시트(Claude Sheets)가 2026-12-17에 정식 출시되어 무료 플랜을 포함한 모든 요금제에 순차 적용 중이다",
+        "Team 플랜은 기본 활성화, Enterprise는 2027-01-06 기본 활성화 예정이며, ZDR·고객 관리 암호화 키 조직은 기본 꺼짐, HIPAA 대응 조직은 사용 불가다",
+        "Claude Sheets 작업도 요금제 사용량에 포함되고 Claude Code에서는 쓸 수 없다",
+        "매크로, VBA, 파워 쿼리, 인쇄 레이아웃은 지원하지 않는다"
+      ],
+      "work_use": "엑셀 표·예산표·일정표 초안과 수식 작성, 팀원과 공동 편집"
+    },
+    {
+      "id": "d-02",
+      "title": "Claude Sheets 요청 순서: 목적·탭·열·규칙·데이터를 한 번에",
+      "summary": "Claude Sheets를 여는 방법부터 요청 방식까지 단계별로 정리한 안내 글이다. 목적, 탭 구성, 열 이름, 규칙, 실제 데이터를 한 번에 담아 요청한 뒤 채팅으로 열 추가나 강조 규칙을 고쳐 가라고 권한다. 정렬·찾아 바꾸기 같은 단순 작업은 직접 하면 사용량을 아낀다는 팁도 있다.",
+      "type_guess": "업무 팁",
+      "tools": ["Claude"],
+      "url": "https://tilnote.io/pages/6b2da4a3d67e3cbff2e84f4e",
+      "source_name": "tilnote",
+      "source_type": "실무자",
+      "published": "2026-12-24",
+      "original_source_url": null,
+      "claims": [
+        "Claude Sheets는 PDF 내보내기를 지원하지 않는다",
+        "공유 시 편집 권한이 필요하고, 변경은 Undo 카드나 버전 기록으로 되돌릴 수 있다",
+        "Team 플랜은 기본 켜짐이나 관리자가 끌 수 있고, 무료 플랜 포함 순차 공개라 화면에 바로 안 보일 수 있다"
+      ],
+      "work_use": "표·가계부·업무 표를 말로 만들고 수식까지 맡기는 엑셀 작업. 참고: 작성자가 개인인지 매체인지 확인되지 않음"
+    }
+  ],
+  "skipped": [
+    {"url": "https://brunch.co.kr/@kk2daddy/379", "reason": "기간 안(2026-12-23)이나 파이썬 함수 하나로 모델 속도를 잰 코딩 테스트라 직장인 일반 업무 연결이 약함. 모델 속도·요금 전제만 notes에 남김"},
+    {"url": "https://brunch.co.kr/@baby/184", "reason": "작성일 2026-08-10으로 기간 밖. 강사 홈페이지·유료 강좌 링크도 있음"},
+    {"url": "https://brunch.co.kr/@skychang44/685", "reason": "작성일 2026-06-04로 기간 밖"},
+    {"url": "https://brunch.co.kr/@seorann/7", "reason": "작성일 2026-06-24로 기간 밖"},
+    {"url": "https://brunch.co.kr/@sobioh/147", "reason": "작성일 2026-06-30으로 기간 밖"},
+    {"url": "https://brunch.co.kr/@mobiinside/7405", "reason": "작성일 2026-05-28로 기간 밖"},
+    {"url": "https://brunch.co.kr/@skychang44/693", "reason": "작성일 2026-06-14로 기간 밖"},
+    {"url": "https://brunch.co.kr/@sukistory/115", "reason": "작성일 2026-05-16으로 기간 밖, 강의·할인 링크 중심 광고성"},
+    {"url": "https://brunch.co.kr/@maven/580", "reason": "작성일 2026-09-09로 기간 밖, 유료 첨삭 링크 있음"},
+    {"url": "https://maily.so/goodjob/posts/mjz6q4jyrwk", "reason": "발행일 2026-02-06으로 기간 밖, 구독·로그인 구조에 강의 링크 다수"},
+    {"url": "https://brunch.co.kr/@designermyo/210", "reason": "열지 않음. 검색 결과 설명상 뒷부분이 멤버십 유료 콘텐츠"},
+    {"url": "https://www.gpters.org/nocode/post/claude-excel-NIL1cEPlNmplsu9", "reason": "열지 않음. 작성일 미확인이고 가입 필요 여부도 불확실"},
+    {"url": "https://wikidocs.net/blog/@knarchive/18178/", "reason": "열지 않음. 검색 결과상 중반 이전 글로 보이고 수치 근거가 불분명"}
+  ],
+  "notes": "기간 안에서 열어 확인한 실무자 글은 2건뿐이고 둘 다 Claude Sheets 주제다. ChatGPT·Gemini 실무자 경험담은 12월 작성분을 찾지 못했다(검색 결과가 공식 문서·기능 소개 위주). 티스토리·네이버 블로그·velog·스티비 글은 검색에 잡히지 않았고 직접 검색하지 않았다. 기간 밖이지만 지금도 유효할 수 있는 팁: 클로바노트 텍스트를 Claude에 넣어 회의록 템플릿 자동 작성 후 참석자 검수(2026-06, brunch seorann/7), 상신·발송은 사람이 결정하게 두는 폴더 기반 자동화(2026-08, brunch baby/184). 참고 전제(brunch kk2daddy/379, 12-23): Opus 5.6·Sonnet 5.6은 12월 21일 공개, API 요금 5.5와 동일, 연말 사용량 2배 프로모션이 2027-01-04 09:00 KST까지 대상 플랜 한정이라는 글 속 주장은 공식 확인이 필요하다. 웹 검색은 한도·권한 오류 없이 수행했다."
+}
