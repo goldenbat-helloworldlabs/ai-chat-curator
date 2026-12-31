@@ -43,3 +43,4 @@
 | 2026-12-27 | ChatGPT에 글로 설명해 배경음·효과음 만들기 | 업무 팁 | ChatGPT | https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex | 제안 |
 | 2026-12-28 | ChatGPT 금융기관용 업데이트 | 소식 | ChatGPT | https://openai.com/index/chatgpt-financial-services-updates/ | 제안 |
 | 2026-12-29 | Meet 회의 요약이 Chat 대화방에 올라올 수 있어요 | 주의할 점 | Gemini | https://workspaceupdates.googleblog.com/2026/10/follow-through-on-your-meeting-tasks-with-meeting-recaps-in-Google-Chat.html | 제안 |
+| 2026-12-31 | Claude '저장된 로그인' 베타, 켜기 전에 알아 둘 점 | 주의할 점 | Claude | https://claude.com/changelog/saved-logins-for-browser-tasks | 제안 |

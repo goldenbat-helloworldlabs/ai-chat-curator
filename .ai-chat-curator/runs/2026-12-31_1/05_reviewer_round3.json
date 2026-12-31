@@ -1,0 +1,1 @@
+{"round":3,"drafts":[{"no":1,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},{"no":2,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},{"no":3,"verdict":"통과","failed":[],"reasons":"","fix_hint":""}],"run_level":{"fairness":"반려","fairness_note":"Claude 단독 2건, 후보 부족으로 미해결","candidates_doc":"반려","candidates_note":"후보 5건, 10개 내외 미달(수집 부족)"}}

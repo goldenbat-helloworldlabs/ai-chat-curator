@@ -1,0 +1,1 @@
+{"round":2,"drafts":[{"no":1,"verdict":"통과","failed":[],"reasons":"","fix_hint":""},{"no":2,"verdict":"반려","failed":["사실 확인"],"reasons":"PC 고유 번호를 원래 값 그대로 가져간 것처럼 읽힘. 공식 도움말은 해시로 바꾼 뒤 보냈다고 함","fix_hint":"알아볼 수 없게 바꾼 PC 고유 번호로 고치고 300자 이내로 줄일 것"},{"no":3,"verdict":"통과","failed":[],"reasons":"","fix_hint":""}],"run_level":{"fairness":"반려","candidates_doc":"반려"}}

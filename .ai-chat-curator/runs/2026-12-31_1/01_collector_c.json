@@ -1,0 +1,80 @@
+{
+  "perspective": "c",
+  "period": {"from": "2026-12-25", "to": "2026-12-31"},
+  "queries": [
+    "GeekNews Claude ChatGPT Gemini 업무 활용 2026년 12월",
+    "reddit ClaudeAI work report email workflow December 2026",
+    "Hacker News ChatGPT Gemini limits change users complain December 2026",
+    "클리앙 ChatGPT Claude 제미나이 업무 사용 후기 2026-12-28",
+    "GeekNews 일간 인기글 목록(news.hada.io/past) 2026-12-26, 12-29, 12-30"
+  ],
+  "items": [
+    {
+      "id": "c-01",
+      "title": "\"Claude 데스크톱 앱에 숨은 기기 검사가 있었다\"는 이야기",
+      "summary": "12월 중순~말에 배포된 Claude 데스크톱 앱 일부 버전에 로그인 후 컴퓨터 정보를 모을 수 있는 암호화 모듈이 들어 있었다는 분석이 개발자 커뮤니티에서 공유됐다. 앱이 남긴 로컬 기록으로 실행 흔적을 확인하는 점검 스크립트도 함께 돈다. 커뮤니티 글에 따르면 Anthropic 측 엔지니어는 계정 대량 생성·재판매 탐지용 테스트였고 대화 내용은 읽지 않았으며 이미 중단했다고 설명했다. 반응은 고지 없는 자동 업데이트 배포 방식에 대한 비판이 컸다.",
+      "type_guess": "팩트체크",
+      "tools": ["Claude"],
+      "url": "https://news.hada.io/topic?id=39892",
+      "source_name": "GeekNews",
+      "source_type": "커뮤니티",
+      "published": "2026-12-29",
+      "original_source_url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "claims": [
+        "Claude Desktop 12월 15~28일 배포 일부 버전에 로그인 후 기기 정보를 수집할 수 있는 암호화 모듈(코드명 Umber Finch)이 있었다",
+        "Anthropic 엔지니어가 계정 대량 생성·재판매 탐지용 일부 계정 대상 테스트였고 대화 내용은 읽지 않았다고 설명했다",
+        "버전 20.3155.2에서 해당 모듈이 제거되었다",
+        "모듈이 개인정보 처리방침에 명시되어 있지 않았다(커뮤니티 의견, 규제 위반 여부는 미확인)"
+      ],
+      "work_use": "회사 PC에 Claude 데스크톱 앱을 쓰는 직장인이 앱 업데이트·보안 정책을 점검할 때"
+    },
+    {
+      "id": "c-02",
+      "title": "구글, 테스트 환경 침입으로 Gemini 4 일부 코드 유출 공지",
+      "summary": "개발자 커뮤니티에서 구글 공식 블로그 공지를 소개한 글이다. 외부 공격자가 12월 24~25일 구글의 독립된 클라우드 테스트 환경에 들어가 Gemini 4 일부 버전의 코드를 복사했다고 한다. 구글은 사용자·고객·학습 데이터에 무단 접근한 흔적이 없고 제품은 정상 작동한다고 밝힌 것으로 전해진다. 모델 가중치 유출 여부는 공개되지 않았다.",
+      "type_guess": "주의할 점",
+      "tools": ["Gemini"],
+      "url": "https://news.hada.io/topic?id=39947",
+      "source_name": "GeekNews",
+      "source_type": "커뮤니티",
+      "published": "2026-12-30",
+      "original_source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "claims": [
+        "외부 공격자가 12월 24~25일 구글 클라우드 테스트 환경에 침입해 Gemini 4 Hydrogen·Carbon 특정 버전의 코드를 복사했다",
+        "사용자·고객·학습 데이터에 대한 무단 접근 흔적은 없다",
+        "내부자 개입 정황은 발견되지 않았다"
+      ],
+      "work_use": "회사에서 Gemini를 쓰는 사람이 데이터 안전 여부를 묻는 상황 (공식 발표상 사용자 데이터 영향 없음으로 전해짐, 업무 관련도 낮음)"
+    },
+    {
+      "id": "c-03",
+      "title": "\"Claude 구독 해지 운동\"이 근거로 드는 주장들",
+      "summary": "Claude 구독 해지와 다른 도구로 옮기기를 권하는 독립 커뮤니티 추적 사이트가 개발자 커뮤니티에 소개됐다. 12월 18일 발표된 차기 Opus의 사전학습 연구 요청 기본 차단, 일부 정상 계정의 반자동 남용 방지 조치 오탐 인정, 계정 정지 통계 등을 근거로 든다. 사이트 스스로 해지·이전 사례 상당수가 본인 보고라 검증되지 않았다고 밝히므로, 도는 이야기 자체가 재료다.",
+      "type_guess": "팩트체크",
+      "tools": ["Claude"],
+      "url": "https://news.hada.io/topic?id=39889",
+      "source_name": "GeekNews",
+      "source_type": "커뮤니티",
+      "published": "2026-12-29",
+      "original_source_url": "https://de-claude.net/",
+      "claims": [
+        "12월 18일 Anthropic이 차기 Opus 모델은 기본적으로 대규모 언어모델 사전학습 연구 요청을 차단한다고 발표했다(내부 연구 모델은 예외)",
+        "12월 16일 Anthropic 측이 일부 정상 계정도 반자동 남용 방지 조치에 걸렸다고 인정했다",
+        "2026년 1~6월 계정 정지 약 1,140만 건, 이의 제기 약 39.8만 건, 번복 약 4.2만 건이라는 Anthropic 보고서 수치",
+        "12월 21일 Opus 5.6 출시와 함께 해당 제한이 적용됐다"
+      ],
+      "work_use": "업무에 Claude를 쓰다 계정이 정지되거나 도구를 바꿀지 고민하는 상황 (일반 업무 사용자와의 직접 관련은 낮고 캠페인 성격이 있음)"
+    }
+  ],
+  "skipped": [
+    {"url": "https://community.openai.com/t/feedback-on-december-2026-updates/1426831", "reason": "작성일 2026-12-07로 기간 밖"},
+    {"url": "https://www.reddit.com", "reason": "수집 도구가 접근 불가로 열지 못함, 개별 글 확인 못 함"},
+    {"url": "https://news.ycombinator.com/item?id=51083345", "reason": "AI 피로감 토론(개발자 중심). 정확한 게시일을 확인하지 못해 unknown, 업무 활용 정보 적음"},
+    {"url": "https://www.clien.net/service/board/use/19165111", "reason": "검색 결과 요약만 보고 글을 열지 않았고 작성일을 확인하지 못함(클리앙 검색 결과 전반 동일)"},
+    {"url": "https://news.hada.io/topic?id=39940", "reason": "MCP 설정 보안 점검 CLI, 개발자 전용이라 직장인 일반 업무와 거리 큼"},
+    {"url": "https://news.hada.io/topic?id=39718", "reason": "GeekNews 12-26 글들은 코딩 회고·개발 도구 위주라 업무 관련도 낮음"},
+    {"url": "https://news.hada.io/topic?id=39961", "reason": "특정 기업의 구독 해지 의견 글, 본문을 열지 않음(c-03과 같은 주제)"},
+    {"url": "https://techradar.com/ai-platforms-assistants/it-is-unacceptable-google-ai-ultra-users-just-spotted-a-silent-usage-quota-drop-after-the-december-1-reset", "reason": "언론 기사(관점 b), 12월 1일 리셋 관련이라 기간 밖 가능성, 열지 않음"}
+  ],
+  "notes": "검색 도구가 Reddit·Hacker News·클리앙·지식iN 개별 글을 직접 반환하지 못했고 Reddit은 접근 불가였다. 이번 관점 c는 GeekNews 일간 목록(12-26, 12-29, 12-30)을 직접 열어 확인한 3건이 전부이며, 12-25·12-27·12-28·12-31 목록은 열지 않았다. 열지 못한 곳이 있어 누락 가능성이 있다. GeekNews 경유 글 중 브런치 실무자 글(https://brunch.co.kr/@javajigi/79, 2026-12-28, 사내 AI 전환 6개월 회고, 회의록 정리 부담 사례)은 관점 d 영역이라 가져오지 않았고 d 수집자 참고용으로만 남긴다. 3건 모두 GeekNews 큐레이션이 거친 글이고 사실 판정은 하지 않았다."
+}

@@ -1,0 +1,131 @@
+{
+  "run_id": "2026-12-31_1",
+  "feedback_applied": "반응 기록 없음 — 기본 비중으로 진행(초점 지정 없음)",
+  "candidates": [
+    {
+      "cid": "C01",
+      "title": "Claude '저장된 로그인' 베타: 켜기 전에 알아 둘 점",
+      "type": "주의할 점",
+      "tools": ["Claude"],
+      "primary": {"url": "https://claude.com/changelog/saved-logins-for-browser-tasks", "source_type": "공식", "name": "Claude 변경 기록", "published": "2026-12-18"},
+      "secondary": [
+        {"url": "https://itechify.com/2026/12/28/claude-saved-logins-iphone-mac/", "source_type": "언론", "name": "iTechify", "published": "2026-12-28"}
+      ],
+      "summary": "Claude가 저장해 둔 사이트 로그인 정보로 브라우저 작업 중 대신 로그인하는 베타 기능이다. 기본은 로그인마다 패스키로 승인하며, '항상 허용'을 고르면 승인 없이 로그인되는 대신 Anthropic이 저장 비밀번호를 열 수 있는 키를 갖는다고 보도됐다. 미국 개인 유료 요금제에 단계적으로 열리며 로그인 후 그 계정 안에서 할 수 있는 일에 제한이 없다는 점이 주의점이다.",
+      "claims": [
+        "저장된 로그인 베타는 미국의 개인 Pro·Max·Ultra 구독자에게만 단계적으로 제공되고 무료·Team·Enterprise는 제외된다",
+        "기본 모드는 로그인마다 패스키 승인이며 '항상 허용' 모드에서는 Anthropic이 저장 비밀번호를 복호화할 수 있는 키를 보유한다",
+        "저장된 비밀번호는 마지막 저장 후 90일이 지나면 만료되고, 로그인 정보를 삭제해도 이미 열린 세션은 끝나지 않는다",
+        "한국 등 미국 밖에서는 사용·관리할 수 없다",
+        "출시일 표기가 변경 기록 12월 18일, X 공지 12월 22일로 매체마다 다르다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "업무용 사이트 로그인을 AI에 맡기기 전 계정 권한·보안 정책 점검이 필요한 장면. 다만 한국에선 아직 못 쓸 수 있어 일부 사용자에게 해당",
+      "recommend": true,
+      "recommend_reason": "기능 안내와 보안 주의를 함께 줄 수 있고 이번 기간의 유일한 공식 기능 기반 후보. 원출처(공식 변경 기록)는 수집자가 직접 열지 못해 교차 확인에서 열어 봐야 함",
+      "from_items": ["b-01"]
+    },
+    {
+      "cid": "C02",
+      "title": "Claude 데스크톱 앱에 '숨은 기기 검사'가 있었다는 이야기",
+      "type": "팩트체크",
+      "tools": ["Claude"],
+      "primary": {"url": "https://github.com/LayoutXML/Umber-Finch-check", "source_type": "커뮤니티", "name": "GitHub (개인 분석·점검 스크립트)", "published": "2026-12-29"},
+      "secondary": [
+        {"url": "https://news.hada.io/topic?id=39892", "source_type": "커뮤니티", "name": "GeekNews", "published": "2026-12-29"}
+      ],
+      "summary": "Claude 데스크톱 앱 일부 버전에 로그인 후 기기 정보를 모을 수 있는 암호화 모듈이 있었다는 분석이 개발자 커뮤니티에서 돌았다. Anthropic 엔지니어가 계정 대량 생성·재판매 탐지용 테스트였고 대화 내용은 읽지 않았으며 이미 중단했다고 설명했다고 전해진다. 공식 발표인지, 개인정보 처리방침 위반인지는 확인되지 않았다. 공식 입장 링크는 아직 없음.",
+      "claims": [
+        "Claude Desktop 12월 15~28일 배포 일부 버전에 로그인 후 기기 정보를 수집할 수 있는 암호화 모듈(코드명 Umber Finch)이 있었다",
+        "Anthropic 엔지니어가 계정 대량 생성·재판매 탐지용 일부 계정 대상 테스트였고 대화 내용은 읽지 않았다고 설명했다",
+        "버전 20.3155.2에서 해당 모듈이 제거되었다",
+        "모듈이 개인정보 처리방침에 명시되어 있지 않았다(커뮤니티 의견, 규제 위반 여부는 미확인)"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "회사 PC에 Claude 데스크톱 앱을 쓰는 직장인이 앱 업데이트·보안 정책을 점검할 때 직접 관련",
+      "recommend": true,
+      "recommend_reason": "방 사람들이 이미 들었을 법한 논란이라 팩트체크 가치가 크다. 공식 확인이 안 되면 '아직 공식 확인 안 됨'으로 다뤄야 함",
+      "from_items": ["c-01"]
+    },
+    {
+      "cid": "C03",
+      "title": "AI가 보안·암호 관련 작업을 거절한 적 있나요?",
+      "type": "질문거리",
+      "tools": ["Gemini", "Claude", "ChatGPT"],
+      "primary": {"url": "https://finance.yahoo.com/technology/article/google-follows-anthropic-in-blocking-ai-from-breaking-widely-used-cryptography-141222884.html", "source_type": "언론", "name": "Yahoo Finance", "published": "2026-12-28"},
+      "secondary": [
+        {"url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html", "source_type": "언론", "name": "The Hacker News", "published": "2026-12-28"}
+      ],
+      "summary": "구글 딥마인드가 최신 Gemini에 널리 쓰이는 암호 체계를 깨는 데 쓰이지 못하게 하는 안전장치를 넣었고, 앞서 Anthropic과 OpenAI도 비슷한 제한을 넣었다고 보도됐다. 후양자 암호 이전이나 보안 검토 같은 방어 작업은 허용되지만 안전장치가 정상 요청까지 거절할 수 있다고 구글이 인정했다. 소식 자체보다 '업무 중 거절당한 경험'을 묻는 질문거리로 바꿔 쓸 수 있다.",
+      "claims": [
+        "구글 딥마인드가 Gemini Carbon·Neon에 암호 해독 악용 방지 안전장치를 적용하기 시작했다",
+        "Anthropic은 12월 8일, OpenAI는 12월 17일에 유사한 용도를 금지했다",
+        "구글은 방어적 보안 작업(후양자 암호 이전, 보안 검토 등)은 계속 허용하지만 정상 요청이 거절될 수 있다고 밝혔다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "보안·개발 담당자가 암호화 관련 검토·이전 작업을 맡길 때만 영향. 일반 직장인에겐 간접적",
+      "recommend": true,
+      "recommend_reason": "세 도구를 모두 다루고 질문거리 유형을 확보. 유일하게 언론 대표 링크라 구글 공식 정책·Anthropic·OpenAI 날짜는 교차 확인 필요",
+      "from_items": ["b-02"]
+    },
+    {
+      "cid": "C04",
+      "title": "구글, 테스트 환경 침입으로 Gemini 4 일부 코드 유출 공지",
+      "type": "주의할 점",
+      "tools": ["Gemini"],
+      "primary": {"url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/", "source_type": "공식", "name": "Google 블로그", "published": "unknown"},
+      "secondary": [
+        {"url": "https://news.hada.io/topic?id=39947", "source_type": "커뮤니티", "name": "GeekNews", "published": "2026-12-30"}
+      ],
+      "summary": "외부 공격자가 12월 24~25일 구글의 독립된 클라우드 테스트 환경에 들어가 Gemini 4 일부 버전의 코드를 복사했다고 구글이 공지한 것으로 전해진다. 사용자·고객·학습 데이터에 무단 접근한 흔적은 없고 제품은 정상 작동한다는 내용이다. 모델 가중치 유출 여부는 공개되지 않았다.",
+      "claims": [
+        "외부 공격자가 12월 24~25일 구글 클라우드 테스트 환경에 침입해 Gemini 4 Hydrogen·Carbon 특정 버전의 코드를 복사했다",
+        "사용자·고객·학습 데이터에 대한 무단 접근 흔적은 없다",
+        "내부자 개입 정황은 발견되지 않았다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "하",
+      "relevance_reason": "공식 발표상 사용자 데이터 영향이 없어 당장 업무가 바뀌지 않음",
+      "recommend": false,
+      "recommend_reason": "관련도 「하」라 추천하지 않음. 'Gemini 써도 안전한가' 문의가 들어올 때 대비용 후보로만 남김",
+      "from_items": ["c-02"]
+    },
+    {
+      "cid": "C05",
+      "title": "\"Claude 구독 해지 운동\"이 근거로 드는 주장들",
+      "type": "팩트체크",
+      "tools": ["Claude"],
+      "primary": {"url": "https://de-claude.net/", "source_type": "커뮤니티", "name": "de-claude.net (독립 추적 사이트)", "published": "2026-12-29"},
+      "secondary": [
+        {"url": "https://news.hada.io/topic?id=39889", "source_type": "커뮤니티", "name": "GeekNews", "published": "2026-12-29"}
+      ],
+      "summary": "Claude 구독 해지와 다른 도구로 옮기기를 권하는 독립 사이트가 개발자 커뮤니티에 소개됐다. 12월 18일 발표된 차기 Opus의 사전학습 연구 요청 기본 차단, 일부 정상 계정의 남용 방지 조치 오탐 인정, 계정 정지 통계 등을 근거로 든다. 사이트 스스로 해지·이전 사례 상당수가 본인 보고라 검증되지 않았다고 밝힌다.",
+      "claims": [
+        "12월 18일 Anthropic이 차기 Opus 모델은 기본적으로 대규모 언어모델 사전학습 연구 요청을 차단한다고 발표했다(내부 연구 모델은 예외)",
+        "12월 16일 Anthropic 측이 일부 정상 계정도 반자동 남용 방지 조치에 걸렸다고 인정했다",
+        "2026년 1~6월 계정 정지 약 1,140만 건, 이의 제기 약 39.8만 건, 번복 약 4.2만 건이라는 Anthropic 보고서 수치",
+        "12월 21일 Opus 5.6 출시와 함께 해당 제한이 적용됐다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "하",
+      "relevance_reason": "일반 업무 사용자와 직접 관련이 낮고 캠페인 성격이 있음",
+      "recommend": false,
+      "recommend_reason": "관련도 「하」이고 캠페인 성격. 날짜도 맞지 않는 부분이 있음(Opus 5.6 출시 12-21 vs 기존 공식 후보 12-23). 후보 보충용",
+      "from_items": ["c-03"]
+    }
+  ],
+  "dropped": [],
+  "distribution": {
+    "type": {"소식": 0, "업무 팁": 0, "질문거리": 1, "팩트체크": 2, "주의할 점": 2},
+    "tools": {"ChatGPT": 1, "Claude": 4, "Gemini": 2, "공통": 0}
+  },
+  "notes": "후보가 5건뿐이라 억지로 채우지 않았다(10개 내외 기준 미달, 소식·업무 팁 유형 없음). 관점 a(공식)는 기간 12-25~31 안 새 발표를 확인하지 못해 빈 목록이었고, 관점 d(실무자, 12-02~12-31)도 기간 안 글이 없어 빈 목록이었다. 관점 b는 2건, 관점 c는 3건(GeekNews 일간 목록 3일치만 확인, Reddit 접근 불가). 제외한 항목 없음(posted.md와 겹치는 링크·내용 없음, 광고 없음). 구성 기준 미달 사항: 추천 3건은 주의할 점·팩트체크·질문거리 3유형이고 질문거리 1건은 포함. 그러나 ChatGPT 단독 후보 0건이라(C03에만 공통 포함) 도구별 최소 2건과 Claude 절반 이하(4/5 중 C03 포함, Claude 단독 3건) 기준은 충족하지 못했다. C03은 소식에서 질문거리로 유형을 바꿨다. 후속 확인거리(수집자 a·d 메모, 후보 아님): ChatGPT 레거시 모델 2027-01-05 종료·Intel Mac 데스크톱 앱 지원 2027-01-15 종료 예고(검색 요약 기반, 원문 날짜 기간 밖), Anthropic news 12-31 날짜 헤더 항목(https://www.anthropic.com/news/announcements, 본문 미확인), 브런치 @javajigi/79 사내 AI 전환 회고(2026-12-28, 회의록 정리 부담 사례, 관점 d 영역이라 미수집), 브런치 @mobiinside/7405 Claude 예약 작업 팁(2026-05-28, 기간 밖). C01·C02의 원출처는 수집자가 직접 열지 못했으므로 교차 확인에서 확인 필요. 자동 실행 엄격 기준(auto-pick) 통과 후보는 교차 확인 후 판단."
+}

@@ -1,0 +1,64 @@
+{
+  "perspective": "b",
+  "period": {"from": "2026-12-25", "to": "2026-12-31"},
+  "queries": [
+    "ChatGPT 업무 활용 기업 도입 2026년 12월",
+    "Claude Anthropic 기업 직장인 AI 보도 12월 말",
+    "Gemini Workspace 업무 새 기능 전자신문 ZDNet Korea 2026-12",
+    "AI chatbot workplace TechCrunch The Verge December 2026",
+    "챗GPT 제미나이 클로드 직장인 AI 규정 개인정보 사내 금지 기사",
+    "OpenAI Anthropic Google news this week December 29 2026",
+    "생성형 AI 직장인 업무 챗GPT 클로드 제미나이 12월 30일",
+    "Claude Saved Logins beta Pro Max",
+    "AI타임스 ChatGPT Claude Gemini 업무 새 기능 출시 12월 말"
+  ],
+  "items": [
+    {
+      "id": "b-01",
+      "title": "Claude '저장된 로그인' 베타: 편하지만 켜기 전에 알아 둘 점",
+      "summary": "Claude가 사용자가 저장해 둔 사이트 로그인 정보로 웹사이트에 대신 로그인해 브라우저 작업을 이어가는 베타 기능이다. 기본값은 로그인할 때마다 패스키로 승인하는 방식이고, '항상 허용'을 고르면 승인 없이 로그인되는 대신 Anthropic이 저장된 비밀번호를 열 수 있는 키를 갖게 된다고 보도됐다. 미국의 개인 유료 요금제 사용자에게만 단계적으로 열리고, 로그인 후에는 Claude가 그 계정 안에서 할 수 있는 일에 제한이 없다는 점이 주의점으로 꼽힌다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude"],
+      "url": "https://itechify.com/2026/12/28/claude-saved-logins-iphone-mac/",
+      "source_name": "iTechify",
+      "source_type": "언론",
+      "published": "2026-12-28",
+      "original_source_url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+      "claims": [
+        "Claude 저장된 로그인 베타는 미국의 개인 Pro·Max·Ultra 구독자에게만 단계적으로 제공되고 무료·Team·Enterprise는 제외된다",
+        "기본 모드는 로그인마다 패스키 승인이며, '항상 허용' 모드에서는 Anthropic이 저장 비밀번호를 복호화할 수 있는 키를 보유한다",
+        "저장된 비밀번호는 마지막 저장 후 90일이 지나면 만료되고, 로그인 정보를 삭제해도 이미 열린 세션은 끝나지 않는다",
+        "한국 등 미국 밖에서는 저장 로그인을 사용하거나 관리할 수 없다",
+        "Claude 변경 기록의 날짜는 12월 18일, X 공지는 12월 22일이라 출시일 표기가 매체마다 다르다"
+      ],
+      "work_use": "업무용 사이트(사내 시스템·SaaS) 로그인을 AI에 맡기기 전에 계정 권한과 보안 정책을 점검해야 하는 장면"
+    },
+    {
+      "id": "b-02",
+      "title": "구글도 Gemini의 암호 해독 용도 사용 제한 — 보안·개발 업무는 거절 가능성",
+      "summary": "구글 딥마인드가 최신 Gemini 모델에 널리 쓰이는 암호 체계를 깨는 데 쓰이지 못하게 하는 안전장치를 적용하기 시작했고, 금지 사용 정책에도 이를 명시했다고 보도됐다. Anthropic과 OpenAI가 앞서 비슷한 제한을 넣었다. 후양자 암호 이전이나 보안 검토 같은 방어 목적 작업은 계속 허용되지만 안전장치가 정상 요청까지 거절할 수 있다고 구글이 인정했다.",
+      "type_guess": "주의할 점",
+      "tools": ["Gemini", "Claude", "ChatGPT"],
+      "url": "https://finance.yahoo.com/technology/article/google-follows-anthropic-in-blocking-ai-from-breaking-widely-used-cryptography-141222884.html",
+      "source_name": "Yahoo Finance",
+      "source_type": "언론",
+      "published": "2026-12-28",
+      "original_source_url": null,
+      "claims": [
+        "구글 딥마인드가 Gemini Carbon·Neon에 암호 해독 악용 방지 안전장치를 적용하기 시작했다",
+        "Anthropic은 12월 8일, OpenAI는 12월 17일에 유사한 용도를 금지했다",
+        "구글은 방어적 보안 작업(후양자 암호 이전, 보안 검토 등)은 계속 허용하지만 정상 요청이 거절될 수 있다고 밝혔다"
+      ],
+      "work_use": "보안·개발 담당자가 암호화 관련 코드 검토나 이전 작업을 AI에 맡길 때 거절될 수 있다는 점"
+    }
+  ],
+  "skipped": [
+    {"url": "https://daily-sun.com/sci-tech/916289/our-boss-is-chatgpt-employee-exasperation-at-management-by-ai", "reason": "열리지 않음(403). 검색 결과 표기 작성일도 12-23으로 기간 밖"},
+    {"url": "https://axios.com/2026/12/15/ai-anthropic-claude-work", "reason": "검색 결과 표기 작성일 12-15로 기간 밖, 열어 보지 않음"},
+    {"url": "https://www.aiposthub.com/en/claude-saved-logins-us-beta-20261224-en-2446/", "reason": "열어 보니 작성일 12-25였으나 b-01과 같은 주제의 2차 해설이라 b-01에 합침(보완 근거로만 사용)"},
+    {"url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html", "reason": "b-02와 같은 보도(12-28), 중복이라 b-02에 합침"},
+    {"url": "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/", "reason": "주소상 날짜 12-22로 기간 밖, 열어 보지 않음"},
+    {"url": "https://aiweekly.co/ai-news-today", "reason": "일일 모음 사이트로 언론 원기사가 아니고 내용이 서로 엇갈려 가져오지 않음, 열어 보지 않음"}
+  ],
+  "notes": "검색 도구가 기간 필터를 지원하지 않고 국내 매체(전자신문·ZDNet Korea·AI타임스 등) 기사는 이번 검색에서 12-25~12-31 날짜로 잡히지 않았다. 기간 안 국내 기사는 확인하지 못했고 빈자리를 억지로 채우지 않았다. 검색 결과에 나온 '4개 주가 AI 기업을 고소' '오픈AI 투자 유치 난항' 같은 이야기는 출처가 불분명한 모음 사이트에만 있어 수집하지 않았다. b-01의 저장 로그인 제공 대상(Team 포함 여부)은 매체마다 달라 교차 확인이 필요하다. Claude 쪽 기능 소식은 a 관점(공식)과 겹칠 수 있다. 이미 제안된 링크 목록과 겹치는 URL은 없었다."
+}
