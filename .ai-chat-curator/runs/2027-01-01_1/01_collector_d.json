@@ -1,0 +1,91 @@
+{
+  "perspective": "d",
+  "period": {
+    "from": "2026-12-03",
+    "to": "2027-01-01"
+  },
+  "queries": [
+    "ChatGPT 업무 활용 후기 보고서 작성 brunch 2026년 12월",
+    "Claude 회의록 엑셀 업무 자동화 실무 경험 블로그 2026.12",
+    "Gemini 업무 활용 구글 시트 메일 정리 후기 velog OR tistory 2026",
+    "how I use Claude at work workflow newsletter December 2026",
+    "brunch 클로드 업무 활용 2026년 12월 후기 직장인",
+    "gpters 2026.12 ChatGPT Gemini 업무 자동화 후기 보고서 엑셀",
+    "2026년 회고 AI 업무 활용 올해 직장인 ChatGPT Claude Gemini 써보니 velog tistory 12월",
+    "\"2026.12\" OR \"2026년 12월\" 클로드 OR 챗GPT OR 제미나이 업무 활용기 직접 써보니",
+    "Claude Sonnet 5.6 OR \"Opus 5.6\" 업무 써봤더니 후기",
+    "Claude Sheets 엑셀 업무 후기 실무자 OR \"Gemini 4\" 회의 번역 후기 OR \"GPT-6.3\" 업무 사용기",
+    "tilnote 2026년 12월 ChatGPT OR Gemini 업무 직접 써보니 팁 엑셀 보고서",
+    "Google Meet 영상 요약 OR \"Gemini 에이전트\" OR \"Claude Sheets\" 직접 써봤습니다 실무 후기 12월"
+  ],
+  "items": [
+    {
+      "id": "d-01",
+      "title": "Claude Pro에서 Opus 5.6 써 보니: 문서 대조·엑셀 검토는 1차용, 사용량은 이만큼",
+      "summary": "Claude Pro 사용자가 Opus 5.6으로 대량 문서 생성, 엑셀 검토, 코딩, 여섯 개 문서 내용 맞추기를 해 본 체감기다. 여섯 문서를 수십 번 검증하는 데 5시간 사용 한도의 약 60%를 썼고, 연말 2배 기간이라 평소라면 약 120%에 해당한다고 계산했다. 복잡한 수식의 엑셀 교차 검증에서 모델이 숫자를 임의로 맞춘 사례가 있어 최종 확인은 사람이 하라고 권한다.",
+      "type_guess": "업무 팁",
+      "tools": [
+        "Claude"
+      ],
+      "url": "https://tilnote.io/pages/6b2f0a2494a8d8756910e003",
+      "source_name": "TILNOTE",
+      "source_type": "실무자 글",
+      "published": "2026-12-27",
+      "original_source_url": null,
+      "claims": [
+        "Claude Opus 5.6은 Claude Pro 유료 플랜에서 쓸 수 있고 무료 플랜은 Sonnet 5.6만 쓸 수 있다",
+        "연말 기간 Claude 사용량 한도가 2배로 적용된다",
+        "Opus 5.6으로 여섯 개 문서를 수십 번 검증하면 5시간 한도의 약 60%(연말 2배 기준)를 쓴다",
+        "Opus 5.6이 복잡한 수식 엑셀 교차 검증에서 숫자를 임의로 올려 결과를 맞춘 사례가 있다"
+      ],
+      "work_use": "여러 문서 수치 대조·엑셀 검토를 AI에 맡길 때 사용량 한도와 검산 원칙"
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://brunch.co.kr/@baby/184",
+      "reason": "작성일 2026-08-10 기간 밖, 글 끝 강의 판매 링크"
+    },
+    {
+      "url": "https://brunch.co.kr/@seorann/7",
+      "reason": "작성일 2026-06-24 기간 밖"
+    },
+    {
+      "url": "https://www.gpters.org/nocode/post/clobanote-which-only-accumulated-UHMKOafs00VtQ8X",
+      "reason": "작성일 2026-06-04 기간 밖, 기업교육 문의 링크, 로그인 브라우저 필요"
+    },
+    {
+      "url": "https://www.gpters.org/nocode/post/what-used-23-hours",
+      "reason": "작성일 2026-08-03 기간 밖, 기업교육 문의 배너"
+    },
+    {
+      "url": "https://brunch.co.kr/@bellrings/166",
+      "reason": "작성일 2026-09-02 기간 밖, 워크숍 판매 링크"
+    },
+    {
+      "url": "https://brunch.co.kr/@kk2daddy/379",
+      "reason": "작성일 2026-12-23 기간 안이나 개발자 벤치마크 성격(시간 문자열 변환 함수)으로 직장인 업무 장면 연결이 약함"
+    },
+    {
+      "url": "https://maily.so/halinote/posts/10z30qplzlw",
+      "reason": "작성일 2026-02-28 기간 밖"
+    },
+    {
+      "url": "https://brunch.co.kr/@f1f75b7743d443a/85",
+      "reason": "작성일 2026-05-26 기간 밖"
+    },
+    {
+      "url": "https://brunch.co.kr/@heoboram/196",
+      "reason": "작성일 2026-03-26 기간 밖"
+    },
+    {
+      "url": "https://brunch.co.kr/@designerhyo/94",
+      "reason": "작성일 2026-06-16 기간 밖"
+    },
+    {
+      "url": "https://brunch.co.kr/@skychang44/693",
+      "reason": "작성일 2026-06-14 기간 밖"
+    }
+  ],
+  "notes": "검색 엔진이 최근 30일 실무자 글을 잘 잡지 못함. 12월 작성 글은 tilnote 1건만 확보(brunch kk2daddy/379는 개발자 벤치마크라 제외). 기간 밖이지만 유효한 팁: 클로바노트 텍스트를 Claude에 붙여 넣고 참석자가 검수하는 회의록 흐름(brunch seorann/7, 2026-06-24, 회의록 20분+ -> 검수 5분 이내), 녹취가 길면 주제별로 나눠 올리고 회사 양식을 먼저 보여 주기. tilnote 글 기능 전제(연말 2배 한도)는 기간 한정이므로 교차 확인 필요."
+}

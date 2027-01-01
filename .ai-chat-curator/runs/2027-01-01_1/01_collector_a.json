@@ -1,0 +1,15 @@
+{
+  "perspective": "a",
+  "period": {"from": "2026-12-26", "to": "2027-01-01"},
+  "queries": ["Claude new feature announcement December 30 2026", "ChatGPT release notes December 2026 new", "Gemini Workspace update December 29 2026 OR December 30 2026 OR January 2027", "OpenAI OR Anthropic OR Google Gemini announces new year 2027 workplace feature rollout"],
+  "items": [],
+  "skipped": [
+    {"url": "https://claude.com/changelog", "reason": "열어 본 최신 항목이 12-22로 기간 밖"},
+    {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "reason": "열어 본 최신 항목이 12-23으로 기간 밖(본문 일부만 읽힘)"},
+    {"url": "https://openai.com/products/release-notes?category=chatgpt", "reason": "최신 항목 12-22로 기간 밖"},
+    {"url": "https://gemini.google/release-notes/", "reason": "최신 항목 12-15로 기간 밖"},
+    {"url": "https://workspaceupdates.googleblog.com/2026/12/", "reason": "최신 글 12-18로 기간 밖"},
+    {"url": "https://www.anthropic.com/news", "reason": "최신 제목 있는 글 12-21로 기간 밖. 1월 1일 표기는 글 링크 없음"}
+  ],
+  "notes": "기간(12-26~01-01) 안의 공식 발표를 찾지 못함. 공식 페이지 캐시가 오래됐을 수 있어 posted_links에 이미 있는 12-26 이후 항목(ChatGPT 릴리스 노트, 소리 생성, 금융 업데이트, saved-logins 등)은 다시 가져오지 않음. 연말연시 발표 공백일 가능성. 기간 밖 참고: ChatGPT 레거시 모델 2027-01-05 종료 예정(12-15 공지), dot이 회의를 따라 듣는 기능(12-22)."
+}

@@ -1,0 +1,81 @@
+{
+  "perspective": "b",
+  "period": {"from": "2026-12-26", "to": "2027-01-01"},
+  "queries": [
+    "ChatGPT 직장인 업무 도입 기업 2027년 1월",
+    "Claude Anthropic enterprise news January 2027",
+    "Gemini Google Workspace AI 업무 보도 2026년 12월",
+    "AI 챗봇 직장인 보고서 논란 OR 규제 OR 도입 2026.12.30",
+    "OpenAI ChatGPT news this week workers enterprise December 29 2026",
+    "클로드 앤트로픽 기업 도입 보도 12월 30일 OR 12월 31일 2026",
+    "구글 제미나이 직장인 업무 기능 새해 2027 보도"
+  ],
+  "items": [
+    {
+      "id": "b-01",
+      "title": "고용노동부 '노동분야 AI 윤리원칙' 발표: 회사가 AI를 들이면 직원과 협의해야",
+      "summary": "고용노동부가 12월 30일 일터에 AI를 도입·활용할 때 지킬 원칙을 내놨다. 도입 영향을 알리고 노동자와 협의하며, 채용·평가·업무 배정 같은 주요 결정은 사람이 주도하고, 부당한 감시와 노동자 개인정보의 무단 AI 학습은 금지 대상으로 제시했다. 법적 강제력이나 위반 제재는 없는 권고이고, 세부 사례집과 가이드라인은 추후 마련 예정이다.",
+      "type_guess": "주의할 점",
+      "tools": ["공통"],
+      "url": "https://www.seoul.co.kr/news/society/2026/12/30/20261230500174",
+      "source_name": "서울신문",
+      "source_type": "언론",
+      "published": "2026-12-30",
+      "original_source_url": null,
+      "claims": [
+        "고용노동부가 2026-12-30 '노동분야 인공지능 윤리원칙'을 발표했다",
+        "이 원칙은 법적 강제력이 없는 권고이며 이행 절차·위반 제재 규정이 없다",
+        "원칙에 AI 도입 시 노동자 협의, 주요 결정의 사람 주도, 부당한 감시와 노동자 개인정보 무단 AI 학습 금지가 담겼다",
+        "노동부가 채용·평가·업무 배정 등 세부 사례집과 가이드라인을 마련할 예정이다"
+      ],
+      "work_use": "우리 회사가 AI를 도입하거나 업무에 쓰게 할 때 직원 협의·감시·개인정보 기준을 따져 볼 수 있다"
+    },
+    {
+      "id": "b-02",
+      "title": "노동부 AI 원칙에 노동계 '협의 절차 빠졌다' 우려, 500대 기업 86.7% 인사업무에 AI",
+      "summary": "같은 날 경향신문은 한국노총이 협의 시기와 절차가 불명확해 형식적 의견 수렴에 그칠 수 있다고 우려했다고 전했다. 한국노총 조합원 조사에서 AI 도입 때 공식 협의 절차가 있었다는 응답은 10.9%였고, 노동부·고용정보원 조사에서는 상위 500대 기업 응답 기업의 86.7%가 인사 업무에 AI를 쓰고 있었다.",
+      "type_guess": "질문거리",
+      "tools": ["공통"],
+      "url": "https://www.khan.co.kr/article/202612302103005/",
+      "source_name": "경향신문",
+      "source_type": "언론",
+      "published": "2026-12-30",
+      "original_source_url": null,
+      "claims": [
+        "한국노총 조합원 826명 조사에서 AI 도입 시 공식 노사 협의 절차가 있었다는 응답은 10.9%였다",
+        "노동부·한국고용정보원 조사에서 매출 상위 500대 기업 응답 396곳 중 86.7%가 인사 업무에 AI를 사용한다",
+        "응답 기업의 21.7%는 지원서 검토·면접 등 채용 과정에 AI를 활용한다"
+      ],
+      "work_use": "우리 팀·회사는 AI를 어떤 업무에 어떤 합의로 쓰고 있는지 방 사람들과 이야기해 볼 수 있다(질문거리)"
+    },
+    {
+      "id": "b-03",
+      "title": "스페이스X가 클로드 응답으로 그록을 학습시켰다는 보도, 앤트로픽은 감사권 확보",
+      "summary": "뉴욕타임스 보도를 인용한 AI타임스 기사에 따르면 스페이스X 직원들이 1년 넘게 클로드의 코딩 응답을 자사 모델 학습에 써 왔고, 앤트로픽이 접속을 막자 개인 계정과 외부 플랫폼으로 우회했다고 한다. 항의 뒤 프로젝트가 중단됐고 앤트로픽은 이용 실태 감사권을 확보했다. 머스크는 클로드 데이터는 극소량이라고 반박했고 앤트로픽은 공식 입장이 없다.",
+      "type_guess": "주의할 점",
+      "tools": ["Claude"],
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219036",
+      "source_name": "AI타임스",
+      "source_type": "언론",
+      "published": "2026-12-31",
+      "original_source_url": null,
+      "claims": [
+        "뉴욕타임스가 스페이스X가 1년 넘게 클로드 응답으로 그록을 학습시켰다고 보도했다",
+        "앤트로픽이 스페이스X의 모델 이용 실태를 감사할 권한을 확보했다",
+        "스페이스X가 앤트로픽의 접속 차단 뒤 개인 계정과 외부 코딩 플랫폼으로 우회했다는 의혹이 있다",
+        "머스크 CEO는 클로드 데이터가 극소량이라고 반박했고 앤트로픽은 공식 입장을 내지 않았다"
+      ],
+      "work_use": "회사에서 AI 출력물을 다른 모델 학습에 쓰거나 계정을 공유·우회해 쓰는 것이 이용약관상 문제될 수 있다는 점을 떠올리게 한다(업무 연결은 약한 편)"
+    }
+  ],
+  "skipped": [
+    {"url": "https://uctoday.com/this-week-enterprise-ai-starts-working-the-night-shift", "reason": "작성일 2026-11-02로 기간 밖"},
+    {"url": "https://www.news1.kr/it-science/internet-platform/6381902", "reason": "제미나이 에이전트 기업용 출시 보도, 12월 9~10일로 기간 밖"},
+    {"url": "https://zdnet.co.kr/view/?no=20261010221851", "reason": "기간 밖(제미나이 에이전트 기사, 12월 초 이전)"},
+    {"url": "https://www.aitimes.com/news/articleView.html?idxno=218457", "reason": "앤트로픽 한·일 리셀러 도입 기사, 12월 중순으로 기간 밖"},
+    {"url": "https://aimatters.co.kr/news-report/70158/", "reason": "본문을 읽지 못해 작성일 확인 불가"},
+    {"url": "https://platform.flow.team/blog/korea-ai-basic-law-2026-guide-for-workers", "reason": "언론이 아닌 기업 블로그 해설이라 b 관점 제외(법령 해석은 원문 확인 필요)"},
+    {"url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt", "reason": "이미 제안한 링크"}
+  ],
+  "notes": "기간(12/26~1/1)에 국내 언론의 ChatGPT·Gemini 업무 기능 보도는 찾지 못했다(연말 휴지기). 기간 밖 참고: 제미나이 에이전트·미니 기업용 출시(12/9~10, Gems가 2027년 Skills로 자동 전환 예정), 앤트로픽 한국 리셀러 4곳 선정(12월 중순), FourWeekMBA 집계에 따르면 Claude Enterprise 일부 기능이 1/6·1/19 기본 켜짐 예정(제3자 집계, 공식 changelog 확인 필요). 캘리포니아 AB 1609 1/1 시행 언급은 단일 검색 요약에만 있어 미확인."
+}

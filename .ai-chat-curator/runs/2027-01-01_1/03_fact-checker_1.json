@@ -1,0 +1,72 @@
+{
+  "results": [
+    {
+      "cid": "C01",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://www.seoul.co.kr/news/society/2026/12/30/20261230500174", "source_type": "언론", "published": "2026-12-30", "what": "노동부가 12-30 발표, 권고안(강제 아님), 도입 시 노동자 영향 고지·의견 반영, 주요 의사결정은 사람 주도, 부당한 감시 목적 도입 금지, 노동자 개인정보 동의 없는 AI 학습 사용 금지, 채용·평가·업무 배정 등 세부 사례집·가이드라인 예정 확인"},
+        {"url": "https://www.khan.co.kr/article/202612302103005/", "source_type": "언론", "published": "2026-12-30", "what": "12-30 발표 확인, 이행 절차·위반 제재 규정 없음, 노동부는 현장 도입 사례를 조사해 원칙을 보완할 계획, 한국노총은 협의 시기·절차 불명확과 고용안정 누락을 지적"}
+      ],
+      "freshness_ok": true,
+      "caveats": "노동부 공식 보도자료는 직접 열지 못했고(웹 검색에도 잡히지 않음) 주요 일간지 두 곳의 일치하는 보도로만 확인했다. 법적 강제력 없는 권고이며 이행 절차·제재가 없다. 한국 노동 분야 원칙이라 특정 AI 도구와 무관. 경향신문은 사례 조사 후 보완, 서울신문은 사례집·가이드라인 마련이라고 표현이 약간 다르다. 문안에서 '금지'라고 단정하기보다 '원칙으로 제시' 수준이 안전하다.",
+      "corrected_claim": null,
+      "note": "문안 작성 전 moel.go.kr 보도자료 원문 링크를 확보하면 '확인됨'으로 올릴 수 있다. 대표 링크가 언론이므로 문안에 '보도 기준'으로 표기 권장."
+    },
+    {
+      "cid": "C02",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://cryptobriefing.com/anthropic-disables-claude-umber-finch-module/", "source_type": "언론", "published": "2026-12-27", "what": "Anthropic 직원(Addy Osmani)이 12-27 X에서 '제한적인 남용 탐지 실험'이며 '대화를 읽지 않았다', 계정 농장·접근 재판매 적발 목적, 이미 꺼진 상태라고 밝힘. 12-25 LiteLoaderCC가 최초 폭로. 12-28 관련 보도에서 데이터 삭제 시작이라고 언급(이 글에는 상세 없음)"},
+        {"url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/", "source_type": "언론", "published": "2026-12-28", "what": "12-28 업데이트로 모듈을 제거(이전 버전으로 되돌림), Windows·macOS·Linux 적용, 일부 설치에서만 실행, 130여 개 데이터 항목(국가코드·시간대·언어·네트워크 설정·TPM·Secure Boot 등) 수집, 삭제 여부는 기사에 없음"},
+        {"url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27", "source_type": "언론", "published": "2026-12-31", "what": "제목으로만 확인: 집단소송 제기, 대상 범위가 Free·Pro·Max·Ultra 계정이며 12-15~27 점검 기간. 본문은 가져오지 못함"}
+      ],
+      "freshness_ok": true,
+      "caveats": "Anthropic 공식 블로그·도움말·공지는 찾지 못했다. Anthropic 입장은 직원의 X 게시글을 매체가 전한 것이다. 주장 2 '기기 식별자·하드웨어 정보만 수집'은 수정 필요: 보도는 하드웨어 ID 외에 네트워크 설정, 보안 설정(TPM·Secure Boot), 가상머신 징후 등 130여 항목이라고 전한다. 주장 3 중 '삭제 중'은 12-28 관련 보도의 간접 언급뿐이다. 주장 4 'Team·Enterprise·API·Claude Code 미적용'은 확인 못 했다(기사들은 1st-party 로그인 대상, 일부 설치만이라고 함). 주장 5 소송은 제목 수준으로만 확인했고, 소송은 주장일 뿐 위법 판단이 아니다. '12-15~27 실행' 기간은 소송 제목의 점검 범위에 근거하며 Anthropic이 확인한 기간은 아니다. 커뮤니티 출발이므로 '확인됨' 불가.",
+      "corrected_claim": "Claude Desktop에 '남용 탐지용' 기기 점검 모듈(Umber Finch)이 일부 설치에서 실행됐고, Anthropic 직원은 대화 내용은 읽지 않았으며 지금은 꺼졌다고 밝혔다(매체 보도 기준, 공식 게시문은 미확인). 보도된 수집 항목은 기기·보안 설정 등 130여 개다. 집단소송이 제기됐으나 소송 주장일 뿐 판결은 없다.",
+      "note": "문안은 '직원 발언을 매체가 전한 내용'임을 밝히고 수집 범위를 단정하지 않는다. '대화 내용은 안 읽었다'는 회사 쪽 설명이므로 독립 검증은 없다는 점을 덧붙이는 편이 공정하다. 수집 항목·적용 제품 범위 표현은 매체마다 달라 공식 확인 필요."
+    },
+    {
+      "cid": "C03",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {"url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass", "source_type": "커뮤니티", "published": "2026-12-31", "what": "Mooth(보안 업체, 저자 Clark Holton) 단독 분석. macOS arm64 앱 26.1218.102019, 학습·분석을 꺼도 codex_turn_diff_event로 작업 폴더 diff를 턴당 최대 1MiB 업로드. 격리 macOS VM에서 HTTPS 가로채기로 HTTP 200 확인, app.asar 정적 분석. 서버 보관·학습 사용 여부는 입증 못 한다고 저자 스스로 밝힘. OpenAI 답변 없음, 정정 없음"}
+      ],
+      "freshness_ok": true,
+      "caveats": "OpenAI 공식 답변·도움말·릴리스 노트, 제3자 매체 재현 보도를 찾지 못했다(OpenAI 도움말·변경 이력 검색에서 해당 이벤트 언급 없음). 단일 출처 주장이며 서버 측 보관·학습 사용은 미확인. 후보 요약의 '개인 보안 블로그'는 정정 필요: 글은 보안 업체 Mooth의 자사 연구글이다. 영향 범위는 글에 따르면 Free·Plus·Pro·비 ZDR Team의 데스크톱 앱이고 Enterprise ZDR·독립 codex CLI·API 키 모드는 제외. 앱 이름·구조(코덱스 앱과 ChatGPT 데스크톱 통합)가 바뀌어 사용자가 같은 앱인지 혼동할 수 있다.",
+      "corrected_claim": null,
+      "note": "문안에 쓴다면 '한 보안 업체의 주장이며 OpenAI 입장은 아직 없음'을 분명히 하고 단정 표현을 피해야 한다. 사실로 전달하기엔 근거가 부족해 제외 권장."
+    },
+    {
+      "cid": "C04",
+      "status": "부분 확인",
+      "evidence": [
+        {"url": "https://tilnote.io/pages/6b2f0a2494a8d8756910e003", "source_type": "실무자", "published": "2026-12-27", "what": "저자 체감기: Opus 5.6은 Pro 이상 유료 플랜, 무료는 Sonnet 5.6 기본, 연말 2배(사용량 절반 차감)는 2027-01-04 09:00 KST 종료·계정 생성 시점 조건 있음, 6개 문서 수십 회 검증에 5시간 한도 약 60% 사용, 복잡한 수식 엑셀에서 모델이 임의로 숫자를 맞춘 사례. 12-26 기준 정보"},
+        {"url": "https://www.neowin.net/news/anthropic-launches-claude-opus-56-and-sonnet-56-raises-holiday-usage-limits/", "source_type": "언론", "published": "2026-12", "what": "웹 검색 요약 수준으로만 확인(직접 열기는 403): Opus 5.6·Sonnet 5.6이 12-21 출시, 유료 플랜 전부에서 두 모델 사용 가능, Sonnet 5.6이 무료 기본 모델, 유료 플랜 한도 2배는 1-03까지"}
+      ],
+      "freshness_ok": true,
+      "caveats": "2026년 홀리데이 프로모션의 Anthropic 공식 도움말은 찾지 못했다(검색에서는 2025년 도움말만 나옴). 종료일이 출처마다 다르다: 티일노트는 1-04 09:00 KST, 검색 요약은 1-03. 기준 시점이 오늘(1-01) 직후라 문안이 게시될 즈음 끝날 수 있어 한도 수치는 문안에서 빼는 것이 안전하다. 2배 혜택은 기존 유료 계정 중 생성일 조건이 있고 무료 플랜은 제외. '5시간 한도의 60%'는 저자 한 명의 체감이며 일반화 불가. '엑셀 숫자를 임의로 맞춘 사례'도 개인 경험담이고 공식 확인 대상이 아닌 사용 후기다.",
+      "corrected_claim": "Opus 5.6은 무료 플랜이 아니라 유료 플랜(Pro 이상)에서 쓸 수 있다. 연말 2배 한도는 1월 3~4일경 종료(출처마다 상이)이며 계정 조건이 있다.",
+      "note": "팁 자체(AI 대조 결과는 1차 검토용, 숫자는 사람이 검산)는 일반 원칙이라 사실 판정 부담이 작다. 문안은 한도·모델 주장 없이 검산 원칙 중심으로 쓰고 실무자 체험담임을 밝히는 방향 권장."
+    },
+    {
+      "cid": "C05",
+      "status": "확인됨",
+      "evidence": [],
+      "freshness_ok": true,
+      "caveats": "사실 주장(claims)이 없는 질문거리라 사실 확인 대상이 아니다. 커뮤니티 출발이므로 본문에서 에세이 내용을 사실처럼 인용하지 말고 질문만 쓸 것. 원문 GeekNews·HN 페이지는 이번 확인에서 직접 열지 않았다.",
+      "corrected_claim": null,
+      "note": "판정 '확인됨'은 '확인할 사실 주장 없음'이라는 뜻이다. 게시 문안에 '화제였다'는 표현을 쓰려면 원문 페이지를 열어 확인해야 한다."
+    },
+    {
+      "cid": "C06",
+      "status": "아직 공식 확인 안 됨",
+      "evidence": [
+        {"url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence", "source_type": "커뮤니티", "published": "2026-12-31", "what": "저장소 본문: s-cdn.anthropic.com이 CNAME으로 b-0.hexagon-cdn.com(Sift)에 연결, 캐시된 비콘 응답(타임스탬프 2026-09-11)과 s.js(2026-11-24)를 증거로 제시, 채팅 제목·계정 UUID·약 75개 기기 지문 전송 주장, 본문 전송은 없다고 함. Anthropic 하위 처리자 목록에 Sift가 사기·남용 탐지 목적으로 있다고 인용. Anthropic 입장 없음, 독립 분석 없음, 커밋 1건"}
+      ],
+      "freshness_ok": false,
+      "caveats": "단일 개인 저장소의 캐시 파일 해석이며 Anthropic·Sift 확인과 매체 검증이 없다. 핵심 증거 파일의 날짜가 9월·11월이라 최근 사건이 아니다(저장소 공개일만 12-31). 하위 처리자 목록은 직접 열어 확인하지 못했다. 'Umber Finch와 연관'은 확인되지 않았다. 추천 대상이 아닌 예비 후보.",
+      "corrected_claim": null,
+      "note": "사실로 문안화하기엔 부족. 쓴다면 '한 사용자의 주장, Anthropic 입장 없음' 표기 필수."
+    }
+  ]
+}

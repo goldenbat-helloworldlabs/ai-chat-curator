@@ -44,3 +44,4 @@
 | 2026-12-28 | ChatGPT 금융기관용 업데이트 | 소식 | ChatGPT | https://openai.com/index/chatgpt-financial-services-updates/ | 제안 |
 | 2026-12-29 | Meet 회의 요약이 Chat 대화방에 올라올 수 있어요 | 주의할 점 | Gemini | https://workspaceupdates.googleblog.com/2026/10/follow-through-on-your-meeting-tasks-with-meeting-recaps-in-Google-Chat.html | 제안 |
 | 2026-12-31 | Claude '저장된 로그인' 베타, 켜기 전에 알아 둘 점 | 주의할 점 | Claude | https://claude.com/changelog/saved-logins-for-browser-tasks | 제안 |
+| 2027-01-01 | AI 문서 대조는 1차 검토용으로 | 업무 팁 | Claude | https://tilnote.io/pages/6b2f0a2494a8d8756910e003 | 제안 |

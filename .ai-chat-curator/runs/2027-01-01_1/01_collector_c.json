@@ -1,0 +1,89 @@
+{
+  "perspective": "c",
+  "period": {"from": "2026-12-26", "to": "2027-01-01"},
+  "queries": ["ChatGPT 업무 활용 후기 커뮤니티 2027년 1월", "reddit Claude workflow tip work reports January 2027", "GeekNews 메인 목록(AI 관련)", "Hacker News Algolia: Claude / ChatGPT / Gemini 최근 1주 인기 글", "Anthropic Sift Claude Desktop fraud detection chat titles statement"],
+  "items": [
+    {
+      "id": "c-01",
+      "title": "Claude Desktop에 숨은 '기기 점검' 모듈이 있었다는 이야기",
+      "summary": "12월 중순~말 Claude Desktop에 사용자 몰래 기기 정보를 점검하는 모듈(코드명 Umber Finch)이 돌았다는 폭로가 커뮤니티에 퍼졌고, 사용자들이 소송을 냈다는 보도가 나왔다. Anthropic 직원은 계정 농장·재판매 적발용 테스트였고 대화는 읽지 않았으며 지금은 끈 상태라고 밝혔다고 전해진다. 수집 범위와 공식 입장의 범위는 매체마다 표현이 달라 확인이 필요하다.",
+      "type_guess": "팩트체크",
+      "tools": ["Claude"],
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+      "source_name": "Tom's Hardware (Hacker News에서 화제)",
+      "source_type": "커뮤니티",
+      "published": "2026-12-31",
+      "original_source_url": null,
+      "claims": [
+        "Claude Desktop에서 12월 15일~27일 일부 계정을 대상으로 기기 점검 테스트(Umber Finch)가 실행됐다",
+        "Anthropic은 대화 내용을 읽거나 수집하지 않았고 기기 식별자·하드웨어 정보만 수집했다고 밝혔다",
+        "테스트는 현재 꺼졌고 수집 데이터는 삭제 중이며 Claude Desktop을 최신 버전으로 업데이트하라고 안내됐다",
+        "Team·Enterprise·API·Claude Code에는 적용되지 않았다",
+        "Free·Pro·Max·Ultra 사용자가 집단소송을 제기했다"
+      ],
+      "work_use": "회사 PC에 Claude Desktop을 깔아 업무에 쓰는 직장인이 보안팀·사내 규정 관점에서 알아 둘 점",
+      "notes_internal": "원출처 확인용 보조 링크: https://cryptobriefing.com/anthropic-disables-claude-umber-finch-module/ (2026-12-27, 직원 Addy Osmani의 X 게시물을 전한 기사, X 원문 링크는 기사에 없음)"
+    },
+    {
+      "id": "c-02",
+      "title": "Claude Desktop이 채팅 제목을 제3자 사기 탐지 서비스로 보낸다는 주장",
+      "summary": "한 GitHub 저장소가 macOS용 Claude Desktop이 제3자 사기 탐지 서비스(Sift)의 스크립트를 자사 도메인 별칭으로 불러오고, 채팅 제목과 계정 ID, 기기 지문 값이 전송된다고 주장한다. 본문은 전송되지 않았다고 하고, Anthropic이 하위 처리자 목록에 Sift를 올려 둔 점도 언급한다. 해당 저장소는 직접 검증하지 못한 원시 캐시 파일을 증거로 든다.",
+      "type_guess": "팩트체크",
+      "tools": ["Claude"],
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source_name": "GitHub (Hacker News에서 화제, 622점)",
+      "source_type": "커뮤니티",
+      "published": "2026-12-31",
+      "original_source_url": null,
+      "claims": [
+        "macOS용 Claude Desktop이 Sift 스크립트를 s-cdn.anthropic.com(CNAME)으로 불러온다",
+        "Sift 비콘이 채팅 제목·계정 UUID·약 75개 기기 지문 값을 받았다",
+        "채팅 본문은 전송되지 않았다",
+        "Anthropic의 하위 처리자 목록에 Sift가 '사기 및 남용 탐지'로 올라 있다"
+      ],
+      "work_use": "업무 대화 제목에 고객사·프로젝트명이 들어갈 수 있어, 회사 정보를 Claude Desktop에 넣는 직장인이 확인할 점"
+    },
+    {
+      "id": "c-03",
+      "title": "ChatGPT 데스크톱 앱이 학습·분석 설정을 꺼도 코드 변경분을 올린다는 주장",
+      "summary": "보안 블로그가 macOS용 ChatGPT 앱(코덱스 기능 포함)을 가상머신에서 분석해, 학습 허용과 분석 설정을 꺼도 작업 폴더의 수정분(최대 1MiB, .env류 파일 포함)이 chatgpt.com 분석 엔드포인트로 전송된다고 주장했다. 무료·Plus·Pro·ZDR 아닌 Team이 대상이고 Enterprise ZDR·Codex CLI·API 키 모드는 제외라고 한다. 글에는 OpenAI 답변이 없고 서버 보관·학습 사용 여부도 확인하지 못했다고 적혀 있다.",
+      "type_guess": "팩트체크",
+      "tools": ["ChatGPT"],
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source_name": "개인 보안 블로그 (Hacker News에서 화제, 1293점)",
+      "source_type": "커뮤니티",
+      "published": "2026-12-31",
+      "original_source_url": null,
+      "claims": [
+        "ChatGPT 데스크톱 앱(macOS 26.1218.102019)이 학습·분석을 꺼도 작업 폴더 diff를 analytics 엔드포인트로 보낸다",
+        "전송 대상에는 .gitignore에 없는 untracked 파일(.env.local 등)이 포함될 수 있다",
+        "Enterprise ZDR·Codex CLI·API 키 모드는 영향이 없다",
+        "OpenAI가 이 건에 공식 답변을 냈는지는 확인되지 않았다"
+      ],
+      "work_use": "회사 코드·설정 파일이 있는 폴더를 ChatGPT 앱에 연결해 쓰는 직장인이 알아 둘 점(개발 직군 중심)"
+    },
+    {
+      "id": "c-04",
+      "title": "AI로 일은 빨라졌는데 더 지쳤다는 글이 공감을 얻는 중",
+      "summary": "AI로 문제를 빨리 풀게 되자 오히려 일이 더 늘고, 동료와 고민하거나 쉬는 시간이 사라졌다는 에세이가 Hacker News와 GeekNews에서 화제였다. 댓글은 직접 만드는 즐거움이 줄고 검토자 역할만 남는다는 반응과, 도구를 쫓는 분위기가 피로를 키운다는 반응으로 나뉘었다. 반대로 여전히 몰입해서 즐겁게 쓴다는 의견도 있었다.",
+      "type_guess": "질문거리",
+      "tools": [],
+      "url": "https://news.hada.io/topic?id=39865",
+      "source_name": "GeekNews",
+      "source_type": "커뮤니티",
+      "published": "2026-12-28",
+      "original_source_url": "https://news.ycombinator.com/item?id=51083345",
+      "claims": [],
+      "work_use": "AI 덕에 업무량 기대치가 올라간 경험이 있는지, 새해에 AI 쓰는 방식을 어떻게 바꿀지 나누는 대화거리"
+    }
+  ],
+  "skipped": [
+    {"url": "https://dpg.danawa.com/board/ai/6065721", "reason": "열람 시 403, 작성일 확인 불가"},
+    {"url": "https://www.reddit.com/r/ClaudeAI/", "reason": "수집 도구에서 Reddit 접근 차단"},
+    {"url": "https://www.inflearn.com/course/직장인을-위한-ai-활용-실무-챗-g", "reason": "유료 강의 판매 페이지"},
+    {"url": "https://www.postype.com/@team/post/13699664", "reason": "작성일 2023년, 기간 밖"},
+    {"url": "https://hn.algolia.com/api/v1/items/51139671", "reason": "Opus 라이선스 검사 불만(Kiro 코딩 사용)은 직장인 일반 업무와 거리가 멀어 제외"},
+    {"url": "https://news.hada.io/topic?id=39997", "reason": "코드 리팩터링 중 기능 삭제 사례로 개발자 전용, 업무 연결 약함"}
+  ],
+  "notes": "이번 주 커뮤니티 화제는 프라이버시·텔레메트리 논란(Claude Desktop 기기 점검 Umber Finch, Sift 비콘 주장, ChatGPT 데스크톱 diff 업로드 주장)에 집중됐다. c-01은 뒤이은 매체 보도(cryptobriefing 등)에서 Anthropic 직원 설명·테스트 종료·데이터 삭제·업데이트 권고가 있었고, 위 claims는 교차 확인 필요. c-02 Sift와 Umber Finch의 연관은 확인된 바 없음(별개 주장일 수 있음). c-03은 OpenAI 답변 미확인, 재현 사례 없음. 기타 HN 화제: Gemini Flash API 가격 1월 1일 인상 주장(ai.google.dev/gemini-api/docs/pricing, API 사용자 한정이라 제외), Anthropic 결정에 대한 불만 스레드 다수. GeekNews는 curl 직접 접근이 차단되고 WebFetch로만 열림. 직장인 업무 팁 성격의 커뮤니티 글은 이번 기간에 찾지 못함."
+}
