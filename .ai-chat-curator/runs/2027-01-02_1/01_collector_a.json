@@ -1,0 +1,19 @@
+{
+  "perspective": "a",
+  "period": {"from": "2026-12-27", "to": "2027-01-02"},
+  "queries": [
+    "Gemini ChatGPT Claude new feature announcement January 2027",
+    "ChatGPT Claude Gemini 요금제 사용량 한도 변경 2027년 1월"
+  ],
+  "items": [],
+  "skipped": [
+    {"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "reason": "기간 안 항목 없음(가장 최근 2026-12-23). 페이지 앞 10만 자만 확인"},
+    {"url": "https://openai.com/news/", "reason": "기간 안 항목 없음(가장 최근 2026-12-23)"},
+    {"url": "https://claude.com/changelog", "reason": "기간 안 항목 없음(가장 최근 2026-12-22)"},
+    {"url": "https://www.anthropic.com/news", "reason": "기간 안 항목 없음(가장 최근 2026-12-21)"},
+    {"url": "https://gemini.google/release-notes/", "reason": "기간 안 항목 없음(가장 최근 2026.12.15). 페이지 앞 10만 자만 확인"},
+    {"url": "https://workspaceupdates.googleblog.com/", "reason": "기간 안 항목 없음(첫 페이지 전부 2026-12-18)"},
+    {"url": "https://blog.google/products/gemini/", "reason": "목록 페이지에 날짜가 없어 기간 판단 불가"}
+  ],
+  "notes": "공식 출처 7곳을 열어 봤으나 2026-12-27~2027-01-02 작성 글은 찾지 못했다(연말 휴지기로 보임). 검색 결과는 대부분 2차 보도·블로그이고 공식 페이지가 아니며 모델명·날짜가 서로 맞지 않아 가져오지 않았다. 참고로 claude.com/changelog에 예고 항목 2건이 있다. 2026-12-21 글은 2027-01-05부터 Claude Code의 실험적 advisor가 기본 꺼짐, 2026-12-18 글은 2027-02-16에 auto mode 변경을 알린다. 둘 다 기간 밖이고 개발자 대상이라 항목으로 넣지 않았다. 빈 목록이 정답이다."
+}

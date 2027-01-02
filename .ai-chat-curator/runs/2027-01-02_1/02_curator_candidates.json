@@ -1,0 +1,108 @@
+{
+  "run_id": "2027-01-02_1",
+  "feedback_applied": "반응 기록 없음 — 기본 비중으로 진행, 별도 조정 없음",
+  "candidates": [
+    {
+      "cid": "C01",
+      "title": "Claude 채팅 제목이 외부 사기 방지 업체에 전달된 사안 — 업무 프롬프트·제목 점검",
+      "type": "주의할 점",
+      "tools": ["Claude"],
+      "primary": {"url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider", "source_type": "공식", "name": "Claude 고객센터(Anthropic)", "published": "unknown"},
+      "secondary": [
+        {"url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html", "source_type": "언론", "name": "The Hacker News", "published": "2027-01-01"}
+      ],
+      "summary": "Anthropic이 Claude 웹·데스크톱에서 채팅·프로젝트·아티팩트 제목(일부 모바일 위치 정보 포함)이 외부 사기 방지 업체에 의도치 않게 전달됐다고 밝혔다. 제목에는 사용자가 쓴 프롬프트 문구가 그대로 들어갈 수 있으나 대화 전문은 보내지 않았다는 설명이다. 수정과 데이터 삭제, 다른 외부 업체 감사를 약속했고 앱 업데이트·재시작을 권한다. Team·Enterprise 사용자도 영향을 받았다는 보도가 있다.",
+      "claims": [
+        "Claude 웹·데스크톱 전 요금제에서 2024년 6월~2026년 12월 동안 채팅·프로젝트·아티팩트 제목이 사기 방지 업체 Sift에 전송됐다",
+        "전체 대화 내용은 전송되지 않았고 Sift는 이 데이터를 모델 학습에 쓰지 않는다",
+        "API, Bedrock, Vertex AI, Microsoft Foundry, 터미널 Claude Code, Claude for Government는 영향이 없다",
+        "Team·Enterprise 요금제 사용자도 영향을 받았다고 이메일로 통지됐다(Gizmodo 보도)",
+        "모바일은 1.260709 이상으로 업데이트, 웹·데스크톱은 새로고침과 재시작을 권고한다"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "상",
+      "relevance_reason": "업무 중 Claude 프롬프트·채팅 제목에 고객·사내 정보를 적었을 수 있어 많은 직장인이 사내 AI 사용 규정과 습관을 점검할 계기. 수집자는 2차 보도 기준이라 원출처를 직접 열지 못함",
+      "recommend": true,
+      "recommend_reason": "이번 수집에서 유일하게 기간 안 공식 근거가 있는 사안이고 업무 영향이 큼. 원출처 본문·날짜와 영향 기간·요금제를 교차 확인해야 함",
+      "from_items": ["b-01"]
+    },
+    {
+      "cid": "C02",
+      "title": "리서치·보고서용 AI 구독, 여러분은 어떤 조합 쓰세요?",
+      "type": "질문거리",
+      "tools": ["공통"],
+      "primary": {"url": "https://www.clien.net/service/board/cm_ai/19317778", "source_type": "커뮤니티", "name": "클리앙", "published": "2026-12-31"},
+      "secondary": [],
+      "summary": "해외 동종업계 사례 조사, 재무제표·연차보고서 분석, 사내 보고서 작성에 쓸 AI 구독 조합을 고민하는 글이다. 질문자는 리서치 보고서 구조는 Claude가 잘 잡는다고 느꼈다. 댓글에는 웹 리서치가 봇 차단에 막힐 때의 대처와 사용량 한도 때문에 계정을 여러 개 쓴다는 경험이 나왔다. 방에서는 구독 조합과 리서치 작업 분담을 묻는 질문거리로 바꿀 수 있다.",
+      "claims": [
+        "AI에게 웹 리서치를 시키면 사이트의 봇·크롤러 차단 때문에 중간에 막히는 일이 잦고, 별도 스킬로 이를 줄일 수 있다",
+        "사용량 한도 때문에 ChatGPT·Claude 상위 요금제 계정을 여러 개 쓰는 사용자가 있다"
+      ],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "리서치·보고서 담당 직무에 해당하고 도구 선택 고민은 방 참여자 다수가 공감할 만함",
+      "recommend": true,
+      "recommend_reason": "질문거리 확보용. 댓글의 주장(봇 차단 우회, 다계정 운용)은 문안에 사실로 넣지 말고 질문만 사용. 다계정 운용은 약관 문제 소지가 있어 언급 주의",
+      "from_items": ["c-01"]
+    },
+    {
+      "cid": "C03",
+      "title": "매주 다시 연결해 쓰는 MCP 도구(커넥터)가 있나요?",
+      "type": "질문거리",
+      "tools": ["공통"],
+      "primary": {"url": "https://news.hada.io/topic?id=40132", "source_type": "커뮤니티", "name": "GeekNews", "published": "2027-01-01"},
+      "secondary": [],
+      "summary": "AI 어시스턴트에 붙이는 MCP 서버를 써 보고 지우는 경우가 많다며, 개발 도구를 뺀 일상·업무용 중 매주 다시 쓰는 것을 묻는 글이다. 오래 못 가는 유형도 함께 묻는다. 열람 시점에 실질적 답변 댓글은 없었다.",
+      "claims": [],
+      "community_origin": true,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "메일·캘린더·문서 커넥터를 업무에 꾸준히 쓰는지 서로 공유할 수 있으나 개발자 용어 비중이 있어 일부 사용자에게 해당",
+      "recommend": true,
+      "recommend_reason": "커뮤니티 출발이라 교차 확인 대상이지만 검증할 사실 주장이 없어 가볍게 통과할 것. 문안에서는 MCP 대신 '앱 연결·커넥터'로 풀어 쓰는 편이 좋음",
+      "from_items": ["c-02"]
+    },
+    {
+      "cid": "C04",
+      "title": "Claude 데스크톱 기기 점검 테스트 논란과 Anthropic의 사과",
+      "type": "주의할 점",
+      "tools": ["Claude"],
+      "primary": {"url": "https://www.remio.ai/ko/articles/claude-fingerprinting-apology-follows-privacy-backlash", "source_type": "언론", "name": "remio.ai (한국어판, 2차 정리 매체)", "published": "2026-12-29"},
+      "secondary": [],
+      "summary": "Claude 데스크톱 앱의 기기 점검(핑거프린팅) 성격 사기 방지 실험이 논란이 됐고 Anthropic이 범위가 과했고 충분히 알리지 못했다며 사과했다는 보도다. 12월 중순~말 일부 계정 대상이었고 채팅·문서·입력 내용은 읽지 않았다는 주장이다. 사과 게시 주체, 모듈 이름 표기 등이 보도마다 달라 정리가 덜 된 상태다.",
+      "claims": [
+        "Anthropic이 2026년 12월 29일 기기 점검 논란에 대해 사과하고 전체 사용자 대상 테스트를 중단했다",
+        "12월 15일~27일 Claude Desktop에서 Free·Pro·Max·Ultra 계정 10% 미만 대상으로 사기 방지 테스트가 실행됐다",
+        "테스트는 채팅·문서·입력 내용을 읽지 않았고 수집 데이터는 삭제 중이다",
+        "사과 게시 주체가 Anthropic 공식 계정인지 확인 필요",
+        "문제 모듈 이름 표기가 보도마다 다르다(Umber Finch / Uber Finch)"
+      ],
+      "community_origin": false,
+      "needs_verification": true,
+      "relevance": "중",
+      "relevance_reason": "회사 PC에서 Claude 데스크톱 앱을 쓰는 직장인에게 보안 관점의 확인 사안. 다만 근거가 2차 정리 매체뿐이고 공식 글을 못 찾음",
+      "recommend": false,
+      "recommend_reason": "공식 근거 없이 2차 매체에 의존해 문안으로 올리기엔 약함. C01과 같은 Claude 개인정보 주제라 한 번에 둘을 올리면 쏠림. 교차 확인에서 공식 사과문이 잡히면 대체 후보로 사용",
+      "from_items": ["b-02"]
+    }
+  ],
+  "dropped": [
+    {
+      "title": "Claude 연말 2배 사용량 프로모션, 리셋은 자동이 아니다",
+      "url": "https://digg.com/ai/2comd1pl",
+      "reason": "posted.md 중복 (2026-12-24 제안 'Claude 사용량 2배, 오늘이 수동 리셋 마감 직전'과 같은 프로모션). 남은 새 내용은 1월 3일 종료뿐이고 대표 링크가 작성일 불명의 집계 사이트 글이며 공식 출처를 직접 확인하지 못함"
+    },
+    {
+      "title": "ChatGPT Classic 데스크톱 앱 2027-01-30 종료 (참고 기록)",
+      "url": "https://sourceit.com.sg/blogs/news/chatgpt-classic-retires-30-january-2027-move-to-new-desktop-app",
+      "reason": "수집 항목으로 올라오지 않았고 작성일 2026-12-24로 기간 밖. 원출처 미확인. 관련 공식 도움말(help.openai.com ...20001733)은 posted.md에 이미 있음"
+    }
+  ],
+  "distribution": {
+    "type": {"소식": 0, "업무 팁": 0, "질문거리": 2, "팩트체크": 0, "주의할 점": 2},
+    "tools": {"ChatGPT": 0, "Claude": 2, "Gemini": 0, "공통": 2}
+  },
+  "notes": "후보 4건으로 5개 미만이다. 억지로 채우지 않았다. 원인: 관점 a(공식) 항목 0건(공식 7곳 모두 기간 안 글 없음, 연말 휴지기), 관점 d(실무자, 기간 30일) 항목 0건(기간 안 글 없음, 판매 유도·기간 밖뿐). 관점 b는 2건, c는 3건이며 c-03은 중복으로 제외. 구성 기준 미달: 유형은 주의할 점·질문거리 2가지뿐(소식·업무 팁·팩트체크 없음, 추천 3가지 미충족), ChatGPT·Gemini 후보 0건(각 최소 2건 미달). 기간 밖이지만 참고할 재료: (1) 인벤 게시판 2026-10-21 글의 ChatGPT 단계별 요청 팁(문제 분석, 개선안 비교, AI가 확인 못 한 부분 구분 요청, 판매 유도 없음, https://www.inven.co.kr/board/party/6568/92), (2) ChatGPT Classic 앱 종료(2027-01-30) 공식 확인 필요, (3) Claude Code 2027-01-05 advisor 기본 꺼짐은 개발자 대상이라 제외. 수집자 b는 원출처 support.claude.com 글을 직접 열지 못했으므로 C01은 날짜와 세부를 교차 확인해야 한다. 추천 3건(C01, C02, C03)은 문안 최소 개수(3)를 겨우 채우는 수준이고 C01이 검증에서 빠지면 C04로 대체하되 공식 근거가 필요하다. 수집 파일 4개는 모두 존재했고 a·d는 items가 비어 있음."
+}

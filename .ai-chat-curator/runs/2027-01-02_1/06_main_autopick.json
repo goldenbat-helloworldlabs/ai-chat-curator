@@ -1,0 +1,27 @@
+{
+  "pick": null,
+  "drafts": [
+    {
+      "no": 1,
+      "title": "Claude 채팅 제목, 외부 업체로 잘못 전송",
+      "type": "주의할 점",
+      "eligible": false,
+      "reason": "마지막 검증 미통과"
+    },
+    {
+      "no": 2,
+      "title": "보고서용 AI 구독, 어떤 조합 쓰세요?",
+      "type": "질문거리",
+      "eligible": false,
+      "reason": "자동 발송 대상 유형 아님(질문거리)"
+    },
+    {
+      "no": 3,
+      "title": "AI에 연결해 두고 매주 쓰는 앱이 있나요?",
+      "type": "질문거리",
+      "eligible": false,
+      "reason": "자동 발송 대상 유형 아님(질문거리)"
+    }
+  ],
+  "rounds": 1
+}
